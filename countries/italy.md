@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Italy
 
-82 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+81 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -9,7 +9,6 @@
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **$90k–120k** | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/439e53c5-6665-43c3-8e80-04bedc1f2ad2) | Hopper | Italy | 12-21 |
 | **€83.6k–92.4k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/d8c3a53f-9678-4d37-ac41-6ee085cffcd4) | Gorgias | Italy | 12-21 |
-| **€66.6k–75.9k** | [Product Marketing Manager / AI-native (d/f/m)](https://jobs.ashbyhq.com/luminovo/a94c768b-d07d-491f-a794-c37e05382322) | Luminovo | Europe, Germany | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -32,7 +31,7 @@
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
 | **€150k–300k** | [SMB Sales Director Commercial - Southern EU](https://jobs.lever.co/veeva/6ca3c453-73c4-479a-ae5b-ecd101c77c58) | Veeva | France, Spain, Italy | 12-15 |
-| **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo Inc | EU, United Kingdom | 12-15 |
+| **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
@@ -65,8 +64,8 @@
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph, Inc. | EMEA | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing LLC | Anywhere | 12-02 |
+| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
+| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$135k–250k** | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085) | LiveKit | EMEA, North America | 12-01 |
@@ -78,11 +77,11 @@
 | **$150k–187k** | [Software Engineer, Node](https://jobs.ashbyhq.com/matter-labs/23235c26-230f-42fe-a538-1a82dc18ca92) | Matter Labs | Europe, United States | 11-26 |
 | **$130k–170k** | [Engineering Manager](https://jobs.ashbyhq.com/siena/d978919a-c34f-4465-96f2-66b8277df894) | Siena AI | Europe, Portugal, Poland +4 | 11-26 |
 | **€100k–115k** | [Customer Success Engineer](https://jobs.ashbyhq.com/vClusterLabs/b071e601-0352-42c5-aa35-5597fd7a044d) | vCluster Labs | EMEA | 11-26 |
-| **€90k–115k** | [Senior Data Scientist - Research EU/UK (m/f/x)](https://makersite.io/o/senior-data-scientist-research-euuk-mfx-1) | Makersite GmbH | EU, United Kingdom | 11-26 |
+| **€90k–115k** | [Senior Data Scientist - Research EU/UK (m/f/x)](https://makersite.io/o/senior-data-scientist-research-euuk-mfx-1) | Makersite | EU, United Kingdom | 11-26 |
 | **$15.6/hour** | [Sterrennacht Catalan - Audio Transcription Generalist](https://jobs.lever.co/weloglobal/d8a9c8c8-160f-4205-bd5a-6773cbc77484) | Welo Global | Spain, Andorra, France +1 | 11-26 |
-| **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation Corp. | Europe | 11-25 |
+| **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |
 | **€90k–115k** | [Partner Account Director, South EMEA](https://jobs.ashbyhq.com/illumio/6a00beee-6e99-49b7-a2cb-bf78ca827257) | Illumio | Italy | 11-24 |
 | **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
-| **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia, Inc. | Europe | 11-23 |
+| **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
 | **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |
 | **€102k–132k** | [Developer Relations Engineer](https://jobs.ashbyhq.com/e2b/aad3ec86-cceb-4b0d-96ac-3333218d3186) | E2B | EU | 11-23 |

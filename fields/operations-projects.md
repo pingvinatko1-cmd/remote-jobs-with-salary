@@ -1,12 +1,11 @@
 # Remote jobs: Operations & projects
 
-410 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+394 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$140k–250k** | [Supply Chain Client Director](https://job-boards.greenhouse.io/spauldingridge/jobs/6304207004) | Spaulding Ridge | United States | 12-22 |
 | **$24–26/hour** | [Care Coordinator (Bilingual)](https://ceresti-health.breezy.hr/p/d10beb4013f2-care-coordinator-bilingual) | Ceresti Health | United States | 12-22 |
-| **$19–23/hour** | [Pharmacy Care Coordinator (Contract to Perm)](https://job-boards.greenhouse.io/evergreennephrology/jobs/4766546005) | Evergreen Nephrology | Country not stated | 12-22 |
 | **€3,500–3,600/month** | [Regionalleiter/ Manager Operations (m/w/d) Region Nord](https://qparkoperationsgermanygmbhcokg.recruitee.com/o/regionalleiter-manager-operations-mwd-region-nord) | Q-Park Operations Germany GmbH & Co.KG | Country not stated | 12-22 |
 | **$176k–242k** | [Associate Director, Member Experience Strategy](https://oscarhealth.com/careers/jobs?gh_jid=8499009) | Oscar Health | Country not stated | 12-21 |
 | **$180k–200k** | [Director, Operations and Resource Management](https://job-boards.greenhouse.io/robotsandpencils/jobs/5517635008) | Robots and Pencils | Country not stated | 12-21 |
@@ -17,7 +16,7 @@
 | **$129k–160k** | [Manager, Operations, U.S. Government and Public Affairs](https://www.revmed.com/careers-list/?gh_jid=8239294003) | Revolution Medicines | United States | 12-21 |
 | **$120k–150k** | [Sales Operations Manager](https://jobs.ashbyhq.com/procurementsciences/17397114-7d49-4589-bbc2-cd5cc6498545) | Procurement Sciences | Country not stated | 12-21 |
 | **$109k–144k** | [Health Plan Services Claim Operations Project Manager](https://job-boards.greenhouse.io/welbehealth/jobs/8993791002) | WelbeHealth | United States | 12-21 |
-| **$120k–140k** | [Quality Operations Manager, CMC](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5497249008) | Praxis Precision Medicines, Inc. | United States | 12-21 |
+| **$120k–140k** | [Quality Operations Manager, CMC](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5497249008) | Praxis Precision Medicines | United States | 12-21 |
 | **$102k–138k** | [Product Operations Manager](https://jobs.ashbyhq.com/Moxie/706f1a2e-9f8c-4c11-93a6-15d7964f161e) | Moxie | United States | 12-21 |
 | **$105k–135k** | [Senior Manager, Local Expansion Operations](https://job-boards.greenhouse.io/axios/jobs/8502398) | Axios | Country not stated | 12-21 |
 | **$115k–130k** | [Packaging Operations Manager](https://job-boards.greenhouse.io/nutrafol/jobs/4765509005) | Nutrafol | United States | 12-21 |
@@ -26,7 +25,6 @@
 | **$100k–110k** | [Client Operations Lead](https://jobs.lever.co/terrahq/7a9aba2e-c57e-45dd-8cfb-abbd879e7077) | Terra | United States | 12-21 |
 | **$45–47/hour** | [Project Manager - Startup Operations](https://job-boards.greenhouse.io/bpcs/jobs/8507039) | Blueprint Technologies | Country not stated | 12-21 |
 | **C$110k–130k** | [Incident and Security Operations Lead](https://jobs.lever.co/xsolla/02ece2f6-240e-4d28-8f6b-a25c13454896) | Xsolla | Canada | 12-21 |
-| **$55k–80k** | [Partnerships & Outreach Coordinator](https://isdglobal.recruitee.com/o/partnerships-outreach-coordinator) | Institute for Strategic Dialogue (ISD) | Country not stated | 12-21 |
 | **$50k–60k** | [Clinical Operations Specialist](https://job-boards.greenhouse.io/honehealth/jobs/5517253008) | Hone Health | Country not stated | 12-21 |
 | **$20–25/hour** | [Intake Coordinator - Weekend](https://jobs.ashbyhq.com/alpacahealth/ec6ea6ab-f821-4523-a9c9-c13080d7d8b8) | Alpaca Health | United States | 12-21 |
 | **C$187k–258k** | [Director, Procurement](https://jobs.ashbyhq.com/super.com/88b53e58-c3cf-4350-9501-a349c1b54e21) | Super.com | Canada, United States | 12-20 |
@@ -52,7 +50,7 @@
 | **$117k–131k** | [Strategy & Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | United States | 12-18 |
 | **$85k–130k** | [Executive Assistant/Program Manager](https://jobs.ashbyhq.com/socure/a58029a4-786f-4ae8-a3c5-632631f68e35) | Socure | United States | 12-18 |
 | **$110k–125k** | [Senior Program Manager](https://job-boards.greenhouse.io/bpcs/jobs/8498486) | Blueprint Technologies | Country not stated | 12-18 |
-| **$90k–115k** | [Sales Operations Analyst](https://www.avetta.com/careers/job?gh_jid=8238705003) | Avetta, LLC | United States | 12-18 |
+| **$90k–115k** | [Sales Operations Analyst](https://www.avetta.com/careers/job?gh_jid=8238705003) | Avetta | United States | 12-18 |
 | **$74.8k–110k** | [Associate, Strategy and Operations Fraud](https://job-boards.greenhouse.io/doordashusa/jobs/8502135) | DoorDash USA | United States | 12-18 |
 | **C$121k–156k** | [Manager, Commercial Strategy (Partnership Operations)](https://jobs.ashbyhq.com/thumbtack/fe5b3a4e-014c-42e6-b31b-e2aacab0cf96) | Thumbtack | Canada | 12-18 |
 | **$7,000–8,800/month** | [Head of Customer Strategy & Experience](https://jobs.lever.co/getwingapp/605a06e6-0c6a-415c-995d-5d0d79ca32c2) | Wing Assistant | Singapore | 12-18 |
@@ -71,9 +69,7 @@
 | **$20k–25k** | [GTM Operations Associate](https://jobs.ashbyhq.com/newform/4bbccd36-f4bd-4ad1-b027-27ee4a5025f1) | Newform | Philippines | 12-18 |
 | **$1,100–1,700/month** | [Chief of Staff](https://jobs.lever.co/assist-world/5dedbb1e-0c69-4553-a498-c3d5d813294b) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **$190k–250k** | [Technical Program Manager, Strategic Accounts](https://jobs.ashbyhq.com/fieldguide/a822dace-145d-4af6-906f-1a338cbaf3fa) | Fieldguide | United States | 12-17 |
-| **$224k–249k** | [Director, Specialty Pharmacy Liaison Operations](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5477902008) | Praxis Precision Medicines, Inc. | United States | 12-17 |
 | **$200k–247k** | [Senior Category Manager, Indirect Procurement](https://careers.withwaymo.com/jobs?gh_jid=8485548) | Waymo | Country not stated | 12-17 |
-| **$215k–238k** | [Director, Digital Intake Pharmacy Operations](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5477906008) | Praxis Precision Medicines, Inc. | United States | 12-17 |
 | **$173k–235k** | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465427?gh_jid=8465427) | Dropbox | United States | 12-17 |
 | **$160k–210k** | [Senior Director of Clinical Strategy - California Market](https://impact-chw.breezy.hr/p/8ddf5a83d157-senior-director-of-clinical-strategy-california-market) | IMPaCT Care | United States | 12-17 |
 | **$138k–208k** | [Manager, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484150) | Oscar Health | Country not stated | 12-17 |
@@ -84,7 +80,7 @@
 | **$109k–163k** | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Oscar Health | Country not stated | 12-17 |
 | **$140k–160k** | [Senior Program and Project Lead, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/76cf0b70-8c1d-4cca-8793-2e15c843641a) | Hims & Hers | United States | 12-17 |
 | **C$166k–225k** | [Chief of Staff to CTO](https://jobs.dropbox.com/listing/8465428?gh_jid=8465428) | Dropbox | Canada | 12-17 |
-| **$135k–155k** | [Senior Project Manager](https://job-boards.greenhouse.io/navapbc/jobs/4558975009) | Nava PBC | Country not stated | 12-17 |
+| **$135k–155k** | [Senior Project Manager](https://job-boards.greenhouse.io/navapbc/jobs/4558975009) | Nava | Country not stated | 12-17 |
 | **$113k–141k** | [Staff Technical Program Manager, IT & AI Integration](https://ionq.com/job?gh_jid=6292166004) | IonQ | United States | 12-17 |
 | **$113k–141k** | [Staff Technical Program Manager, IT & Employee Experience](https://ionq.com/job?gh_jid=6290305004) | IonQ | United States | 12-17 |
 | **$120k–140k** | [NOHO Labs - Clinical Operations Lead](https://jobs.ashbyhq.com/8vc/25bf1d2e-19ce-486c-bb25-42c135148eb5) | 8VC | United States | 12-17 |
@@ -104,7 +100,7 @@
 | **$20–25/hour** | [Care Coordinator](https://jobs.ashbyhq.com/salma-health/2e1a1d14-d844-48e2-a7be-1ae6f2696dde) | Salma Health | Country not stated | 12-17 |
 | **$50–135/hour** | [Procurement & Sourcing Specialist](https://jobs.ashbyhq.com/strategic-growth-partners/5dbe8b55-803d-425e-9815-e0bb948db354) | Strategic Growth Partners | Country not stated | 12-16 |
 | **£158k–218k** | [Director, Strategy & Development](https://job-boards.greenhouse.io/affirm/jobs/8221683003) | Affirm | United Kingdom | 12-16 |
-| **$192k–262k** | [Senior Manager, Public Sector Compliance Operations](https://www.wiz.io/careers/job/4736606006/:title?gh_jid=4736606006) | Wiz, Inc. | United States | 12-16 |
+| **$192k–262k** | [Senior Manager, Public Sector Compliance Operations](https://www.wiz.io/careers/job/4736606006/:title?gh_jid=4736606006) | Wiz | United States | 12-16 |
 | **$65–75/hour** | [Program Manager, Product Team (Large Tech Client)](https://artemis-connection.breezy.hr/p/b05e4c5dd6a8-program-manager-product-team-large-tech-client) | Artemis Connection | United States | 12-16 |
 | **$90k–146k** | [Workday Learning & Development Operations Administrator](https://gfiber.com/careers/job/?gh_jid=6296730004) | gFiber | Country not stated | 12-16 |
 | **$105k–135k** | [Continuous Improvement Project Manager](https://tulip.co/careers/job-posting/?gh_jid=8237357003) | Tulip Interfaces | United States | 12-16 |
@@ -115,14 +111,14 @@
 | **$140k–250k** | [Supply Chain Delivery Director](https://job-boards.greenhouse.io/spauldingridge/jobs/6275445004) | Spaulding Ridge | United States | 12-15 |
 | **$190k–225k** | [Senior Manager, Security Operations](https://jobs.ashbyhq.com/delinea/ae02915e-43ee-433f-b3b3-b0258e1193f3) | Delinea | United States | 12-15 |
 | **$127k–223k** | [Senior Sales Strategy & Operations Manager](https://job-boards.greenhouse.io/ethoslife/jobs/8976819002) | Ethos Life | United States | 12-15 |
-| **$162k–218k** | [Director, Strategy & Operations, Care Innovation, Remote](https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b) | Aledade PBC | United States | 12-15 |
+| **$162k–218k** | [Director, Strategy & Operations, Care Innovation, Remote](https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b) | Aledade | United States | 12-15 |
 | **$153k–210k** | [Creative Strategy Lead](https://jobs.ashbyhq.com/ambrook/a9c661b4-7414-4725-9211-56bac06b1f5f) | Ambrook | United States | 12-15 |
 | **$174k–205k** | [GTM Strategy and Operations, Senior Manager](https://job-boards.greenhouse.io/chainguard/jobs/4736287006) | Chainguard | United States | 12-15 |
 | **$130k–200k** | [Technical Project Manager](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8987541002) | T-Rex Solutions | Country not stated | 12-15 |
 | **$118k–196k** | [Emerging Product Enablement Analyst - Fixed Operations](https://jobs.ashbyhq.com/Tekion/607c350f-3004-42b3-8a5f-c16dd2dfbb46) | Tekion | United States | 12-15 |
 | **$160k–185k** | [Commercial Operations Principal](https://www.elationhealth.com/about-us/careers/?gh_jid=8486608) | Elation Health | United States | 12-15 |
-| **$147k–180k** | [Senior Manager, Global Supply Chain](https://job-boards.greenhouse.io/kailera/jobs/5507973008) | Kailera Therapeutics, Inc. | United States | 12-15 |
-| **$145k–160k** | [Senior Program Manager, Strategic Operations](https://jobs.ashbyhq.com/vanna-health-inc/35748386-aa32-45ff-9e14-9f01d7900881) | Vanna Health, Inc | United States | 12-15 |
+| **$147k–180k** | [Senior Manager, Global Supply Chain](https://job-boards.greenhouse.io/kailera/jobs/5507973008) | Kailera Therapeutics | United States | 12-15 |
+| **$145k–160k** | [Senior Program Manager, Strategic Operations](https://jobs.ashbyhq.com/vanna-health-inc/35748386-aa32-45ff-9e14-9f01d7900881) | Vanna Health | United States | 12-15 |
 | **$130k–150k** | [Director, Web Strategy & Experience (Remote)](https://job-boards.greenhouse.io/knowbe4/jobs/8986499002) | KnowBe4 | Country not stated | 12-15 |
 | **$123k–148k** | [Post Sales Operations Manager](https://www.fivetran.com/careers/job?gh_jid=8235735003) | Fivetran | United States | 12-15 |
 | **$104k–145k** | [Executive Assistant to CRO](https://jobs.ashbyhq.com/ambiencehealthcare/7ce2d1be-dcf2-4058-8da7-dab9efe1417f) | Ambience Healthcare | United States | 12-15 |
@@ -143,9 +139,9 @@
 | **$155k–190k** | [Senior Manager, Credit Strategy - RV & Marine](https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8234210003) | Octane | Country not stated | 12-14 |
 | **$160k–178k** | [Senior Manager Commercial Operations](https://job-boards.greenhouse.io/elitetechnology/jobs/5495907008) | Elite Technology | United States | 12-14 |
 | **$150k–175k** | [IT Solutions Operations Director](https://vertage.recruitee.com/o/it-solutions-operations-director) | Vertage | Country not stated | 12-14 |
-| **$128k–173k** | [Operations and AI Enablement Manager, Remote](https://jobs.lever.co/aledade/c9b1675e-7c94-4dcc-bf7d-b639c280bae5) | Aledade PBC | United States | 12-14 |
+| **$128k–173k** | [Operations and AI Enablement Manager, Remote](https://jobs.lever.co/aledade/c9b1675e-7c94-4dcc-bf7d-b639c280bae5) | Aledade | United States | 12-14 |
 | **$135k–170k** | [Technical Program Manager](https://job-boards.greenhouse.io/fortrobotics/jobs/4764405005) | FORT Robotics | Country not stated | 12-14 |
-| **$119k–155k** | [Enterprise Quality Program Manager (Remote)](https://job-boards.greenhouse.io/atwellgroup/jobs/5324491007) | Atwell, LLC | Country not stated | 12-14 |
+| **$119k–155k** | [Enterprise Quality Program Manager (Remote)](https://job-boards.greenhouse.io/atwellgroup/jobs/5324491007) | Atwell | Country not stated | 12-14 |
 | **$130k–150k** | [Project Manager](https://jobs.ashbyhq.com/lumin-digital/54d216d9-c7b4-4ac9-bc70-ce2c04be20e4) | Lumin Digital | United States | 12-14 |
 | **$120k–150k** | [Manager, Contract Operations](https://job-boards.greenhouse.io/helloheart/jobs/8984002002) | Hello Heart | United States | 12-14 |
 | **$140k–150k** | [Director of Culinary Operations (Atlanta, GA)](https://altiussearchgroup.recruitee.com/o/director-of-culinary-operations-atlanta-ga) | Altius Search Group | United States | 12-14 |
@@ -156,10 +152,9 @@
 | **$118k–137k** | [Patient Support Operations Manager](https://jobs.ashbyhq.com/rula/c5ecf2c1-094c-431f-8b8b-438063041969) | Rula | United States | 12-14 |
 | **$70k–98k** | [Events Project Manager](https://technologyadvice.com/careers/opportunities/6291561004?gh_jid=6291561004) | TechnologyAdvice | United States | 12-14 |
 | **C$93.6k–117k** | [Senior Analyst, Procurement (13-month Fixed Term Contract)](https://jobs.ashbyhq.com/wealthsimple/6de812f1-5f7b-46dd-b2af-d1951979acfd) | Wealthsimple Technologies | Canada | 12-14 |
-| **$60k–80k** | [Buyer/Planner](https://jobs.ashbyhq.com/AeroVect/ce98e046-24d3-4bdc-b376-423dcc0f7f5d) | AeroVect | United States | 12-14 |
 | **PLN 65–110/hour** | [Program Manager](https://digitalforms.recruitee.com/o/program-manager-1) | Digital Forms | Country not stated | 12-14 |
 | **$9–12/hour** | [Remote Project Coordinator (Dispatch & Client Coordination)](https://vert-environmental.breezy.hr/p/92ba13506a68-remote-project-coordinator-dispatch-client-coordination) | Vert Environmental | Colombia, South Africa, Philippines +1 | 12-14 |
-| **$20k–24k** | [Account Coordinator (TikTok)](https://jobs.ashbyhq.com/envision-horizons/cd323577-338d-410d-b97d-9a7f3e903d8f) | Envision Horizons LLC | Dominican Republic | 12-14 |
+| **$20k–24k** | [Account Coordinator (TikTok)](https://jobs.ashbyhq.com/envision-horizons/cd323577-338d-410d-b97d-9a7f3e903d8f) | Envision Horizons | Dominican Republic | 12-14 |
 | **$140k–155k** | [Asset Operations Manager](https://jobs.ashbyhq.com/transgrid-energy/8c8c2069-e846-4edb-be29-810ee9d166e5) | TransGrid Energy | Country not stated | 12-13 |
 | **$206k–232k** | [Senior Technical Program Manager - Commercial Payloads](https://job-boards.greenhouse.io/muonspace/jobs/5325132007) | Muon Space | Country not stated | 12-12 |
 | **$240k–280k** | [VP of Revenue Operations](https://jobs.ashbyhq.com/vClusterLabs/88b803c5-3476-49bc-b598-083d9205c19e) | vCluster Labs | United States | 12-11 |
@@ -168,7 +163,6 @@
 | **$125k–150k** | [Senior Executive Assistant, Program Manager](https://jobs.ashbyhq.com/socure/0c0ba1fd-880b-4ace-b023-5d96a9edc86c) | Socure | United States | 12-11 |
 | **$106k–146k** | [Project Manager, Commercialization](https://jobs.lever.co/lyrahealth/8b34892f-d7f1-4dd0-be60-23748be07d87) | Lyra Health | United States | 12-11 |
 | **$80k–140k** | [Strategy & Operations Associate (Rotational)](https://jobs.ashbyhq.com/kin/06840aac-4926-49c0-a388-22d886d8d236) | Kin Insurance | Country not stated | 12-11 |
-| **$104k–138k** | [Manager, Pharmacy Member Operations](https://jobs.ashbyhq.com/gravie/20a714bf-274b-4cbe-b947-d14872f9ed20) | Gravie | Country not stated | 12-11 |
 | **$93k–110k** | [Security Operations Analyst II](https://job-boards.greenhouse.io/alphasense/jobs/8983429002) | AlphaSense | United States | 12-11 |
 | **€78.4k–98k** | [Operations Enablement Lead](https://job-boards.greenhouse.io/globalizationpartners/jobs/8231598003) | Globalizationpartners | Ireland | 12-11 |
 | **$64.3k–100k** | [Senior Survey Analyst, Survey Operations](https://jobs.ashbyhq.com/morningconsult/77a78abd-0453-4ac1-9c8e-1554efb3cdcb) | Morning Consult | United States | 12-11 |
@@ -206,16 +200,15 @@
 | **$50k–70k** | [MassHealth (Medicaid) Enrollment Specialist & Operations](https://jobs.ashbyhq.com/Pear-VC/1c63a8a2-4c36-4712-9f32-4ceebe75cec4) | Pear VC | United States | 12-10 |
 | **$48.6k–60.8k** | [Administrative Coordinator, Network Services](https://engagedhr.teamtailor.com/jobs/8869270-administrative-coordinator-network-services) | Engaged | Canada | 12-10 |
 | **$15–26.5/hour** | [Program Manager, Field Events (APJ)](https://maleda-tech.breezy.hr/p/212520975089-program-manager-field-events-apj) | Maleda Tech | India, Singapore, Australia +2 | 12-10 |
-| **C$50k–55k** | [People Experience Coordinator](https://job-boards.greenhouse.io/lush/jobs/8474257) | Lush Handmade Cosmetics | North America | 12-10 |
-| **$9,600–14.4k** | [Executive Operations Assistant - H.K.](https://weassist-io.breezy.hr/p/72c92f7a8996-executive-operations-assistant-h-k) | WeAssist.io | United States, Philippines | 12-10 |
-| **$9,600–14.4k** | [Sales & Operations Manager](https://weassist-io.breezy.hr/p/e36ebb3b22e8-sales-operations-manager) | WeAssist.io | Philippines, United States | 12-10 |
+| **$9,600–14.4k** | [Executive Operations Assistant - H.K.](https://weassist-io.breezy.hr/p/72c92f7a8996-executive-operations-assistant-h-k) | WeAssist.io | Philippines | 12-10 |
+| **$9,600–14.4k** | [Sales & Operations Manager](https://weassist-io.breezy.hr/p/e36ebb3b22e8-sales-operations-manager) | WeAssist.io | Philippines | 12-10 |
 | **$155k–280k** | [Senior Technical Program Manager, GPU Infrastructure & Capacity Management](https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8) | Cohere | Canada, United States | 12-09 |
 | **$200k–250k** | [Director of Care Operations](https://jobs.ashbyhq.com/doctronic/6be277ad-29ea-464d-b2bd-f5e7b7a767df) | Doctronic | United States | 12-09 |
 | **$172k–234k** | [Principal Program Manager](https://jobs.ashbyhq.com/monarchmoney/554424fc-875a-4481-b65a-5941b2868ce0) | Monarch Money | Country not stated | 12-09 |
 | **$174k–208k** | [Staff Technical Program Manager (AI Native)](https://job-boards.greenhouse.io/life360/jobs/8977552002) | Life360 | United States, Canada | 12-09 |
 | **$120k–160k** | [Customer Operations Lead, Elaborate](https://jobs.ashbyhq.com/Commure/dc5369c5-4e0a-47fd-8f95-47b4277b4003) | Commure | United States | 12-09 |
 | **$120k–160k** | [Senior Digital Project Manager](https://blenderbox.breezy.hr/p/0cc5617a068d-senior-digital-project-manager) | Blenderbox | United States | 12-09 |
-| **$114k–148k** | [Senior Project Scheduler](https://job-boards.greenhouse.io/terrapowerllc/jobs/4545135009) | TerraPower LLC. | United States | 12-09 |
+| **$114k–148k** | [Senior Project Scheduler](https://job-boards.greenhouse.io/terrapowerllc/jobs/4545135009) | TerraPower | United States | 12-09 |
 | **$130k–146k** | [Senior Associate/Manager – CMC Project Management & Operations](https://job-boards.greenhouse.io/oruka/jobs/5505966008) | Oruka Therapeutics | United States | 12-09 |
 | **$120k–145k** | [Onboarding Project Manager - Acute Care](https://jobs.ashbyhq.com/regard/7cb508f2-694f-429f-9fa8-f082cacd875a) | Regard | United States | 12-09 |
 | **$108k–140k** | [Senior IT Procurement Manager](https://job-boards.greenhouse.io/cloverhealth/jobs/8439045) | Clover Health | United States | 12-09 |
@@ -226,11 +219,11 @@
 | **INR 833k–971k/month** | [Senior Manager, Strategy & Operations](https://jobs.lever.co/getwingapp/beed07d5-da9a-4f30-ab35-97062f9dd73b) | Wing Assistant | India | 12-09 |
 | **S$11.6k–13.6k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/225c7d75-7eab-48ef-9d23-0fce50eea31d) | Wing Assistant | Singapore | 12-09 |
 | **S$11.6k–13.6k/month** | [Strategy & Business Operations Lead](https://jobs.lever.co/getwingapp/e585e818-a211-4b4f-adcf-42b578150d0c) | Wing Assistant | Singapore | 12-09 |
-| **CNY 60k–70k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/ac1428cf-bce1-4ab6-b28b-716018929e13) | Wing Assistant | Hong Kong SAR China | 12-09 |
-| **CNY 60k–70k/month** | [Senior Manager, Strategy & Operations](https://jobs.lever.co/getwingapp/62f56a66-2ab3-4cea-91fe-c6107be1c4bd) | Wing Assistant | Hong Kong SAR China | 12-09 |
-| **CNY 60k–70k/month** | [Strategy & Operations Lead – Office of the CEO](https://jobs.lever.co/getwingapp/5b7deaa3-df13-487a-80c4-18e1793ed221) | Wing Assistant | Hong Kong SAR China | 12-09 |
+| **CNY 60k–70k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/ac1428cf-bce1-4ab6-b28b-716018929e13) | Wing Assistant | Hong Kong | 12-09 |
+| **CNY 60k–70k/month** | [Senior Manager, Strategy & Operations](https://jobs.lever.co/getwingapp/62f56a66-2ab3-4cea-91fe-c6107be1c4bd) | Wing Assistant | Hong Kong | 12-09 |
+| **CNY 60k–70k/month** | [Strategy & Operations Lead – Office of the CEO](https://jobs.lever.co/getwingapp/5b7deaa3-df13-487a-80c4-18e1793ed221) | Wing Assistant | Hong Kong | 12-09 |
 | **CNY 60k–70k/month** | [Strategy & Operations Manager](https://jobs.lever.co/getwingapp/6626f701-2c18-49db-a1e0-f856d2306d2e) | Wing Assistant | China | 12-09 |
-| **$82k–120k** | [Senior Operations System Specialist](https://job-boards.greenhouse.io/splashfinancial/jobs/4735083006) | Splash Financial | Country not stated | 12-09 |
+| **$82k–120k** | [Senior Operations System Specialist](https://job-boards.greenhouse.io/splashfinancial/jobs/4735083006) | Splash Financial | United States | 12-09 |
 | **$105k–120k** | [Senior Creative Digital Project Manager](https://jobs.lever.co/wpromote/93a24bf1-723a-4285-97f2-e6e8c9b4e4cc) | Wpromote X Giant Spoon | United States | 12-09 |
 | **€79.7k–99.6k** | [Manufacturing Operations Manager- Modular Data Centers](https://job-boards.greenhouse.io/armada/jobs/5491595008) | Armada | Ireland | 12-09 |
 | **$75k–83k** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059211101) | Public Library of Science | United Kingdom, United States | 12-09 |
@@ -240,7 +233,6 @@
 | **£35k–40k** | [Project Manager, Wind Operations (United Kingdom)](https://skyspecs.breezy.hr/p/00c99c58e5f0-project-manager-wind-operations-united-kingdom) | SkySpecs | United Kingdom | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$148k–338k** | [Director, Services Monetization & Go-To-Market Strategy](https://job-boards.greenhouse.io/purestorage/jobs/8433593) | Everpure | United States | 12-08 |
-| **$246k–300k** | [Director of Clinical Product Strategy (MD/DO)](https://jobs.lever.co/ro/f9e7408a-b5c7-4afd-8fbd-30d8056df6c3) | Ro | United States | 12-08 |
 | **$200k–280k** | [Director of Aviation Regulatory, Flight Operations](https://jobs.ashbyhq.com/skydio/38843342-620b-4e0f-a59d-86cfc834c4ee) | Skydio | United States | 12-08 |
 | **$155k–236k** | [Program Manager, Fraud Operations](https://jobs.ashbyhq.com/ramp/20e8c294-5cbb-45b4-ad1d-61adb804c516) | Ramp | United States, Canada | 12-08 |
 | **$165k–225k** | [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) | Affirm | United States | 12-08 |
@@ -270,18 +262,15 @@
 | **$100k–140k** | [Senior Director of Annual Giving & Philanthropic Engagement Operations](https://bbyo.org/about/careers/career-details/?gh_jid=8439136) | BBYO | United States | 12-07 |
 | **$115k–135k** | [Senior Revenue Strategy & Operations Associate](https://job-boards.greenhouse.io/mavenclinic/jobs/8974297002) | Maven Clinic | United States | 12-07 |
 | **$87k–128k** | [Senior Associate, Enterprise New Verticals Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8457033) | DoorDash USA | United States | 12-07 |
-| **$90k–120k** | [Senior Billing Operations Manager](https://job-boards.greenhouse.io/solutions/jobs/4734555006) | Cadence Solutions | Country not stated | 12-07 |
 | **C$90k–135k** | [Sr. Analyst, Product Operations](https://jobs.ashbyhq.com/miovision/ebea25a2-a9ed-4817-adcf-e15a4f02e418) | Miovision | Canada | 12-07 |
 | **$65k–80k** | [Pacific Northwest Community Coordinator](https://jobs.lever.co/momsmeals/62f687f2-cc21-4061-9848-dc75cd188a18) | Mom's Meals | United States | 12-07 |
 | **$60k–65k** | [Credentialing & Enrollment Operations Specialist](https://job-boards.greenhouse.io/solutions/jobs/4733519006) | Cadence Solutions | Country not stated | 12-07 |
-| **$129k–140k** | [Digital Project Manager (Overseeing Team of Graphic Designers, Photographer, Artist, Media Managers, Web Publishers/Developers)](https://viderity.recruitee.com/o/digital-project-manager-overseeing-team-of-graphic-designers-photographer-artist-media-managers-web-publishersdevelopers) | Viderity Inc. | Country not stated | 12-06 |
+| **$129k–140k** | [Digital Project Manager (Overseeing Team of Graphic Designers, Photographer, Artist, Media Managers, Web Publishers/Developers)](https://viderity.recruitee.com/o/digital-project-manager-overseeing-team-of-graphic-designers-photographer-artist-media-managers-web-publishersdevelopers) | Viderity | Country not stated | 12-06 |
 | **$1,600–2,200/month** | [Service Operations Lead (Remote, South Africa)](https://jobs.ashbyhq.com/mach10usa/e1b021c1-5795-4a92-ba9c-e364ccfc1fbd) | MACH10 | South Africa | 12-06 |
 | **$110k–150k** | [Technical Project Manager (Agile Delivery)](https://urrly.breezy.hr/p/e32f8e535613-technical-project-manager-agile-delivery) | Urrly | United States | 12-05 |
-| **$15–18/hour** | [Project Manager Life Sciences EMEA, Production](https://jobs.ashbyhq.com/lilt-production/3eb959a3-d0e0-4e4b-ac37-7a0e89a34f0f) | LILT (Production) | Romania, Portugal, Spain +1 | 12-05 |
-| **$245k–300k** | [Senior Director, Regulatory Strategy (US & International)](https://job-boards.greenhouse.io/kailera/jobs/5503018008) | Kailera Therapeutics, Inc. | United States | 12-04 |
-| **$135k–217k** | [Director, Deal Desk Strategy & Transformation](https://www.samsara.com/company/careers/roles/8175608?gh_jid=8175608) | Samsara | United States | 12-04 |
-| **$175k–200k** | [Director of Revenue Operations](https://jobs.ashbyhq.com/ellipsis-health/9954adad-8799-4edf-86d6-06b4cdaa3d6f) | Ellipsis Health | United States | 12-04 |
-| **$150k–200k** | [Program Director (Medicare)](https://adnet-accountnet-inc.breezy.hr/p/d0b500907a53-program-director-medicare) | AdNet AccountNet, Inc. | United States | 12-04 |
+| **$15–18/hour** | [Project Manager Life Sciences EMEA, Production](https://jobs.ashbyhq.com/lilt-production/3eb959a3-d0e0-4e4b-ac37-7a0e89a34f0f) | LILT | Romania, Portugal, Spain +1 | 12-05 |
+| **$245k–300k** | [Senior Director, Regulatory Strategy (US & International)](https://job-boards.greenhouse.io/kailera/jobs/5503018008) | Kailera Therapeutics | United States | 12-04 |
+| **$150k–200k** | [Program Director (Medicare)](https://adnet-accountnet-inc.breezy.hr/p/d0b500907a53-program-director-medicare) | AdNet AccountNet | United States | 12-04 |
 | **$160k–189k** | [Lead Project Manager - Public Sector](https://job-boards.greenhouse.io/celonis/jobs/8218055003?gh_jid=8218055003) | Celonis | United States | 12-04 |
 | **$135k–183k** | [Compliance Program Manager](https://jobs.dropbox.com/listing/8431856?gh_jid=8431856) | Dropbox | United States | 12-04 |
 | **$154k–171k** | [Senior Project Manager](https://job-boards.greenhouse.io/elitetechnology/jobs/5502838008) | Elite Technology | United States | 12-04 |
@@ -309,11 +298,10 @@
 | **$200k–250k** | [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) | Hims & Hers | United States | 12-03 |
 | **$172k–232k** | [Director of Consultant Strategy & Relations](https://jobs.lever.co/includedhealth/aafce4f0-c783-4aad-ac16-dc8ff1148579) | Included Health | Country not stated | 12-03 |
 | **$169k–199k** | [Sr. Technical Program Manager](https://job-boards.greenhouse.io/chainguard/jobs/4730756006) | Chainguard | United States | 12-03 |
-| **$166k–195k** | [Cybersecurity Operations Lead](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530709009) | Voyager Technologies, Inc. | Country not stated | 12-03 |
+| **$166k–195k** | [Cybersecurity Operations Lead](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530709009) | Voyager Technologies | Country not stated | 12-03 |
 | **$150k–180k** | [Senior Technical Program Manager](https://job-boards.greenhouse.io/signifyd95/jobs/8434239) | Signifyd | United States | 12-03 |
 | **$120k–160k** | [Senior Program Manager, Utility Infrastructure and Energy](https://job-boards.greenhouse.io/fleet/jobs/4531325009) | Fleet Data Centers | United States | 12-03 |
-| **$125k–155k** | [Senior IT Project Manager](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4522096009) | Voyager Technologies, Inc. | United States | 12-03 |
-| **$100k–140k** | [Manager, Manufacturing & Supply Chain](https://jobs.ashbyhq.com/AeroVect/cbf01c19-3843-46d6-8f99-0e0e1e6ca326) | AeroVect | United States | 12-03 |
+| **$125k–155k** | [Senior IT Project Manager](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4522096009) | Voyager Technologies | United States | 12-03 |
 | **C$170k–188k** | [Program Manager, Critical Harm Operations - Toronto](https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5) | OpenAI | Canada | 12-03 |
 | **C$170k–188k** | [Device Safety & Risk Operations Fraud Specialist - Toronto](https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046) | OpenAI | Canada | 12-03 |
 | **$90k–120k** | [Project Manager & Business Analyst, Integration & Transformation](https://job-boards.greenhouse.io/atticor/jobs/5314592007) | Atticor | Country not stated | 12-03 |
@@ -337,8 +325,8 @@
 | **$40k–50k** | [Care Coordinator, Health Navigation](https://jobs.ashbyhq.com/sailorhealth/4aa096f4-af60-4d2b-b42b-395c0760618d) | Sailor Health | Canada | 12-02 |
 | **$40k–50k** | [Intake & Scheduling Coordinator – Healthcare](https://jobs.ashbyhq.com/sailorhealth/beeb4620-2764-4e4b-9431-87853d680882) | Sailor Health | Canada | 12-02 |
 | **$40k–50k** | [Health Services Enrollment Coordinator](https://jobs.ashbyhq.com/sailorhealth/7b6bc198-4fe6-42a2-b502-96b1dd8d87ed) | Sailor Health | Canada | 12-02 |
-| **€1,100–1,300/month** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-7) | LVH Global Inc | Country not stated | 12-02 |
-| **$6–6.5/hour** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-8) | LVH Global Inc | Country not stated | 12-02 |
+| **€1,100–1,300/month** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-7) | LVH Global | Country not stated | 12-02 |
+| **$6–6.5/hour** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-8) | LVH Global | Country not stated | 12-02 |
 | **€170k–300k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/ad9cf4ea-31e0-4cac-82d4-cc84ef8c3993) | Veeva | Germany | 12-01 |
 | **$230k–300k** | [Vice President of Field Operations](https://job-boards.greenhouse.io/frontlinewildfire/jobs/4529008009) | Frontline Wildfire Defense | Country not stated | 12-01 |
 | **$150k–300k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/140471e1-ee69-486f-bd1f-06c910b368eb) | Veeva | United States | 12-01 |
@@ -348,21 +336,18 @@
 | **€130k–250k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/64068e50-c041-4df0-af43-b1cab4835665) | Veeva | Spain | 12-01 |
 | **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
 | **$150k–189k** | [Staff Regulatory Operations, Submissions Technical Lead](https://www.revmed.com/careers-list/?gh_jid=8217439003) | Revolution Medicines | United States | 12-01 |
-| **$124k–186k** | [Manager, Commercial Operations](https://jobs.lever.co/kariusdx/89a33a77-2d26-442f-bb93-7fc9c0584c90) | Karius | United States | 12-01 |
-| **$119k–170k** | [Program Manager, Strategy & Operations (Remote)](https://jobs.lever.co/aledade/430e3661-5722-42dc-857a-2f5a2a48ac3a) | Aledade PBC | United States | 12-01 |
+| **$119k–170k** | [Program Manager, Strategy & Operations (Remote)](https://jobs.lever.co/aledade/430e3661-5722-42dc-857a-2f5a2a48ac3a) | Aledade | United States | 12-01 |
 | **$110k–160k** | [Sr. Ad Operations Manager](https://job-boards.greenhouse.io/myfitnesspal/jobs/8433380) | MyFitnessPal | United States | 12-01 |
 | **$135k–150k** | [Revenue Operations Manager](https://jobs.ashbyhq.com/netboxlabs/871f284c-0b75-46f3-b857-be7d75115ed8) | NetBox Labs | United States | 12-01 |
-| **$105k–135k** | [IT Project Manager](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4521941009) | Voyager Technologies, Inc. | United States | 12-01 |
-| **$79.4k–107k** | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8435201?gh_jid=8435201) | Samsara | Country not stated | 12-01 |
+| **$105k–135k** | [IT Project Manager](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4521941009) | Voyager Technologies | United States | 12-01 |
+| **$79.4k–107k** | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8435201?gh_jid=8435201) | Samsara | United States | 12-01 |
 | **$85k–90k** | [Patient Care Coordinator - Future Openings](https://job-boards.greenhouse.io/earlymedical/jobs/4529715009) | Early Medical | United States | 12-01 |
 | **$65k–80k** | [State Licensure & Accreditations Program Manager](https://freedomcare.com/jobs/8214410003?gh_jid=8214410003) | FreedomCare | United States | 12-01 |
 | **C$82k–106k** | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940) | Samsara | Canada | 12-01 |
 | **$232k–290k** | [Senior Director, Global Thought Leader Strategy & Engagement, Pancreatic Cancer](https://www.revmed.com/careers-list/?gh_jid=8214610003) | Revolution Medicines | United States | 11-30 |
 | **$200k–250k** | [Principal Technical Program Manager, GTM Integration & Launch](https://jobs.ashbyhq.com/clickhouse/f3ac2b80-9c1b-4a73-93e8-c325de226b29) | ClickHouse | United States | 11-30 |
 | **$209k–240k** | [Senior Director, Company Operations](https://job-boards.greenhouse.io/elitetechnology/jobs/5493944008) | Elite Technology | United States | 11-30 |
-| **$150k–225k** | [Solutions Engineer, Federal – U.S. Special Operations Command](https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e) | Skydio | United States | 11-30 |
 | **$155k–185k** | [Principal Technical Program Manager](https://melodyarc.breezy.hr/p/14c22268f235-principal-technical-program-manager) | MelodyArc | United States | 11-30 |
-| **$150k–180k** | [Head of Payor Strategy & Partnerships](https://jobs.ashbyhq.com/finni-health/c9190865-78fd-422f-9177-cd6b1e40fbba) | Finni Health | United States | 11-30 |
 | **$126k–168k** | [Technical Program Manager](https://jobs.ashbyhq.com/runpod/c929a4e7-2ceb-453c-a8bd-16766869e558) | Runpod | United States | 11-30 |
 | **$150k–165k** | [Salesforce Project Manager](https://job-boards.greenhouse.io/attainpartners/jobs/5496347008) | Attain Partners | United States | 11-30 |
 | **$120k–160k** | [Senior Strategy and Corporate Development Analyst](https://job-boards.greenhouse.io/syllo/jobs/4526907009) | Syllo | Country not stated | 11-30 |
@@ -373,7 +358,7 @@
 | **$900–1,400/month** | [Order Fulfillment Coordinator](https://jobs.lever.co/assist-world/dfbaca12-ccf8-40de-a54a-97119840cb69) | Assist World | Philippines, South Africa | 11-30 |
 | **$4–5/hour** | [Patient Experience Coordinator (International)](https://jobs.ashbyhq.com/allarahealth/19198e74-08b8-4361-b52f-571b678d75fe) | Allara | Philippines | 11-30 |
 | **$155k–250k** | [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | Cohere | Canada, United States | 11-27 |
-| **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons LLC | Philippines, Dominican Republic | 11-27 |
+| **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons | Philippines, Dominican Republic | 11-27 |
 | **$159k–231k** | [Senior Manager, GTM Strategy & Planning (15-Month Contract)](https://jobs.ashbyhq.com/1password/d8094ce5-97a1-4c81-8ea7-72b681adfd1e) | 1Password | United States, Canada | 11-26 |
 | **$108k–154k** | [People Services Partner, Operations & Compliance](https://job-boards.greenhouse.io/tailscale/jobs/4758791005) | Tailscale | United States | 11-26 |
 | **$194k–245k** | [Director; Sales, Inventory & Operations Planning (SIOP) (Remote)](https://job-boards.greenhouse.io/fictiv/jobs/8962203002) | Fictiv | United States | 11-25 |
@@ -407,7 +392,6 @@
 | **$144k–165k** | [Deployment Strategy Director, Texas](https://jobs.ashbyhq.com/Abridge/90386027-2b6c-4c95-a1fa-128838e43d4a) | Abridge | United States | 11-23 |
 | **$95.2k–161k** | [Senior Executive Assistant, Office of the CRO (EST / CST)](https://job-boards.greenhouse.io/gitlab/jobs/8954207002) | GitLab | United States | 11-23 |
 | **$65–75/hour** | [Program Manager, Analyst – Ecommerce Product](https://artemis-connection.breezy.hr/p/b7b0b982b84c-program-manager-analyst-ecommerce-product) | Artemis Connection | United States | 11-23 |
-| **$82.9k–138k** | [Sales Operations Manager - Deal Desk](https://jobs.ashbyhq.com/Tekion/75d661e7-8903-4833-9378-8428dee98451) | Tekion | United States | 11-23 |
 | **$85k–105k** | [Deal Operations Specialist - Order Management](https://jobs.ashbyhq.com/horizon3ai/31740cb2-0e16-46f5-a609-11d77bbd1b2f) | Horizon3 | United States | 11-23 |
 | **$90k–100k** | [Program Manager, Task Force Operations](https://job-boards.greenhouse.io/kasa/jobs/8214500003) | Kasa | United States | 11-23 |
 | **$45.8k–68.8k** | [Servicing Operations Specialist](https://job-boards.greenhouse.io/figure/jobs/8955918002) | Figure Lending | Country not stated | 11-23 |

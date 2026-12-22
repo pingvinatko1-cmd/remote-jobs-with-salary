@@ -35,7 +35,7 @@
 | **$229k–286k** | [Staff Product Designer - Personal Banking](https://job-boards.greenhouse.io/mercury/jobs/6291979004) | Mercury | United States, Canada | 12-15 |
 | **$165k–219k** | [Director of Product Design](https://www.rightwayhealthcare.com/jobs?gh_jid=8232628003) | Rightway | United States | 12-15 |
 | **BRL 506k–571k** | [Staff Product Designer, AI Agents](https://jobs.ashbyhq.com/oscilar/37ecbaeb-e792-486b-aa47-f67c0a11b936) | Oscilar | Brazil | 12-15 |
-| **$75k–85k** | [Graphic Designer](https://statusphere.breezy.hr/p/f470e9bb48ef-graphic-designer) | Statusphere Inc | United States | 12-15 |
+| **$75k–85k** | [Graphic Designer](https://statusphere.breezy.hr/p/f470e9bb48ef-graphic-designer) | Statusphere | United States | 12-15 |
 | **$60k–75k** | [Associate Designer](https://job-boards.greenhouse.io/olipop/jobs/8235056003) | OLIPOP | Country not stated | 12-15 |
 | **$135k–144k** | [Lead Combat Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4764428005) | Crystal Dynamics | United States | 12-14 |
 | **$135k–144k** | [Lead Narrative Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4763350005) | Crystal Dynamics | United States | 12-14 |

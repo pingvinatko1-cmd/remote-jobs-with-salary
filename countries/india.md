@@ -28,13 +28,13 @@
 | **$4.5/hour** | [Bellatrix: Punjabi English Lyric Translation Reviewer](https://jobs.lever.co/weloglobal/8d8abe0f-af02-4e44-8a0f-240f98714b7b) | Welo Global | India | 12-09 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing LLC | Anywhere | 12-02 |
+| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **$9,000–10.5k/month** | [Customer Operations Lead – Onboarding & Activation](https://jobs.lever.co/getwingapp/38f8c4c3-e5c5-4fae-9fed-daeb7ba11f5e) | Wing Assistant | India | 12-02 |
 | **INR 833k–971k/month** | [Business Operations Lead – Customer Lifecycle](https://jobs.lever.co/getwingapp/f0be9d03-a9f2-4372-8e7b-7b4e48e6e12d) | Wing Assistant | India | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$100k–120k** | [FP&A Manager](https://milestone-business-solutions-inc.breezy.hr/p/89007223771b-fp-a-manager) | Milestone Business Solutions, Inc | India | 12-02 |
+| **$100k–120k** | [FP&A Manager](https://milestone-business-solutions-inc.breezy.hr/p/89007223771b-fp-a-manager) | Milestone Business Solutions | India | 12-02 |
 | **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
 | **INR 3000k–5000k** | [Software Engineer - Backend](https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704) | Sardine | India | 11-24 |
 | **JPY 24000k–26000k** | [Enterprise Account Executive , Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
-| **$60k–75k** | [Senior HR Generalist](https://milestone-business-solutions-inc.breezy.hr/p/dafc07add3d9-senior-hr-generalist) | Milestone Business Solutions, Inc | India | 11-23 |
+| **$60k–75k** | [Senior HR Generalist](https://milestone-business-solutions-inc.breezy.hr/p/dafc07add3d9-senior-hr-generalist) | Milestone Business Solutions | India | 11-23 |
 | **$12k–19k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/2dfae75c-66e8-4243-aa46-2f1c7238d942) | Clipboard | Asia-Pacific | 11-23 |

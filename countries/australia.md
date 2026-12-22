@@ -12,7 +12,7 @@
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
-| **$250k–300k** | [Senior Director, Regulatory Affairs](https://job-boards.greenhouse.io/veratherapeuticsinc/jobs/4556967009) | Vera Therapeutics, Inc. | Australia | 12-16 |
+| **$250k–300k** | [Senior Director, Regulatory Affairs](https://job-boards.greenhouse.io/veratherapeuticsinc/jobs/4556967009) | Vera Therapeutics | Australia | 12-16 |
 | **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
@@ -21,13 +21,13 @@
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **$15–26.5/hour** | [Program Manager, Field Events (APJ)](https://maleda-tech.breezy.hr/p/212520975089-program-manager-field-events-apj) | Maleda Tech | India, Singapore, Australia +2 | 12-10 |
-| **$240k–280k** | [Account Executive (AUS-based)](https://jobs.ashbyhq.com/tapcart/c50caa8b-6854-4f74-82da-0064c73be565) | Tapcart Inc. | Australia | 12-09 |
+| **$240k–280k** | [Account Executive (AUS-based)](https://jobs.ashbyhq.com/tapcart/c50caa8b-6854-4f74-82da-0064c73be565) | Tapcart | Australia | 12-09 |
 | **$24–26.44/hour** | [Onboarding Specialist](https://jobs.ashbyhq.com/arketa/83115327-5396-43f1-b563-f59b36fcb7bc) | Arketa | Australia | 12-09 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
-| **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure, Inc. | United States, Singapore, United Kingdom +2 | 12-02 |
+| **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure | United States, Singapore, United Kingdom +2 | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **A$216k–294k** | [Staff Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/ff95c6b2-7b00-46ac-bf6e-f6b903d83daf) | Teleport | Australia | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing LLC | Anywhere | 12-02 |
+| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **A$156k–205k** | [Senior Account Executive, Growth - Australia](https://jobs.ashbyhq.com/temporal/9f141e4a-ff92-4b3a-8cce-93520d2c4114) | Temporal Technologies | Australia | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |

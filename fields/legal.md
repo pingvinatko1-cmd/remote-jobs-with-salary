@@ -1,6 +1,6 @@
 # Remote jobs: Legal
 
-106 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+114 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -15,12 +15,16 @@
 | **$65k–90k** | [Legal Operations Associate, Compliance & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/48414895-9409-4553-ae73-705f1af59ae5) | Jerry.ai | Canada, United States | 12-21 |
 | **$118k–140k** | [Corporate & Securities Paralegal](https://job-boards.greenhouse.io/upwork/jobs/8238862003) | Upwork | Country not stated | 12-18 |
 | **$105k–130k** | [Senior Staff Attorney, Pregnancy & Postpartum Workplace Rights](https://uclawsf.breezy.hr/p/26e4501dd6aa-senior-staff-attorney-pregnancy-postpartum-workplace-rights) | UC Law SF | United States | 12-18 |
+| **C$77.8k–108k** | [Commercial Contracts Specialist](https://www.d2l.com/careers/jobs/?job_id=8500012&gh_jid=8500012) | D2L | Canada | 12-18 |
 | **C$77.8k–108k** | [Commercial Counsel](https://www.d2l.com/careers/jobs/?job_id=8500020&gh_jid=8500020) | D2L | Canada | 12-18 |
 | **$214k–315k** | [Senior Corporate Counsel, Cybersecurity](https://job-boards.greenhouse.io/doordashusa/jobs/8496930) | DoorDash USA | United States | 12-17 |
 | **$188k–282k** | [Senior Counsel](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8986049002) | Adaptive Biotechnologies | Country not stated | 12-17 |
+| **$150k–165k** | [Contracts Manager](https://job-boards.greenhouse.io/raft/jobs/6293408004) | Raft Company | United States | 12-17 |
 | **$95k–110k** | [Paralegal, Litigation](https://jobs.ashbyhq.com/hims-and-hers/ddcb5d9a-ee93-459e-96cc-c9ea14d682bc) | Hims & Hers | United States | 12-17 |
 | **$80k–110k** | [Legal Associate, Commercial (Insurtech, Remote)](https://jobs.ashbyhq.com/Jerry.ai/aab3932c-4f49-455a-8bde-506b00b0b33e) | Jerry.ai | Canada, United States | 12-17 |
 | **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-17 |
+| **$105k** | [Budgets and Contracts Manager](https://job-boards.greenhouse.io/headlandsresearch/jobs/4558396009) | Headlands Research | Country not stated | 12-17 |
+| **$83k–92k** | [Contract Specialist – EMR Modernization](https://mcdglobalhealth.recruitee.com/o/contract-specialist-emr-modernization) | MCD Global Health | Country not stated | 12-17 |
 | **$205k–328k** | [Product Counsel / Senior Product Counsel](https://careers.toasttab.com/jobs?gh_jid=8494814) | Toast | United States | 12-16 |
 | **$160k–240k** | [Counsel, Capital Markets](https://job-boards.greenhouse.io/generallegalllp/jobs/4555629009) | General Legal | Country not stated | 12-16 |
 | **$160k–240k** | [Counsel, Employment](https://job-boards.greenhouse.io/generallegalllp/jobs/4555603009) | General Legal | Country not stated | 12-16 |
@@ -42,7 +46,7 @@
 | **C$350k–400k** | [Sr. Counsel, Public Sector Contracting](https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4) | Cohere | Canada | 12-11 |
 | **C$350k–400k** | [Senior Counsel, Product and Technology](https://jobs.ashbyhq.com/cohere/0bc4957d-5504-417f-89d3-65cd3c843ac1) | Cohere | Canada, United States | 12-11 |
 | **£150k–190k** | [Counsel, Commercial Technology](https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5) | Cohere | Europe, United Kingdom, Netherlands +2 | 12-11 |
-| **$90k–110k** | [Legal Operations Manager](https://jobs.ashbyhq.com/instructure/ffdea2d4-7512-4d55-9e9c-57dafee79116) | Instructure, Inc. | United States | 12-11 |
+| **$90k–110k** | [Legal Operations Manager](https://jobs.ashbyhq.com/instructure/ffdea2d4-7512-4d55-9e9c-57dafee79116) | Instructure | United States | 12-11 |
 | **$266k–372k** | [Associate General Counsel, Tech Transactions](https://job-boards.greenhouse.io/reddit/jobs/8473292) | Reddit | United States | 12-10 |
 | **$214k–315k** | [Senior Product Counsel, Dasher & Logistics](https://job-boards.greenhouse.io/doordashusa/jobs/8472859) | DoorDash USA | United States | 12-10 |
 | **$202k–269k** | [Senior Counsel, Global Trade](https://wing.com/careers/8957274002?gh_jid=8957274002) | Wing | United States | 12-10 |
@@ -63,6 +67,7 @@
 | **$96.1k–120k** | [Staff Attorney, Senior Staff Attorney, Senior Counsel, Abortion Criminal Defense Initiative](https://job-boards.greenhouse.io/aclu/jobs/8971260002) | ACLU | Country not stated | 12-08 |
 | **$260k–300k** | [Director, Product Counsel](https://jobs.ashbyhq.com/collective/9dea4a7f-9f94-4f19-b88a-2ce17306e1bf) | Collective | United States | 12-07 |
 | **$190k–220k** | [Counsel, Legislation and Government Relations](https://jobs.ashbyhq.com/clipboard/a0f00278-2c03-4545-bee4-096f570de387) | Clipboard | United States | 12-07 |
+| **$125k–153k** | [Public Sector Contracts Specialist](https://job-boards.greenhouse.io/purestorage/jobs/8446617) | Everpure | United States | 12-07 |
 | **$135k–145k** | [Senior Counsel](https://job-boards.greenhouse.io/branch/jobs/8225869003) | Branch | United States | 12-07 |
 | **$75k–80k** | [Paralegal](https://job-boards.greenhouse.io/branch/jobs/8227809003) | Branch | United States | 12-07 |
 | **$180k–215k** | [Senior Business Immigration Attorney - Enterprise Accounts](https://jobs.ashbyhq.com/manifest-law/c9135e09-9640-4c7f-86ed-2e8057f7e04e) | Manifest Law | United States | 12-05 |
@@ -85,6 +90,7 @@
 | **$193k–289k** | [Legal Director, Strategic Transactions](https://www.sentinelone.com/jobs/?gh_jid=8221900003) | SentinelOne | United States | 12-01 |
 | **$188k–230k** | [Principal Counsel, Litigation and Regulatory](https://boards.greenhouse.io/applovin/jobs/4732965006?gh_jid=4732965006) | AppLovin | United States | 12-01 |
 | **$180k–230k** | [Associate General Counsel](https://jobs.ashbyhq.com/Vetcove/da80b26c-1307-4500-9d65-a69552dc4178) | Vetcove | Country not stated | 12-01 |
+| **$138k–221k** | [Contracts Manager](https://job-boards.greenhouse.io/muonspace/jobs/5313711007) | Muon Space | Country not stated | 12-01 |
 | **£107k–164k** | [Solutions Attorney](https://jobs.ashbyhq.com/gc-ai/d570ed8f-f31f-4259-9f82-3289f3e973c8) | GC AI | United Kingdom | 12-01 |
 | **$115k–200k** | [Associate Attorney](https://segal-mccambridge.breezy.hr/p/d4fbf5aa467d-associate-attorney) | Segal McCambridge | United States | 12-01 |
 | **$65–95/hour** | [Deposition Coverage Attorney](https://segal-mccambridge.breezy.hr/p/b64eaced2431-deposition-coverage-attorney) | Segal McCambridge | United States | 12-01 |
@@ -104,9 +110,11 @@
 | **$235k–316k** | [Senior Associate General Counsel, Labor, Employment, Medical Staff & Litigation](https://jobs.lever.co/includedhealth/f635450a-e326-4916-8669-9cec0c62a4ae) | Included Health | Country not stated | 11-25 |
 | **$218k–300k** | [Lead Product Counsel (AI, Data & Privacy)](https://job-boards.greenhouse.io/postscript/jobs/8962991002) | Postscript | Country not stated | 11-25 |
 | **$225k–265k** | [Head of Legal](https://jobs.ashbyhq.com/bluedot/72274ed7-66f0-43c6-b04a-5d44542ee671) | BlueDot Impact | United States, United Kingdom | 11-25 |
+| **$118k–130k** | [Contracts Manager](https://jobs.lever.co/saviynt/173e2687-88d0-43f7-b51c-251fd5f16848) | Saviynt | United States | 11-25 |
 | **$85k–125k** | [Personal Injury Lead Paralegal - Property Damage - California (Remote)](https://jobs.ashbyhq.com/finch-legal/9df44d5f-80a0-458c-bd40-f390821686d2) | Finch | United States | 11-24 |
 | **$258k–323k** | [Associate General Counsel, Commercial](https://wing.com/careers/8957266002?gh_jid=8957266002) | Wing | United States | 11-23 |
 | **$202k–269k** | [Senior Counsel, Employment](https://wing.com/careers/8957268002?gh_jid=8957268002) | Wing | United States | 11-23 |
 | **$231k–244k** | [Product Counsel](https://instacart.careers/job/?gh_jid=8412568) | Instacart | United States | 11-23 |
 | **$162k–213k** | [Senior Commercial Counsel](https://jobs.ashbyhq.com/horizon3ai/b8482045-970f-4eda-a91f-565a1790e0fc) | Horizon3 | United States | 11-23 |
-| **$95k–140k** | [Associate Attorney](https://meltzer-hellrung-llc.breezy.hr/p/114392701c19-associate-attorney) | Meltzer Hellrung LLC | United States | 11-23 |
+| **$95k–140k** | [Associate Attorney](https://meltzer-hellrung-llc.breezy.hr/p/114392701c19-associate-attorney) | Meltzer Hellrung | United States | 11-23 |
+| **$80.2k–120k** | [Sr. Contract Specialist](https://job-boards.greenhouse.io/blackduck/jobs/5485980008) | Black Duck Software | United States | 11-23 |

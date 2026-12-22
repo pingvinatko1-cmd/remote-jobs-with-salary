@@ -15,7 +15,7 @@
 | **$20k–25k** | [GTM Operations Associate](https://jobs.ashbyhq.com/newform/4bbccd36-f4bd-4ad1-b027-27ee4a5025f1) | Newform | Philippines | 12-18 |
 | **$1,000–1,300/month** | [Product Manager](https://weassist-io.breezy.hr/p/7144ec15f046-product-manager) | WeAssist.io | Philippines | 12-18 |
 | **$1,100–1,300/month** | [Customer Service Representative](https://jobs.lever.co/assist-world/7dd9eed4-a3f0-420f-82a1-90656d45dd71) | Assist World | Colombia, Argentina, Uruguay +5 | 12-18 |
-| **PHP 800k–850k** | [Team Lead, Accounts Payable](https://jobs.ashbyhq.com/instructure/8a587fd0-c03f-491c-9acd-e867a25dcf94) | Instructure, Inc. | Philippines | 12-18 |
+| **PHP 800k–850k** | [Team Lead, Accounts Payable](https://jobs.ashbyhq.com/instructure/8a587fd0-c03f-491c-9acd-e867a25dcf94) | Instructure | Philippines | 12-18 |
 | **PHP 40k–45k/month** | [Medication Prior Authorization Specialist](https://jobs.ashbyhq.com/multiplymii/a3d46ca8-456d-4c51-b369-7816cd2fdf03) | MultiplyMii | Philippines | 12-18 |
 | **$400–700/month** | [Collections, Invoicing & Admin Specialist (Part-Time)](https://jobs.lever.co/assist-world/5cc1ea0b-0197-4fa1-ae4c-ebf8e3869b14) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
@@ -40,8 +40,8 @@
 | **$15–26.5/hour** | [Program Manager, Field Events (APJ)](https://maleda-tech.breezy.hr/p/212520975089-program-manager-field-events-apj) | Maleda Tech | India, Singapore, Australia +2 | 12-10 |
 | **A$3,000–3,300/month** | [Senior Mortgage Credit Analyst (AU)](https://runremote-1694559579.teamtailor.com/jobs/8869704-senior-mortgage-credit-analyst-au) | RunRemote | Philippines | 12-10 |
 | **$12.5k–16.6k** | [Scheduling Specialist](https://jobs.ashbyhq.com/annaautismcare/e72ddb93-3963-4800-b55e-bcb1364b632e) | Anna Autism Care | Philippines | 12-10 |
-| **$9,600–14.4k** | [Executive Operations Assistant - H.K.](https://weassist-io.breezy.hr/p/72c92f7a8996-executive-operations-assistant-h-k) | WeAssist.io | United States, Philippines | 12-10 |
-| **$9,600–14.4k** | [Sales & Operations Manager](https://weassist-io.breezy.hr/p/e36ebb3b22e8-sales-operations-manager) | WeAssist.io | Philippines, United States | 12-10 |
+| **$9,600–14.4k** | [Executive Operations Assistant - H.K.](https://weassist-io.breezy.hr/p/72c92f7a8996-executive-operations-assistant-h-k) | WeAssist.io | Philippines | 12-10 |
+| **$9,600–14.4k** | [Sales & Operations Manager](https://weassist-io.breezy.hr/p/e36ebb3b22e8-sales-operations-manager) | WeAssist.io | Philippines | 12-10 |
 | **PHP 90k–110k/month** | [Paid Ads Manager (Lowes & Home Depot)](https://jobs.ashbyhq.com/multiplymii/f1f38da5-3529-43e0-9e23-6b74b9b083fe) | MultiplyMii | Philippines | 12-09 |
 | **PHP 45k–50k/month** | [Customer Service & Dispatcher](https://jobs.ashbyhq.com/multiplymii/7c9eb794-136d-4898-b461-67bdb7ef35de) | MultiplyMii | Philippines | 12-09 |
 | **$1,800–3,000/month** | [IT Lead / System Administrator - Offshore](https://jobs.ashbyhq.com/codes-health/bfe982d4-8816-4cb5-a0a7-58ca57177ccb) | Codes Health | Philippines | 12-08 |
@@ -54,7 +54,7 @@
 | **$7–12/hour** | [Staff Accountant](https://jobs.ashbyhq.com/curvionblue/8b422ba8-6c28-4afe-bfd3-7ac3218b6846) | Curvion Blue | Argentina, Colombia, Venezuela +8 | 12-03 |
 | **$7.5–9.5/hour** | [Revenue Analyst (Philippines)](https://job-boards.greenhouse.io/kasa/jobs/8223891003) | Kasa | Philippines | 12-03 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing LLC | Anywhere | 12-02 |
+| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **A$3,000–3,300/month** | [Senior Credit and Mortgage Specialist (AU)](https://runremote-1694559579.teamtailor.com/jobs/8823697-senior-credit-and-mortgage-specialist-au) | RunRemote | Philippines | 12-02 |
 | **PHP 55k–65k/month** | [AI Technical Support Specialist](https://jobs.ashbyhq.com/multiplymii/b36ed59f-8fa8-455d-a40c-af720b27c75d) | MultiplyMii | Philippines | 12-02 |
@@ -67,7 +67,7 @@
 | **$900–1,400/month** | [Order Fulfillment Coordinator](https://jobs.lever.co/assist-world/dfbaca12-ccf8-40de-a54a-97119840cb69) | Assist World | Philippines, South Africa | 11-30 |
 | **$4–5/hour** | [Patient Experience Coordinator (International)](https://jobs.ashbyhq.com/allarahealth/19198e74-08b8-4361-b52f-571b678d75fe) | Allara | Philippines | 11-30 |
 | **A$3,000–4,000/month** | [HubSpot Specialist](https://runremote-1694559579.teamtailor.com/jobs/8804569-hubspot-specialist) | RunRemote | Philippines | 11-27 |
-| **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons LLC | Philippines, Dominican Republic | 11-27 |
+| **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons | Philippines, Dominican Republic | 11-27 |
 | **$800–900/month** | [RCM Admin](https://jobs.ashbyhq.com/finni-health/90df94dc-15cd-4675-b911-04120dc2a7f7) | Finni Health | Philippines | 11-24 |
 | **JPY 24000k–26000k** | [Enterprise Account Executive , Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
 | **$12k–19k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/2dfae75c-66e8-4243-aa46-2f1c7238d942) | Clipboard | Asia-Pacific | 11-23 |

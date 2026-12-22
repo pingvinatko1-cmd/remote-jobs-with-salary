@@ -1,6 +1,6 @@
 # Remote jobs with the salary listed
 
-**5,929 remote jobs from 1,667 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-22.
+**5,840 remote jobs from 1,642 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-22.
 
 - The jobs come from the companies' own hiring pages, and every link goes to the company.
 - Fully remote only. Hybrid jobs are left out.
@@ -9,31 +9,31 @@
 
 ## By field
 
-[Software](fields/software.md) (585) · [Data & AI](fields/data-ai.md) (327) · [Product](fields/product.md) (216) · [Design](fields/design.md) (88) · [Engineering](fields/engineering.md) (359) · [Marketing](fields/marketing.md) (428) · [Sales](fields/sales.md) (894) · [Customer success](fields/customer-success.md) (275) · [Finance](fields/finance.md) (200) · [HR & recruiting](fields/hr-recruiting.md) (136) · [Legal](fields/legal.md) (106) · [Healthcare](fields/healthcare.md) (179) · [Operations & projects](fields/operations-projects.md) (410) · [Other](fields/other.md) (1,726)
+[Software](fields/software.md) (579) · [Data & AI](fields/data-ai.md) (327) · [Product](fields/product.md) (215) · [Design](fields/design.md) (88) · [Engineering](fields/engineering.md) (349) · [Marketing](fields/marketing.md) (440) · [Sales](fields/sales.md) (1,094) · [Customer success](fields/customer-success.md) (271) · [Finance](fields/finance.md) (237) · [HR & recruiting](fields/hr-recruiting.md) (145) · [Legal](fields/legal.md) (114) · [Healthcare](fields/healthcare.md) (224) · [Operations & projects](fields/operations-projects.md) (394) · [Other](fields/other.md) (1,363)
 
 ## By country
 
 Most of these jobs are open to people in the United States. Jobs open to people in other countries:
 
-[Canada](countries/canada.md) (571) · [United Kingdom](countries/united-kingdom.md) (197) · [Germany](countries/germany.md) (123) · [Spain](countries/spain.md) (112) · [Ireland](countries/ireland.md) (91) · [France](countries/france.md) (86) · [Italy](countries/italy.md) (82) · [Poland](countries/poland.md) (79) · [Portugal](countries/portugal.md) (78) · [Netherlands](countries/netherlands.md) (78) · [Mexico](countries/mexico.md) (76) · [Austria](countries/austria.md) (76) · [Philippines](countries/philippines.md) (70) · [Brazil](countries/brazil.md) (58) · [Argentina](countries/argentina.md) (54) · [Colombia](countries/colombia.md) (53) · [Chile](countries/chile.md) (45) · [South Africa](countries/south-africa.md) (43) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (32) · [Singapore](countries/singapore.md) (29)
+[Canada](countries/canada.md) (571) · [United Kingdom](countries/united-kingdom.md) (193) · [Germany](countries/germany.md) (116) · [Spain](countries/spain.md) (111) · [Ireland](countries/ireland.md) (90) · [France](countries/france.md) (84) · [Italy](countries/italy.md) (81) · [Poland](countries/poland.md) (78) · [Portugal](countries/portugal.md) (77) · [Netherlands](countries/netherlands.md) (77) · [Mexico](countries/mexico.md) (76) · [Austria](countries/austria.md) (75) · [Philippines](countries/philippines.md) (70) · [Brazil](countries/brazil.md) (58) · [Argentina](countries/argentina.md) (54) · [Colombia](countries/colombia.md) (53) · [Chile](countries/chile.md) (45) · [South Africa](countries/south-africa.md) (43) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (32) · [Singapore](countries/singapore.md) (29)
 
 ## Newest jobs open outside the US
 
-869 jobs in all. The newest 50, at most three per company:
+863 jobs in all. The newest 50, at most three per company:
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **C$218k–303k** | [Software Engineer, Backend](https://job-boards.greenhouse.io/tailscale/jobs/4766345005) | Tailscale | Canada | 12-22 |
 | **C$218k–303k** | [Software Engineer, Privileged Access Management and Proxies](https://job-boards.greenhouse.io/tailscale/jobs/4766339005) | Tailscale | Canada | 12-22 |
-| **£75k–150k** | [Founding Forward Deployed Engineer, Europe](https://jobs.ashbyhq.com/siftstack/df53dc83-4139-48a6-a613-9013bc967e12) | Sift Stack, Inc. | United Kingdom | 12-22 |
+| **£75k–150k** | [Founding Forward Deployed Engineer, Europe](https://jobs.ashbyhq.com/siftstack/df53dc83-4139-48a6-a613-9013bc967e12) | Sift Stack | United Kingdom | 12-22 |
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **C$183k–240k** | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce) | Snowflake | Canada | 12-22 |
 | **C$160k–220k** | [AI Strategist](https://job-boards.eu.greenhouse.io/valtech/jobs/5087282101) | Valtech | Canada | 12-22 |
-| **C$190k–210k** | [Strategic Payments Partnerships Director](https://jobs.ashbyhq.com/lightspeedhq/2531e942-f078-41c6-83e1-b017372aa2e6) | Lightspeed Commerce, Inc. | Canada | 12-22 |
+| **C$190k–210k** | [Strategic Payments Partnerships Director](https://jobs.ashbyhq.com/lightspeedhq/2531e942-f078-41c6-83e1-b017372aa2e6) | Lightspeed Commerce | Canada | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **A$170k–210k** | [Senior DevOps Engineer](https://climavision.breezy.hr/p/f69f38b5e671-senior-devops-engineer) | Climavision | Australia | 12-22 |
 | **C$101k–175k** | [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) | Affirm | Canada | 12-22 |
-| **€70.6k–111k** | [Enterprise Account Executive – Banking (DACH)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino, Inc. | Germany | 12-22 |
+| **€70.6k–111k** | [Enterprise Account Executive – Banking (DACH)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
 | **$100k–110k** | [Senior Manager, Underwriting & Customer Due Diligence - Canada Remote](https://jobs.ashbyhq.com/wetravel/7fd7a066-e596-4db1-af33-b1b5323abcd0) | WeTravel | Canada | 12-22 |
 | **C$110k–150k** | [Data Platform Enablement Lead](https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304347004) | Rush Street Interactive | Canada | 12-22 |
 | **C$120k–140k** | [FP&A Manager, Clinic Finance & Business Partner](https://jobs.ashbyhq.com/finni-health/2acab444-c1fe-470f-b249-839602ea998d) | Finni Health | Canada | 12-22 |
@@ -41,7 +41,7 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **€42k–44k** | [Sales Representative - Antwerpen](https://jobs.ashbyhq.com/salonkee/fd308685-fc34-49bb-a97c-794884cc0b4f) | Salonkee | Belgium | 12-22 |
 | **$45k** | [Provider Support Coordinator](https://jobs.ashbyhq.com/sailorhealth/3ed7a99a-1b3d-49fa-a160-eff6e7353881) | Sailor Health | Canada | 12-22 |
 | **$23.3k–29.1k** | [Frontend Engineer](https://boards.greenhouse.io/supplyhouse/jobs/6300638004?gh_jid=6300638004) | SupplyHouse.com | India | 12-22 |
-| **C$15–20/hour** | [Language Specialist (Transcription) - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4557059009) | Innodata Inc. | Canada | 12-22 |
+| **C$15–20/hour** | [Language Specialist (Transcription) - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4557059009) | Innodata | Canada | 12-22 |
 | **C$217k–312k** | [Principal Partner Manager, AWS](https://jobs.ashbyhq.com/solink/39f5054e-49ca-4b10-8bd7-8561d8a64c21) | Solink | Canada | 12-21 |
 | **€150k–200k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72) | Stuut | United Kingdom | 12-21 |
 | **£158k** | [Commercial New Business Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4766233005) | Tailscale | United Kingdom | 12-21 |
@@ -61,18 +61,18 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$90k–120k** | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/439e53c5-6665-43c3-8e80-04bedc1f2ad2) | Hopper | Italy | 12-21 |
 | **A$128k–175k** | [Partnerships Manager AUNZ](https://jobs.ashbyhq.com/substack/c34cdc5a-20c9-4ecf-bde9-b78922381e37) | Substack | Australia | 12-21 |
 | **MYR 25.1k–35.6k/month** | [Customer Growth Lead](https://jobs.lever.co/getwingapp/34b1ff63-edc0-4ce1-bffb-0cae07c50407) | Wing Assistant | Malaysia | 12-21 |
-| **$6,000–8,500/month** | [Customer Growth Lead](https://jobs.lever.co/getwingapp/4392e061-a6a9-4836-89f0-0ad3511f02de) | Wing Assistant | Hong Kong SAR China | 12-21 |
+| **$6,000–8,500/month** | [Customer Growth Lead](https://jobs.lever.co/getwingapp/4392e061-a6a9-4836-89f0-0ad3511f02de) | Wing Assistant | Hong Kong | 12-21 |
 | **CNY 40.2k–57k/month** | [Customer Growth Lead](https://jobs.lever.co/getwingapp/f3ec662d-8bb2-4142-b32a-f8faa9ef03dd) | Wing Assistant | China | 12-21 |
 | **€85.8k–94.8k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/96ae23c6-1285-451d-8235-2fb74336818e) | Gorgias | Poland | 12-21 |
 | **€83.7k–92.5k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/6da89509-a8be-429b-96f6-4a96d73386c0) | Gorgias | Romania | 12-21 |
 | **€56.8k–85.2k** | [Frontend Engineer](https://jobs.lever.co/airalo/1316295c-5525-42a4-8762-84a136e7f205) | Airalo | Spain | 12-21 |
 | **C$110k–130k** | [Incident and Security Operations Lead](https://jobs.lever.co/xsolla/02ece2f6-240e-4d28-8f6b-a25c13454896) | Xsolla | Canada | 12-21 |
-| **€55.5k–75.9k** | [Customer Success Manager - PCB (d/f/m)](https://jobs.ashbyhq.com/luminovo/4ceefe07-79bf-420d-9707-e47824ce78be) | Luminovo | Germany | 12-21 |
-| **€66.6k–75.9k** | [Product Marketing Manager / AI-native (d/f/m)](https://jobs.ashbyhq.com/luminovo/a94c768b-d07d-491f-a794-c37e05382322) | Luminovo | Europe, Germany | 12-21 |
 | **€50k–75k** | [Partnerships Manager, France](https://jobs.ashbyhq.com/substack/46137788-a255-4dec-b32a-733a62ad8224) | Substack | France | 12-21 |
 | **€50k–75k** | [Partnerships Manager, Spain](https://jobs.ashbyhq.com/substack/ac10efc1-db13-4207-9e87-63b0284a312f) | Substack | Spain | 12-21 |
 | **C$85k–105k** | [Vision Sales Engineer, Toronto](https://jobs.ashbyhq.com/overview/1a12f227-3984-4ea4-827b-35dce116300f) | Overview | Canada | 12-21 |
 | **$65k–70k** | [Customer Success Manager, Scale](https://job-boards.greenhouse.io/customerio/jobs/8505928) | Customer.io | Americas | 12-21 |
+| **MXN 75k–100k/month** | [Dev Sec Ops Engineer](https://jobs.ashbyhq.com/peek/bf5da3e6-f790-4e4a-a986-b1ec66ecda51) | Peek | Mexico | 12-21 |
+| **€2,750–4,500/month** | [Inbedrijfsteller Beveiligingsinstallaties / Midden Nederland](https://vdkgroep.recruitee.com/o/inbedrijfsteller-beveiligingsinstallaties-midden-nederland-5) | VDK Groep | Netherlands | 12-21 |
 
 ## Newest jobs in the US
 
@@ -98,7 +98,6 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$136k–180k** | [Senior Sales Executive, Privacy, Life Sciences](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5517485008) | Datavant | United States | 12-22 |
 | **$180k** | [Director of Strategic Partnerships](https://jobs.ashbyhq.com/circle/569f2f24-03ca-4cdb-80d5-0e28ba331580) | Circle | United States | 12-22 |
 | **$60–85/hour** | [GTM Recruiter, Cybersecurity (Contract)](https://jobs.ashbyhq.com/optery/b6c2fe1d-7c57-4032-8e8e-9f604d78a349) | Optery | United States | 12-22 |
-| **$160k–175k** | [Manager, Maintenance & Service Delivery](https://job-boards.greenhouse.io/fleet/jobs/4552151009) | Fleet Data Centers | United States | 12-22 |
 | **$115k–172k** | [Strategic Account Executive - Texas](https://job-boards.greenhouse.io/gitlab/jobs/8993011002) | GitLab | United States | 12-22 |
 | **$139k–170k** | [Area Sales Manager, DFR (East)](https://jobs.ashbyhq.com/brinc/ef743f7b-c91b-4f5d-afc2-784ffef0ecf9) | BRINC | United States | 12-22 |
 | **$135k–165k** | [Partnerships Lead, Channel & Resellers](https://job-boards.greenhouse.io/ketch/jobs/4563125009) | Ketch | United States | 12-22 |
@@ -106,9 +105,8 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$150k–165k** | [Senior Manager, Underwriting & Customer Due Diligence - US Remote](https://jobs.ashbyhq.com/wetravel/b8a87767-c345-4ce2-9a04-10f744a94703) | WeTravel | United States | 12-22 |
 | **$135k–162k** | [Senior Customer Marketing Manager](https://job-boards.greenhouse.io/pindropsecurity/jobs/8411986) | Pindrop | United States | 12-22 |
 | **$110k–160k** | [Senior Manager, Safety and Risk](https://thronelabs.breezy.hr/p/5b85b1f47722-senior-manager-safety-and-risk) | Throne Labs | United States | 12-22 |
-| **$120k–160k** | [Product Director, Language & Literacy](https://job-boards.greenhouse.io/brainpop/jobs/4737080006) | BrainPOP | United States | 12-22 |
-| **$115k–153k** | [Territory Account Manager](https://job-boards.greenhouse.io/tenableinc/jobs/5518412008) | Tenable, Inc. | United States | 12-22 |
-| **$140k–150k** | [Account Manager](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5518291008) | Parsec Automation Corp. | United States | 12-22 |
+| **$115k–153k** | [Territory Account Manager](https://job-boards.greenhouse.io/tenableinc/jobs/5518412008) | Tenable | United States | 12-22 |
+| **$140k–150k** | [Account Manager](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5518291008) | Parsec Automation | United States | 12-22 |
 | **$120k–150k** | [Data Platform Enablement Lead](https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304346004) | Rush Street Interactive | United States | 12-22 |
 | **$125k–150k** | [Founding Product Manager at Carenostics](https://jobs.ashbyhq.com/m13/2b9eee68-11b8-4683-88c8-bd7b22ce7ef5) | M13 | United States | 12-22 |
 | **$106k–146k** | [Design Operations Manager](https://jobs.lever.co/lyrahealth/95a7ff72-0e51-41cb-8601-9b017622c046) | Lyra Health | United States | 12-22 |
@@ -124,10 +122,12 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$40–50/hour** | [Technical Recruiting Coordinator and Sourcer](https://jobs.ashbyhq.com/meridianlink/92e70fd2-a2ad-4120-8eaf-fdc92d37eea2) | MeridianLink | United States | 12-22 |
 | **$90k–100k** | [Engineering Technician](https://novaces-llc.breezy.hr/p/fba047e1c912-engineering-technician) | NOVACES | United States | 12-22 |
 | **$6,700–8,300/month** | [Content Creator, Short-Form Video](https://sola-wood-flowers.breezy.hr/p/5824e8e694e8-content-creator-short-form-video) | Sola Wood Flowers | United States | 12-22 |
-| **$35–40/hour** | [Language Specialist (Transcription) - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4557058009) | Innodata Inc. | United States | 12-22 |
+| **$35–40/hour** | [Language Specialist (Transcription) - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4557058009) | Innodata | United States | 12-22 |
 | **$25–38.71/hour** | [Cardiac Device Specialist (CIED Reader)](https://rhythmscience.breezy.hr/p/67032d37e0a2-cardiac-device-specialist-cied-reader) | RhythmScience | United States | 12-22 |
 | **$61k–80k** | [Sales Engineer](https://jobs.ashbyhq.com/unitxlabs/49832947-54ed-4878-ab15-1e8a2d06e25c) | UnitX | United States | 12-22 |
 | **$60k–80k** | [Alaska / Full Time Mental Health Therapist / Telehealth](https://job-boards.greenhouse.io/joinaffect/jobs/5518403008) | Affect | United States | 12-22 |
+| **$61.2k–79.2k** | [Architectural Assessor II](http://www.cannondesign.com/careers/?gh_jid=8996777002) | CannonDesign | United States | 12-22 |
+| **$25–35/hour** | [Business Development Representative (BDR), Exium](https://jobs.ashbyhq.com/netgear/cb48de30-f92e-46d2-8c1d-f0a8ebe9e5d5) | NETGEAR | United States | 12-22 |
 
 ## How it is made
 

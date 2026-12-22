@@ -26,14 +26,14 @@
 | **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
-| **MXN 525k–640k** | [CX Insights Analyst](https://jobs.ashbyhq.com/instructure/ab51539d-825e-400a-9507-5ec78343d6d4) | Instructure, Inc. | Mexico | 12-16 |
+| **MXN 525k–640k** | [CX Insights Analyst](https://jobs.ashbyhq.com/instructure/ab51539d-825e-400a-9507-5ec78343d6d4) | Instructure | Mexico | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **MXN 900k–1100k** | [Senior DevOps Engineer](https://jobs.ashbyhq.com/peek/cbe203be-0915-46ab-8685-5b697a13a3b3) | Peek | Mexico, Chile, Colombia | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$90k–130k** | [AI Solutions Director - Mexico](https://jobs.ashbyhq.com/axion/703300fe-a32f-4b2f-87f3-8d6e111cb80d) | Axion | Mexico | 12-14 |
 | **$60k–90k** | [AI Deployment Strategist - Mexico](https://jobs.ashbyhq.com/axion/84c31d65-6a6f-4c77-9fb6-1d3ff900e749) | Axion | Mexico | 12-14 |
-| **MXN 600k–815k** | [Customer Service Operations Analyst](https://jobs.ashbyhq.com/instructure/b4701248-1d4b-41fb-8392-53f2da69909a) | Instructure, Inc. | Mexico | 12-14 |
+| **MXN 600k–815k** | [Customer Service Operations Analyst](https://jobs.ashbyhq.com/instructure/b4701248-1d4b-41fb-8392-53f2da69909a) | Instructure | Mexico | 12-14 |
 | **$230k–260k** | [Engineering Manager, Data Platform](https://jobs.ashbyhq.com/trm-labs/4f7ee71b-afad-4a5f-9848-f91be833675c) | TRM Labs | North America | 12-11 |
 | **$80k–150k** | [Performance Creative Designer, Paid Social](https://jobs.ashbyhq.com/hercules/6d8b1ca2-3bec-44c1-9c0f-72c2f29094b6) | Hercules | North America | 12-11 |
 | **$80k–150k** | [AI Creative Strategist, Paid Social](https://jobs.ashbyhq.com/hercules/861e36b6-d324-4084-8427-0123510f64b7) | Hercules | North America | 12-11 |
@@ -63,7 +63,7 @@
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$135k–200k** | [Software Engineer, Money Team](https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6) | Rescale | North America | 12-02 |
 | **$150k–180k** | [Data Engineer](https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009) | Pipe Technologies | North America | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing LLC | Anywhere | 12-02 |
+| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$45–60/hour** | [SAP Record to Report Architect](https://jobs.ashbyhq.com/tessera-labs/fe3ae1cb-92f3-4451-a02e-a96e24413114) | Tessera Labs | Brazil, Argentina, Chile +2 | 12-02 |
 | **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |
