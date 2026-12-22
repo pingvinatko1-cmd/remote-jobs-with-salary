@@ -1,0 +1,23 @@
+name: Update the lists
+on:
+  schedule:
+    - cron: '10 6,11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/update.mjs
+      - name: Save the changes
+        run: |
+          git add -A README.md fields countries
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Jobs of $(date -u +%F)"
+          git push
