@@ -1,13 +1,15 @@
 # Remote jobs open to people in: Netherlands
 
-77 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+79 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€2,750–4,500/month** | [Inbedrijfsteller Beveiligingsinstallaties / Midden Nederland](https://vdkgroep.recruitee.com/o/inbedrijfsteller-beveiligingsinstallaties-midden-nederland-5) | VDK Groep | Netherlands | 12-21 |
+| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -22,7 +24,6 @@
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **€136k–162k** | [Senior Observability Architect / Netherlands / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) | Grafana Labs | Netherlands | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
-| **£108k–128k** | [Manager of Mid-Market Customer Success - EMEA](https://jobs.ashbyhq.com/Ashby/2eea171f-b901-4052-8799-479bbfa097d4) | Ashby | Europe, United Kingdom | 12-16 |
 | **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
@@ -65,6 +66,8 @@
 | **€205k–245k** | [Enterprise Account Executive, Growth / Remote / Netherlands](https://job-boards.greenhouse.io/grafanalabs/jobs/6275224004) | Grafana Labs | Netherlands | 12-01 |
 | **$135k–250k** | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085) | LiveKit | EMEA, North America | 12-01 |
 | **€15.27–16.49/hour** | [Klantenservice Medewerker – MyWheels / Amsterdam](https://change.recruitee.com/o/klantenservice-medewerker-mywheels-amsterdam) | Change | Netherlands | 12-01 |
+| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
+| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |
 | **$99.1k–168k** | [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://jobs.ashbyhq.com/trm-labs/f5e7509e-ac58-43c9-a65d-54be4d9e44ad) | TRM Labs | EMEA, United States, United Kingdom | 11-27 |
@@ -79,5 +82,4 @@
 | **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
 | **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
 | **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |
-| **€102k–132k** | [Developer Relations Engineer](https://jobs.ashbyhq.com/e2b/aad3ec86-cceb-4b0d-96ac-3333218d3186) | E2B | EU | 11-23 |
 | **€92.8k–116k** | [Sr Partner Manager - EMEA](https://job-boards.greenhouse.io/globalizationpartners/jobs/8208346003) | Globalizationpartners | Netherlands | 11-23 |

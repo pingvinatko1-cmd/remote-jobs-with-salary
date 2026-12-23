@@ -1,10 +1,12 @@
 # Remote jobs open to people in: Singapore
 
-29 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+30 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
+| **$100k–130k** | [Web3 Ecosystem Partnerships Lead](https://jobs.lever.co/xsolla/2f52db68-b892-47ea-bfdc-e46a4c55a3de) | Xsolla | China, Taiwan, South Korea +2 | 12-22 |
 | **S$7,800–11k/month** | [Customer Growth Lead](https://jobs.lever.co/getwingapp/fb4a966f-0015-4aa1-a914-644e0ea2e5ed) | Wing Assistant | Singapore | 12-21 |
 | **$180k–250k** | [Senior Software Engineer, Control Plane](https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1) | LanceDB | Asia-Pacific, Canada, United States | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
@@ -18,7 +20,6 @@
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **S$172k–215k** | [Account Executive, Mid Market (Singapore)](https://sproutsocial.com/careers/open-positions/8473268/?gh_jid=8473268) | Sprout Social | Singapore | 12-10 |
-| **$15–26.5/hour** | [Program Manager, Field Events (APJ)](https://maleda-tech.breezy.hr/p/212520975089-program-manager-field-events-apj) | Maleda Tech | India, Singapore, Australia +2 | 12-10 |
 | **S$11.6k–13.6k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/225c7d75-7eab-48ef-9d23-0fce50eea31d) | Wing Assistant | Singapore | 12-09 |
 | **S$11.6k–13.6k/month** | [Strategic Initiatives Lead](https://jobs.lever.co/getwingapp/75851d7d-1147-424b-909f-cfc2d546d0b7) | Wing Assistant | Singapore | 12-09 |
 | **S$11.6k–13.6k/month** | [Strategy & Business Operations Lead](https://jobs.lever.co/getwingapp/e585e818-a211-4b4f-adcf-42b578150d0c) | Wing Assistant | Singapore | 12-09 |
@@ -31,5 +32,5 @@
 | **S$144k–189k** | [Senior Recruiter, APJ](https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611) | Temporal Technologies | Singapore | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
-| **JPY 24000k–26000k** | [Enterprise Account Executive , Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
+| **JPY 24000k–26000k** | [Enterprise Account Executive, Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
 | **$12k–19k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/2dfae75c-66e8-4243-aa46-2f1c7238d942) | Clipboard | Asia-Pacific | 11-23 |

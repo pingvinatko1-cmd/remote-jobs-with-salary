@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Australia
 
-32 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+33 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **A$170k–210k** | [Senior DevOps Engineer](https://climavision.breezy.hr/p/f69f38b5e671-senior-devops-engineer) | Climavision | Australia | 12-22 |
 | **$60.9–69.3/hour** | [MSR Project - Chinese Quality Control](https://jobs.lever.co/weloglobal/b459c51b-d3bb-450b-9155-3f91a2afbb86) | Welo Global | Australia | 12-21 |
@@ -20,9 +21,9 @@
 | **A$193k–254k** | [Staff Solutions Architect, Australia](https://jobs.ashbyhq.com/temporal/c27920f1-14ee-4e93-862e-ae781fe68211) | Temporal Technologies | Australia | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
-| **$15–26.5/hour** | [Program Manager, Field Events (APJ)](https://maleda-tech.breezy.hr/p/212520975089-program-manager-field-events-apj) | Maleda Tech | India, Singapore, Australia +2 | 12-10 |
+| **A$60k–70k** | [Operations Coordinator - Assessment Delivery (Australia)](https://apply.workable.com/j/8AA9AFDDA8) | Acuity Insights | Australia | 12-10 |
 | **$240k–280k** | [Account Executive (AUS-based)](https://jobs.ashbyhq.com/tapcart/c50caa8b-6854-4f74-82da-0064c73be565) | Tapcart | Australia | 12-09 |
-| **$24–26.44/hour** | [Onboarding Specialist](https://jobs.ashbyhq.com/arketa/83115327-5396-43f1-b563-f59b36fcb7bc) | Arketa | Australia | 12-09 |
+| **A$130k–150k** | [Business Development Manager](https://apply.workable.com/j/D5A21DD01A) | Risr/ | Australia | 12-07 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure | United States, Singapore, United Kingdom +2 | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
@@ -34,5 +35,5 @@
 | **A$190k–250k** | [Expression of Interest: Account Executive (AUS)](https://assignar.breezy.hr/p/453402f967d9-expression-of-interest-account-executive-aus) | Assignar | Australia | 11-26 |
 | **A$216k–294k** | [Senior Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/7ed1ea74-5e23-46af-91e0-0b94d822ea2b) | Teleport | Australia | 11-25 |
 | **A$135k** | [Behavioral Threat Assessment Manager, Australia (Remote)](https://job-boards.greenhouse.io/concentric/jobs/4731954006) | Concentric | Australia | 11-25 |
-| **JPY 24000k–26000k** | [Enterprise Account Executive , Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
+| **JPY 24000k–26000k** | [Enterprise Account Executive, Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
 | **$12k–19k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/2dfae75c-66e8-4243-aa46-2f1c7238d942) | Clipboard | Asia-Pacific | 11-23 |

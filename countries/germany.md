@@ -1,14 +1,16 @@
 # Remote jobs open to people in: Germany
 
-116 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+117 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€70.6k–111k** | [Enterprise Account Executive – Banking (DACH)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
+| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -20,7 +22,6 @@
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5326378007) | ShareGate | EMEA | 12-18 |
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5326374007) | Workleap | EMEA | 12-18 |
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
-| **€40k–60k** | [Sales Development Representative (EMEA)](https://jobs.ashbyhq.com/pebl/d818d3a1-f648-4491-a341-6facd9f21739) | Pebl | France, Germany, Portugal +17 | 12-18 |
 | **C$364k–520k** | [Director, Trust & Safety](https://jobs.ashbyhq.com/docker/b9b3a768-5162-4f96-8260-3dc0a8c71842) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **C$338k–483k** | [Principal Security Engineer](https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
@@ -30,7 +31,6 @@
 | **€42k–60k** | [Implementierungsspezialist:in - in München (Pionierrolle)](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-munchen-pionierrolle) | Momo Medical | Germany | 12-17 |
 | **$270k–370k** | [Regional Director, Project Controls, AMER](https://jobs.ashbyhq.com/volta/0374262f-6d1a-4b24-a6d9-09068df95e76) | Volta | United States, Ireland, Germany +1 | 12-16 |
 | **€200k–253k** | [Account Executive (Enterprise), DACH](https://jobs.ashbyhq.com/Redis/b45d7df2-556c-4ac0-b4c3-1a4901baf659) | Redis | Germany | 12-16 |
-| **£108k–128k** | [Manager of Mid-Market Customer Success - EMEA](https://jobs.ashbyhq.com/Ashby/2eea171f-b901-4052-8799-479bbfa097d4) | Ashby | Europe, United Kingdom | 12-16 |
 | **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
@@ -98,6 +98,8 @@
 | **€100k–180k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/c58eaf6d-4a64-4d0c-8939-5f00703a526e) | Veeva | Germany | 11-30 |
 | **$130k–160k** | [Forward Deployed Engineer (TS/SCI)](https://accrete-ai.breezy.hr/p/effb0bb2cdc8-forward-deployed-engineer-ts-sci) | Accrete | Germany | 11-30 |
 | **€20–40/hour** | [IT Tutor – Software Engineering & Web Development](https://nachhilfeunterricht.teamtailor.com/jobs/8813574-it-tutor-software-engineering-web-development-20-40-hour) | Nachhilfeunterricht | Germany | 11-30 |
+| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
+| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |
 | **$99.1k–168k** | [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://jobs.ashbyhq.com/trm-labs/f5e7509e-ac58-43c9-a65d-54be4d9e44ad) | TRM Labs | EMEA, United States, United Kingdom | 11-27 |
@@ -119,4 +121,3 @@
 | **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
 | **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
 | **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |
-| **€102k–132k** | [Developer Relations Engineer](https://jobs.ashbyhq.com/e2b/aad3ec86-cceb-4b0d-96ac-3333218d3186) | E2B | EU | 11-23 |

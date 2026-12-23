@@ -1,26 +1,51 @@
 # Remote jobs: Marketing
 
-440 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+494 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$200k–240k** | [Head of Communications, Monarch](https://jobs.ashbyhq.com/monarchmoney/1d3a0ee7-eb63-4cbe-9355-1c59d621f13b) | Monarch Money | Country not stated | 12-23 |
+| **$140k–195k** | [Senior Growth Marketing Manager (B2B - Hospitals)](https://job-boards.greenhouse.io/roo/jobs/5519094008) | Roo | Country not stated | 12-23 |
+| **$145k–185k** | [Senior Brand & Integrated Marketing Manager](https://job-boards.greenhouse.io/roo/jobs/5519097008) | Roo | Country not stated | 12-23 |
+| **$130k–175k** | [Product Marketing Manager (Technicians)](https://job-boards.greenhouse.io/roo/jobs/5519096008) | Roo | Country not stated | 12-23 |
+| **$90k–95k** | [SEO Associate](https://job-boards.greenhouse.io/rvohealth/jobs/4766727005) | RVO Health | United States | 12-23 |
+| **$60k–85k** | [Content Syndication Specialist](https://job-boards.greenhouse.io/launch2/jobs/6304971004) | Launch Potato | United States | 12-23 |
 | **$250k–310k** | [Head of Growth](https://jobs.ashbyhq.com/stuut-ai/f921c17f-200c-44b2-ba61-c1b7c88f6fb6) | Stuut | Country not stated | 12-22 |
 | **$145/hour** | [PR & Corporate Communications Consultant (Fractional)](https://jobs.ashbyhq.com/nest-health/c7dac8fa-9f66-4dac-a2c8-169cb43c4320) | Nest Health | United States | 12-22 |
+| **$250k–300k** | [Vice President, Marketing](https://job-boards.greenhouse.io/smithrx/jobs/8997833002) | SmithRx | Country not stated | 12-22 |
+| **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
+| **$219k–276k** | [Director, Product Marketing](https://job-boards.greenhouse.io/nextroll/jobs/8987136002) | NextRoll | United States | 12-22 |
+| **$171k–245k** | [Director, Web Experiences & Growth](https://jobs.ashbyhq.com/kong/3bf9db1f-c161-465d-a6a0-28ae9a42dfd4) | Kong | United States | 12-22 |
+| **$215k–224k** | [Director, Analyst Relations and Communications](https://job-boards.greenhouse.io/acquia/jobs/8498456) | Acquia | Country not stated | 12-22 |
+| **$127k–223k** | [Senior Program Manager, Marketing Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8992867002) | Ethos Life | United States | 12-22 |
+| **$175k–215k** | [Senior Communications Manager](https://jobs.ashbyhq.com/fieldguide/49a9bd41-a124-447f-8e88-05f64bbb3153) | Fieldguide | United States | 12-22 |
 | **$150k–200k** | [Growth Marketer](https://job-boards.greenhouse.io/planetscale/jobs/4563115009) | PlanetScale | United States | 12-22 |
+| **$180k–200k** | [Senior Lifecycle Marketing Manager](https://jobs.ashbyhq.com/imprint/19a0774c-f7fa-4227-ac6d-0d7f3b14bf5b) | Imprint | Country not stated | 12-22 |
+| **$150k–190k** | [Digital Marketing, Senior Manager - User Experience & Testing Lead](https://job-boards.greenhouse.io/bridgebio/jobs/5329002007) | BridgeBio Pharma | United States | 12-22 |
+| **$75–90/hour** | [Knowledge Base & Content Program Manager](https://jobs.ashbyhq.com/imprint/cc5cc0f8-8092-4d9d-a900-a879a2d693e7) | Imprint | Country not stated | 12-22 |
+| **$60–90/hour** | [Senior SEO & AI Visibility Strategist (contract)](https://dr-berg-nutritionals.breezy.hr/p/b65446aafc9c-senior-seo-ai-visibility-strategist-contract) | Dr. Berg Nutritionals | United States | 12-22 |
+| **$150k–175k** | [Director, Internal Communications](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4566314009) | Patriot Growth Insurance Services | Country not stated | 12-22 |
+| **$132k–173k** | [B2B Marketing Manager](https://jobs.lever.co/backerkit/c6867942-5cb6-4f27-8094-8f1405f77380) | BackerKit | United States | 12-22 |
+| **$143k–168k** | [Supply Partner Marketing Manager](https://job-boards.greenhouse.io/engine/jobs/8234777003) | Engine | United States | 12-22 |
 | **$135k–162k** | [Senior Customer Marketing Manager](https://job-boards.greenhouse.io/pindropsecurity/jobs/8411986) | Pindrop | United States | 12-22 |
 | **$120k–140k** | [Customer Marketing Manager](https://jobs.lever.co/filevine/54118729-5d48-4ca1-a0ae-4f2c004a5792) | Filevine | Country not stated | 12-22 |
+| **$110k–140k** | [Senior Manager Lifecycle Marketing & CRM](https://job-boards.greenhouse.io/comfrt/jobs/4566655009) | Comfrt | Country not stated | 12-22 |
+| **$110k–125k** | [Sr. Product Marketing Manager](https://superdispatch.breezy.hr/p/0f9ff5beb631-sr-product-marketing-manager) | Super Dispatch | United States | 12-22 |
+| **$70.5k–110k** | [Partnership Marketing Manager](https://zwift.com/careers?gh_jid=8996230002) | Zwift | United States | 12-22 |
+| **$80k–110k** | [Content and Social Media Associate](https://job-boards.greenhouse.io/herselfhealth/jobs/4738028006) | Herself Health | United States | 12-22 |
 | **$6,700–8,300/month** | [Content Creator, Short-Form Video](https://sola-wood-flowers.breezy.hr/p/5824e8e694e8-content-creator-short-form-video) | Sola Wood Flowers | United States | 12-22 |
 | **€70k–90k** | [Growth Marketer - Italian Market](https://n2jsoft.recruitee.com/o/growth-marketer-italian-market) | N2JSoft | Country not stated | 12-22 |
 | **€70k–90k** | [Growth Marketer - SaaS B2B](https://n2jsoft.recruitee.com/o/growth-marketer-saas-b2b) | N2JSoft | Country not stated | 12-22 |
+| **$85k–95k** | [Partner Marketing Lead, Degree](https://job-boards.greenhouse.io/2u/jobs/8988453002) | 2U | United States | 12-22 |
+| **$2,500–3,500/month** | [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://apply.workable.com/j/17380E17C9) | JobRack | Country not stated | 12-22 |
+| **$2,500–2,750/month** | [Marketing Writer - Part Time](https://apply.workable.com/j/0A7BE15684) | BlueTuskr | Country not stated | 12-22 |
 | **$195k–292k** | [Director, Marketing Sourcing](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6296803004) | PlayStation Global | United States | 12-21 |
 | **$195k–255k** | [VP of Communications](https://jobs.ashbyhq.com/trm-labs/990968db-cc8d-4658-b0cd-1c4387953c97) | TRM Labs | United States, United Kingdom | 12-21 |
 | **$150k–220k** | [Marketing Data Lead](https://jobs.ashbyhq.com/clickhouse/c98f0562-9232-48f2-8b51-b7e4bcc2a97b) | ClickHouse | United States | 12-21 |
-| **$200k–218k** | [Director, Marketing Operations](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6301893004) | ExtraHop | Country not stated | 12-21 |
 | **$150k–210k** | [Performance Marketing Manager, PLG](https://jobs.ashbyhq.com/cohere/d3d72156-4d65-4c78-932b-534edb7bee2e) | Cohere | Canada, United States | 12-21 |
 | **$131k–201k** | [Field Marketing Manager, SLED](https://job-boards.greenhouse.io/tanium/jobs/8507072) | Tanium | United States | 12-21 |
 | **$185k–200k** | [VP or SVP, New Business & Integrated Growth](https://partnercentric.com/careers/?gh_jid=5517607008) | PartnerCentric | United States | 12-21 |
 | **$96k–192k** | [Performance Marketing Manager](https://jobs.ashbyhq.com/kraken.com/94feae89-04e1-47df-850d-2529427e017f) | Kraken | United States | 12-21 |
-| **$60–90/hour** | [Senior SEO & AI Visibility Strategist (contract)](https://dr-berg-nutritionals.breezy.hr/p/b65446aafc9c-senior-seo-ai-visibility-strategist-contract) | Dr. Berg Nutritionals | United States | 12-21 |
 | **$160k–185k** | [Lead Copywriter, Performance TV](https://jobs.ashbyhq.com/hims-and-hers/76017361-4a82-450e-bdda-5bd9351e0ce4) | Hims & Hers | United States | 12-21 |
 | **$140k–180k** | [Salesforce Marketing Cloud Senior Consultant](https://job-boards.greenhouse.io/attainpartners/jobs/5517028008) | Attain Partners | United States | 12-21 |
 | **$150k–180k** | [SEO Director](https://job-boards.greenhouse.io/comfrt/jobs/4562986009) | Comfrt | Country not stated | 12-21 |
@@ -41,7 +66,9 @@
 | **$70k–85k** | [Performance Marketing Specialist, Activation](https://job-boards.greenhouse.io/fictiv/jobs/8990059002) | Fictiv | United States | 12-21 |
 | **$65.9k–82.4k** | [Event Marketing Manager (US)](https://jobs.lever.co/pointclickcare/6437f2af-64d3-4832-834a-3f61227fb9f0) | PointClickCare | United States | 12-21 |
 | **$55k–75k** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager) | MailerLite | Country not stated | 12-21 |
+| **$4,000–5,000/month** | [Marketing Director](https://apply.workable.com/j/5BB7D26284) | Carazo Enterprise SL | Country not stated | 12-21 |
 | **C$64k–80k** | [Event Marketing Manager (Canada)](https://jobs.lever.co/pointclickcare/5514c39e-d264-4456-9e59-013c3ea5e762) | PointClickCare | Canada | 12-21 |
+| **£700–900/month** | [B2B Marketing & Growth Executive](https://apply.workable.com/j/62F3849155) | D2B | Philippines | 12-21 |
 | **$224k–277k** | [VP, Performance Marketing](https://job-boards.greenhouse.io/algolia/jobs/6301905004) | Algolia | United States | 12-19 |
 | **$200k–230k** | [Senior Manager, Business Operations (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/e7cdc1b8-071d-410d-975b-9ff0707bc950) | Jerry.ai | United States | 12-19 |
 | **$120k–165k** | [Senior Growth Copywriter](https://jobs.ashbyhq.com/Jerry.ai/d0bbe166-028e-433a-a9ff-386970ed43e3) | Jerry.ai | United States, Canada | 12-19 |
@@ -96,13 +123,17 @@
 | **$120k–130k** | [Brand Manager - Innovation & Insights](https://jobs.lever.co/kivaconfections/c3f1ab63-b13b-4be2-aa73-07fb9599cba5) | Kiva Confections - Lost Farm/Camino | United States | 12-17 |
 | **$87k–128k** | [Senior Associate, GTM Growth - Strategy and Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8497577) | DoorDash USA | United States | 12-17 |
 | **$105k–125k** | [Marketing Operations Manager](https://jobs.ashbyhq.com/remarcable-inc/0a9dd62d-4e65-4976-85c7-2fc49653ed1b) | Remarcable | United States | 12-17 |
+| **$110k–125k** | [Marketing Operations Manager, Web & MarTech](https://apply.workable.com/j/A5A034D991) | Kooth | United States | 12-17 |
 | **$100k–120k** | [Product Marketing Manager](https://job-boards.greenhouse.io/encoura/jobs/4544592009) | Encoura | United States | 12-17 |
 | **$85.6k–118k** | [Sr. Digital Marketing Specialist](https://www.sentinelone.com/jobs/?gh_jid=8229939003) | SentinelOne | United States | 12-17 |
 | **$90k–105k** | [Content Strategist](https://job-boards.greenhouse.io/helium10/jobs/6299194004) | Helium 10 | United States | 12-17 |
 | **$75k–100k** | [AI Content Creator](https://technologyadvice.com/careers/opportunities/6295987004?gh_jid=6295987004) | TechnologyAdvice | United States | 12-17 |
+| **$80k–90k** | [Demand Generation Manager](https://apply.workable.com/j/59BC401825) | Race Communications | United States | 12-17 |
 | **$75k–83k** | [Marketing AI & Automation Manager](https://securespace-self-storage.breezy.hr/p/96ccc6b7e8a0-marketing-ai-automation-manager) | SecureSpace Management | United States | 12-17 |
 | **$60k–82k** | [Social Media Specialist ll](https://job-boards.eu.greenhouse.io/cision/jobs/5049692101) | Cision | United States | 12-17 |
+| **$65k–80k** | [Marketing Project Coordinator](https://apply.workable.com/j/7079D93F11) | Mavida Health | United States | 12-17 |
 | **$20–25/hour** | [Social Media Specialist](https://disruptive-advertising.breezy.hr/p/e202f4420f91-social-media-specialist) | Disruptive Advertising | United States | 12-17 |
+| **$1,200–1,400/month** | [Social Media Manager & Content Lead (English/Spanish) - LATAM](https://apply.workable.com/j/D3A8CC5234) | Valatam | Latin America | 12-17 |
 | **$170k–255k** | [Senior Director, Marketing](https://jobs.ashbyhq.com/radai/513468a6-19c5-458d-bd47-d8cf7a161889) | Rad AI | United States | 12-16 |
 | **$190k–250k** | [Principal Product Marketing Manager](https://jobs.ashbyhq.com/Jellyfish/85eca076-6cbb-4984-b7bc-cf8ef23f81e1) | Jellyfish | United States | 12-16 |
 | **$127k–223k** | [Staff Growth Manager, New Products](https://job-boards.greenhouse.io/ethoslife/jobs/8983746002) | Ethos Life | United States | 12-16 |
@@ -115,10 +146,12 @@
 | **$95k–131k** | [Customer Marketing Lead](https://jobs.lever.co/lyrahealth/d0a52829-7fbb-49fc-b5d0-3e62756eeecb) | Lyra Health | United States | 12-16 |
 | **$100k–130k** | [Manager, Marketing Operations & Revenue Technology](https://job-boards.greenhouse.io/medispend/jobs/4765229005) | MediSpend | Country not stated | 12-16 |
 | **$110k–130k** | [Director, SEO](https://jobs.lever.co/wpromote/1491c359-4941-458f-a41b-cd27468180c0) | Wpromote X Giant Spoon | United States | 12-16 |
+| **$105k–130k** | [AEO Marketing Director (Account Director)](https://apply.workable.com/j/AB7BD4A4F3) | Foundation | United States | 12-16 |
 | **$100k–125k** | [Demand Generation Manager](https://job-boards.greenhouse.io/signifyd95/jobs/8488241) | Signifyd | United States | 12-16 |
 | **$50–55/hour** | [SEO Content Manager (Contract)](https://healthy-gamer.breezy.hr/p/8a9c1162fb5a-seo-content-manager-contract) | Healthy Gamer | United States | 12-16 |
 | **C$130k–160k** | [Senior Manager, Growth Marketing](https://jobs.ashbyhq.com/Felix/c7d4f1ef-76da-48c1-a122-384009acfd2e) | Felix | Canada | 12-16 |
 | **$90.6k–111k** | [Brand Partnerships Manager](https://job-boards.greenhouse.io/ispottv/jobs/4764310005) | iSpot | Country not stated | 12-16 |
+| **$88k–110k** | [Associate AEO Marketing Director (Associate Account Director)](https://apply.workable.com/j/309A8CFB98) | Foundation | United States | 12-16 |
 | **$70k–90k** | [SEO and AEO Specialist](https://technologyadvice.com/careers/opportunities/6283984004?gh_jid=6283984004) | TechnologyAdvice | United States | 12-16 |
 | **$60k–85k** | [Events Marketing Specialist](https://jobs.lever.co/h1/4e0e1402-0d91-469b-8e95-5ba7fd7dc098) | H1 | United States | 12-16 |
 | **$70k–83k** | [Influencer Marketing Manager](https://jobs.lever.co/wpromote/d27beba9-5f08-4331-87d1-70fdee0c69be) | Wpromote X Giant Spoon | United States | 12-16 |
@@ -136,11 +169,12 @@
 | **$126k–181k** | [Senior Affiliate Marketing Manager](https://jobs.ashbyhq.com/apollo/3878d9f8-d3e0-4f5f-a327-91ad1e54ac90) | Apollo.io | United States | 12-15 |
 | **$150k–180k** | [Growth Lead](https://www.ceros.com/jobs?gh_jid=8489436) | Ceros | United States | 12-15 |
 | **$150k–180k** | [Growth Marketing Lead](https://www.ceros.com/jobs?gh_jid=8487575) | Ceros | United States | 12-15 |
-| **$139k–167k** | [Product Marketing Manager](https://jobs.ashbyhq.com/kin/42943609-7d58-4619-a0de-30ff54a2ae02) | Kin Insurance | Country not stated | 12-15 |
 | **$140k–165k** | [Sr Product Marketing Manager](https://statusphere.breezy.hr/p/31a7663bf9bd-sr-product-marketing-manager) | Statusphere | United States | 12-15 |
 | **$115k–135k** | [Product Marketing Manager (B2B)](https://www.salsify.com/careers/current-listings?gh_jid=8985074002) | Salsify | United States | 12-15 |
 | **$106k–135k** | [Global Channel Marketing Manager](https://jobs.ashbyhq.com/harmonic-security-inc/a00b7189-958a-43ae-a035-f6617445c546) | Harmonic Security | United States | 12-15 |
+| **$113k–126k** | [Product Marketing Manager - RevolutionEHR](https://apply.workable.com/j/A8BDEB9516) | PracticeTek | United States | 12-15 |
 | **$90k–115k** | [Marketing Automation Specialist](https://jobs.ashbyhq.com/onebrief/c224cace-e6c3-4c48-a897-70320c95e98b) | Onebrief | United States | 12-15 |
+| **$90k–110k** | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Right Hook Digital | United States | 12-15 |
 | **£82k** | [Senior Content & Customer Marketing Specialist in Cybersecurity (Remote in EU or UK) - UK](https://jobs.ashbyhq.com/abusix/252b9cad-5c34-4a5b-9f88-967cf676c513) | Abusix | United Kingdom | 12-15 |
 | **$80k–100k** | [Regional Marketing Specialist (NY, NJ, MA, DMV)](https://job-boards.greenhouse.io/thinkacademyus/jobs/8235029003) | Think Academy US | United States | 12-15 |
 | **DKK 690k** | [Senior Content & Customer Marketing Specialist in Cybersecurity (Remote in EU or UK) - Denmark](https://jobs.ashbyhq.com/abusix/f7b5fc7f-eb42-4c5b-a401-1f5ea54e00d5) | Abusix | Denmark | 12-15 |
@@ -162,11 +196,16 @@
 | **$135k–165k** | [Marketing Operations Manager](https://jobs.ashbyhq.com/deepjudge/4616a66e-06fa-49e4-906b-7a45618cb516) | DeepJudge | United States | 12-14 |
 | **$125k–155k** | [Senior Marketing Orchestration Manager](https://job-boards.greenhouse.io/pingidentity/jobs/8975140002) | Ping Identity | United States | 12-14 |
 | **$130k–145k** | [Account-Based Marketing Integrated Campaign Specialist](https://job-boards.greenhouse.io/backblaze/jobs/5481686008) | Backblaze | United States | 12-14 |
+| **$100k–140k** | [Growth Strategist - eCommerce](https://apply.workable.com/j/A64D3C9AF1) | Right Hook Digital | Country not stated | 12-14 |
+| **$105k–120k** | [Senior Manager, Brand Content Strategy](https://apply.workable.com/j/93F10F7544) | Persado | United States | 12-14 |
 | **€70k–97.5k** | [Senior Growth Manager - Business Expansion (Vietnam)](https://jobs.ashbyhq.com/almedia/5ad47e68-ac43-410f-a273-c2ea5106233e) | Almedia | Vietnam | 12-14 |
+| **$80k–95k** | [Social Media & Content Specialist (Jade Leaf Matcha)](https://apply.workable.com/j/14BEDCC276) | with WM Partners' Portfolio Companies | United States | 12-14 |
 | **$80k–94k** | [Content Marketing Manager](https://www.salesloft.com/company/careers?gh_jid=8477659) | Salesloft | United States | 12-14 |
 | **$75k–85k** | [Trade Marketing Associate - West](https://jobs.lever.co/kivaconfections/6b726920-bc42-472e-a466-660ce3c54d66) | Kiva Confections - Lost Farm/Camino | United States | 12-14 |
 | **$65k–80k** | [Social Media Manager, Healthcare Advertising](https://job-boards.greenhouse.io/precisionaq/jobs/6292008004) | Precision AQ | United States | 12-14 |
+| **$60k–70k** | [Field Marketing Manager - Alani](https://apply.workable.com/j/48AA098400) | Celsius | United States | 12-14 |
 | **€50k–65k** | [Growth Manager - Business Expansion (Vietnam)](https://jobs.ashbyhq.com/almedia/8f8d22b7-4e25-4a05-bdad-e0fabc8a3d52) | Almedia | Vietnam | 12-14 |
+| **$2,000–3,000/month** | [Demand Generation Marketer](https://apply.workable.com/j/F74A022108) | From Day One | Country not stated | 12-14 |
 | **C$140k–171k** | [Senior Growth Marketing Manager (DemGen)](https://jobs.ashbyhq.com/localstack/ed82ebf1-6b42-4345-8906-a8538bb19358) | LocalStack | Canada | 12-13 |
 | **£35k–45k** | [Content Coordinator (Video Ads)](https://elavate.teamtailor.com/jobs/8875503-content-coordinator-video-ads) | Elavate | United Kingdom | 12-12 |
 | **€40k–52k** | [Content Coordinator - Video Ads (Europe)](https://elavate.teamtailor.com/jobs/8875507-content-coordinator-video-ads-europe) | Elavate | Germany | 12-12 |
@@ -189,27 +228,32 @@
 | **$128k–152k** | [Retail Channel Marketing Manager, Pets](https://job-boards.greenhouse.io/life360/jobs/8982998002) | Life360 | United States, Canada | 12-11 |
 | **$110k–140k** | [Senior Content Marketing Manager](https://jobs.lever.co/vergesense/ddb74095-e684-4043-97ba-9f10a90b6bb2) | VergeSense | United States | 12-11 |
 | **$120k–140k** | [Member Marketing Manager, Strategy and AI](https://job-boards.greenhouse.io/helloheart/jobs/8983996002) | Hello Heart | United States | 12-11 |
+| **$110k–140k** | [Digital Marketing Manager](https://apply.workable.com/j/232182DA83) | Addify | United States | 12-11 |
 | **$120k–130k** | [Senior Integrated Field Marketing Manager](https://job-boards.greenhouse.io/flexentialcorp/jobs/4544533009) | Flexential | United States | 12-11 |
 | **$118k–130k** | [Director, Earned and Owned Strategy (SEO and Content)](https://jobs.lever.co/wpromote/fcec4578-2151-4915-bc0c-51f0ed0011af) | Wpromote X Giant Spoon | United States | 12-11 |
 | **$100k–120k** | [Digital Marketing Manager, Paid Media & SEO](https://job-boards.greenhouse.io/impiricus/jobs/5508935008) | Impiricus | United States | 12-11 |
 | **$73k–100k** | [Technical Success Manager, Growth](http://www.circleci.com/careers/jobs/8954063002/?gh_jid=8954063002) | CircleCI | United States | 12-11 |
+| **$50k–64k** | [Digital Marketing Associate](https://apply.workable.com/j/BE73E4C473) | Addify | United States | 12-11 |
 | **$250k–275k** | [SVP, Marketing, Measurement](https://job-boards.greenhouse.io/inmarket/jobs/8473351) | InMarket | United States | 12-10 |
 | **$230k–260k** | [Director, Revenue Marketing](https://boards.greenhouse.io/descript/jobs/8225681003?gh_jid=8225681003) | Descript | United States | 12-10 |
 | **$175k–235k** | [Product Marketing Lead, Public Sector](https://jobs.ashbyhq.com/trm-labs/91d7c6cf-c119-462a-b4a6-d153fe9c26e3) | TRM Labs | United States | 12-10 |
 | **$171k–231k** | [Customer Marketing Lead](https://jobs.ashbyhq.com/livekit/7fa042ab-bd8a-4a2e-bf43-94eb2a922c15) | LiveKit | United States | 12-10 |
 | **$215k–230k** | [VP, Talent Marketing, Women’s Basketball](https://job-boards.greenhouse.io/excelsportsmanagement/jobs/4762578005) | Excel Sports Management | United States | 12-10 |
 | **$125k–225k** | [Head of Revenue Marketing (Embedded Payments / Fintech)](https://job-boards.greenhouse.io/nmi/jobs/5507902008) | NMI | United States | 12-10 |
+| **$200k–225k** | [City Cast, Chief Content Officer](https://apply.workable.com/j/25F653FC25) | City Cast | United States | 12-10 |
 | **$146k–219k** | [Senior Product Marketing Manager](https://jobs.ashbyhq.com/coder/3e322ba6-d5e8-4474-92ba-99c49bdbc6af) | Coder | United States | 12-10 |
 | **$130k–180k** | [Growth Creative & Creator Lead](https://job-boards.greenhouse.io/future/jobs/4761131005) | Future | Country not stated | 12-10 |
 | **$145k–171k** | [Senior Content Producer](https://jobs.ashbyhq.com/vanta/22975e54-0b39-4fda-8a29-94269ef485b0) | Vanta | United States | 12-10 |
 | **$120k–170k** | [YouTube Content Lead](https://jobs.ashbyhq.com/composio/29be5aba-32ac-4b59-a888-409675a22345) | Composio | United States | 12-10 |
 | **$114k–163k** | [SEO & AEO Manager](https://jobs.ashbyhq.com/kong/74bffad2-2c9d-4a99-8337-3c36969fe466) | Kong | United States | 12-10 |
+| **$140k–160k** | [Senior Brand Manager, Innovation](https://apply.workable.com/j/B8C5824872) | Everyday Dose | United States | 12-10 |
 | **$140k–160k** | [Director, Copy & Brand Voice](https://job-boards.greenhouse.io/starfaceworld/jobs/4762489005) | Starface World | Country not stated | 12-10 |
 | **$120k–150k** | [Senior Manager, Member Marketing](https://www.rightwayhealthcare.com/jobs?gh_jid=8228668003) | Rightway | Country not stated | 12-10 |
 | **$117k–143k** | [AI Content and Creative Marketing Manager](https://jobs.ashbyhq.com/UpCodes/5fcabc6b-89b1-4b08-b16b-5475b1359f3c) | UpCodes | North America | 12-10 |
 | **$90k–110k** | [Lifecycle Marketing Specialist](https://jobs.ashbyhq.com/blueberrypediatrics/27b27627-9435-44cb-9db4-79b29fc2fda6) | Blueberry Pediatrics | United States | 12-10 |
-| **$65k–85k** | [CRM Marketing Specialist](https://prizepicks.com/position?gh_jid=8223803003) | PrizePicks | United States | 12-10 |
+| **$55k–70k** | [Retention Marketing Coordinator](https://apply.workable.com/j/4253EF7D36) | Stio | United States | 12-10 |
 | **€2,500–4,400/month** | [Growth Marketing Manager (Creative Strategy & Product Growth)](https://jobs.lever.co/scale3c/f340d73c-6c12-4ba7-8eb4-9e4f373dd925) | ScaleTech | Lithuania | 12-10 |
+| **$1,300–2,200/month** | [Sales Development Representative (SDR) - Digital Marketing](https://apply.workable.com/j/A64DDFED1F) | Vertu Agent | Country not stated | 12-10 |
 | **€1,500–1,600/month** | [Senior Marketing Production Specialist](https://lvhglobal.recruitee.com/o/senior-marketing-production-specialist) | LVH Global | Country not stated | 12-10 |
 | **$165k–220k** | [Head of Growth Strategies Training, Mariner Academy](https://jobs.ashbyhq.com/mariner-careers/9bc7aaa2-fc6d-4fbe-9098-324622f67a52) | Mariner | United States | 12-09 |
 | **$162k–219k** | [Strategic Program Manager, GTM Growth](https://jobs.dropbox.com/listing/8430521?gh_jid=8430521) | Dropbox | United States | 12-09 |
@@ -256,6 +300,7 @@
 | **$95k–115k** | [Content Strategist](https://job-boards.greenhouse.io/splitero/jobs/5505905008) | Splitero | Country not stated | 12-08 |
 | **$96.9k–114k** | [Outbound Growth Associate](https://job-boards.greenhouse.io/smithrx/jobs/8976340002) | SmithRx | Country not stated | 12-08 |
 | **$80k–90k** | [Field Marketing Manager](https://job-boards.eu.greenhouse.io/cision/jobs/5049706101) | Cision | United States | 12-08 |
+| **$80k–85k** | [Social Media Strategist](https://apply.workable.com/j/0606192718) | BFL/B2F | United States | 12-08 |
 | **€2,000/month** | [Brand Owner (REMOTE) - Experience in Dietary Supplements](https://theimpactbrands.com/o/brand-owner-remote-experience-in-dietary-supplements) | Impact Brands | Country not stated | 12-08 |
 | **$1,200–1,400/month** | [Marketing Associate – Paid Advertising & Digital Reputation](https://jobs.lever.co/assist-world/25460913-8fcf-4ff4-ae5a-395c1e2a3793) | Assist World | Philippines, South Africa | 12-08 |
 | **$216k–303k** | [Associate Vice President, Marketing Strategy & Growth](https://job-boards.greenhouse.io/hearst/jobs/4533976009) | Hearst | United States | 12-07 |
@@ -286,11 +331,13 @@
 | **$145k–170k** | [Manager, Brand Media & Growth](https://job-boards.greenhouse.io/engine/jobs/8206878003) | Engine | United States | 12-04 |
 | **C$158k–213k** | [Senior Field Event Marketing Manager](https://jobs.dropbox.com/listing/8411746?gh_jid=8411746) | Dropbox | Canada | 12-04 |
 | **$100k–115k** | [Manager, Axios Live Marketing](https://job-boards.greenhouse.io/axios/jobs/8447450) | Axios | Country not stated | 12-04 |
+| **$81k–115k** | [Social Content Producer](https://apply.workable.com/j/1ABC3B0250) | Curology | United States | 12-04 |
 | **$90k–100k** | [Community & School Leader Marketing Manager](https://jobs.ashbyhq.com/ClassDojo/655951bd-d69b-4158-a882-1c6bcd31d038) | ClassDojo | Country not stated | 12-04 |
 | **$202k–263k** | [VP of Growth Marketing](https://job-boards.greenhouse.io/emoneyadvisor/jobs/4531900009) | eMoney Advisor | Country not stated | 12-03 |
 | **$230k–250k** | [Director, Product Marketing](https://job-boards.greenhouse.io/obsidiansecurity/jobs/5497199008) | Obsidian Security | United States | 12-03 |
 | **$150k–250k** | [Founding Director of Marketing](https://jobs.ashbyhq.com/tracebit/b82a48c0-a7e8-42c1-b349-a9b7d5283733) | Tracebit | United States | 12-03 |
 | **$148k–222k** | [Head of Growth](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4760107005) | Re:Build Manufacturing | United States | 12-03 |
+| **$190k–220k** | [Director Brand Marketing](https://apply.workable.com/j/9B0ABC9AD3) | Feeld | United States | 12-03 |
 | **$165k–215k** | [Senior Product Marketing Manager, Financial Services & Healthcare](https://jobs.ashbyhq.com/horizon3ai/e6da4573-efef-48d9-b0b9-304da3327c14) | Horizon3 | United States | 12-03 |
 | **$175k–190k** | [Senior Campaign Marketing Manager](https://boards.greenhouse.io/descript/jobs/8210978003?gh_jid=8210978003) | Descript | United States | 12-03 |
 | **$165k–185k** | [Director, Demand Generation](https://job-boards.greenhouse.io/submittable/jobs/6279954004) | Submittable | United States | 12-03 |
@@ -298,11 +345,11 @@
 | **$136k–180k** | [Demand Generation Manager, ABM & Nurture](https://thatch.com/jobs/5498539008?gh_jid=5498539008) | Thatch | United States | 12-03 |
 | **$136k–180k** | [Social Media Manager](https://thatch.com/jobs/5498523008?gh_jid=5498523008) | Thatch | United States | 12-03 |
 | **$150k–180k** | [Lead HRBP Sales and Marketing](https://job-boards.greenhouse.io/wrike/jobs/4760097005) | Wrike | United States | 12-03 |
-| **$130k–175k** | [Product Marketing Manager (Technicians)](https://job-boards.greenhouse.io/roo/jobs/5501727008) | Roo | Country not stated | 12-03 |
 | **$95k–152k** | [Senior Associate, Marketing Operations - Data & Intelligence](https://careers.toasttab.com/jobs?gh_jid=8347922) | Toast | United States | 12-03 |
 | **$130k–150k** | [Growth Strategy Manager, Emerging Products](https://jobs.ashbyhq.com/kin/503c5533-bcc7-4f3b-9f0a-d2b13f83a630) | Kin Insurance | Country not stated | 12-03 |
 | **$94.5k–135k** | [Retention Growth Manager - LATAM](https://job-boards.greenhouse.io/zscaler/jobs/5302887007) | Zscaler | United States | 12-03 |
 | **$97k–125k** | [Sr Marketing Ops Analyst](https://job-boards.greenhouse.io/lifted/jobs/8223068003) | Lifted | Country not stated | 12-03 |
+| **$115k–125k** | [Senior Communications Strategist](https://apply.workable.com/j/23F21B5EF2) | Beyond Petrochemicals | United States | 12-03 |
 | **C$100k–140k** | [Senior Technical Product Marketing Manager](https://job-boards.greenhouse.io/levelaccess/jobs/8966212002) | Level Access | Canada | 12-03 |
 | **€37k–47k** | [Junior Performance Marketer (Remote - Malta)](https://jobs.ashbyhq.com/everai/55f48b2f-3de1-4709-a4ae-94029b016bf4) | EverAI | Malta | 12-03 |
 | **€37k–47k** | [Junior Performance Marketer (Remote - Spain)](https://jobs.ashbyhq.com/everai/c4191d10-95a1-4c48-984a-8a00d7b8052f) | EverAI | Spain | 12-03 |
@@ -315,6 +362,7 @@
 | **$300k–400k** | [Senior Manager, Sales, SME & Growth, US](https://jobs.ashbyhq.com/airwallex/3d3674e2-3139-4728-ba1a-ee340ba066b0) | Airwallex | United States | 12-02 |
 | **$240k–270k** | [Head of Integrated Marketing](https://jobs.ashbyhq.com/oneapp/b5adef5f-3716-40fc-a155-983c3145905f) | OnePay | United States | 12-02 |
 | **$169k–254k** | [Vice President, Product Solutions Growth and Commercial Enablement](https://job-boards.greenhouse.io/precisionaq/jobs/6276030004) | Precision AQ | United States | 12-02 |
+| **$175k–225k** | [Head of Communications](https://apply.workable.com/j/B80EBE95C2) | PowerLines | United States | 12-02 |
 | **$127k–223k** | [Principal Paid Social Marketing Manager](https://job-boards.greenhouse.io/ethoslife/jobs/8967171002) | Ethos Life | United States | 12-02 |
 | **$200k–220k** | [Sr Director, Product Marketing and Strategy](https://job-boards.greenhouse.io/accela/jobs/8435001) | Accela | United States | 12-02 |
 | **$180k–210k** | [Senior Manager, Demand Generation](https://jobs.ashbyhq.com/captivateiq/3a92e092-ca5f-4ca0-b6c7-f72eccc5a386) | CaptivateIQ | United States, Canada | 12-02 |
@@ -323,6 +371,7 @@
 | **$111k–173k** | [Senior Corporate Communications Manager](https://www.agilityrobotics.com/about/job-post?gh_jid=6278443004) | Agility Robotics | Country not stated | 12-02 |
 | **$146k–170k** | [Senior Product Marketing Manager](https://synd.io/careers/?gh_jid=6277558004) | Syndio | United States | 12-02 |
 | **$145k–170k** | [Senior Product Marketing Manager](https://jobs.ashbyhq.com/captivateiq/bbb1afaf-7e85-47e0-bfef-a8852b318be3) | CaptivateIQ | United States, Canada | 12-02 |
+| **$50–80/hour** | [Communications Specialist - OCM](https://apply.workable.com/j/EC9F0A85F2) | Sand Cherry Associates | United States | 12-02 |
 | **$125k–165k** | [Senior Marketing Manager](https://jobs.ashbyhq.com/zus-health/126977d2-0e08-4323-a180-1ebd82fe3b6e) | Zus Health | United States | 12-02 |
 | **$120k–160k** | [Sr. Analyst, Product & Marketing](https://jobs.ashbyhq.com/hims-and-hers/68872da6-c90b-4459-bdaa-065de501530d) | Hims & Hers | United States | 12-02 |
 | **$120k–130k** | [Customer Marketing Manager](https://jobs.ashbyhq.com/credo.ai/63a7a16a-ff44-48dd-a532-ffd9724e8791) | Credo.AI | United States | 12-02 |
@@ -334,11 +383,12 @@
 | **$82k–107k** | [SEO Content Manager](https://job-boards.greenhouse.io/missionlane/jobs/8969112002) | Mission Lane | United States | 12-02 |
 | **$65k–95k** | [Product Marketing Specialist](https://jobs.ashbyhq.com/simspace-corporation/15455b8e-4748-422c-ba81-26a0e8577417) | SimSpace | United States | 12-02 |
 | **$85k–95k** | [Account Director (Healthcare Communications)](https://job-boards.greenhouse.io/realchemistry/jobs/5498392008) | Real Chemistry | United States | 12-02 |
+| **£60k–70k** | [Social Content Creator & Producer](https://apply.workable.com/j/09954BCC38) | Monaco Solicitors | Country not stated | 12-02 |
 | **C$96.6k–121k** | [Product Marketing Manager](https://jobs.ashbyhq.com/procurify/4c439200-27b2-46d1-9f88-26e69c170440) | Procurify | Canada | 12-02 |
+| **$55k–65k** | [Email Marketing Specialist](https://apply.workable.com/j/B90C0B3AD6) | AE Perkins | United States | 12-02 |
 | **MXN 70k–75k/month** | [Organic Growth Manager](https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4) | Peek | Mexico | 12-02 |
 | **$250k–300k** | [Senior Director, Product Growth](https://job-boards.greenhouse.io/roofr/jobs/4759540005) | Roofr | Country not stated | 12-01 |
 | **$230k–260k** | [Vice President, Growth Marketing](https://job-boards.greenhouse.io/oshihealth/jobs/5313013007) | Oshi Health | Country not stated | 12-01 |
-| **$180k–255k** | [Director, Integrated Marketing](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5289494007) | True Anomaly | United States | 12-01 |
 | **$185k–251k** | [Staff Product Marketing Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8412492?gh_jid=8412492) | Dropbox | United States | 12-01 |
 | **$160k–245k** | [Marketing Manager, Startup and Ecosystem](https://jobs.ashbyhq.com/clickhouse/131e04f8-04da-4f15-b39d-5d21c1ec6c31) | ClickHouse | United States | 12-01 |
 | **$175k–240k** | [Director of Brand & Comms](https://job-boards.greenhouse.io/securityscorecard/jobs/8433817) | SecurityScorecard | United States | 12-01 |
@@ -352,10 +402,12 @@
 | **$100k–140k** | [Senior Customer & Content Marketing Manager](https://jobs.ashbyhq.com/Vetcove/135b5470-25a6-46e8-a234-d4c270b77520) | Vetcove | Country not stated | 12-01 |
 | **$80k–140k** | [Clinic Growth Manager](https://jobs.ashbyhq.com/Vetcove/66a0847c-0315-4faf-be89-1a8c796577c8) | Vetcove | Country not stated | 12-01 |
 | **$100k–125k** | [Manager, TV Marketing (Streaming & Performance Linear)](https://jobs.ashbyhq.com/hims-and-hers/be5d3537-9de0-4fe3-95df-3f8a1bbedf38) | Hims & Hers | United States | 12-01 |
+| **$100k–110k** | [Growth Marketing Manager: Brand Authority and Demand Creation](https://apply.workable.com/j/57EB74B6E3) | Ottimate | United States | 12-01 |
 | **$80k–95k** | [Content Creator and Podcast Host](https://jobs.ashbyhq.com/PeakMetrics/c35f812d-ddf0-4de0-9e14-76543caa2703) | PeakMetrics | Country not stated | 12-01 |
 | **C$125k–135k** | [Senior Growth Manager, SEO/AEO & CRO](https://job-boards.greenhouse.io/practicebetter/jobs/5495310008) | Practice Better | Canada | 12-01 |
 | **$65k–75k** | [Growth Marketing Specialist](https://job-boards.greenhouse.io/muckrack/jobs/8966879002) | Muck Rack | United States | 12-01 |
 | **$55k–60k** | [Content Marketing Specialist](https://jobs.ashbyhq.com/peek/38bb2a2e-b511-4db4-a7c8-1eebe42e2e03) | Peek | United Kingdom | 12-01 |
+| **C$50k–70k** | [Content Specialist, Product and Customer Education (12-Month Contract)](https://apply.workable.com/j/838C626DD8) | Creyos | Country not stated | 12-01 |
 | **$18–20/hour** | [Copywriter Intern - Spring 2027](https://www.golden-careers.com/jobs/4759796005?gh_jid=4759796005) | Golden Hippo | Country not stated | 12-01 |
 | **£26.5k–30k** | [Marketing Coordinator](https://jobs.ashbyhq.com/pmmalliance/16fdf251-9bde-436d-b1af-c7719368d1f2) | Product Marketing Alliance | Country not stated | 12-01 |
 | **$173k–291k** | [Director, Product Marketing](https://jobs.ashbyhq.com/morningconsult/a7abf7a6-5646-4bf6-bacd-6ba2603e961f) | Morning Consult | United States | 11-30 |
@@ -372,6 +424,7 @@
 | **$75k–95k** | [GEO & SEO Strategist (Remote US)](https://jobs.ashbyhq.com/directive/e1cecd0a-30fd-47de-84b4-9f50cfe7ba04) | Directive | United States | 11-30 |
 | **$75k–95k** | [SEO Strategist (Remote US)](https://jobs.ashbyhq.com/directive/588c3c2a-e6eb-4c9b-99e6-5a408827ae0a) | Directive | United States | 11-30 |
 | **$75k–95k** | [Content Strategist (Remote US)](https://jobs.ashbyhq.com/directive/9095cdbb-0d5d-4c6e-9e11-d8a0ca6de39f) | Directive | United States | 11-30 |
+| **$80k–95k** | [Social Media Manager](https://apply.workable.com/j/97BE0DAB46) | REE Medical | United States | 11-30 |
 | **$160k–213k** | [Senior Product Marketing Manager](https://jobs.ashbyhq.com/runpod/8a439e35-2c11-4378-9d39-cb83d8f3867b) | Runpod | United States | 11-29 |
 | **$140k–170k** | [Senior Marketing Manager](https://job-boards.greenhouse.io/keebo/jobs/5495906008) | Keebo | United States | 11-28 |
 | **$99.4k–114k** | [Senior Insights Analyst, Content (NPR Music)](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754364005) | NPR | Country not stated | 11-28 |
@@ -395,6 +448,7 @@
 | **$152k–206k** | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366660?gh_jid=8366660) | Dropbox | United States | 11-25 |
 | **$160k–195k** | [Director, Product Marketing](https://job-boards.greenhouse.io/rapidsos/jobs/5300755007) | RapidSOS | United States | 11-25 |
 | **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
+| **$145k–185k** | [Senior Marketing Analytics Manager](https://jobs.ashbyhq.com/horizon3ai/514b35bc-b3cd-461f-b9e9-240afe61d6f1) | Horizon3 | United States | 11-25 |
 | **$133k–180k** | [Senior Manager, Content & Brand](https://job-boards.greenhouse.io/lifted/jobs/8215729003) | Lifted | Country not stated | 11-25 |
 | **$140k–165k** | [Growth Manager, Customer Expansion](https://job-boards.greenhouse.io/engine/jobs/8203854003) | Engine | United States | 11-25 |
 | **$133k–160k** | [Senior Manager, Demand Generation](https://job-boards.greenhouse.io/lifted/jobs/8215728003) | Lifted | Country not stated | 11-25 |

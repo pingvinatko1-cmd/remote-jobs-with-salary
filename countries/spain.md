@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Spain
 
-111 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+114 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€130k–150k** | [Head of Business Expansion](https://jobs.ashbyhq.com/joko/2232e778-7e20-41c8-a8d6-9750b8b5567c) | Joko | France, Spain | 12-21 |
@@ -12,6 +13,7 @@
 | **$47.85–54.45/hour** | [MSR Project - Spanish (Spain) Quality Control](https://jobs.lever.co/weloglobal/ab8f72f3-b359-4149-a928-77ae8fa0975e) | Welo Global | Spain | 12-21 |
 | **€56.8k–85.2k** | [Frontend Engineer](https://jobs.lever.co/airalo/1316295c-5525-42a4-8762-84a136e7f205) | Airalo | Spain | 12-21 |
 | **€50k–75k** | [Partnerships Manager, Spain](https://jobs.ashbyhq.com/substack/ac10efc1-db13-4207-9e87-63b0284a312f) | Substack | Spain | 12-21 |
+| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -21,7 +23,7 @@
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5326378007) | ShareGate | EMEA | 12-18 |
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5326374007) | Workleap | EMEA | 12-18 |
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
-| **€40k–60k** | [Sales Development Representative (EMEA)](https://jobs.ashbyhq.com/pebl/d818d3a1-f648-4491-a341-6facd9f21739) | Pebl | France, Germany, Portugal +17 | 12-18 |
+| **€35k–40k** | [Tech Business Development Manager](https://apply.workable.com/j/58A881402E) | Codurance | Spain | 12-18 |
 | **C$364k–520k** | [Director, Trust & Safety](https://jobs.ashbyhq.com/docker/b9b3a768-5162-4f96-8260-3dc0a8c71842) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **C$338k–483k** | [Principal Security Engineer](https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **€233k–280k** | [Staff Machine Learning Engineer, Pricing and Customization](https://jobs.ashbyhq.com/hopper/c26fd4a6-a361-4086-b498-3713a1bc9759) | Hopper | Spain | 12-17 |
@@ -31,7 +33,6 @@
 | **€75k–90k** | [Senior Partner Development Manager - Hospitality Partnerships](https://jobs.ashbyhq.com/lightspeedhq/5b6a8237-9f59-4046-a726-9f2363059e9b) | Lightspeed Commerce | Spain | 12-17 |
 | **$33k–36k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - Spain Remote](https://jobs.ashbyhq.com/wetravel/ec14e345-9c32-4455-9a6a-83d63d9f78a2) | WeTravel | Spain | 12-17 |
 | **$270k–370k** | [Regional Director, Project Controls, AMER](https://jobs.ashbyhq.com/volta/0374262f-6d1a-4b24-a6d9-09068df95e76) | Volta | United States, Ireland, Germany +1 | 12-16 |
-| **£108k–128k** | [Manager of Mid-Market Customer Success - EMEA](https://jobs.ashbyhq.com/Ashby/2eea171f-b901-4052-8799-479bbfa097d4) | Ashby | Europe, United Kingdom | 12-16 |
 | **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **€86k–122k** | [Senior Software Engineer, Backend (Analytics Engineering EU)](https://job-boards.greenhouse.io/affirm/jobs/8228475003) | Affirm | Spain | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -57,6 +58,7 @@
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **€48.8k–61k** | [Operations Enablement Lead](https://job-boards.greenhouse.io/globalizationpartners/jobs/8231595003) | Globalizationpartners | Spain | 12-11 |
+| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain | 12-11 |
 | **€32k** | [Field Sales Madrid](https://jobs.ashbyhq.com/epackpro/7ae5b2ed-c5c5-45e6-89cc-618722e67753) | ePackPro | Spain | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **€500–750/day** | [Talent Acquisition - Engineering (RPO, freelance)](https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f) | Joko | France, Spain | 12-10 |
@@ -96,6 +98,8 @@
 | **€45k–60k** | [Sales Development Representative (fluent in German)](https://machinio.breezy.hr/p/fba0161285a6-sales-development-representative-fluent-in-german) | Machinio | Spain, Portugal | 12-01 |
 | **€80k–150k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/199b1d12-378c-44c8-8ff3-1f01b9105245) | Veeva | Spain | 11-30 |
 | **€50k–80k** | [Project Manager Consultant - Clinical Data Services](https://jobs.lever.co/veeva/92aaa1f1-38ef-485b-aad1-cb1de36f9ce4) | Veeva | Spain | 11-30 |
+| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
+| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |
 | **$99.1k–168k** | [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://jobs.ashbyhq.com/trm-labs/f5e7509e-ac58-43c9-a65d-54be4d9e44ad) | TRM Labs | EMEA, United States, United Kingdom | 11-27 |
@@ -113,5 +117,4 @@
 | **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
 | **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
 | **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |
-| **€102k–132k** | [Developer Relations Engineer](https://jobs.ashbyhq.com/e2b/aad3ec86-cceb-4b0d-96ac-3333218d3186) | E2B | EU | 11-23 |
 | **€86k–122k** | [Senior Software Engineer, Back-end, (Fraud)](https://job-boards.greenhouse.io/affirm/jobs/8213907003) | Affirm | Spain | 11-23 |

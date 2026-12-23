@@ -1,15 +1,38 @@
 # Remote jobs: Data & AI
 
-327 remote jobs with the salary listed, updated 2026-12-22. [Back to the full list](../README.md)
+408 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$150k–200k** | [(Senior) Biostatistician](https://jobs.ashbyhq.com/Unlearn/dfdb5934-b61b-436c-8087-9e1137922009) | Unlearn | Country not stated | 12-23 |
+| **$40–55/hour** | [Clinical Specialists - AI Note Evaluation / Global Remote](https://apply.workable.com/j/4A5829C3CE) | Volga Partners | Country not stated | 12-23 |
+| **$50–55/hour** | [Specialist Physicians - Clinical AI Evaluation / Global Remote](https://apply.workable.com/j/E88DDB864D) | Volga Partners | Country not stated | 12-23 |
+| **$45–50/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global Remote](https://apply.workable.com/j/9034C15C3F) | Volga Partners | Country not stated | 12-23 |
+| **$35–40/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global Remote](https://apply.workable.com/j/D2E9200A73) | Volga Partners | Country not stated | 12-23 |
+| **$1,000–3,000/month** | [Forensic Regulatory Data Analyst](https://apply.workable.com/j/007648F7EF) | UtiliSave | United States | 12-23 |
+| **$100–120/hour** | [Specialist Physicians - Clinical AI Evaluation / U.S. Remote](https://apply.workable.com/j/697341D74D) | Volga Partners | United States | 12-22 |
+| **$159k–230k** | [Staff Data Engineer](https://job-boards.greenhouse.io/conga/jobs/5334833007) | Conga | United States | 12-22 |
 | **$180k–220k** | [AI Evangelist](https://job-boards.greenhouse.io/humansignal/jobs/6303845004) | HumanSignal | Country not stated | 12-22 |
+| **$162k–219k** | [Senior Data Engineer](https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6) | LiveKit | United States, Canada | 12-22 |
+| **$85–105/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / U.S. Remote](https://apply.workable.com/j/F8456F3885) | Volga Partners | United States | 12-22 |
+| **$70–90/hour** | [Clinical Specialists - AI Note Evaluation / U.S. Remote](https://apply.workable.com/j/CB5EB1ACF2) | Volga Partners | United States | 12-22 |
+| **$55–75/hour** | [Primary Care Physicians & Pediatricians - Clinical AI Evaluation / U.S. Remote](https://apply.workable.com/j/3C1BFDC411) | Volga Partners | United States | 12-22 |
+| **$95k–130k** | [Snowflake Data Engineer](https://jobs.lever.co/bold-orange/187d856b-a86c-4cb9-9763-cefe867dc87c) | Bold Orange Company | United States | 12-22 |
+| **$40–60/hour** | [Physical Therapist - Clinical AI Evaluation / U.S. Remote](https://apply.workable.com/j/9B45F44F5A) | Volga Partners | United States | 12-22 |
+| **$100k–115k** | [Senior IT Engineer, AI and Automation](https://jobs.ashbyhq.com/rain-technologies/835c0787-8909-465d-b928-e8e6bab1647c) | Rain Technologies | United States | 12-22 |
 | **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Country not stated | 12-22 |
+| **$84.3k–105k** | [Database Analyst, Data Operations (SQL Server)](https://jobs.lever.co/pointclickcare/e4bde500-bef3-4e53-a52e-f4caf5e1b754) | PointClickCare | United States | 12-22 |
 | **£60k–80k** | [Full Stack AI Developer](https://apply.tritility.com/o/full-stack-ai-developer) | Tritility | Country not stated | 12-22 |
+| **$10–14/hour** | [Slovenian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/6F7FBEF1F7) | Volga Partners | Country not stated | 12-22 |
+| **$9–13/hour** | [Estonian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/BBAF308275) | Volga Partners | Country not stated | 12-22 |
+| **$9–13/hour** | [Lithuanian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/7EC3C662D9) | Volga Partners | Country not stated | 12-22 |
+| **$8–12/hour** | [Croatian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/4CCDBD3920) | Volga Partners | Country not stated | 12-22 |
+| **$5–10/hour** | [Latvian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/3AD726DE31) | Volga Partners | Country not stated | 12-22 |
+| **$6.5–10/hour** | [Slovak L2 Expertise / AI Language Specialist](https://apply.workable.com/j/3F09096FDE) | Volga Partners | Country not stated | 12-22 |
 | **$128k–276k** | [Machine Learning Engineer, Perception and Autonomy](https://job-boards.greenhouse.io/latitude/jobs/8506487) | Latitude AI | United States | 12-21 |
 | **$180k–240k** | [Data Engineer](https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670) | Ashby | United States, Canada | 12-21 |
 | **$150k–220k** | [GTM Data Lead](https://jobs.ashbyhq.com/clickhouse/ee2aa455-86fb-4bb5-9686-7dec004fabac) | ClickHouse | United States | 12-21 |
+| **$150k–170k** | [Senior Data Engineer, Customer Engineering](https://apply.workable.com/j/3CE8BFE5B0) | Claritas Rx | United States | 12-21 |
 | **C$200k–230k** | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/0e000995-2108-4a97-a672-f0301026ddf0) | Hopper | Canada | 12-21 |
 | **C$200k–230k** | [Ingénieur·e en apprentissage automatique senior, Tarification et personnalisation / Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/8f81c6a7-b566-4523-b1cd-5d4e62436cef) | Hopper | Canada | 12-21 |
 | **$125k–150k** | [Senior Data Engineer](https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4562396009) | Prendio - BioProcure | Country not stated | 12-21 |
@@ -38,7 +61,9 @@
 | **$134k–201k** | [Senior Manager, Data Management](https://job-boards.greenhouse.io/pfm/jobs/6300239004) | Precision for Medicine | United States | 12-18 |
 | **$160k–200k** | [Senior Clinical Informaticist, Research & AI](https://jobs.ashbyhq.com/dandelionhealth/db2f48df-08e5-483d-8e30-b511fe464a88) | Dandelion Health | Country not stated | 12-18 |
 | **$160k–190k** | [Senior Manager, AI-Enabled Operations](https://jobs.ashbyhq.com/tilthq/cd7b3c58-3beb-4799-a4a8-f50e5d5cea92) | Tilt Finance | United States | 12-18 |
-| **$79–89/hour** | [Associate Principal, Strategic Finance & Analytics](https://maleda-tech.breezy.hr/p/f3aa5e5478a4-associate-principal-strategic-finance-analytics) | Maleda Tech | United States | 12-18 |
+| **$143k–161k** | [Principal Data Scientist - U.S. Based Remote Opportunity](https://apply.workable.com/j/63A2F8CEA1) | Common App | United States | 12-18 |
+| **$105k–155k** | [Lead Data Engineer - Remote](https://apply.workable.com/j/AF542F1B81) | Mindex | United States | 12-18 |
+| **$90k–140k** | [Sr. Data Engineer - Remote](https://apply.workable.com/j/55A1A6E8C4) | Mindex | United States | 12-18 |
 | **€75k–125k** | [LLM Engineer — Post-Training (Remote - Ukraine)](https://jobs.ashbyhq.com/everai/99a612a3-aa8f-4e56-b095-99ee95bae706) | EverAI | Ukraine | 12-18 |
 | **€75k–125k** | [LLM Engineer — Post-Training (Remote - Greece)](https://jobs.ashbyhq.com/everai/c9c80f8f-7ed6-4bc4-a93d-8fe716959a61) | EverAI | Greece | 12-18 |
 | **€75k–125k** | [LLM Engineer — Post-Training (Remote - Romania)](https://jobs.ashbyhq.com/everai/639876de-b375-4437-a2e8-6ec252695bc7) | EverAI | Romania | 12-18 |
@@ -66,8 +91,9 @@
 | **$144k–242k** | [Senior Applied Scientist](https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045) | Samsara | United States | 12-17 |
 | **$180k–240k** | [Staff Data Engineer](https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008) | BetterHelp | United States | 12-17 |
 | **$160k–240k** | [Staff Data Engineer](https://job-boards.greenhouse.io/vannevarlabs/jobs/5330609007) | Vannevar | Country not stated | 12-17 |
-| **$181k–226k** | [Senior Forward-Deployed Engineer, Digital & AI Sovereignty](https://job-boards.greenhouse.io/tailscale/jobs/4763147005) | Tailscale | Canada, United Kingdom, United States | 12-17 |
+| **$181k–226k** | [Senior FDE, Digital & AI Sovereignty](https://job-boards.greenhouse.io/tailscale/jobs/4763147005) | Tailscale | Canada, United Kingdom, United States | 12-17 |
 | **$180k–220k** | [Senior Manager, Data and Business Intelligence](https://jobs.ashbyhq.com/onebrief/df8d20ac-1825-4746-a61d-0536efe43e8e) | Onebrief | United States | 12-17 |
+| **$205k–210k** | [Director of AI Operations](https://apply.workable.com/j/DBED96D4FC) | AppGate Cybersecurity | United States | 12-17 |
 | **C$250k–300k** | [Ingénieur(e) principal(e) en apprentissage automatique, Tarification et personnalisation// Staff Machine Learning Engineer, Pricing and Customization](https://jobs.ashbyhq.com/hopper/f76e66d8-e37f-44c5-a31e-6957957d0471) | Hopper | Canada | 12-17 |
 | **C$250k–300k** | [Staff Machine Learning Engineer, Pricing and Customization](https://jobs.ashbyhq.com/hopper/f650e801-e173-449e-b770-816e40279ec1) | Hopper | Canada | 12-17 |
 | **$160k–190k** | [Lead, AI Operations](https://healthverity.com/careers/jobs/?gh_jid=5513737008) | HealthVerity | Country not stated | 12-17 |
@@ -89,15 +115,18 @@
 | **$185k–210k** | [Staff Applied AI/ML Engineer - Clinical](https://job-boards.greenhouse.io/amaehealth/jobs/4552432009) | Amae Health | United States | 12-16 |
 | **$175k–195k** | [Data Platform Lead](https://job-boards.greenhouse.io/formhealth/jobs/5510516008) | Form Health | Country not stated | 12-16 |
 | **$140k–165k** | [Lead Engineer, Data Platform (US)](https://www.codeandtheory.com/careers/8988348002?gh_jid=8988348002) | Code and Theory | United States | 12-16 |
+| **$120k–150k** | [Finance Engineer (Accounting, FP&A & AI)](https://apply.workable.com/j/61B1804FAB) | Jirav | United States | 12-16 |
+| **$120k–150k** | [Product Marketer, AI Solutions](https://apply.workable.com/j/9A3B74DCB4) | Prosci | United States | 12-16 |
 | **$97.6k–139k** | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Quora | United States, Canada | 12-16 |
 | **$110k–130k** | [Senior Analyst, Business Analytics](https://job-boards.greenhouse.io/hungryroot/jobs/6296760004) | Hungryroot | Country not stated | 12-16 |
 | **$87k–110k** | [Quantitative Researcher, Healthcare Systems, Value, & Policy](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5513221008) | American Institutes for Research | United States | 12-16 |
 | **$75k–95k** | [Data Integrity Operations Specialist](https://job-boards.greenhouse.io/kellerpostman/jobs/5329074007) | Keller Postman | Country not stated | 12-16 |
+| **$78k–90k** | [QA Tester - Manual, Automation & AI-Assisted Testing](https://apply.workable.com/j/9ECD954974) | Ace IT | United States | 12-16 |
 | **$36.8–41.4/hour** | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | Instacart | United States | 12-16 |
+| **$45k–65k** | [Tester: Data Analytics & Technology (Full-time, Remote)](https://apply.workable.com/j/D26A4AABA4) | Integrity Management Services | United States | 12-16 |
 | **$180k–430k** | [Member of Technical Staff, Applied AI](https://jobs.ashbyhq.com/gc-ai/329e8968-ad7b-426a-9649-12cf5f454eb1) | GC AI | United States, Canada | 12-15 |
 | **$230k–322k** | [Staff Machine Learning Engineer, Ads](https://job-boards.greenhouse.io/reddit/jobs/8477534) | Reddit | United States | 12-15 |
 | **$217k–303k** | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | United States | 12-15 |
-| **$265k–280k** | [Senior Engineering Manager, ML Infrastructure & Generative AI Platform](https://instacart.careers/job/?gh_jid=8488077) | Instacart | United States | 12-15 |
 | **$186k–260k** | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | United States | 12-15 |
 | **$180k–230k** | [Sr. Machine Learning Engineer II - Mapping](https://job-boards.greenhouse.io/maymobility/jobs/8986778002) | May Mobility | United States | 12-15 |
 | **$157k–213k** | [Director, Clinical AI, Remote](https://jobs.lever.co/aledade/69b1e45c-901e-4971-9430-91a6a12c45df) | Aledade | United States | 12-15 |
@@ -110,7 +139,6 @@
 | **$140k–180k** | [AI Biologist - Neurology (Clinical Trials)](https://jobs.ashbyhq.com/LatchBio/de3e5286-0e20-442e-a0f1-e7d0be2eab74) | LatchBio | United States | 12-15 |
 | **$130k–180k** | [Sr. Data Architect](https://job-boards.greenhouse.io/patientpoint/jobs/4764742005) | PatientPoint | United States | 12-15 |
 | **€77k–159k** | [Research Scientist](https://jobs.ashbyhq.com/lilt-corporate/6641ce07-3f79-4179-885f-f17446203281) | LILT | Country not stated | 12-15 |
-| **C$229k–242k** | [Senior Engineering Manager, ML Infrastructure & Generative AI Platform](https://instacart.careers/job/?gh_jid=8488078) | Instacart | Canada | 12-15 |
 | **$60–80/hour** | [Commercial Credit Underwriting Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/1321cc5ea408-commercial-credit-underwriting-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$60–80/hour** | [Equity Administration Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/51034af59c40-equity-administration-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$60–80/hour** | [Trading Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/4b464f73f3f7-trading-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
@@ -119,8 +147,10 @@
 | **$45–65/hour** | [Fund Accounting Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/3de8c246286e-fund-accounting-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$45–65/hour** | [RFP & Proposal Management Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/879a806b1185-rfp-proposal-management-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$85k–115k** | [Data Integration Senior Associate](https://jobs.lever.co/lyrahealth/28f09312-525e-4226-a972-627f8a2be928) | Lyra Health | United States | 12-15 |
+| **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
 | **$35–50/hour** | [Corporate & M&A Paralegal Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/1687b5b8e324-corporate-m-a-paralegal-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$35–50/hour** | [Litigation Paralegal Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/ff6492dcfc91-litigation-paralegal-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
 | **$40–45/hour** | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | Instacart | United States | 12-15 |
 | **$40–45/hour** | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | Instacart | United States | 12-15 |
 | **$35–45/hour** | [Clinical Documentation Integrity Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/42b9d62f55a4-clinical-documentation-integrity-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
@@ -132,6 +162,7 @@
 | **€3,000–5,000/month** | [SENIOR JAVA/KOTLIN ENGINEER – (REAL-TIME DATA STREAMING)](https://litit.recruitee.com/o/senior-javakotlin-engineer-real-time-data-streaming) | LITIT | Country not stated | 12-15 |
 | **$25–30/hour** | [Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531) | Angi | United States | 12-15 |
 | **$2,500–5,000/month** | [Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)](https://powerprozesse.recruitee.com/o/senior-ai-agent-engineer-multi-agent-systems-100-remote-1) | Powerprozesse | Country not stated | 12-15 |
+| **C$61k–67k** | [Analyst, AI Safety](https://apply.workable.com/j/50B9CE3BDB) | Moonshot | Canada | 12-15 |
 | **$15–20/hour** | [Generative AI Associate Chinese Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554539009) | Innodata | United States | 12-15 |
 | **$15–20/hour** | [Generative AI Associate French Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4552215009) | Innodata | United States | 12-15 |
 | **$15–20/hour** | [Generative AI Associate German Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554544009) | Innodata | United States | 12-15 |
@@ -149,6 +180,7 @@
 | **C$15–20/hour** | [Generative AI Associate Russian Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554853009) | Innodata | Canada | 12-15 |
 | **C$15–20/hour** | [Generative AI Associate Turkish Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554839009) | Innodata | Canada | 12-15 |
 | **$179k–319k** | [Staff Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147) | Samsara | United States | 12-14 |
+| **$270k–290k** | [Senior Director, Data and AI](https://apply.workable.com/j/725FEC6167) | Apnimed | United States | 12-14 |
 | **$240k–260k** | [Staff Data Scientist](https://jobs.ashbyhq.com/assured/3db85b9c-ffda-417a-8c17-7d5245d170ce) | Assured | Country not stated | 12-14 |
 | **$220k–260k** | [Engineering Manager 2, Data Platform](https://jobs.ashbyhq.com/stellar-health/330a7064-e432-49c4-be9d-835edc984a4a) | Stellar Health | Country not stated | 12-14 |
 | **$201k–251k** | [Data Science Manager - GTM](https://job-boards.greenhouse.io/mercury/jobs/6291553004) | Mercury | United States, Canada | 12-14 |
@@ -162,6 +194,7 @@
 | **$120k–150k** | [AI Solutions Director - Canada](https://jobs.ashbyhq.com/axion/84b0f708-e0b1-4535-a34e-5baa5e14efb2) | Axion | Canada | 12-14 |
 | **$100k–140k** | [Senior Research Scientist, Evidence Synthesis](https://job-boards.greenhouse.io/precisionaq/jobs/6284283004) | Precision AQ | United States | 12-14 |
 | **$90k–130k** | [AI Solutions Director - Mexico](https://jobs.ashbyhq.com/axion/703300fe-a32f-4b2f-87f3-8d6e111cb80d) | Axion | Mexico | 12-14 |
+| **£85k–100k** | [Lead Data Engineer](https://apply.workable.com/j/F3F2151624) | Lockwood Publishing | Country not stated | 12-14 |
 | **C$130k–180k** | [Principal Consultant, Data Engineer](https://job-boards.greenhouse.io/lovelytics/jobs/4551568009) | Lovelytics | Canada | 12-14 |
 | **$107k–118k** | [Data Analyst II, Provider Operations](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/85e54fec-15b3-4985-80c6-946c31101c8a) | Spring Health | Country not stated | 12-14 |
 | **C$117k–152k** | [Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587) | Samsara | Canada | 12-14 |
@@ -190,7 +223,10 @@
 | **$126k–144k** | [Payer Analytics Consultant](https://job-boards.greenhouse.io/ccah/jobs/8464446) | Central California Alliance for Health | United States | 12-11 |
 | **C$145k–205k** | [Analytics Lead, Full Stack (Merchant Pricing)](https://job-boards.greenhouse.io/affirm/jobs/8223056003) | Affirm | Canada | 12-11 |
 | **$110k–137k** | [AI GTM Operations Specialist](https://jobs.ashbyhq.com/Intellistack/a3389c2d-ddde-43c5-ba32-66dd4c26dcae) | Intellistack | United States | 12-11 |
+| **C$130k–140k** | [Senior MLOps Engineer (AdTech)](https://apply.workable.com/j/031459ED3A) | Fluent | Canada | 12-11 |
+| **C$130k–140k** | [Senior MLOps Engineer (Real-Time Decisioning)](https://apply.workable.com/j/F937803224) | Fluent | Canada | 12-11 |
 | **$50k–72k** | [Fuse - AI Engineer, People Operations](https://jobs.ashbyhq.com/Silver/b1a799ad-cc54-465d-9497-9a7f6e5748f5) | Silver.dev | Country not stated | 12-11 |
+| **$4–6/hour** | [AI Language Specialist / Arabic L2 Expertise](https://apply.workable.com/j/DD971F99A6) | Volga Partners | Country not stated | 12-11 |
 | **$240k–260k** | [Engineering Manager, Voice AI](https://jobs.ashbyhq.com/owner/5111e550-3249-4505-b545-a6ce47b38133) | Owner.com | United States, Canada | 12-10 |
 | **£142k–190k** | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231491003) | Affirm | United Kingdom | 12-10 |
 | **$200k–225k** | [ORMB Data Conversion Consultant (Oracle Revenue Management and Billing)](https://jobs.ashbyhq.com/tessera-labs/6d07af0b-0c82-4ea2-8971-bc56c63b1dea) | Tessera Labs | United States | 12-10 |
@@ -203,14 +239,29 @@
 | **$130k–150k** | [Breast AI Specialist-West](https://deephealth.recruitee.com/o/breast-ai-specialist-west) | DeepHealth | Country not stated | 12-10 |
 | **$130k–150k** | [Breast AI Specialist-East](https://deephealth.recruitee.com/o/breast-ai-specialist-east) | DeepHealth | Country not stated | 12-10 |
 | **€103k–139k** | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231488003) | Affirm | Spain | 12-10 |
+| **$75k–120k** | [Analytics Engineering Manager, Data Platform & Governance](https://apply.workable.com/j/086A3FA120) | LawnStarter | Colombia, Brazil, United States | 12-10 |
 | **C$144k–152k** | [Senior AI Applications Engineer, Finance](https://instacart.careers/job/?gh_jid=8474578) | Instacart | Canada | 12-10 |
+| **$75k–100k** | [Lead Analytics Engineer, Data Governance & Platform](https://apply.workable.com/j/B4FD7E6F26) | LawnStarter | Brazil, United States, Colombia | 12-10 |
 | **€67k–84k** | [Senior Data Analyst, International](https://job-boards.greenhouse.io/ag1/jobs/5481839008) | AG1 | Ireland | 12-10 |
+| **$14–18/hour** | [AI Language Specialist / Danish L2 Expertise](https://apply.workable.com/j/CC86FC742A) | Volga Partners | United States | 12-10 |
+| **$14–18/hour** | [AI Language Specialist / Norwegian L2 Expertise](https://apply.workable.com/j/5AEC27EFBD) | Volga Partners | United States | 12-10 |
+| **$12–14/hour** | [AI Language Specialist / Hebrew L2 Expertise](https://apply.workable.com/j/400A16DD7E) | Volga Partners | Country not stated | 12-10 |
+| **$4–6/hour** | [AI Language Specialist / Thai L2 Expertise](https://apply.workable.com/j/175D14B104) | Volga Partners | Country not stated | 12-10 |
 | **$315k–355k** | [Senior Director, Data Platform & Analytics](https://jobs.ashbyhq.com/horizon3ai/a09ac706-9482-48f3-adda-adacbf3a4a5c) | Horizon3 | United States | 12-09 |
 | **$180k–220k** | [Founding Data & Analytics Engineer](https://jobs.ashbyhq.com/aboon/38d9a85f-fdac-4991-8797-086f58701e1c) | Aboon | United States | 12-09 |
 | **$140k–180k** | [AI Biologist - Virology](https://jobs.ashbyhq.com/LatchBio/311da399-aebe-4cfd-a469-6943b5aef990) | LatchBio | United States | 12-09 |
 | **$67.5–68.75/hour** | [Data Engineer](https://adnet-accountnet-inc.breezy.hr/p/ea4b774ab5b6-data-engineer) | AdNet AccountNet | United States | 12-09 |
 | **$120k–140k** | [Data Scientist - Revenue Analytics](https://prizepicks.com/position?gh_jid=8226840003) | PrizePicks | United States | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Country not stated | 12-09 |
+| **$14–18/hour** | [AI Language Specialist / Spanish L2 Expertise](https://apply.workable.com/j/FC873E07FE) | Volga Partners | United States | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Romania +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, India +2 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Philippines, India, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, India, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, India, Ukraine +2 | 12-09 |
+| **$7–9/hour** | [AI Language Specialist / Malay L2 Expertise](https://apply.workable.com/j/B7E41CCD9B) | Volga Partners | Country not stated | 12-09 |
+| **$7–9/hour** | [AI Language Specialist / Romanian L2 Expertise](https://apply.workable.com/j/19E4B85559) | Volga Partners | Country not stated | 12-09 |
+| **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | Country not stated | 12-09 |
 | **$224k–308k** | [Principal AI Architect](https://www.sentinelone.com/jobs/?gh_jid=8228802003) | SentinelOne | United States | 12-08 |
 | **$230k–280k** | [Principal Applied Scientist, Grounded Model Training (Remote, US)](https://job-boards.greenhouse.io/sayari/jobs/4484337009) | Sayari | United States | 12-08 |
 | **$190k–275k** | [Senior Machine Learning Engineer, Ads - Quora (Remote)](https://jobs.ashbyhq.com/quora/0cf73c29-e74b-4eaf-8dd4-e864d88bcc35) | Quora | United States, Ireland, Canada | 12-08 |
@@ -225,16 +276,42 @@
 | **C$100k–156k** | [Senior Data Analyst](https://jobs.ashbyhq.com/jane/8ce107e9-a109-4978-8e65-10f04ca5cfb8) | Jane | Canada, United States | 12-08 |
 | **$45–50/hour** | [Technical Teaching Assistant – Applied AI for Professionals](https://job-boards.greenhouse.io/springboardmentors/jobs/6284346004) | Springboard | United States | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
+| **$14–18/hour** | [AI Language Specialist / Swedish L2 Expertise - Canada](https://apply.workable.com/j/72B5F30F51) | Volga Partners | Canada | 12-08 |
+| **$12–18/hour** | [AI Language Specialist / Norwegian L2 Expertise](https://apply.workable.com/j/7ABD6BCEE4) | Volga Partners | Country not stated | 12-08 |
+| **$14–18/hour** | [AI Language Specialist / Japanese L2 Expertise](https://apply.workable.com/j/A3EC87C58B) | Volga Partners | United States | 12-08 |
+| **$14–18/hour** | [AI Language Specialist / Italian L2 Expertise](https://apply.workable.com/j/97EE528F6E) | Volga Partners | United States | 12-08 |
+| **$14–18/hour** | [AI Language Specialist / Hebrew L2 Expertise](https://apply.workable.com/j/BA643239BD) | Volga Partners | United States | 12-08 |
+| **$14–17/hour** | [AI Language Specialist / German L2 Expertise](https://apply.workable.com/j/302FCB0640) | Volga Partners | Country not stated | 12-08 |
+| **$13–15/hour** | [AI Language Specialist / Japanese L2 Expertise](https://apply.workable.com/j/30FECA0C62) | Volga Partners | Country not stated | 12-08 |
+| **$14–15/hour** | [AI Language Specialist / French L2 Expertise](https://apply.workable.com/j/3EABD87935) | Volga Partners | Country not stated | 12-08 |
+| **$12–14/hour** | [AI Language Specialist / Danish L2 Expertise](https://apply.workable.com/j/472B331136) | Volga Partners | Country not stated | 12-08 |
+| **$12–14/hour** | [AI Language Specialist / Swedish L2 Expertise](https://apply.workable.com/j/B1AE71C6F3) | Volga Partners | Country not stated | 12-08 |
+| **$11–14/hour** | [AI Language Specialist / Italian L2 Expertise](https://apply.workable.com/j/6580B4889D) | Volga Partners | Country not stated | 12-08 |
+| **$12–14/hour** | [AI Language Specialist / Dutch L2 Expertise](https://apply.workable.com/j/7C0A609911) | Volga Partners | Country not stated | 12-08 |
+| **$8–13/hour** | [AI Language Specialist / Korean L2 Expertise](https://apply.workable.com/j/A3424AF678) | Volga Partners | Country not stated | 12-08 |
+| **$8–11/hour** | [AI Language Specialist / Greek L2 Expertise](https://apply.workable.com/j/57FA14BA00) | Volga Partners | Country not stated | 12-08 |
+| **$10–11/hour** | [AI Language Specialist / Polish L2 Expertise](https://apply.workable.com/j/81543AFC08) | Volga Partners | Country not stated | 12-08 |
+| **$7–9/hour** | [AI Language Specialist / Mandarin L2 Expertise](https://apply.workable.com/j/E17471447A) | Volga Partners | Country not stated | 12-08 |
+| **$7–9/hour** | [AI Language Specialist / Portuguese L2 Expertise](https://apply.workable.com/j/9CAE18869B) | Volga Partners | Country not stated | 12-08 |
+| **$5–8/hour** | [AI Language Specialist / Dutch L2 Expertise](https://apply.workable.com/j/57E04F7372) | Volga Partners | Country not stated | 12-08 |
+| **$5–7/hour** | [AI Language Specialist / Ukrainian L2 Expertise](https://apply.workable.com/j/75C5D5CCB7) | Volga Partners | Country not stated | 12-08 |
+| **$4–7/hour** | [AI Language Specialist / Spanish L2 Expertise](https://apply.workable.com/j/6E6A260473) | Volga Partners | Country not stated | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / Russian L2 Expertise](https://apply.workable.com/j/E019FBD92A) | Volga Partners | Country not stated | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / French L2 Expertise](https://apply.workable.com/j/6830D6DB18) | Volga Partners | Country not stated | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / Turkish L2 Expertise](https://apply.workable.com/j/D024A77983) | Volga Partners | Country not stated | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / Vietnamese L2 Expertise](https://apply.workable.com/j/F58C4CE046) | Volga Partners | Country not stated | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / Hindi L2 Expertise](https://apply.workable.com/j/1B88C72A24) | Volga Partners | Country not stated | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / Indonesian L2 Expertise](https://apply.workable.com/j/E3A0E19FBE) | Volga Partners | Country not stated | 12-08 |
 | **$400k–500k** | [VP, AI Factory Construction](https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834) | Lambda | United States | 12-07 |
 | **$214k–286k** | [Sr. Machine Learning Engineer](https://job-boards.greenhouse.io/pinterestjobadvertisements/jobs/8458064) | Pinterest | United States | 12-07 |
 | **$200k–280k** | [Principal ML Architect](https://job-boards.greenhouse.io/hearst/jobs/4533983009) | Hearst | United States | 12-07 |
 | **$250k–270k** | [Director of AI/ML Platform](https://jobs.ashbyhq.com/G2/1efe638d-32bf-4800-9175-90a20704030c) | G2 | United States | 12-07 |
-| **$230k–243k** | [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://instacart.careers/job/?gh_jid=8458413) | Instacart | United States | 12-07 |
 | **$168k–235k** | [Staff Machine Learning Engineer](https://job-boards.greenhouse.io/hearst/jobs/4534003009) | Hearst | United States | 12-07 |
 | **$145k–195k** | [Data Engineer](https://jobs.ashbyhq.com/Solace/c1dbfca6-6b0e-47a5-a161-2412af9cdaf3) | Solace | United States | 12-07 |
 | **$104k–174k** | [Data Engineering Manager (Req 1341)](https://job-boards.greenhouse.io/pathward/jobs/6276452004) | Pathward, N.A. | Country not stated | 12-07 |
 | **$134k–168k** | [Senior Security Automation Engineer, AI & Business Processes](https://job-boards.greenhouse.io/zscaler/jobs/5319126007) | Zscaler | United States | 12-07 |
-| **C$196k–207k** | [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://instacart.careers/job/?gh_jid=8458414) | Instacart | Canada | 12-07 |
+| **$120k–155k** | [Data Scientist (15.52)](https://apply.workable.com/j/B91772F04E) | OCT Consulting | United States | 12-07 |
+| **€62k–75k** | [Product Analytics Engineer - Health Tech](https://apply.workable.com/j/57675717C7) | Isla | Country not stated | 12-07 |
 | **$250k–290k** | [Staff Machine Learning Engineer](https://jobs.ashbyhq.com/clubhouse/710b4ede-4f87-422c-9e2a-85c34b3d82bb) | Clubhouse | United States | 12-04 |
 | **$197k–255k** | [Sr. Data Scientist, Business Analytics](https://jobs.ashbyhq.com/thumbtack/b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b) | Thumbtack | United States | 12-04 |
 | **$204k–250k** | [Director, Clinical Data Management](https://job-boards.greenhouse.io/kailera/jobs/5502976008) | Kailera Therapeutics | United States | 12-04 |
@@ -289,6 +366,9 @@
 | **$110k–150k** | [Technical Sourcer - Data Science/Machine Learning](https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764) | Plaid | United States | 12-01 |
 | **C$140k–165k** | [Senior Data Engineer](https://jobs.ashbyhq.com/bankjoy/7825ba08-c26e-42f8-844e-2055ee02134e) | Bankjoy | Canada | 12-01 |
 | **C$123k–160k** | [Software Engineer, AI/ML Infrastructure](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb) | Thumbtack | Canada | 12-01 |
+| **$18–30/hour** | [AI Evaluators, T1 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/28C08E26CA) | Volga Partners | United States | 12-01 |
+| **$17–21/hour** | [AI Evaluators, T1 / Finance & Insurance SME - Customer Service Reps](https://apply.workable.com/j/F549FC572F) | Volga Partners | United States, Canada | 12-01 |
+| **$6–9/hour** | [AI Evaluators, T2 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/D0C033B7B5) | Volga Partners | Country not stated | 12-01 |
 | **$200k–325k** | [Machine Learning Engineer - Health AI](https://job-boards.greenhouse.io/honehealth/jobs/5496117008) | Hone Health | Country not stated | 11-30 |
 | **$170k–225k** | [Principal Enterprise Analytics Engineer](https://job-boards.greenhouse.io/impiricus/jobs/5495273008) | Impiricus | United States | 11-30 |
 | **$200k–220k** | [Senior Protocol AI Builder](https://jobs.ashbyhq.com/alt/190fc404-0003-4e58-92ed-e56f90bb4be4) | Alt Platform | Country not stated | 11-30 |
@@ -297,8 +377,8 @@
 | **$135k–155k** | [Data Engineer](https://job-boards.greenhouse.io/olipop/jobs/8219929003) | OLIPOP | Country not stated | 11-30 |
 | **$74.8k–140k** | [Analyst, Client Analytics](https://jobs.lever.co/includedhealth/9b76562f-8355-4d20-8e15-48feefe1ce93) | Included Health | Country not stated | 11-30 |
 | **C$140k–180k** | [Research Engineer: Clinical Simulation & Agent Evals](https://job-boards.greenhouse.io/leagueinc/jobs/6274687004) | League | Canada | 11-30 |
-| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | United States | 11-29 |
-| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | United States | 11-29 |
+| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
+| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$220k–260k** | [Head of Machine Learning](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) | Playlab | Country not stated | 11-28 |
 | **$150k–250k** | [Founding AI GTM Lead](https://jobs.ashbyhq.com/neudata/49e7c544-6cfb-44b2-bea9-80c4d242f8d4) | Neudata | United States | 11-27 |
 | **C$125k–170k** | [Senior AI Engineer](https://jobs.ashbyhq.com/datatonic/71edb50f-2600-450e-8fbd-ad3d9fb8d73c) | Datatonic | Canada | 11-27 |
@@ -311,6 +391,7 @@
 | **$190k–280k** | [Product Design Lead, AI Workflows/Decisioning](https://jobs.ashbyhq.com/assured/c5b447c5-f2c8-43e9-bb64-0bda26d3443c) | Assured | Country not stated | 11-25 |
 | **$169k–265k** | [Engineering Manager, Analytics](https://job-boards.greenhouse.io/lithic/jobs/6271487004) | Lithic | United States, Canada | 11-25 |
 | **$137k–228k** | [Data Analyst](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5028942101) | Veeam Software | United States | 11-25 |
+| **$215k–220k** | [Head of GC AI Academy](https://jobs.ashbyhq.com/gc-ai/875e6bc0-3875-43e2-be72-5e4e37c1ba2d) | GC AI | United States | 11-25 |
 | **$162k–190k** | [Staff Data Analyst, PLG](https://job-boards.greenhouse.io/engine/jobs/8206183003) | Engine | United States | 11-25 |
 | **$130k–170k** | [Senior AI Engineer](https://job-boards.greenhouse.io/rvohealth/jobs/4758714005) | RVO Health | United States | 11-25 |
 | **$130k–170k** | [Senior Data Scientist, Recommendations & AI Engineering](https://job-boards.greenhouse.io/rvohealth/jobs/4758710005) | RVO Health | United States | 11-25 |
