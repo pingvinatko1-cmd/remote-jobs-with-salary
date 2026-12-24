@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Australia
 
-33 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+30 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -25,7 +25,6 @@
 | **$240k–280k** | [Account Executive (AUS-based)](https://jobs.ashbyhq.com/tapcart/c50caa8b-6854-4f74-82da-0064c73be565) | Tapcart | Australia | 12-09 |
 | **A$130k–150k** | [Business Development Manager](https://apply.workable.com/j/D5A21DD01A) | Risr/ | Australia | 12-07 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
-| **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure | United States, Singapore, United Kingdom +2 | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **A$216k–294k** | [Staff Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/ff95c6b2-7b00-46ac-bf6e-f6b903d83daf) | Teleport | Australia | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
@@ -35,5 +34,3 @@
 | **A$190k–250k** | [Expression of Interest: Account Executive (AUS)](https://assignar.breezy.hr/p/453402f967d9-expression-of-interest-account-executive-aus) | Assignar | Australia | 11-26 |
 | **A$216k–294k** | [Senior Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/7ed1ea74-5e23-46af-91e0-0b94d822ea2b) | Teleport | Australia | 11-25 |
 | **A$135k** | [Behavioral Threat Assessment Manager, Australia (Remote)](https://job-boards.greenhouse.io/concentric/jobs/4731954006) | Concentric | Australia | 11-25 |
-| **JPY 24000k–26000k** | [Enterprise Account Executive, Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
-| **$12k–19k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/2dfae75c-66e8-4243-aa46-2f1c7238d942) | Clipboard | Asia-Pacific | 11-23 |

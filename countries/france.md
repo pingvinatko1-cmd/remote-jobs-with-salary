@@ -1,9 +1,13 @@
 # Remote jobs open to people in: France
 
-86 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+85 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€90k–190k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/f3797225-261c-4c05-afb6-9c8845b56b8b) | Veeva | France | 12-23 |
+| **€67.5k–94k** | [Solutions Architect](https://job-boards.greenhouse.io/algolia/jobs/6279733004) | Algolia | France | 12-23 |
+| **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€127k–150k** | [Senior Solutions Engineer / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) | Grafana Labs | France | 12-21 |
@@ -12,7 +16,6 @@
 | **$58–66/hour** | [MSR Project - French (France) Quality Control](https://jobs.lever.co/weloglobal/aac37c7b-107d-453f-8d1a-e94c2035771b) | Welo Global | France | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€50k–75k** | [Partnerships Manager, France](https://jobs.ashbyhq.com/substack/46137788-a255-4dec-b32a-733a62ad8224) | Substack | France | 12-21 |
-| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -48,7 +51,6 @@
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **€163k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6288718004) | Algolia | France | 12-10 |
-| **€500–750/day** | [Talent Acquisition - Engineering (RPO, freelance)](https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f) | Joko | France, Spain | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
@@ -87,6 +89,3 @@
 | **€45k–65k** | [Product Engineer](https://jobs.ashbyhq.com/inato/c5e9553e-4b83-4b87-ba9a-e757a3a0eab4) | Inato | France | 11-26 |
 | **$15.6/hour** | [Sterrennacht Catalan - Audio Transcription Generalist](https://jobs.lever.co/weloglobal/d8a9c8c8-160f-4205-bd5a-6773cbc77484) | Welo Global | Spain, Andorra, France +1 | 11-26 |
 | **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |
-| **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
-| **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
-| **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |

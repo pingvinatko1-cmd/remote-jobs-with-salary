@@ -1,16 +1,24 @@
 # Remote jobs open to people in: Germany
 
-117 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+121 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€100k–200k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/c237dcf2-c39a-41a4-b3fd-c4604a613a8d) | Veeva | Germany | 12-23 |
+| **€120k–140k** | [Evangelist](https://www.asana.com/jobs/apply/8512417?gh_jid=8512417) | Asana | Germany | 12-23 |
 | **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
+| **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
+| **€69k–92k** | [Senior Decision Scientist - Pricing (m/f/x)](https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178) | FINN | Germany | 12-23 |
+| **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d)](https://nachhilfeunterricht.teamtailor.com/jobs/8940017-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d) | Nachhilfeunterricht | Germany | 12-23 |
+| **€20–40/hour** | [Online University Tutor – Help Students Prepare for Winter Semester Exams](https://nachhilfeunterricht.teamtailor.com/jobs/8939934-online-university-tutor-help-students-prepare-for-winter-semester-exams) | Nachhilfeunterricht | Germany | 12-23 |
+| **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d) / Remote & flexible Zeiteinteilung](https://nachhilfeunterricht.teamtailor.com/jobs/8939897-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d-remote-flexible-zeiteinteilung) | Nachhilfeunterricht | Austria, Germany | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
+| **€3,000–4,500/month** | [Client Success Manager Germany](https://jobs.floryn.com/o/client-success-manager-germany-mwd) | Floryn | Germany | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€70.6k–111k** | [Enterprise Account Executive – Banking (DACH)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
-| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -78,7 +86,6 @@
 | **€100k–120k** | [SDR Team Lead – General Contractors (f/m/d)](https://jobs.ashbyhq.com/cosuno/5095e02c-1a02-4d22-a810-6ea1d2e1c229) | Cosuno | Germany | 12-04 |
 | **€61k–74k** | [People Technology Analyst / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280935004) | Grafana Labs | Germany | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
-| **€20–40/hour** | [Online University Tutor – Help Students Prepare for Winter Semester Exams](https://nachhilfeunterricht.teamtailor.com/jobs/8837290-online-university-tutor-help-students-prepare-for-winter-semester-exams) | Nachhilfeunterricht | Germany | 12-03 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
 | **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
@@ -118,6 +125,3 @@
 | **€20–40/hour** | [Persian Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8788200-persian-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 11-24 |
 | **€20–40/hour** | [Extracurricular Programming Teacher – Academic Year 2026–2027](https://nachhilfeunterricht.teamtailor.com/jobs/8788110-extracurricular-programming-teacher-academic-year-2026-2027) | Nachhilfeunterricht | Germany | 11-24 |
 | **€20–35/hour** | [Work from home as Online Primary School Tutor - Part Time](https://nachhilfeunterricht.teamtailor.com/jobs/8788010-work-from-home-as-online-primary-school-tutor-part-time) | Nachhilfeunterricht | Germany | 11-24 |
-| **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
-| **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
-| **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |

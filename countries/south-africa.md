@@ -1,9 +1,10 @@
 # Remote jobs open to people in: South Africa
 
-44 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+45 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$30k** | [Account Manager - Africa](https://jobs.ashbyhq.com/wetravel/87dfbb61-ccdb-4072-bbb6-c70274cd78b3) | WeTravel | South Africa | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |

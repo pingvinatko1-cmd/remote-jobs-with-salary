@@ -1,18 +1,25 @@
 # Remote jobs open to people in: Colombia
 
-69 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+73 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
+| **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
+| **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/3C81782ECB) | Volga Partners | Latin America | 12-24 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
+| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Argentina, Brazil, Colombia +1 | 12-23 |
+| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
+| **$20–35/hour** | [Clinical Specialists - AI Note Evaluation / Global LATAM Remote](https://apply.workable.com/j/4441C15DBC) | Volga Partners | Latin America | 12-23 |
+| **$39k–63.6k** | [Sr. AI Product Manager, Retail](https://job-boards.greenhouse.io/robotsandpencils/jobs/5519016008) | Robots and Pencils | Colombia | 12-23 |
+| **$1,100–1,800/month** | [Bilingual Customer Service & Administrative Coordinator](https://jobs.lever.co/assist-world/d558b0fb-6f37-4963-810b-a0aabf2657ae) | Assist World | Colombia, Uruguay, Mexico +4 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$47.85–54.45/hour** | [MSR Project - Spanish (LATAM) Quality Control](https://jobs.lever.co/weloglobal/943d30b1-40a2-4bb5-8738-10e5ecb98d0e) | Welo Global | Colombia, Bolivia, Chile +6 | 12-21 |
-| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-21 |
 | **$65k–70k** | [Customer Success Manager, Scale](https://job-boards.greenhouse.io/customerio/jobs/8505928) | Customer.io | Americas | 12-21 |
-| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
-| **$94.4k–266k** | [Salesforce Technical Architect](https://job-boards.greenhouse.io/neuraflash/jobs/6301351004) | NeuraFlash, Part of Accenture | United States, Colombia | 12-18 |
+| **$94.4k–266k** | [Salesforce Technical Architect](https://job-boards.greenhouse.io/neuraflash/jobs/6301351004) | NeuraFlash, Part of Accenture | Colombia, United States | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **$100k–150k** | [Country Manager - LATAM](https://jobs.ashbyhq.com/mecka.ai/34ac9972-974c-48fa-a38e-9a6ff4b78887) | Mecka | Mexico, Brazil, Colombia | 12-18 |
 | **$24k** | [Customer Support Representative (Weekend and Overnight Coverage: Fri–Tue) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/30551f02-2e26-49e3-b587-a35d023e9d28) | WeTravel | Latin America | 12-18 |
@@ -32,7 +39,7 @@
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **MXN 900k–1100k** | [Senior DevOps Engineer](https://jobs.ashbyhq.com/peek/cbe203be-0915-46ab-8685-5b697a13a3b3) | Peek | Mexico, Chile, Colombia | 12-15 |
 | **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Mexico, Peru | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
@@ -50,7 +57,6 @@
 | **BRL 230k–270k** | [Senior Corporate Governance Specialist, Americas](https://jobs.ashbyhq.com/oyster/cba540f6-860c-428d-b52b-e3d3aef7ce8d) | Oyster | Colombia, Costa Rica, Chile +4 | 12-10 |
 | **$140k–160k** | [CPQ Architect](https://jobs.ashbyhq.com/go-nimbly/86b15196-d2ec-4da8-b31e-7cb14b9307d1) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-09 |
 | **$800–1,200/month** | [Customer Service Agent (Remote, Colombia)](https://sola-wood-flowers.breezy.hr/p/bcab221f6556-customer-service-agent-remote-colombia) | Sola Wood Flowers | Colombia | 12-09 |
-| **$4,000–6,000/month** | [Graphic Designer (LatAm)](https://jobs.lever.co/terrahq/34502f9a-a060-417c-b0d2-f78a68cf774a) | Terra | Colombia | 12-08 |
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
 | **$1,032–1,376/month** | [Bilingual Account Executive (Outbound B2B Sales / US Market) - Remote LATAM](https://apply.workable.com/j/FF258CB7AC) | Valatam | Latin America, United States | 12-07 |
 | **$1,032–1,376/month** | [Inside Sales Specialist (Bilingual English/Spanish - B2B Sales) - LATAM](https://apply.workable.com/j/AFBFE89F94) | Valatam | Latin America | 12-07 |
@@ -69,7 +75,5 @@
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
 | **C$140k–160k** | [Senior Security Engineer, Internet Scanning & Detection](https://job-boards.greenhouse.io/securityscorecard/jobs/8417741) | SecurityScorecard | Latin America | 11-25 |
-| **$1,300–1,600/month** | [Collections Officer - Outbound Calls (Remote, LATAM)](https://apply.workable.com/j/F0E72821F1) | Smart Apartment Data | Latin America, United States, Brazil +1 | 11-25 |
 | **$160k–200k** | [Staff Security Operations Engineer](https://jobs.ashbyhq.com/junipersquare/955d18c4-6f1e-4822-98f3-099e23d1c048) | Juniper Square | Americas, United States, Canada | 11-24 |
 | **$105k–122k** | [Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8415048) | Customer.io | Americas | 11-24 |
-| **$2,000–3,500/month** | [Social Media Manager](https://jobs.ashbyhq.com/Agent/874f239d-6a3f-4571-a9c2-6c10179956ef) | Agent | Mexico, Costa Rica, Brazil +3 | 11-23 |

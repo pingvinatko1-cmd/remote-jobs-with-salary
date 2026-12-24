@@ -1,14 +1,21 @@
 # Remote jobs open to people in: United Kingdom
 
-194 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+194 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **£198k–237k** | [Senior Solutions Engineer, Enterprise](https://job-boards.greenhouse.io/tailscale/jobs/4766955005) | Tailscale | United Kingdom | 12-23 |
+| **$250k–300k** | [Senior Account Executive – B2B High‑Ticket Closer (Remote)](https://gno-partners.breezy.hr/p/88775600a00c-senior-account-executive-b2b-high-ticket-closer-remote) | GNO Partners | United States, United Kingdom, Canada | 12-23 |
+| **€150k–200k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72) | Stuut | United Kingdom | 12-23 |
+| **£100k–112k** | [Senior Account Executive](https://syndigo.com/open-positions/?gh_jid=6306441004) | Syndigo | United Kingdom | 12-23 |
 | **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
+| **£72.2k–94.2k** | [Technical Account Manager, EMEA](https://job-boards.greenhouse.io/spycloud/jobs/8242515003) | SpyCloud | United Kingdom | 12-23 |
+| **£55k–65k** | [AI Clinical Application Specialist, UK&I](https://deephealth.recruitee.com/o/ai-clinical-application-specialist-uki) | DeepHealth | United Kingdom | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
+| **£31.2k–35.8k** | [Community Coordinator - Engagement (Scotland Code Club)](https://apply.workable.com/j/DB15470DCD) | Raspberry Pi Foundation | United Kingdom | 12-23 |
 | **£75k–150k** | [Founding Forward Deployed Engineer, Europe](https://jobs.ashbyhq.com/siftstack/df53dc83-4139-48a6-a613-9013bc967e12) | Sift Stack | United Kingdom | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$195k–255k** | [VP of Communications](https://jobs.ashbyhq.com/trm-labs/990968db-cc8d-4658-b0cd-1c4387953c97) | TRM Labs | United States, United Kingdom | 12-21 |
-| **€150k–200k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72) | Stuut | United Kingdom | 12-21 |
 | **£158k** | [Commercial New Business Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4766233005) | Tailscale | United Kingdom | 12-21 |
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **C$170k–230k** | [Senior Software Engineer, Database](https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf) | InfluxData | United States, United Kingdom, Italy | 12-21 |
@@ -97,7 +104,6 @@
 | **£136k–172k** | [Principal Strategic Account Executive](https://job-boards.greenhouse.io/nextroll/jobs/8930360002) | NextRoll | United Kingdom | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **£43k–52k** | [Sales Manager - Thames Valley (m/f/d)](https://jobs.ashbyhq.com/egym/c1c8f78c-99ff-4356-8a2e-810ce02f4326) | EGYM | United Kingdom | 12-10 |
-| **£31.2k–35.8k** | [Community Engagement Coordinator (Scotland)](https://apply.workable.com/j/DB15470DCD) | Raspberry Pi Foundation | United Kingdom | 12-10 |
 | **£28k–30k** | [Front Line Client Experience Representative / February 2027 Start Date (UK)](https://jobs.ashbyhq.com/project-expedition/782513d3-6402-4188-8ce5-82deafdf526c) | Project Expedition | United Kingdom | 12-10 |
 | **$240k–280k** | [Account Executive (UK-based)](https://jobs.ashbyhq.com/tapcart/353c0095-332b-464b-831f-d9d7a6219098) | Tapcart | United Kingdom | 12-09 |
 | **£120k–168k** | [Senior Software Engineer, Backend (Identity International)](https://job-boards.greenhouse.io/affirm/jobs/8229177003) | Affirm | United Kingdom | 12-09 |
@@ -112,7 +118,7 @@
 | **$9,000–10.5k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/cff3940f-9c8e-4b91-8d90-dc2c3711f2e2) | Wing Assistant | United Kingdom | 12-09 |
 | **$9,000–10.5k/month** | [Strategic Initiatives Lead – Office of the CEO](https://jobs.lever.co/getwingapp/7b114b87-a8d4-4ccd-9301-ea3b3e9d9f97) | Wing Assistant | United Kingdom | 12-09 |
 | **$9,000–10.5k/month** | [Strategy & Operations Lead](https://jobs.lever.co/getwingapp/53d75929-bfa4-4844-8f46-224e1d4c0ce9) | Wing Assistant | United Kingdom | 12-09 |
-| **£65k–80k** | [Sales Manager (Motor Dealers)](https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8978516002) | Tandem Bank | United Kingdom | 12-09 |
+| **£65k–80k** | [Sales Manager (Motor Dealers)](https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8978515002) | Tandem Bank | United Kingdom | 12-09 |
 | **€60k–90k** | [Senior Product Engineer (GCP)](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a) | LocalStack | Spain, Poland, Portugal +1 | 12-09 |
 | **$75k–83k** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059211101) | Public Library of Science | United Kingdom, United States | 12-09 |
 | **£35k–40k** | [Project Manager, Wind Operations (United Kingdom)](https://skyspecs.breezy.hr/p/00c99c58e5f0-project-manager-wind-operations-united-kingdom) | SkySpecs | United Kingdom | 12-09 |
@@ -153,7 +159,6 @@
 | **£95k–130k** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/10806f01-8d4b-4d36-8824-362a87caf1ab) | Hopper | United Kingdom | 12-03 |
 | **£60k–70k** | [Program Manager – Global Clients](https://securitas.teamtailor.com/jobs/8838918-program-manager-global-clients) | Securitas | United Kingdom, Ireland | 12-03 |
 | **£31k–35k** | [Positive Behaviour Support Practitioner](https://glenholme-specialist-healthcare.breezy.hr/p/119543368b5001-positive-behaviour-support-practitioner) | Glenholme Specialist Healthcare | United Kingdom | 12-03 |
-| **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure | United States, Singapore, United Kingdom +2 | 12-02 |
 | **£208k** | [Technical Lead](https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea) | Tem | United Kingdom | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
@@ -193,8 +198,3 @@
 | **$3,000–4,000/month** | [Video Editor at AIOS — Remote, $3,000-$4,000/month (contract)](https://jobs.ashbyhq.com/aios/184e0d4c-d575-47ab-9145-cd3345242b7a) | AIOS | United Kingdom | 11-25 |
 | **£119k–198k** | [FDE](https://job-boards.greenhouse.io/tailscale/jobs/4754872005) | Tailscale | United Kingdom | 11-24 |
 | **€100k–160k** | [Strategic Partner Manager - EMEA](https://jobs.ashbyhq.com/hivemq/cd9b676f-45d9-4857-b197-0cd020cdb370) | HiveMQ | Germany, United Kingdom | 11-24 |
-| **$144k–215k** | [Senior Platform Engineer](https://jobs.ashbyhq.com/coder/aa238958-2bdc-4d05-b174-fb33a8f764b4) | Coder | United States, United Kingdom, Ireland | 11-23 |
-| **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
-| **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |
-| **£75k–100k** | [Senior Technical Support Engineer, EMEA](https://jobs.ashbyhq.com/horizon3ai/0371c81c-9330-4202-af9f-38226cdb8c8c) | Horizon3 | United Kingdom | 11-23 |
-| **£64.5k–80.7k** | [Senior Solutions Architect I, Pre-Sales - UK Defence & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8394389) | Planet | United Kingdom | 11-23 |

@@ -1,19 +1,22 @@
 # Remote jobs open to people in: Spain
 
-114 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+112 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
+| **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
+| **$42k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/7a1bc1a1-61e2-4675-bafa-990a0a55e82f) | WeTravel | Spain | 12-23 |
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
+| **€33k–48k** | [Analyst - Sales Support](https://jobs.lever.co/veeva/d2a7e2ce-9626-4e2d-98ba-a23ecd332653) | Veeva | Spain | 12-22 |
 | **€130k–150k** | [Head of Business Expansion](https://jobs.ashbyhq.com/joko/2232e778-7e20-41c8-a8d6-9750b8b5567c) | Joko | France, Spain | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€90k–110k** | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/6b8e4790-8e62-4ea4-8673-3f902659ebe3) | Hopper | Spain | 12-21 |
 | **$47.85–54.45/hour** | [MSR Project - Spanish (Spain) Quality Control](https://jobs.lever.co/weloglobal/ab8f72f3-b359-4149-a928-77ae8fa0975e) | Welo Global | Spain | 12-21 |
 | **€56.8k–85.2k** | [Frontend Engineer](https://jobs.lever.co/airalo/1316295c-5525-42a4-8762-84a136e7f205) | Airalo | Spain | 12-21 |
 | **€50k–75k** | [Partnerships Manager, Spain](https://jobs.ashbyhq.com/substack/ac10efc1-db13-4207-9e87-63b0284a312f) | Substack | Spain | 12-21 |
-| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -61,7 +64,6 @@
 | **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain | 12-11 |
 | **€32k** | [Field Sales Madrid](https://jobs.ashbyhq.com/epackpro/7ae5b2ed-c5c5-45e6-89cc-618722e67753) | ePackPro | Spain | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
-| **€500–750/day** | [Talent Acquisition - Engineering (RPO, freelance)](https://jobs.ashbyhq.com/joko/a1f9677f-79ef-49dd-a9ef-3477bef0ca1f) | Joko | France, Spain | 12-10 |
 | **€103k–139k** | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231488003) | Affirm | Spain | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
@@ -114,7 +116,3 @@
 | **$19.9/hour** | [Sterrennacht Catalan - Audio Transcription Adjudicator](https://jobs.lever.co/weloglobal/3cb32578-03e6-4f30-b288-3050488c9107) | Welo Global | Spain | 11-26 |
 | **$15.6/hour** | [Sterrennacht Catalan - Audio Transcription Generalist](https://jobs.lever.co/weloglobal/d8a9c8c8-160f-4205-bd5a-6773cbc77484) | Welo Global | Spain, Andorra, France +1 | 11-26 |
 | **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |
-| **$240k–295k** | [Staff Security Engineer](https://jobs.ashbyhq.com/OpenSea/07818fcf-d1b9-49f0-b10a-42618d2ef235) | OpenSea | EU, United States | 11-23 |
-| **€140k–190k** | [Principal Robotics Systems Architect](https://job-boards.greenhouse.io/ethernovia/jobs/5306960007) | Ethernovia | Europe | 11-23 |
-| **$162k–198k** | [Sr Software Engineer - Storybook (Remote, Europe)](https://jobs.ashbyhq.com/Chromatic/c5efd24c-b93a-4746-9be0-cd0863c2cbfa) | Chromatic | Europe | 11-23 |
-| **€86k–122k** | [Senior Software Engineer, Back-end, (Fraud)](https://job-boards.greenhouse.io/affirm/jobs/8213907003) | Affirm | Spain | 11-23 |

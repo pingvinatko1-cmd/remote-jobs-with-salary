@@ -1,18 +1,38 @@
 # Remote jobs: Healthcare
 
-294 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+293 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$160–175/hour** | [Virtual Psychiatric Mental Health Nurse Practitioner (PHMNP)](https://job-boards.greenhouse.io/amaehealth/jobs/4568036009) | Amae Health | United States | 12-23 |
 | **$260k** | [Medical Director, Women’s Health](https://jobs.ashbyhq.com/counsel/69fd8440-cb85-4baf-804a-c4948063ac28) | Counsel Health | United States | 12-23 |
+| **$75–90/hour** | [BCBA-Part Time, Remote/Telehealth MD/VA LBA Required](https://ntc.breezy.hr/p/a70fcf08f03a-bcba-part-time-remote-telehealth-md-va-lba-required) | National Therapy Center | United States | 12-23 |
+| **$120k–150k** | [Telehealth Psychiatric Nurse Practitioner - Eating Disorders (EST - Remote)](https://jobs.ashbyhq.com/equip/6d15ac1c-7783-4b43-8961-721910014550) | Equip Health | United States | 12-23 |
+| **$120k–150k** | [Telehealth Psychiatric Physician Assistant - Eating Disorders (EST - Remote)](https://jobs.ashbyhq.com/equip/7b3e1de8-4ec1-4115-b1d5-c682526d2835) | Equip Health | United States | 12-23 |
+| **$131k–146k** | [Psychiatric Nurse Practitioner (Remote, NY)](https://jobs.ashbyhq.com/hellobrightline/0b71eacd-1c20-48fd-9ae0-583b7922d57d) | Brightline | United States | 12-23 |
+| **$30–60/hour** | [Medical Writer (Pharmaceutical)](https://apply.workable.com/j/374A1E1AE7) | Prointegrate | United States | 12-23 |
+| **$115k–120k** | [Licensed Mental Health Counselor (LMHC)](https://apply.workable.com/j/FCF0884533) | Gotham Enterprises | United States | 12-23 |
+| **$115k–120k** | [Licensed Clinical Professional Counselor (LCPC)](https://apply.workable.com/j/C4AF78DC69) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marriage and Family Therapist (LMFT)](https://apply.workable.com/j/04C5DDBE94) | Gotham Enterprises | United States, Jordan | 12-23 |
+| **$115k–120k** | [Licensed Clinical Social Worker (LCSW)](https://apply.workable.com/j/6C9F95A640) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Professional Counselor (LPC)](https://apply.workable.com/j/6854860ABC) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marriage & Family Therapist (LMFT)](https://apply.workable.com/j/93FADF1CEF) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marital and Family Therapist (LMFT)](https://apply.workable.com/j/277FFECD3D) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Clinical Social Worker (LCSW)](https://apply.workable.com/j/6C9F95A640) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Clinical Professional Counselor (LCPC)](https://apply.workable.com/j/C4AF78DC69) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Mental Health Counselor (LMHC)](https://apply.workable.com/j/FCF0884533) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Clinical Mental Health Counselor (LCMHC)](https://apply.workable.com/j/1B018509D5) | Gotham Enterprises | United States, Lebanon | 12-23 |
+| **$38–55/hour** | [Outpatient Mental Health Therapist (Idaho- Part Time)](https://magnolia-care-services-inc.breezy.hr/p/4508d0a1840d-outpatient-mental-health-therapist-idaho-part-time) | Nolia Health | United States | 12-23 |
+| **$38–55/hour** | [Outpatient Mental Health Therapist (Texas- Part Time)](https://magnolia-care-services-inc.breezy.hr/p/b991c162b7ba-outpatient-mental-health-therapist-texas-part-time) | Nolia Health | United States | 12-23 |
+| **$38–55/hour** | [Outpatient Mental HealthTherapist (CA/WA Full-Time/Part-Time)](https://magnolia-care-services-inc.breezy.hr/p/d39538c14e7b-outpatient-mental-healththerapist-ca-wa-full-time-part-time) | Nolia Health | United States | 12-23 |
+| **$87.4k–109k** | [Physician Partnerships Manager, Los Angeles](https://jobs.ashbyhq.com/grow-therapy/15b65870-cd3a-4d8a-b45f-3d6d6cb90fdf) | Grow Therapy | United States | 12-23 |
+| **$87.4k–109k** | [Physician Partnerships Manager, NYC](https://jobs.ashbyhq.com/grow-therapy/a0072340-8181-455d-9ebe-0b3fa0d1afae) | Grow Therapy | United States | 12-23 |
+| **$87.4k–109k** | [Physician Partnerships Manager, Boston](https://jobs.ashbyhq.com/grow-therapy/766a58af-6b47-4fc1-b85d-4acc00129478) | Grow Therapy | United States | 12-23 |
+| **$87.4k–109k** | [Physician Partnerships Manager, Philadelphia](https://jobs.ashbyhq.com/grow-therapy/6a8104b1-fbee-43ff-a705-00b99bdc1abd) | Grow Therapy | United States | 12-23 |
+| **$87.4k–109k** | [Physician Partnerships Manager, San Diego](https://jobs.ashbyhq.com/grow-therapy/bb03a6e9-e68b-4e73-9885-594694b5394a) | Grow Therapy | United States | 12-23 |
+| **$87.4k–109k** | [Physician Partnerships Manager, Chicago](https://jobs.ashbyhq.com/grow-therapy/32ae2e06-8c49-4b2d-a722-db1699055b67) | Grow Therapy | United States | 12-23 |
+| **$80k–100k** | [Physician Partnerships Manager, Dallas](https://jobs.ashbyhq.com/grow-therapy/6e00d02a-6939-4fef-ab90-2016a954c574) | Grow Therapy | United States | 12-23 |
+| **$80k–100k** | [Physician Partnerships Manager, Tampa](https://jobs.ashbyhq.com/grow-therapy/f746a172-350a-4222-a608-ed88a573cdad) | Grow Therapy | Country not stated | 12-23 |
+| **$80k–100k** | [Physician Partnerships Manager, Orlando](https://jobs.ashbyhq.com/grow-therapy/6d472809-7887-45f1-bfbf-d824c06792b6) | Grow Therapy | Country not stated | 12-23 |
+| **$80k–100k** | [Physician Partnerships Manager, Phoenix](https://jobs.ashbyhq.com/grow-therapy/cecfc202-3887-47df-91be-c39169d6030c) | Grow Therapy | United States | 12-23 |
+| **$80k–100k** | [Physician Partnerships Manager, Houston](https://jobs.ashbyhq.com/grow-therapy/b23e0d55-7c07-4041-9a42-1a8e2fad42a8) | Grow Therapy | United States | 12-23 |
 | **$100–200/hour** | [MD/DO - Telemedicine Primary Care](https://circle-medical.breezy.hr/p/088b49824a28-md-do-telemedicine-primary-care) | Circle Medical | United States | 12-22 |
 | **$340k** | [Director of Clinical Development and Education, Psychiatrist](https://jobs.ashbyhq.com/talkiatry/740a063b-714f-4638-8284-d5946a3f2e4f) | Talkiatry | Country not stated | 12-22 |
 | **$160k–250k** | [Telemedicine Clinician (Full-Time)](https://job-boards.greenhouse.io/parsleyhealth/jobs/8241686003) | Parsley Health | Country not stated | 12-22 |
@@ -20,9 +40,9 @@
 | **$120k–140k** | [VIM: Clinical Care Coordinator (RN)](https://jobs.ashbyhq.com/shaper/f03fa739-be8b-4c62-9055-125533df5023) | Shaper Capital | United States | 12-22 |
 | **$60–65/hour** | [Virtual PT (Physical Therapist) Arizona K-12 Schools](https://apply.workable.com/j/B24B84A28A) | Fullmind | United States | 12-22 |
 | **$130k** | [Physician Liaison Manager](https://job-boards.greenhouse.io/metroveincenters/jobs/4563224009) | Metro Vein Centers | Country not stated | 12-22 |
-| **$115k–120k** | [Licensed Clinical Marriage and Family Therapist (LCMFT)](https://apply.workable.com/j/17FD714C31) | Gotham Enterprises | United States | 12-22 |
-| **$115k–120k** | [Licensed Independent Clinical Social Worker (LICSW)](https://apply.workable.com/j/E897905BC1) | Gotham Enterprises | United States | 12-22 |
 | **$115k–120k** | [Licensed Professional Clinical Counselor (LPCC)](https://apply.workable.com/j/565375C411) | Gotham Enterprises | United States | 12-22 |
+| **$115k–120k** | [Licensed Independent Clinical Social Worker (LICSW)](https://apply.workable.com/j/E897905BC1) | Gotham Enterprises | United States | 12-22 |
+| **$115k–120k** | [Licensed Clinical Marriage and Family Therapist (LCMFT)](https://apply.workable.com/j/17FD714C31) | Gotham Enterprises | United States | 12-22 |
 | **$72.6k–103k** | [Bilingual Registered Nurse - Oscar Virtual Care](https://oscarhealth.com/careers/jobs?gh_jid=8471265) | Oscar Health | Country not stated | 12-22 |
 | **$60k–80k** | [Alaska / Full Time Mental Health Therapist / Telehealth](https://job-boards.greenhouse.io/joinaffect/jobs/5518403008) | Affect | United States | 12-22 |
 | **$19–23/hour** | [Pharmacy Care Coordinator (Contract to Perm)](https://job-boards.greenhouse.io/evergreennephrology/jobs/4766546005) | Evergreen Nephrology | Country not stated | 12-22 |
@@ -87,7 +107,7 @@
 | **$280k–300k** | [Board-Certified Psychiatrist – Outpatient Care & Leadership Track](https://job-boards.greenhouse.io/riviamind1/jobs/5327259007) | Rivia Mind | United States | 12-15 |
 | **$280k–300k** | [Board-Certified Psychiatrist – Outpatient Care & Leadership Track (Remote)](https://job-boards.greenhouse.io/riviamind1/jobs/5327251007) | Rivia Mind | Country not stated | 12-15 |
 | **$230k–300k** | [Drug Safety and Pharmacovigilance Compliance Lead](https://job-boards.greenhouse.io/spyretherapeutics/jobs/5510880008) | Spyre Therapeutics | United States | 12-15 |
-| **$245k–280k** | [Board-Certified Psychiatrist – Outpatient Care & Leadership Track (Remote)](https://job-boards.greenhouse.io/riviamind1/jobs/5327263007) | Rivia Mind | United States | 12-15 |
+| **$245k–280k** | [Board-Certified Psychiatrist – Outpatient Care & Leadership Track (Remote)](https://job-boards.greenhouse.io/riviamind1/jobs/5327254007) | Rivia Mind | United States | 12-15 |
 | **$75–117/hour** | [Licensed Mental Health Therapist](https://jobs.ashbyhq.com/Sondermind/c9e8c8e7-f01c-4620-99e7-e1af370161ca) | SonderMind | Country not stated | 12-15 |
 | **$74–116/hour** | [Licensed Mental Health Therapist](https://jobs.ashbyhq.com/Sondermind/8e580486-ff89-482b-b778-e91fb9a79625) | SonderMind | Country not stated | 12-15 |
 | **$86–116/hour** | [Licensed Mental Health Therapist](https://jobs.ashbyhq.com/Sondermind/7a140cdd-a9e9-4864-bac4-b7af1ae2d764) | SonderMind | United States | 12-15 |
@@ -193,8 +213,8 @@
 | **$125k–135k** | [Remote Marriage and Family Therapist (LMFT)](https://apply.workable.com/j/7C40ADDC95) | Gotham Enterprises | United States | 12-08 |
 | **$125k–135k** | [Licensed Mental Health Therapist (LMFT, LCSW, LPC)](https://apply.workable.com/j/CC364C11FA) | Gotham Enterprises | United States | 12-08 |
 | **$125k–135k** | [Licensed Specialist Clinical Social Worker (LSCSW)](https://apply.workable.com/j/AC6B64BBF8) | Gotham Enterprises | United States | 12-08 |
-| **$52–57.5/hour** | [Prior Authorization Nurse (RN) (Temporary)](https://job-boards.greenhouse.io/ccah/jobs/8458702) | Central California Alliance for Health | Country not stated | 12-08 |
-| **$52–57/hour** | [Concurrent Review Nurse (RN) (Temporary)](https://job-boards.greenhouse.io/ccah/jobs/8458625) | Central California Alliance for Health | Country not stated | 12-08 |
+| **$52–57.5/hour** | [Prior Authorization Nurse (RN) (Temporary)](https://job-boards.greenhouse.io/ccah/jobs/8458702) | Central California Alliance for Health | United States | 12-08 |
+| **$52–57/hour** | [Concurrent Review Nurse (RN) (Temporary)](https://job-boards.greenhouse.io/ccah/jobs/8458625) | Central California Alliance for Health | United States | 12-08 |
 | **$35–45/hour** | [Alaska / Part Time Mental Health Therapist / Telehealth](https://job-boards.greenhouse.io/joinaffect/jobs/5505968008) | Affect | United States | 12-08 |
 | **$60k–74k** | [W-2 Salaried: LCSW or MHC Outpatient Private Practice Therapist, Massachusetts (Remote)](https://job-boards.greenhouse.io/riviamind1/jobs/5320770007) | Rivia Mind | United States | 12-08 |
 | **$60k–74k** | [W-2 Salaried: LCSW or MHC Outpatient Private Practice Therapist, Massachusetts (Remote or Hybrid Option - Boston,MA)](https://job-boards.greenhouse.io/riviamind1/jobs/5320769007) | Rivia Mind | United States | 12-08 |
@@ -215,8 +235,8 @@
 | **$125k–135k** | [Psychiatric Nurse Practitioner (PMHNP) - Remote](https://jobs.ashbyhq.com/bravehealth/849e9343-2ba4-4382-99dd-63d20d75f6a6) | Brave Health | United States | 12-05 |
 | **$258k–310k** | [Medical Director, Clinical Development](https://job-boards.greenhouse.io/kailera/jobs/5502991008) | Kailera Therapeutics | United States | 12-04 |
 | **$132k–160k** | [Nurse Practitioner or Physician Assistant (APP) – Headache & Migraine Specialist (TX, Remote) - 2027 Opportunities](https://jobs.ashbyhq.com/haven-headache/7c424726-1d7a-43d4-b1d2-779b3874e6e6) | Haven Headache | Country not stated | 12-04 |
-| **$115k–120k** | [Licensed Mental Health Counselor (LMFT, LMHC, LCSW)](https://apply.workable.com/j/67D7C72290) | Gotham Enterprises | United States | 12-04 |
 | **$115k–120k** | [Licensed Clinical Marriage & Family Therapist (LCMFT)](https://apply.workable.com/j/0141D17449) | Gotham Enterprises | United States | 12-04 |
+| **$115k–120k** | [Licensed Mental Health Counselor (LMFT, LMHC, LCSW)](https://apply.workable.com/j/67D7C72290) | Gotham Enterprises | United States | 12-04 |
 | **$71k–92k** | [Fully Licensed Therapist- Remote (Pennsylvania)](https://jobs.ashbyhq.com/equip/e0c6657c-ea61-4909-b6c5-9728db985d53) | Equip Health | United States | 12-04 |
 | **$19.45–22.21/hour** | [Prior Authorization Certified Pharmacy Technician](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8225861003) | Shields Health Solutions | Country not stated | 12-04 |
 | **$115k–120k** | [Licensed Independent Social Worker (LISW)](https://apply.workable.com/j/079B08F8D0) | Gotham Enterprises | United States | 12-03 |
@@ -275,26 +295,5 @@
 | **$45–55/hour** | [Licensed Practical/Vocational Nurse](https://apply.workable.com/j/5A183DC324) | Best Home Health Providers | United States | 11-25 |
 | **$100k–110k** | [Remote Mental Health Therapist (LMFT, LCMHC, LCSW)](https://apply.workable.com/j/02DDE7F86D) | Gotham Enterprises | United States | 11-25 |
 | **$250k–305k** | [Director, Medical Science Liaison (West)](https://job-boards.greenhouse.io/obsidiantherapeutics/jobs/6254325004) | Obsidian Therapeutics | Country not stated | 11-24 |
-| **$115k–125k** | [Licensed Clinical Social Worker (LCSW)](https://apply.workable.com/j/B8F415A1DD) | Gotham Enterprises | United States | 11-24 |
 | **$45–50/hour** | [Telehealth Physical Therapist](https://jobs.ashbyhq.com/proterahealth/ab7867bd-fb80-4c29-aaee-2d66fe1bfe5e) | Protera Health | United States | 11-24 |
 | **$90k–100k** | [Registered Nurse Care Manager (Alabama)](https://job-boards.greenhouse.io/belonghealth/jobs/6266851004) | Belong Health | United States | 11-24 |
-| **$70k–92.2k** | [Mental Health Therapist - Telehealth (Unrestricted License LICSW, LMFT, LMHC - Washington State)](https://jobs.lever.co/lyrahealth/5ed7e02b-ce09-4f7a-8b6d-95217bf18265) | Lyra Health | United States | 11-24 |
-| **$92k** | [Mental Health Therapist - Telehealth (Unrestricted LCSW, LMFT, LPC - New Jersey)](https://jobs.lever.co/lyrahealth/2179ecca-066e-4e1d-bee2-b8ece1d7aa14) | Lyra Health | United States | 11-24 |
-| **$92k** | [Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LPCC - California)](https://jobs.lever.co/lyrahealth/3d57fda8-3d9e-4274-9293-ccac9d53273a) | Lyra Health | United States | 11-24 |
-| **$78k–92k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted LCSW, LMFT w/Diagnostic Privilege - New York)](https://jobs.lever.co/lyrahealth/9a94e598-8456-418e-84fc-4c61a804e199) | Lyra Health | United States | 11-24 |
-| **$78k–92k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted LCSW, LMFT, LPC- Pennsylvania)](https://jobs.lever.co/lyrahealth/f0f16eee-0b8c-4a77-bca2-1055386e3f25) | Lyra Health | United States | 11-24 |
-| **$78k–92k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LCSW, LMFT, LPC - Connecticut)](https://jobs.lever.co/lyrahealth/411a0502-67e6-4216-a252-2e4ddb30a443) | Lyra Health | United States | 11-24 |
-| **$78k–92k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LICSW, LMFT, LMHC - Massachusetts)](https://jobs.lever.co/lyrahealth/e2dda625-bc03-4544-bc89-a0f925df8ff4) | Lyra Health | United States | 11-24 |
-| **$78k** | [Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC - Texas)](https://jobs.lever.co/lyrahealth/80f04dff-3365-4e99-a7a5-c35168871595) | Lyra Health | United States | 11-24 |
-| **$78k** | [Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC - Virginia)](https://jobs.lever.co/lyrahealth/881569ed-29dc-4721-bf00-5366d23bf3e3) | Lyra Health | United States | 11-24 |
-| **$70k–78k** | [Mental Health Therapist - Telehealth (Unrestricted License LISW, LISW-S, IMFT, LPCC - Ohio)](https://jobs.lever.co/lyrahealth/5a346332-9ddd-4253-bcd4-70c2bfc33b65) | Lyra Health | United States | 11-24 |
-| **$70k–78k** | [Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LMHC - Indiana)](https://jobs.lever.co/lyrahealth/d1c3de94-ed64-4153-ae29-49df7b79c776) | Lyra Health | United States | 11-24 |
-| **$70k–78k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LISW-CP, LMFT, LPC- South Carolina)](https://jobs.lever.co/lyrahealth/ca806a9f-e467-475e-b9da-727cc5fcec6a) | Lyra Health | United States | 11-24 |
-| **$78k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LMSW-C, LMFT, LPC - Michigan)](https://jobs.lever.co/lyrahealth/f58202da-cfe7-4922-8c89-2a85597698cd) | Lyra Health | United States | 11-24 |
-| **$70k** | [Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC w/ MHSP - Tennessee)](https://jobs.lever.co/lyrahealth/49887369-2415-42cb-9fde-bbca4e7a5225) | Lyra Health | United States | 11-24 |
-| **$70k** | [Mental Health Therapist - W2 -Telehealth (Unrestricted LCSW, LMFT, LCMHC - North Carolina)](https://jobs.lever.co/lyrahealth/dee3214c-a503-421c-b13e-fe51f3b51682) | Lyra Health | United States | 11-24 |
-| **$240k–260k** | [Associate Medical Director of Education](https://jobs.ashbyhq.com/nest-health/59e8c812-b011-4a4a-b4d7-b8fdb0d88456) | Nest Health | Country not stated | 11-23 |
-| **$238k–251k** | [Senior Medical Science Liaison, West (ONC)](https://jobs.ashbyhq.com/TyraBiosciences/fb252a11-4b73-4627-8901-7dc477133d1d) | Tyra Biosciences | United States | 11-23 |
-| **$50–60/hour** | [Nurse Practitioner, Oncology](https://jobs.ashbyhq.com/radical-health/c75528fd-4db9-43fe-a1f1-da131364bad0) | Radical Health | United States | 11-23 |
-| **$36.06–50.48/hour** | [Clinician Support Specialist (Contract)](https://jobs.ashbyhq.com/ambiencehealthcare/386868fe-82f9-4861-93ec-4ef0467455a6) | Ambience Healthcare | United States | 11-23 |
-| **$500–1,500/month** | [Health Navigator, Registered Nurse (Sprout Family Health)](https://apply.workable.com/j/A7790D9FB8) | Tall Tree Health | Canada | 11-23 |

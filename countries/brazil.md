@@ -1,17 +1,24 @@
 # Remote jobs open to people in: Brazil
 
-74 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+77 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
+| **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
+| **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/3C81782ECB) | Volga Partners | Latin America | 12-24 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
+| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Argentina, Brazil, Colombia +1 | 12-23 |
+| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
+| **$20–35/hour** | [Clinical Specialists - AI Note Evaluation / Global LATAM Remote](https://apply.workable.com/j/4441C15DBC) | Volga Partners | Latin America | 12-23 |
+| **$55k–70k** | [Software Engineer](https://jobs.ashbyhq.com/HighlightTA/6301e3d2-5194-4f6f-b6e4-04bf9177fc32) | HighlightTA | New Zealand, Brazil | 12-23 |
+| **$1,100–1,800/month** | [Bilingual Customer Service & Administrative Coordinator](https://jobs.lever.co/assist-world/d558b0fb-6f37-4963-810b-a0aabf2657ae) | Assist World | Colombia, Uruguay, Mexico +4 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$3,000–3,800/month** | [Solutions Engineer](https://jobs.ashbyhq.com/Agent/1222e4e4-0441-4906-b6d2-41004cbe9d7f) | Agent | Brazil, Chile, Argentina | 12-22 |
 | **$48–57/hour** | [MSR Project - Portuguese (Brazil) Quality Control](https://jobs.lever.co/weloglobal/82c0eee5-2073-4529-b0d7-4bf6860db9b1) | Welo Global | Brazil | 12-21 |
-| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-21 |
 | **$65k–70k** | [Customer Success Manager, Scale](https://job-boards.greenhouse.io/customerio/jobs/8505928) | Customer.io | Americas | 12-21 |
-| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
@@ -35,7 +42,7 @@
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
 | **BRL 481k–574k** | [Product Solutions Engineer](https://jobs.ashbyhq.com/oscilar/9e122580-3e16-4e08-b080-2c6f8fab210f) | Oscilar | Brazil | 12-15 |
 | **BRL 506k–571k** | [Staff Product Designer, AI Agents](https://jobs.ashbyhq.com/oscilar/37ecbaeb-e792-486b-aa47-f67c0a11b936) | Oscilar | Brazil | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$85k–125k** | [Staff Software Engineer, Product](https://apply.workable.com/j/F1BA12FA99) | LawnStarter | Brazil, United States, Colombia | 12-14 |
@@ -72,9 +79,5 @@
 | **$150k–250k** | [Niva - Head of Engineering](https://jobs.ashbyhq.com/Silver/9dd41fbf-e375-4c81-ba36-59df20984a77) | Silver.dev | Argentina, Brazil | 11-25 |
 | **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
 | **C$140k–160k** | [Senior Security Engineer, Internet Scanning & Detection](https://job-boards.greenhouse.io/securityscorecard/jobs/8417741) | SecurityScorecard | Latin America | 11-25 |
-| **$1,300–1,600/month** | [Collections Officer - Outbound Calls (Remote, LATAM)](https://apply.workable.com/j/F0E72821F1) | Smart Apartment Data | Latin America, United States, Brazil +1 | 11-25 |
 | **$160k–200k** | [Staff Security Operations Engineer](https://jobs.ashbyhq.com/junipersquare/955d18c4-6f1e-4822-98f3-099e23d1c048) | Juniper Square | Americas, United States, Canada | 11-24 |
 | **$105k–122k** | [Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8415048) | Customer.io | Americas | 11-24 |
-| **$7,000–8,500/month** | [Engineering Manager (Hands-On / Java) - Brazil/Peru/Argentina/Columbia](https://apply.workable.com/j/F7C8D5570E) | Space Inch | Argentina, Brazil, Peru | 11-23 |
-| **BRL 306k–366k** | [Sr. Data Analyst - Fraud/AML](https://jobs.ashbyhq.com/oscilar/13dcd24c-84d8-4bd0-a8c8-24cd2e563663) | Oscilar | Brazil | 11-23 |
-| **$2,000–3,500/month** | [Social Media Manager](https://jobs.ashbyhq.com/Agent/874f239d-6a3f-4571-a9c2-6c10179956ef) | Agent | Mexico, Costa Rica, Brazil +3 | 11-23 |

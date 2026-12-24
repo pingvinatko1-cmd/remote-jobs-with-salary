@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Singapore
 
-30 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+27 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -26,11 +26,8 @@
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **S$112k–140k** | [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://jobs.ashbyhq.com/semgrep/24668903-d414-42b8-880f-26c94e93b6ca) | Semgrep | Singapore | 12-04 |
 | **S$70k–78k** | [Client Success Manager](https://technologyadvice.com/careers/opportunities/6279509004?gh_jid=6279509004) | TechnologyAdvice | Singapore | 12-04 |
-| **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure | United States, Singapore, United Kingdom +2 | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **S$144k–189k** | [Senior Recruiter, APJ](https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611) | Temporal Technologies | Singapore | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
-| **JPY 24000k–26000k** | [Enterprise Account Executive, Japan](https://jobs.ashbyhq.com/vClusterLabs/ff03da08-d950-4eb3-93a7-03ed3b8aedb6) | vCluster Labs | Asia-Pacific, Japan | 11-23 |
-| **$12k–19k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/2dfae75c-66e8-4243-aa46-2f1c7238d942) | Clipboard | Asia-Pacific | 11-23 |

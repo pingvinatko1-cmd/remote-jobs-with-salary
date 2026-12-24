@@ -1,9 +1,17 @@
 # Remote jobs: Design
 
-101 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+105 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
+| **$212k–265k** | [Staff Product Designer, Design Systems](https://jobs.ashbyhq.com/headway/3e71f549-4318-48ff-9be6-57ffc5f3aece) | Headway | Country not stated | 12-23 |
+| **$212k–265k** | [Staff Product Designer, Care Partnerships](https://jobs.ashbyhq.com/headway/cac935f2-d86c-4d9b-ac62-e16e127dd2fe) | Headway | Country not stated | 12-23 |
+| **$180k–225k** | [Senior Product Designer, Patient Growth](https://jobs.ashbyhq.com/headway/946817b1-b706-4a02-9ead-973435789d70) | Headway | Country not stated | 12-23 |
+| **$170k–220k** | [Product Designer (Growth)](https://jobs.ashbyhq.com/vizcom/e791c4c5-9111-417a-8a98-9e1694470d0e) | Vizcom | United States | 12-23 |
+| **$136k–176k** | [Brand Designer](https://job-boards.greenhouse.io/roo/jobs/5519562008) | Roo | Country not stated | 12-23 |
+| **$90k–140k** | [Senior Rail Signal Designer](https://job-boards.greenhouse.io/olsson/jobs/5519653008) | Olsson | Country not stated | 12-23 |
+| **$14.4k–18k** | [Graphic Designer](https://apply.workable.com/j/35BE9E4282) | Vertu Agent | Country not stated | 12-23 |
 | **PHP 50k–75k/month** | [Packaging Graphic Designer](https://jobs.ashbyhq.com/multiplymii/c34e6398-8e60-4677-9fdb-b47c8f670d82) | MultiplyMii | Philippines | 12-23 |
 | **$150k–225k** | [VP of Design](https://job-boards.greenhouse.io/databento/jobs/8501070) | Databento | Country not stated | 12-22 |
 | **$106k–146k** | [Design Operations Manager](https://jobs.lever.co/lyrahealth/95a7ff72-0e51-41cb-8601-9b017622c046) | Lyra Health | United States | 12-22 |
@@ -71,7 +79,6 @@
 | **$50–100/hour** | [Web Designer (Contract)](https://jobs.ashbyhq.com/comfy-org/389afe05-610b-49cf-a1ee-39340bce666b) | Comfy | Country not stated | 12-08 |
 | **C$217k–293k** | [Director of Product Design](https://jobs.dropbox.com/listing/8417464?gh_jid=8417464) | Dropbox | Canada | 12-08 |
 | **$130k–200k** | [Senior Product Designer](https://boards.greenhouse.io/opensesame/jobs/8465124?gh_jid=8465124) | OpenSesame | Country not stated | 12-08 |
-| **$4,000–6,000/month** | [Graphic Designer (LatAm)](https://jobs.lever.co/terrahq/34502f9a-a060-417c-b0d2-f78a68cf774a) | Terra | Colombia | 12-08 |
 | **$195k–255k** | [Staff Product Designer, Loyalty Buyer Protection](https://job-boards.greenhouse.io/affirm/jobs/8215882003) | Affirm | United States | 12-07 |
 | **$65–90/hour** | [Product Designer (Full-time / Open to Contract-to-Hire)](https://jobs.ashbyhq.com/rarecandy/8a228070-8596-40ad-bd7d-2461a424f134) | Rare Candy | United States | 12-07 |
 | **$116k–162k** | [HR Process Design Manager](https://www.jamf.com/about/careers/jobs/?gh_jid=6274326004&gh_jid=6274326004) | Jamf | United States | 12-07 |
@@ -102,6 +109,3 @@
 | **C$156k–184k** | [Lead Product Designer - Incubator](https://jobs.ashbyhq.com/surveymonkey/64857f1e-f183-4c90-9d42-b1acd6de3d15) | SurveyMonkey | Canada | 11-24 |
 | **C$85k–115k** | [Learning Designer](https://job-boards.greenhouse.io/correlationone/jobs/6270623004) | Correlation One | Canada | 11-24 |
 | **C$50k–70k** | [UI Artist (Implementor)](https://apply.workable.com/j/313B19E82B) | Smoking Gun Interactive | Canada | 11-24 |
-| **$180k–221k** | [Senior Product Designer - Patient Matching](https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f) | Rula | United States | 11-23 |
-| **$95k–185k** | [Senior Product Designer](https://job-boards.greenhouse.io/databento/jobs/8407374) | Databento | United States | 11-23 |
-| **$75k–135k** | [UX Design](https://jobs.ashbyhq.com/meridianlink/25dcf2ca-aa47-404e-8f68-b6755c86f4bf) | MeridianLink | United States | 11-23 |

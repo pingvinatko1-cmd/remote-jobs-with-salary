@@ -1,18 +1,23 @@
 # Remote jobs open to people in: Mexico
 
-87 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+90 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
+| **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
+| **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/3C81782ECB) | Volga Partners | Latin America | 12-24 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
+| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-23 |
+| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
+| **$20–35/hour** | [Clinical Specialists - AI Note Evaluation / Global LATAM Remote](https://apply.workable.com/j/4441C15DBC) | Volga Partners | Latin America | 12-23 |
+| **$1,100–1,800/month** | [Bilingual Customer Service & Administrative Coordinator](https://jobs.lever.co/assist-world/d558b0fb-6f37-4963-810b-a0aabf2657ae) | Assist World | Colombia, Uruguay, Mexico +4 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$95k–120k** | [Fraud Ops Analyst](https://jobs.ashbyhq.com/sardine/aabc3a3d-b468-4b08-bad5-11cb31175a09) | Sardine | North America | 12-22 |
 | **$47.85–54.45/hour** | [MSR Project - Spanish (LATAM) Quality Control](https://jobs.lever.co/weloglobal/943d30b1-40a2-4bb5-8738-10e5ecb98d0e) | Welo Global | Colombia, Bolivia, Chile +6 | 12-21 |
-| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-21 |
 | **$65k–70k** | [Customer Success Manager, Scale](https://job-boards.greenhouse.io/customerio/jobs/8505928) | Customer.io | Americas | 12-21 |
 | **MXN 75k–100k/month** | [Dev Sec Ops Engineer](https://jobs.ashbyhq.com/peek/bf5da3e6-f790-4e4a-a986-b1ec66ecda51) | Peek | Mexico | 12-21 |
-| **$2,500–3,500/month** | [Operations Coordinator (Remote - LATAM & EU)](https://apply.workable.com/j/DCC69B4583) | Smart Apartment Data | EU, Latin America | 12-21 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **$100k–150k** | [Country Manager - LATAM](https://jobs.ashbyhq.com/mecka.ai/34ac9972-974c-48fa-a38e-9a6ff4b78887) | Mecka | Mexico, Brazil, Colombia | 12-18 |
@@ -34,7 +39,7 @@
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **MXN 525k–640k** | [CX Insights Analyst](https://jobs.ashbyhq.com/instructure/ab51539d-825e-400a-9507-5ec78343d6d4) | Instructure | Mexico | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **MXN 900k–1100k** | [Senior DevOps Engineer](https://jobs.ashbyhq.com/peek/cbe203be-0915-46ab-8685-5b697a13a3b3) | Peek | Mexico, Chile, Colombia | 12-15 |
 | **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Mexico, Peru | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
@@ -59,6 +64,7 @@
 | **$120k–130k** | [Customer Success Manager (NA)](https://jobs.ashbyhq.com/abacum/222fb4bd-d384-40e9-a6a6-97fc9f6268eb) | Abacum | North America, United States | 12-09 |
 | **MXN 925k–1200k** | [Performance Strategist (Ecommerce) (Performance Marketing) (Mexico)](https://boards.greenhouse.io/thrivedigital/jobs/8964060002?gh_jid=8964060002) | Thrive Digital | Mexico | 12-09 |
 | **$10–11/hour** | [Business Development Manager – U.S. Market (Remote, Mexico)](https://jobs.ashbyhq.com/palmstreet/14ffd10c-7a55-4544-a98c-e2d56b2fb4a7) | Palmstreet | Mexico | 12-09 |
+| **$7/hour** | [Bellatrix: Korean Spanish (MX) Lyric Translation Reviewer](https://jobs.lever.co/weloglobal/2021660b-6186-4cc5-b7f4-9a2bc9e33ebc) | Welo Global | Argentina, Mexico | 12-09 |
 | **$172k–220k** | [Deal Desk](https://jobs.ashbyhq.com/linear/1aa6f672-5917-49aa-b015-70ebff901923) | Linear | North America | 12-08 |
 | **$3,100–4,200/month** | [Forward Deployed Content Engineer](https://jobs.ashbyhq.com/spekit/5027029c-086d-4a12-91e1-e4b3e53e4836) | Spekit | Mexico | 12-08 |
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
@@ -86,8 +92,5 @@
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
 | **C$140k–160k** | [Senior Security Engineer, Internet Scanning & Detection](https://job-boards.greenhouse.io/securityscorecard/jobs/8417741) | SecurityScorecard | Latin America | 11-25 |
-| **$1,300–1,600/month** | [Collections Officer - Outbound Calls (Remote, LATAM)](https://apply.workable.com/j/F0E72821F1) | Smart Apartment Data | Latin America, United States, Brazil +1 | 11-25 |
 | **$160k–200k** | [Staff Security Operations Engineer](https://jobs.ashbyhq.com/junipersquare/955d18c4-6f1e-4822-98f3-099e23d1c048) | Juniper Square | Americas, United States, Canada | 11-24 |
 | **$105k–122k** | [Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8415048) | Customer.io | Americas | 11-24 |
-| **$95k–110k** | [Senior Field Marketing Manager](https://jobs.ashbyhq.com/oyster/f7084085-2985-47fc-b3e7-f8bd9fc6ff0f) | Oyster | North America, United States | 11-23 |
-| **$2,000–3,500/month** | [Social Media Manager](https://jobs.ashbyhq.com/Agent/874f239d-6a3f-4571-a9c2-6c10179956ef) | Agent | Mexico, Costa Rica, Brazil +3 | 11-23 |

@@ -1,27 +1,46 @@
 # Remote jobs open to people in: Canada
 
-598 remote jobs with the salary listed, updated 2026-12-23. [Back to the full list](../README.md)
+588 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **C$200k–300k** | [Principal Geotechnical Engineer / Tailings & Mine Waste / Heap Leach experience](https://apply.workable.com/j/4F42500A60) | Equilibrium | United States, Canada | 12-24 |
+| **C$200k–300k** | [Principal Hydrotechnical Engineer / Surface Water & Mine Water Management](https://apply.workable.com/j/994F562EE9) | Equilibrium | Canada | 12-24 |
+| **C$218k–273k** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766948005) | Tailscale | Canada | 12-24 |
+| **C$218k–273k** | [Senior Director Commercial Excellence, Canada](https://www.revmed.com/careers-list/?gh_jid=8242562003) | Revolution Medicines | Canada | 12-24 |
+| **$250k–300k** | [Senior Account Executive – B2B High‑Ticket Closer (Remote)](https://gno-partners.breezy.hr/p/88775600a00c-senior-account-executive-b2b-high-ticket-closer-remote) | GNO Partners | United States, United Kingdom, Canada | 12-23 |
+| **$240k–270k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/Influxdata/26e48f5d-7950-4596-9acc-977e605d9b03) | InfluxData | United States, Canada | 12-23 |
+| **$205k–250k** | [Offensive Security Engineer](https://job-boards.greenhouse.io/censys/jobs/8986126002) | Censys | Canada, United States | 12-23 |
+| **£100k–170k** | [Value Engineer - UK](https://job-boards.greenhouse.io/ujet/jobs/4761325005) | UJET | Canada | 12-23 |
+| **C$200k–300k** | [Global Practice Leader / Experienced Principal Engineer / Rock Mechanics](https://apply.workable.com/j/31F830D26E) | Equilibrium | United States, Canada | 12-23 |
+| **$162k–202k** | [Staff Product Security Engineer](https://jobs.ashbyhq.com/delinea/c3fe6861-88d6-4d2e-b313-535a8e3158e0) | Delinea | United States, Canada | 12-23 |
+| **$144k–202k** | [Senior Product Manager](https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c) | 1Password | United States, Canada | 12-23 |
+| **$150k–200k** | [Software Engineer, Digital Operations](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4551535009) | BETA Technologies | Canada, United States | 12-23 |
+| **$145k–175k** | [Senior Networking Systems Engineer- Scanning](https://job-boards.greenhouse.io/censys/jobs/8999230002) | Censys | Canada, United States | 12-23 |
+| **C$200k–250k** | [Mid-Enterprise Account Executive, Toronto](https://jobs.ashbyhq.com/horizon3ai/b6e245ff-09ec-4b61-bf01-5c7df28ccbce) | Horizon3 | Canada | 12-23 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
+| **$111k–137k** | [Substation Protection & Controls Engineer III](https://revamp-engineering-inc.breezy.hr/p/113f6764a554-substation-protection-controls-engineer-iii) | Revamp Engineering | United States, Canada | 12-23 |
+| **C$139k–189k** | [Global Sales Productivity Lead](https://jobs.dropbox.com/listing/8494968?gh_jid=8494968) | Dropbox | Canada | 12-23 |
+| **C$144k–180k** | [Senior Account Executive](https://jobs.ashbyhq.com/procurify/7ce0c411-33fe-4dd0-8ccc-d1d429bb7d38) | Procurify | Canada, United States | 12-23 |
+| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-23 |
+| **C$80k–110k** | [Implementation Engineer - Adaptive Intelligent Traffic Signal Control](https://jobs.ashbyhq.com/miovision/d499dfb5-a74a-4d1e-ab10-c24c941a7962) | Miovision | Canada | 12-23 |
 | **$380k–475k** | [VP of Engineering - Platform](https://job-boards.greenhouse.io/mercury/jobs/6304825004) | Mercury | United States, Canada | 12-22 |
 | **$162k–219k** | [Senior Data Engineer](https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6) | LiveKit | United States, Canada | 12-22 |
 | **C$218k–303k** | [Software Engineer, Backend](https://job-boards.greenhouse.io/tailscale/jobs/4766345005) | Tailscale | Canada | 12-22 |
 | **C$218k–303k** | [Software Engineer, Privileged Access Management and Proxies](https://job-boards.greenhouse.io/tailscale/jobs/4766339005) | Tailscale | Canada | 12-22 |
-| **$157k–206k** | [Principal Program Manager - Migrations](https://jobs.ashbyhq.com/snowflake/9c7ebc37-2613-428a-91ed-2111174414b5) | Snowflake | Canada | 12-22 |
-| **C$183k–240k** | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce) | Snowflake | Canada | 12-22 |
+| **C$209k–259k** | [Principal Program Manager - Migrations](https://jobs.ashbyhq.com/snowflake/9c7ebc37-2613-428a-91ed-2111174414b5) | Snowflake | Canada | 12-22 |
 | **C$160k–220k** | [AI Strategist](https://job-boards.eu.greenhouse.io/valtech/jobs/5087282101) | Valtech | Canada | 12-22 |
+| **C$162k–213k** | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce) | Snowflake | Canada | 12-22 |
 | **C$190k–210k** | [Strategic Payments Partnerships Director](https://jobs.ashbyhq.com/lightspeedhq/2531e942-f078-41c6-83e1-b017372aa2e6) | Lightspeed Commerce | Canada | 12-22 |
 | **C$194k–205k** | [Senior Product Manager - Agentic Commerce](https://instacart.careers/job/?gh_jid=8509125) | Instacart | Canada | 12-22 |
 | **$114k–141k** | [Engineering Project Manager - EPC Services](https://revamp-engineering-inc.breezy.hr/p/bfb3246287dd-engineering-project-manager-epc-services) | Revamp Engineering | United States, Canada | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
-| **C$101k–175k** | [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) | Affirm | Canada | 12-22 |
 | **$95k–120k** | [Fraud Ops Analyst](https://jobs.ashbyhq.com/sardine/aabc3a3d-b468-4b08-bad5-11cb31175a09) | Sardine | North America | 12-22 |
 | **$100k–110k** | [Senior Manager, Underwriting & Customer Due Diligence - Canada Remote](https://jobs.ashbyhq.com/wetravel/7fd7a066-e596-4db1-af33-b1b5323abcd0) | WeTravel | Canada | 12-22 |
 | **$90k–110k** | [NetSuite Consultant, Managed Services](https://jobs.ashbyhq.com/bridgepoint-consulting/deb0f81f-ec05-477f-acd4-2ecc76fa48e1) | Bridgepoint Consulting | United States, Canada | 12-22 |
 | **C$110k–150k** | [Data Platform Enablement Lead](https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304347004) | Rush Street Interactive | Canada | 12-22 |
+| **C$100k–150k** | [Technical Product Manager (AI) - PromoMats - Commercial Content](https://jobs.lever.co/veeva/c43cad70-834c-4f2b-aa0a-a3949c682df2) | Veeva | Canada | 12-22 |
 | **C$120k–140k** | [FP&A Manager, Clinic Finance & Business Partner](https://jobs.ashbyhq.com/finni-health/2acab444-c1fe-470f-b249-839602ea998d) | Finni Health | Canada | 12-22 |
 | **$70k–95k** | [Technical Sales Representative - Resale/Channel Sales](https://apply.workable.com/j/E8EC418A90) | John Brooks Company | Canada | 12-22 |
 | **$48.6k–60.8k** | [Network Services Coordinator](https://engagedhr.teamtailor.com/jobs/8937625-network-services-coordinator) | Engaged | Canada | 12-22 |
@@ -44,12 +63,12 @@
 | **$81k–140k** | [Senior Project and Program Manager, Marketing Brand Creative](https://jobs.ashbyhq.com/maintainx/a2de4754-5990-4713-9c10-a4353048a19d) | MaintainX (An Autodesk Company) | United States, Canada | 12-21 |
 | **$81k–140k** | [Gestionnaire principal de projets et de programmes Marketing](https://jobs.ashbyhq.com/maintainx/424e3bfa-34b0-422a-b22e-4cb5068357e0) | MaintainX (An Autodesk Company) | Canada | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
-| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-21 |
 | **C$110k–130k** | [Incident and Security Operations Lead](https://jobs.lever.co/xsolla/02ece2f6-240e-4d28-8f6b-a25c13454896) | Xsolla | Canada | 12-21 |
 | **$65k–90k** | [Legal Analyst, Operations & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/04578aa5-e80c-4e30-a87f-31276bdaa30f) | Jerry.ai | Canada, United States | 12-21 |
 | **$65k–90k** | [Legal Operations Associate, Compliance & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/48414895-9409-4553-ae73-705f1af59ae5) | Jerry.ai | Canada, United States | 12-21 |
 | **C$85k–105k** | [Vision Sales Engineer, Toronto](https://jobs.ashbyhq.com/overview/1a12f227-3984-4ea4-827b-35dce116300f) | Overview | Canada | 12-21 |
 | **$65k–70k** | [Customer Success Manager, Scale](https://job-boards.greenhouse.io/customerio/jobs/8505928) | Customer.io | Americas | 12-21 |
+| **C$76.6k–95.7k** | [(Canada) Software Implementation Consultant II - Financial](https://jobs.lever.co/pointclickcare/f1d4ca63-b465-499c-9a9c-a2ac603977df) | PointClickCare | Canada | 12-21 |
 | **C$64k–80k** | [Event Marketing Manager (Canada)](https://jobs.lever.co/pointclickcare/5514c39e-d264-4456-9e59-013c3ea5e762) | PointClickCare | Canada | 12-21 |
 | **C$25–26.5/hour** | [Weekend Agent, Client Experience (40hr/week)](https://jobs.ashbyhq.com/wealthsimple/dcf383ab-79d2-4ad6-a91f-9b58ef72ee6c) | Wealthsimple Technologies | Canada | 12-21 |
 | **C$44k–52k** | [Emergency Call Handling (NG911) Support Specialist](https://anovia.breezy.hr/p/8617b65c9372-emergency-call-handling-ng911-support-specialist) | Anovia | Canada | 12-21 |
@@ -164,7 +183,6 @@
 | **$114k–141k** | [Substation Physical Designer III](https://revamp-engineering-inc.breezy.hr/p/2f0502766f66-substation-physical-designer-iii) | Revamp Engineering | United States, Canada | 12-16 |
 | **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **$97.6k–139k** | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Quora | United States, Canada | 12-16 |
-| **$111k–137k** | [Substation Protection & Controls Engineer III](https://revamp-engineering-inc.breezy.hr/p/113f6764a554-substation-protection-controls-engineer-iii) | Revamp Engineering | United States, Canada | 12-16 |
 | **$50–65/hour** | [Contract GTM Recruiter](https://jobs.ashbyhq.com/owner/8319a971-7eef-4a50-84d0-1c5f8ede8878) | Owner.com | United States, Canada | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
@@ -185,6 +203,7 @@
 | **C$192k–261k** | [OneStream Architect](https://jobs.ashbyhq.com/riveron/600985f4-9085-4a2e-8302-e183a0044020) | Riveron | Canada | 12-15 |
 | **C$225k–260k** | [VP, Engineering](https://job-boards.greenhouse.io/mozilla/jobs/8487421) | Mozilla | Canada | 12-15 |
 | **$144k–175k** | [Senior Documentation Engineer](https://jobs.ashbyhq.com/redpanda-data/c3991b68-f64c-46a1-91fe-32dd69a29e66) | Redpanda Data | United States, Canada | 12-15 |
+| **C$194k–205k** | [Senior Product Manager - Persistent Agents, Platform](https://instacart.careers/job/?gh_jid=8487549) | Instacart | Canada | 12-15 |
 | **$95k–125k** | [Enterprise Implementation Manager](https://jobs.ashbyhq.com/Kojo/ff84b93d-bb08-4407-9a97-a7151f5103e1) | Kojo | United States, Canada | 12-15 |
 | **C$142k–177k** | [Partner Development Specialist](https://job-boards.greenhouse.io/tailscale/jobs/4764869005) | Tailscale | Canada | 12-15 |
 | **C$125k–155k** | [RevOps Deal Desk Analyst](https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf) | Cohere | United States, Canada | 12-15 |
@@ -192,7 +211,6 @@
 | **$74.4k–93k** | [Manager, Agri-Food Projects and Partnerships](https://engagedhr.teamtailor.com/jobs/8891431-manager-agri-food-projects-and-partnerships) | Engaged | Canada | 12-15 |
 | **C$87k–109k** | [Technical Writer](https://job-boards.greenhouse.io/addepar1/jobs/8951124002) | Addepar | Canada | 12-15 |
 | **C$70k–100k** | [Business Development Representative](https://jobs.ashbyhq.com/nylas/701ea782-fb0a-42bd-8544-e3c083cde5a0) | Nylas | Canada, United States | 12-15 |
-| **C$75k–85k** | [Intermediate XR 3D Engineer](https://fabstation.breezy.hr/p/fa31db8be5d0-intermediate-xr-3d-engineer) | FabStation | Canada | 12-15 |
 | **C$58k–72k** | [Onboarding Experience Manager](https://intiveo.breezy.hr/p/5eae6409306e-onboarding-experience-manager) | Intiveo | Canada | 12-15 |
 | **C$61k–67k** | [Analyst, AI Safety](https://apply.workable.com/j/50B9CE3BDB) | Moonshot | Canada | 12-15 |
 | **C$30/hour** | [Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)](https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31) | Cohere | Canada | 12-15 |
@@ -420,7 +438,7 @@
 | **C$222k–310k** | [Director, People Platforms & Operations](https://job-boards.greenhouse.io/tailscale/jobs/4760478005) | Tailscale | Canada | 12-03 |
 | **$150k–200k** | [Solutions Advisor, Legal Ops](https://jobs.ashbyhq.com/gc-ai/2526e0c0-44b9-47ba-b335-cdc18d948af1) | GC AI | United States, Canada | 12-03 |
 | **C$194k–260k** | [Manager, Emerging Account Executive Team](https://jobs.ashbyhq.com/maintainx/57fc51ba-3c19-49d4-842d-20458a17f3a3) | MaintainX (An Autodesk Company) | Canada | 12-03 |
-| **C$182k–246k** | [Technical Account Manager, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8411611?gh_jid=8411611) | Dropbox | Canada | 12-03 |
+| **C$182k–246k** | [Technical Account Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8411611?gh_jid=8411611) | Dropbox | Canada | 12-03 |
 | **C$200k–230k** | [Senior Account Executive – Utilities & Special Districts](https://envisio.breezy.hr/p/625b5499991b-senior-account-executive-utilities-special-districts) | Envisio | Canada | 12-03 |
 | **$114k–150k** | [Senior Sales Executive](https://jobs.ashbyhq.com/soshallwe/fa0c8ccd-df2f-45a3-86d2-cf98d5f99891) | So Shall We | Canada | 12-03 |
 | **C$196k–207k** | [Senior Software Engineer II - Ads Data Solutions Engineering](https://instacart.careers/job/?gh_jid=8444141) | Instacart | Canada | 12-03 |
@@ -435,12 +453,11 @@
 | **C$102k–138k** | [Finance Transformation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386763?gh_jid=8386763) | Dropbox | Canada | 12-03 |
 | **C$95k–115k** | [Senior Search Specialist](https://thirdandgrove.breezy.hr/p/3fabed860da4-senior-search-specialist) | Third and Grove | Canada, United States | 12-03 |
 | **C$88.1k–110k** | [Senior Customer Success Manager, Enterprise](https://jobs.ashbyhq.com/loopio/c2231475-06af-492c-956e-ec3af5f30313) | Loopio | Canada | 12-03 |
-| **C$75.9k–94k** | [(Canada) Software Implementation Consultant - Clinical & Pharmacy](https://jobs.lever.co/pointclickcare/83ca2463-47c9-4efe-82fe-6e9dd288a48b) | PointClickCare | Canada | 12-03 |
+| **C$73k–91.2k** | [(Canada) Software Implementation Consultant - Clinical & Pharmacy](https://jobs.lever.co/pointclickcare/83ca2463-47c9-4efe-82fe-6e9dd288a48b) | PointClickCare | Canada | 12-03 |
 | **C$70k–90k** | [Paid Search Specialist](https://jobs.ashbyhq.com/829studios/03e04404-f452-41c3-944f-31ab55ca9294) | 829 Studios | Canada | 12-03 |
 | **C$56.3k–66.3k** | [New Business Account Executive](https://jobs.ashbyhq.com/surveymonkey/5fecc03b-b5d4-4808-bb04-4041f6b78781) | SurveyMonkey | Canada | 12-03 |
 | **$155k–365k** | [Manager of Technical Writing](https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f) | Cohere | Canada, United States | 12-02 |
 | **$208k–341k** | [Senior Staff Product Manager, Core Primitives](https://jobs.ashbyhq.com/temporal/7592248c-719a-485c-a1a9-9285f99ed56b) | Temporal Technologies | United States, Canada | 12-02 |
-| **$250k–290k** | [VP, Partner Ecosystem](https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57) | Instructure | United States, Singapore, United Kingdom +2 | 12-02 |
 | **$201k–251k** | [Engineering Manager - Payroll](https://job-boards.greenhouse.io/mercury/jobs/6278482004) | Mercury | United States, Canada | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$180k–210k** | [Senior Manager, Demand Generation](https://jobs.ashbyhq.com/captivateiq/3a92e092-ca5f-4ca0-b6c7-f72eccc5a386) | CaptivateIQ | United States, Canada | 12-02 |
@@ -461,7 +478,7 @@
 | **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |
 | **C$96.6k–121k** | [Product Marketing Manager](https://jobs.ashbyhq.com/procurify/4c439200-27b2-46d1-9f88-26e69c170440) | Procurify | Canada | 12-02 |
 | **$82k** | [Sales Development Representative](https://jobs.ashbyhq.com/wonderly/88b78f77-c1f4-44dd-a8e1-7c8b7ab94e08) | Wonderly | United States, Canada | 12-02 |
-| **C$75.9k–94.9k** | [(Canada) Software Implementation Consultant II - Senior Living](https://jobs.lever.co/pointclickcare/cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e) | PointClickCare | Canada | 12-02 |
+| **C$76.6k–95.7k** | [(Canada) Software Implementation Consultant II - Senior Living](https://jobs.lever.co/pointclickcare/cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e) | PointClickCare | Canada | 12-02 |
 | **$40k–50k** | [Patient Navigator – Chronic Care](https://jobs.ashbyhq.com/sailorhealth/cfad62f1-2cc3-4fcf-94a4-c0157767bf59) | Sailor Health | Canada | 12-02 |
 | **$40k–50k** | [Patient Intake Coordinator](https://jobs.ashbyhq.com/sailorhealth/00844dae-01a6-4e1c-9216-f1b34b081c42) | Sailor Health | Canada | 12-02 |
 | **$40k–50k** | [Care Coordinator, Health Navigation](https://jobs.ashbyhq.com/sailorhealth/4aa096f4-af60-4d2b-b42b-395c0760618d) | Sailor Health | Canada | 12-02 |
@@ -475,7 +492,6 @@
 | **C$200k–245k** | [Senior Technical Engagement Manager](https://jobs.ashbyhq.com/redpanda-data/7fa05bc1-b3b6-4a9c-95e9-3aded4773ad2) | Redpanda Data | Canada, United States | 12-01 |
 | **C$173k–235k** | [Staff Product Marketing Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8412493?gh_jid=8412493) | Dropbox | Canada | 12-01 |
 | **C$190k–230k** | [Customer Success Manager (Banking)](https://jobs.ashbyhq.com/cohere/5e266221-fe38-47c8-a239-ba173774143a) | Cohere | Canada | 12-01 |
-| **C$170k–200k** | [Security and Compliance Lead (Canada)](https://www.proofserve.com/careers/4758468005?gh_jid=4758468005) | Proof | Canada | 12-01 |
 | **C$134k–182k** | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530) | Dropbox | Canada | 12-01 |
 | **C$130k–180k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/57db602c-5666-4214-a891-5a193eeebb2b) | Veeva | Canada | 12-01 |
 | **$95k–125k** | [Talent Partner, G&A](https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14) | Cohere | United States, Canada | 12-01 |
@@ -499,8 +515,8 @@
 | **$140k–210k** | [Senior Full-Stack Software Developer](https://jobs.ashbyhq.com/finni-health/4074934b-1008-4fb0-9c99-e9cf9ca32e3c) | Finni Health | United States, Canada | 11-30 |
 | **C$250k–300k** | [Director, Finance](https://jobs.ashbyhq.com/AeroVect/e58b80f3-6394-44c4-9e56-a4b636b4eeab) | AeroVect | Canada | 11-30 |
 | **$123k–172k** | [Security Engineer, Threat Intelligence](https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e) | 1Password | United States, Canada | 11-30 |
-| **C$180k–230k** | [Director of Human Resources](https://jobs.ashbyhq.com/AeroVect/d774db13-6d61-4abf-81c2-db264d44cc25) | AeroVect | Canada | 11-30 |
 | **$120k–160k** | [Full-Stack Software Developer 2](https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523) | Finni Health | United States, Canada | 11-30 |
+| **C$180k–230k** | [Director of Human Resources](https://jobs.ashbyhq.com/AeroVect/d774db13-6d61-4abf-81c2-db264d44cc25) | AeroVect | Canada | 11-30 |
 | **$85k–135k** | [Consultant/Senior Consultant, Organizational Change Management](https://jobs.ashbyhq.com/arclight-consulting/ec55abfc-fbfa-429a-99f5-ceee743ed9ab) | ArcLight Consulting | United States, Canada | 11-30 |
 | **C$154k–193k** | [Senior Software Developer, Agentic Acceleration](https://jobs.ashbyhq.com/wealthsimple/e9261541-3693-42f6-a3cf-8c6ce0317f0b) | Wealthsimple Technologies | Canada | 11-30 |
 | **C$154k–193k** | [Senior Security Developer, Cloud Security](https://jobs.ashbyhq.com/wealthsimple/98e565b5-9043-45c0-9d4d-89e1b62fb895) | Wealthsimple Technologies | Canada | 11-30 |
@@ -548,7 +564,6 @@
 | **C$75k–95k** | [Senior/Principal UX Designer - Talent Pipeline](https://apply.workable.com/j/61BD09F275) | Smoking Gun Interactive | Canada | 11-25 |
 | **C$40k–50k** | [Patient Care Receptionist (Remote)](https://jobs.ashbyhq.com/sailorhealth/0925ca23-e1f0-4962-8c71-ea7177a6f568) | Sailor Health | Canada | 11-25 |
 | **C$40k–50k** | [Care Concierge (Remote)](https://jobs.ashbyhq.com/sailorhealth/273f9d66-c9b3-4760-bd46-6071abe7778b) | Sailor Health | Canada | 11-25 |
-| **$230k–270k** | [Staff Compliance Engineer](https://jobs.ashbyhq.com/livekit/4e92b53c-85bf-40a7-ab3f-5dd6e4cf3362) | LiveKit | United States, Canada | 11-24 |
 | **$139k–225k** | [Senior Manager, Payroll Operations](https://jobs.ashbyhq.com/wrapbook/47d24533-8483-4da1-97e4-326b4d26e8aa) | Wrapbook | Canada, United States | 11-24 |
 | **$110k–221k** | [Sr. MarTech Specialist, Attribution & Performance](https://jobs.ashbyhq.com/kraken.com/01818370-ec67-471f-b9e8-e401969258d9) | Kraken | United States, Canada | 11-24 |
 | **$167k–208k** | [Senior Detection and Response Engineer](https://job-boards.greenhouse.io/mercury/jobs/6270715004) | Mercury | United States, Canada | 11-24 |
@@ -559,16 +574,13 @@
 | **C$229k–242k** | [Staff Software Engineer, Developer Experience](https://instacart.careers/job/?gh_jid=8415557) | Instacart | Canada | 11-24 |
 | **C$200k–240k** | [Accounts Payable Manager](https://jobs.ashbyhq.com/cohere/03cd844a-ab8d-42f0-b1f6-4b933ee7859e) | Cohere | United States, Canada | 11-24 |
 | **C$150k–200k** | [Legal Engineer](https://jobs.ashbyhq.com/spellbook.com/60fb1d2e-69f2-4103-a6de-fa4c912d1082) | Spellbook | Canada | 11-24 |
-| **C$114k–191k** | [Software Engineer II](https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814) | Samsara | Canada | 11-24 |
 | **C$173k–190k** | [Mid-Market Account Executive - Canada](https://www.samsara.com/company/careers/roles/8414804?gh_jid=8414804) | Samsara | Canada | 11-24 |
 | **C$156k–184k** | [Lead Product Designer - Incubator](https://jobs.ashbyhq.com/surveymonkey/64857f1e-f183-4c90-9d42-b1acd6de3d15) | SurveyMonkey | Canada | 11-24 |
 | **$105k–122k** | [Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8415048) | Customer.io | Americas | 11-24 |
 | **C$121k–173k** | [Specialist Account Executive - ZT Branch](https://job-boards.greenhouse.io/zscaler/jobs/5241323007) | Zscaler | Canada | 11-24 |
 | **C$155k–170k** | [Senior Manager, Controller](https://jobs.ashbyhq.com/rewind/c68f34f2-242f-4af3-8db6-73455f6d5040) | Rewind | Canada | 11-24 |
 | **C$135k–169k** | [Principal Data Engineer](https://jobs.lever.co/pointclickcare/417595c0-0463-4079-8530-debbeeb9e561) | PointClickCare | Canada | 11-24 |
-| **C$126k–163k** | [Sr. Software Engineer I](https://www.samsara.com/company/careers/roles/8412863?gh_jid=8412863) | Samsara | Canada | 11-24 |
 | **C$128k–157k** | [Legal Solutions Architect, Post Sales](https://jobs.ashbyhq.com/spellbook.com/1c82192d-13da-4d13-a382-e62338e488e3) | Spellbook | Canada | 11-24 |
-| **C$130k–150k** | [Product Manager (Payments)](https://job-boards.greenhouse.io/cardata/jobs/4516659009) | Cardata | Canada | 11-24 |
 | **C$135k–145k** | [Technical Project Manager III](https://jobs.ashbyhq.com/bankjoy/2b740644-9a56-4cd3-b6f0-7ef94f7846f4) | Bankjoy | Canada | 11-24 |
 | **C$135k–145k** | [Product Manager III](https://jobs.ashbyhq.com/bankjoy/5eda6f29-79be-4b61-970e-00d376004d4a) | Bankjoy | Canada | 11-24 |
 | **C$110k–140k** | [Lead Programmer / Programmeur(-euse) principal(e) - C++](https://apply.workable.com/j/20A6D9F64E) | Smoking Gun Interactive | Canada | 11-24 |
@@ -580,25 +592,3 @@
 | **$65k–70k** | [Account Executive](https://jobs.ashbyhq.com/HighlightTA/510b7690-3901-4d18-8847-7d71a3ce16a1) | HighlightTA | United States, Canada | 11-24 |
 | **C$70k–90k** | [Programmer / Programmeur(-euse) - C++](https://apply.workable.com/j/03F466C156) | Smoking Gun Interactive | Canada | 11-24 |
 | **C$50k–70k** | [UI Artist (Implementor)](https://apply.workable.com/j/313B19E82B) | Smoking Gun Interactive | Canada | 11-24 |
-| **$170k–220k** | [Web SDK Engineer](https://jobs.ashbyhq.com/sardine/192008b1-8041-441c-9182-ef90e03531af) | Sardine | United States, Poland, Canada | 11-23 |
-| **$170k–220k** | [Mobile SDK Engineer](https://jobs.ashbyhq.com/sardine/608df249-9777-4149-8fd2-5e3130c760a4) | Sardine | United States, Canada | 11-23 |
-| **$144k–211k** | [Staff Technical Project Manager, Finance](https://jobs.ashbyhq.com/super.com/1009d35e-1c80-4b0a-ae7c-6dc5023aaa06) | Super.com | Canada, United States | 11-23 |
-| **$137k–197k** | [Tax Lead, Nino](https://jobs.ashbyhq.com/cointracker/cd2844ac-1f52-4feb-8b9c-a55d922c152a) | CoinTracker | United States, Canada | 11-23 |
-| **$149k–186k** | [Principal Product Manager - Messaging, SMS (AI-First)](https://job-boards.greenhouse.io/constantcontact/jobs/8384239) | Constant Contact | United States, Canada | 11-23 |
-| **$105k–171k** | [Senior Tax Administrator I](https://jobs.ashbyhq.com/wrapbook/ef118ec0-a363-4751-8645-a09dc83577a1) | Wrapbook | Canada, United States | 11-23 |
-| **C$154k–236k** | [Senior Software Engineer -Full-stack Cloud Operations](https://job-boards.greenhouse.io/tanium/jobs/8407108) | Tanium | Canada | 11-23 |
-| **$85k–140k** | [Finance Systems Senior Analyst](https://jobs.ashbyhq.com/cohere/bb10d507-b8ca-4c48-a137-333b710b6908) | Cohere | United States, Canada | 11-23 |
-| **C$150k–200k** | [Full Stack Engineer](https://jobs.ashbyhq.com/3y-health/4f939b30-7c60-4634-b185-463b073fcf5d) | 3Y Health | Canada | 11-23 |
-| **C$150k–200k** | [Founding Engineer](https://jobs.ashbyhq.com/3y-health/af341a2d-2ca4-48b2-9912-64dd24bdb73f) | 3Y Health | Canada | 11-23 |
-| **C$150k–200k** | [Full Stack AI Engineer](https://jobs.ashbyhq.com/3y-health/40de167b-30fa-4cf4-ab5e-bdb5d1f06e94) | 3Y Health | Canada | 11-23 |
-| **C$150k–200k** | [Member of Technical Staff](https://jobs.ashbyhq.com/3y-health/5b78d42c-23fa-4af5-9b21-0ea8965bdcc3) | 3Y Health | Canada | 11-23 |
-| **C$150k–200k** | [Senior Software Engineer](https://jobs.ashbyhq.com/3y-health/fe01e4ec-a4f2-4020-87a3-0ffe6d93c437) | 3Y Health | Canada | 11-23 |
-| **$90k–110k** | [Senior Compliance Analyst](https://job-boards.greenhouse.io/lithic/jobs/6268572004) | Lithic | United States, Canada | 11-23 |
-| **$95k–110k** | [Senior Field Marketing Manager](https://jobs.ashbyhq.com/oyster/f7084085-2985-47fc-b3e7-f8bd9fc6ff0f) | Oyster | North America, United States | 11-23 |
-| **C$130k–150k** | [Full-Stack Software Engineer, Integrations](https://job-boards.greenhouse.io/cardata/jobs/4516708009) | Cardata | Canada | 11-23 |
-| **C$120k–150k** | [Senior Data Engineer](https://jobs.ashbyhq.com/datatonic/8ae13f6a-853e-45b6-ad12-e9444109787b) | Datatonic | Canada | 11-23 |
-| **C$119k–148k** | [(Canada) Manager, Professional Services](https://jobs.lever.co/pointclickcare/6526fc85-7320-4d6d-adce-5be5e1c1e198) | PointClickCare | Canada | 11-23 |
-| **$80k–100k** | [Mid-Market Implementation Manager](https://jobs.ashbyhq.com/Kojo/f2307d14-0030-4c36-acd0-cd490271f13f) | Kojo | Canada | 11-23 |
-| **C$102k–120k** | [Customer Success Manager](https://jobs.ashbyhq.com/spellbook.com/50537b74-bef1-41a1-bc1e-a3fc67cce588) | Spellbook | Canada | 11-23 |
-| **C$74.3k–119k** | [Technical Account Manager](https://job-boards.greenhouse.io/axon/jobs/8200521003) | Axon | Canada | 11-23 |
-| **$500–1,500/month** | [Health Navigator, Registered Nurse (Sprout Family Health)](https://apply.workable.com/j/A7790D9FB8) | Tall Tree Health | Canada | 11-23 |
