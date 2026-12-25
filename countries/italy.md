@@ -1,11 +1,15 @@
 # Remote jobs open to people in: Italy
 
-80 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+83 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
+| **$42.5k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a) | WeTravel | Italy | 12-24 |
+| **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
+| **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
+| **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
-| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **C$170k–230k** | [Senior Software Engineer, Database](https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf) | InfluxData | United States, United Kingdom, Italy | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
@@ -83,4 +87,3 @@
 | **€90k–115k** | [Senior Data Scientist - Research EU/UK (m/f/x)](https://makersite.io/o/senior-data-scientist-research-euuk-mfx-1) | Makersite | EU, United Kingdom | 11-26 |
 | **$15.6/hour** | [Sterrennacht Catalan - Audio Transcription Generalist](https://jobs.lever.co/weloglobal/d8a9c8c8-160f-4205-bd5a-6773cbc77484) | Welo Global | Spain, Andorra, France +1 | 11-26 |
 | **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |
-| **€90k–115k** | [Partner Account Director, South EMEA](https://jobs.ashbyhq.com/illumio/6a00beee-6e99-49b7-a2cb-bf78ca827257) | Illumio | Italy | 11-24 |

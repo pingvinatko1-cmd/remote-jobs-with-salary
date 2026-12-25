@@ -1,18 +1,22 @@
 # Remote jobs open to people in: Germany
 
-121 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+118 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
+| **€42k–60k** | [Implementierungsspezialist:in - in Berlin](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-berlin) | Momo Medical | Germany | 12-24 |
+| **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **€100k–200k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/c237dcf2-c39a-41a4-b3fd-c4604a613a8d) | Veeva | Germany | 12-23 |
+| **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **€120k–140k** | [Evangelist](https://www.asana.com/jobs/apply/8512417?gh_jid=8512417) | Asana | Germany | 12-23 |
+| **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
 | **€69k–92k** | [Senior Decision Scientist - Pricing (m/f/x)](https://jobs.lever.co/finn/8d489087-b8e1-489d-8232-8198d4787178) | FINN | Germany | 12-23 |
 | **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d)](https://nachhilfeunterricht.teamtailor.com/jobs/8940017-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d) | Nachhilfeunterricht | Germany | 12-23 |
 | **€20–40/hour** | [Online University Tutor – Help Students Prepare for Winter Semester Exams](https://nachhilfeunterricht.teamtailor.com/jobs/8939934-online-university-tutor-help-students-prepare-for-winter-semester-exams) | Nachhilfeunterricht | Germany | 12-23 |
 | **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d) / Remote & flexible Zeiteinteilung](https://nachhilfeunterricht.teamtailor.com/jobs/8939897-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d-remote-flexible-zeiteinteilung) | Nachhilfeunterricht | Austria, Germany | 12-23 |
-| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
 | **€3,000–4,500/month** | [Client Success Manager Germany](https://jobs.floryn.com/o/client-success-manager-germany-mwd) | Floryn | Germany | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€70.6k–111k** | [Enterprise Account Executive – Banking (DACH)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
@@ -118,10 +122,3 @@
 | **€90k–115k** | [Senior Data Scientist - Research EU/UK (m/f/x)](https://makersite.io/o/senior-data-scientist-research-euuk-mfx-1) | Makersite | EU, United Kingdom | 11-26 |
 | **€60k–75k** | [Organic Growth & Content Manager](https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058) | Cosuno | Germany | 11-26 |
 | **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |
-| **€100k–160k** | [Strategic Partner Manager - EMEA](https://jobs.ashbyhq.com/hivemq/cd9b676f-45d9-4857-b197-0cd020cdb370) | HiveMQ | Germany, United Kingdom | 11-24 |
-| **€80k–140k** | [Associate Director of Field Marketing - Quality Cloud - Europe](https://jobs.lever.co/veeva/c652b33b-122b-4b30-906d-da62c841a8bf) | Veeva | Germany | 11-24 |
-| **€70k–90k** | [GTM & Growth Engineer](https://jobs.ashbyhq.com/cosuno/3528bf5b-1de7-4760-8e9e-6a466520fb86) | Cosuno | Germany | 11-24 |
-| **€65k–85k** | [Senior CRM & Lifecycle Manager](https://jobs.ashbyhq.com/cosuno/5a2b4a65-6be5-408c-90a1-e441b70eb24c) | Cosuno | Germany | 11-24 |
-| **€20–40/hour** | [Persian Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8788200-persian-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 11-24 |
-| **€20–40/hour** | [Extracurricular Programming Teacher – Academic Year 2026–2027](https://nachhilfeunterricht.teamtailor.com/jobs/8788110-extracurricular-programming-teacher-academic-year-2026-2027) | Nachhilfeunterricht | Germany | 11-24 |
-| **€20–35/hour** | [Work from home as Online Primary School Tutor - Part Time](https://nachhilfeunterricht.teamtailor.com/jobs/8788010-work-from-home-as-online-primary-school-tutor-part-time) | Nachhilfeunterricht | Germany | 11-24 |

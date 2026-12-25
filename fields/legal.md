@@ -1,9 +1,15 @@
 # Remote jobs: Legal
 
-124 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+124 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$160k–190k** | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson & Mendes LLP | United States | 12-25 |
+| **$263k–318k** | [Associate General Counsel, Life Sciences Division](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5518869008) | Datavant | United States | 12-24 |
+| **$105k–150k** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/546536c7-c182-4e6f-9c06-a1215333210a) | Jerry.ai | Canada, United States | 12-24 |
+| **$80k–110k** | [Legal Associate, Commercial (Insurtech, Remote)](https://jobs.ashbyhq.com/Jerry.ai/5019e4e2-44ea-422c-9847-e0e2bde7ee48) | Jerry.ai | Canada, United States | 12-24 |
+| **$65k–90k** | [Legal Analyst, Operations & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/bf4f0f46-dea7-4f2f-ad5a-040ee0b683b4) | Jerry.ai | Canada, United States | 12-24 |
+| **$65k–90k** | [Legal Operations Associate, Compliance & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/969979b4-bff8-4828-b8b1-822426f7ca93) | Jerry.ai | Canada, United States | 12-24 |
 | **$243k–312k** | [Senior Corporate Counsel](https://jobs.ashbyhq.com/delinea/bfa6e757-5852-4d1b-bfa9-5f3690a70f65) | Delinea | United States | 12-23 |
 | **$230k–311k** | [Director, R & D Counsel](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6305854004) | Definium Therapeutics | Country not stated | 12-23 |
 | **$220k–270k** | [Associate General Counsel](https://jobs.ashbyhq.com/acquisition/6cd24206-f3ee-4718-88ce-c6fd2db745bc) | Acquisition.com | United States | 12-23 |
@@ -15,11 +21,8 @@
 | **$240k–280k** | [Associate General Counsel](https://jobs.ashbyhq.com/jump-app/f6793223-5c22-4e00-8830-331857722a02) | Jump | Country not stated | 12-21 |
 | **$149k–224k** | [Managing Counsel, Director of Contracts](https://job-boards.greenhouse.io/precisionaq/jobs/6303889004) | Precision AQ | United States | 12-21 |
 | **$110k–170k** | [Associate Attorney](https://segal-mccambridge.breezy.hr/p/5b3d778331e3-associate-attorney) | Segal McCambridge | United States | 12-21 |
-| **$105k–150k** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/d8b31dbd-31ee-40de-8fe9-b92ef9f37800) | Jerry.ai | Canada, United States | 12-21 |
 | **$110k–135k** | [Senior Counsel](https://swyft-filings.breezy.hr/p/a38aebf38af7-senior-counsel) | 360 Legal (A Family of Brands) | Country not stated | 12-21 |
 | **$80k–135k** | [Family Law Senior Paralegal](https://reel-father-s-rights.breezy.hr/p/1a8a9aaf2b58-family-law-senior-paralegal) | Reel Fathers Rights | United States | 12-21 |
-| **$65k–90k** | [Legal Analyst, Operations & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/04578aa5-e80c-4e30-a87f-31276bdaa30f) | Jerry.ai | Canada, United States | 12-21 |
-| **$65k–90k** | [Legal Operations Associate, Compliance & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/48414895-9409-4553-ae73-705f1af59ae5) | Jerry.ai | Canada, United States | 12-21 |
 | **$118k–140k** | [Corporate & Securities Paralegal](https://job-boards.greenhouse.io/upwork/jobs/8238862003) | Upwork | Country not stated | 12-18 |
 | **$105k–130k** | [Senior Staff Attorney, Pregnancy & Postpartum Workplace Rights](https://uclawsf.breezy.hr/p/26e4501dd6aa-senior-staff-attorney-pregnancy-postpartum-workplace-rights) | UC Law SF | United States | 12-18 |
 | **$92.2k–104k** | [Legal Enterprise Risk & Compliance Manager - U.S. Based Remote Opportunity](https://apply.workable.com/j/9F49BB4152) | Common App | United States | 12-18 |
@@ -29,7 +32,6 @@
 | **$214k–315k** | [Senior Corporate Counsel, Cybersecurity](https://job-boards.greenhouse.io/doordashusa/jobs/8496930) | DoorDash USA | United States | 12-17 |
 | **$188k–282k** | [Senior Counsel](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8986049002) | Adaptive Biotechnologies | Country not stated | 12-17 |
 | **$95k–110k** | [Paralegal, Litigation](https://jobs.ashbyhq.com/hims-and-hers/ddcb5d9a-ee93-459e-96cc-c9ea14d682bc) | Hims & Hers | United States | 12-17 |
-| **$80k–110k** | [Legal Associate, Commercial (Insurtech, Remote)](https://jobs.ashbyhq.com/Jerry.ai/aab3932c-4f49-455a-8bde-506b00b0b33e) | Jerry.ai | Canada, United States | 12-17 |
 | **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-17 |
 | **$105k** | [Budgets and Contracts Manager](https://job-boards.greenhouse.io/headlandsresearch/jobs/4558396009) | Headlands Research | Country not stated | 12-17 |
 | **$83k–92k** | [Contract Specialist – EMR Modernization](https://mcdglobalhealth.recruitee.com/o/contract-specialist-emr-modernization) | MCD Global Health | Country not stated | 12-17 |
@@ -70,7 +72,6 @@
 | **$4–5/hour** | [Legal Case Manager](https://apply.workable.com/j/7B534DCFEE) | Bush & Bush Law Group | Country not stated | 12-10 |
 | **$200k–250k** | [Associate General Counsel](https://jobs.ashbyhq.com/atticus/ad4d295b-70ec-42f3-8a7f-e64a68f19189) | Atticus | Country not stated | 12-09 |
 | **$170k–225k** | [Sr. Counsel](https://jobs.ashbyhq.com/atticus/884c7899-3286-4f37-8365-3faf431fe994) | Atticus | Country not stated | 12-09 |
-| **$160k–190k** | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5507207008) | Tyson & Mendes LLP | United States | 12-09 |
 | **$172k–182k** | [Corporate Legal Manager](https://instacart.careers/job/?gh_jid=8465330) | Instacart | United States | 12-09 |
 | **$231k–244k** | [Ads Counsel](https://instacart.careers/job/?gh_jid=8465037) | Instacart | United States | 12-08 |
 | **$102k–152k** | [Paralegal](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8969411002) | Adaptive Biotechnologies | Country not stated | 12-08 |
@@ -124,7 +125,6 @@
 | **$85k–115k** | [Corporate & Intellectual Property (IP) Paralegal](https://job-boards.greenhouse.io/comfrt/jobs/4523059009) | Comfrt | Country not stated | 11-30 |
 | **$235k–316k** | [Senior Associate General Counsel, Labor, Employment, Medical Staff & Litigation](https://jobs.lever.co/includedhealth/f635450a-e326-4916-8669-9cec0c62a4ae) | Included Health | Country not stated | 11-25 |
 | **$218k–300k** | [Lead Product Counsel (AI, Data & Privacy)](https://job-boards.greenhouse.io/postscript/jobs/8962991002) | Postscript | Country not stated | 11-25 |
-| **$225k–265k** | [Head of Legal](https://jobs.ashbyhq.com/bluedot/72274ed7-66f0-43c6-b04a-5d44542ee671) | BlueDot Impact | United States, United Kingdom | 11-25 |
 | **$190k–250k** | [Director of Legal Affairs (WMP)](https://apply.workable.com/j/822F954FA6) | with WM Partners' Portfolio Companies | United States | 11-25 |
 | **$118k–130k** | [Contracts Manager](https://jobs.lever.co/saviynt/173e2687-88d0-43f7-b51c-251fd5f16848) | Saviynt | United States | 11-25 |
 | **$2,300–2,500/month** | [Litigation Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/96082F0A55) | Briefcase Legal Support | Peru | 11-25 |

@@ -1,9 +1,18 @@
 # Remote jobs: Product
 
-229 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+231 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$195k–240k** | [Principal Technical Product Manager, Clinical Decision Support](https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4) | Aledade | United States | 12-24 |
+| **$162k–210k** | [Senior Technical Product Manager, Patient Identity Management](https://jobs.lever.co/aledade/03b17792-9b06-4eae-b878-68aa5cb82b17) | Aledade | United States | 12-24 |
+| **$160k–210k** | [Senior Product Manager, Retention (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/e567cdf8-5348-403a-a5d7-8e7ff07db73f) | Jerry.ai | United States | 12-24 |
+| **$180k–210k** | [Product Director – Home](https://job-boards.greenhouse.io/comfrt/jobs/4568703009) | Comfrt | Country not stated | 12-24 |
+| **$139k–180k** | [Technical Product Manager, Data Acquisition & Egress](https://jobs.lever.co/aledade/ba9ff8b4-d3c8-46f8-9e41-c7d5b4e167e3) | Aledade | United States | 12-24 |
+| **$139k–180k** | [Technical Product Manager, EHR Rules Engine](https://jobs.lever.co/aledade/041cb5c4-80b9-4d2a-ad9c-fde11aed6779) | Aledade | United States | 12-24 |
+| **$140k–180k** | [Product Manager II, Core Product](https://jobs.ashbyhq.com/Jerry.ai/471af484-8386-4a80-8028-ae3d52ba8025) | Jerry.ai | United States | 12-24 |
+| **$132k–166k** | [Sr. Product Manager - Revenue Cycle Management](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e) | PointClickCare | United States | 12-24 |
+| **$120k–160k** | [Senior Product Manager – Pet Apparel & Supplies](https://job-boards.greenhouse.io/comfrt/jobs/4568740009) | Comfrt | Country not stated | 12-24 |
 | **$144k–202k** | [Senior Product Manager](https://jobs.ashbyhq.com/1password/bc596750-1822-40d6-98d1-8c4ed926027c) | 1Password | United States, Canada | 12-23 |
 | **$135k–176k** | [Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)](https://job-boards.greenhouse.io/smartsheet/jobs/8512098) | Smartsheet | United States | 12-23 |
 | **$115k–140k** | [Product Manager, Payments](https://jobs.ashbyhq.com/HighlightTA/6a3d5211-f397-42f4-8adc-3cc9cc432741) | HighlightTA | United States | 12-23 |
@@ -35,8 +44,6 @@
 | **$122k–173k** | [Senior/ Principal Product Manager](https://job-boards.greenhouse.io/navapbc/jobs/4540258009) | Nava | Country not stated | 12-21 |
 | **C$194k–236k** | [Senior/Principal Product Manager - Consumer](https://instacart.careers/job/?gh_jid=8506347) | Instacart | Canada | 12-21 |
 | **$110k–160k** | [Senior Product Manager, Clinical Quality](https://reveleer.breezy.hr/p/21bcff2ad9d1-senior-product-manager-clinical-quality) | Reveleer | United States | 12-21 |
-| **$160k–210k** | [Senior Product Manager, Retention (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/3668c008-f6a8-4633-92a5-a02b007ae677) | Jerry.ai | United States | 12-19 |
-| **$140k–180k** | [Product Manager II, Core Product](https://jobs.ashbyhq.com/Jerry.ai/e3747384-8903-40a4-a058-87772ff85be5) | Jerry.ai | United States | 12-19 |
 | **$265k–331k** | [Staff Product Manager, Prescribers](https://jobs.ashbyhq.com/headway/9128c189-029c-416d-a360-ad2c4fa7e7ee) | Headway | Country not stated | 12-18 |
 | **$239k–299k** | [Staff Product Manager - Benefits](https://job-boards.greenhouse.io/mercury/jobs/6301339004) | Mercury | United States, Canada | 12-18 |
 | **$230k–290k** | [Staff Product Manager, Open Banking](https://job-boards.greenhouse.io/affirm/jobs/8237469003) | Affirm | United States | 12-18 |
@@ -199,8 +206,8 @@
 | **$170k–210k** | [Senior Product Manager, GPX](https://jobs.ashbyhq.com/junipersquare/001c1727-ca24-4a8e-beaa-2fd9e5df1d21) | Juniper Square | United States | 12-01 |
 | **$177k–205k** | [Senior Product Manager, Authoring](https://job-boards.greenhouse.io/pathstream/jobs/8221094003) | Pathstream | Country not stated | 12-01 |
 | **$160k–205k** | [Senior Product Manager](https://jobs.ashbyhq.com/ascertain/e6be1760-d17e-4270-bd0b-1194926c56f7) | Ascertain | Country not stated | 12-01 |
-| **$160k–200k** | [Staff Product Manager](https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc) | Clarium | United States | 12-01 |
 | **$120k–200k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/32e771ef-646e-44d1-a3d0-0d3498add81c) | Veeva | United States | 12-01 |
+| **$160k–200k** | [Staff Product Manager](https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc) | Clarium | United States | 12-01 |
 | **$120k–190k** | [Senior Product Manager](https://jobs.ashbyhq.com/Vetcove/ab52e312-c206-4a8f-8fa2-7a2be5bafbe7) | Vetcove | Country not stated | 12-01 |
 | **$140k–160k** | [Senior Product Manager- Clinical Intelligence](https://reveleer.breezy.hr/p/af4b2e0855a8-senior-product-manager-clinical-intelligence) | Reveleer | United States | 12-01 |
 | **C$130k–180k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/57db602c-5666-4214-a891-5a193eeebb2b) | Veeva | Canada | 12-01 |
@@ -227,9 +234,4 @@
 | **$110k–221k** | [Sr Product Manager - Retention](https://jobs.ashbyhq.com/kraken.com/d4d961c3-f4cb-4baa-a846-be3e527bd8fa) | Kraken | United States | 11-25 |
 | **$185k–195k** | [Group Product Manager, Investor Experience](https://job-boards.greenhouse.io/yipitdata/jobs/8264908) | YipitData | United States | 11-25 |
 | **$120k–160k** | [Senior Product Manager](https://job-boards.greenhouse.io/careaccess/jobs/4523638009) | Care Access | United States | 11-25 |
-| **$125k–150k** | [Product Manager](https://jobs.ashbyhq.com/Authorium/aea9e78d-ce9b-4462-bcf8-83fd1bcae352) | Authorium | United States | 11-25 |
 | **£50k–70k** | [Senior Product Owner](https://job-boards.greenhouse.io/nmi/jobs/5493463008) | NMI | United Kingdom | 11-25 |
-| **$175k–240k** | [Senior Staff Product Manager (Remote)](https://job-boards.greenhouse.io/terzo/jobs/4520308009) | Terzo | United States | 11-24 |
-| **$200k–235k** | [Product Manager, EMR Platform](https://jobs.ashbyhq.com/hims-and-hers/aac209a3-493c-4e90-b1e6-d7437a54bd1b) | Hims & Hers | United States | 11-24 |
-| **$155k–170k** | [Product Manager](https://job-boards.greenhouse.io/aegisventures/jobs/4731947006) | Aegis Ventures | United States | 11-24 |
-| **C$135k–145k** | [Product Manager III](https://jobs.ashbyhq.com/bankjoy/5eda6f29-79be-4b61-970e-00d376004d4a) | Bankjoy | Canada | 11-24 |

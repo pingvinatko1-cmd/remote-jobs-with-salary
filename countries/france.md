@@ -1,13 +1,16 @@
 # Remote jobs open to people in: France
 
-85 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+88 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
+| **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **€90k–190k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/f3797225-261c-4c05-afb6-9c8845b56b8b) | Veeva | France | 12-23 |
+| **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
+| **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **€67.5k–94k** | [Solutions Architect](https://job-boards.greenhouse.io/algolia/jobs/6279733004) | Algolia | France | 12-23 |
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
-| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€127k–150k** | [Senior Solutions Engineer / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) | Grafana Labs | France | 12-21 |
@@ -39,8 +42,8 @@
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
-| **€80k–160k** | [Security Engineer](https://jobs.ashbyhq.com/joko/7f74d68e-66ba-4605-81ad-ac1f77dc10ae) | Joko | France, Spain | 12-14 |
-| **€80k–160k** | [Platform Engineer](https://jobs.ashbyhq.com/joko/d687c763-2eb5-4a76-991a-7fef251b65ce) | Joko | France, Spain | 12-14 |
+| **€80k–160k** | [Software Engineer, Product Security](https://jobs.ashbyhq.com/joko/7f74d68e-66ba-4605-81ad-ac1f77dc10ae) | Joko | France, Spain | 12-14 |
+| **€80k–160k** | [Software Engineer, Platform](https://jobs.ashbyhq.com/joko/d687c763-2eb5-4a76-991a-7fef251b65ce) | Joko | France, Spain | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Europe)](https://jobs.ashbyhq.com/everai/06aa13bd-85dc-4a82-b82f-bc7551c86475) | EverAI | Europe | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - France)](https://jobs.ashbyhq.com/everai/63569751-26de-4e06-bf1b-a8e295ca2633) | EverAI | France | 12-14 |

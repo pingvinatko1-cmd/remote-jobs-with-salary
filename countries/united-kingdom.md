@@ -1,17 +1,22 @@
 # Remote jobs open to people in: United Kingdom
 
-194 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+194 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
+| **$40k–70k** | [Program Manager, Shop Builder](https://jobs.lever.co/xsolla/efdc3f6a-3eed-4460-a260-038f28efcf47) | Xsolla | United Kingdom | 12-24 |
+| **£29.8k–32.5k** | [Client Liaison Manager (Rehabilitation Case Management)](https://healthcaremanagement-1748525036.teamtailor.com/jobs/8944140-client-liaison-manager-rehabilitation-case-management) | Health & Care Management LTD (HCML) | United Kingdom | 12-24 |
+| **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **£198k–237k** | [Senior Solutions Engineer, Enterprise](https://job-boards.greenhouse.io/tailscale/jobs/4766955005) | Tailscale | United Kingdom | 12-23 |
 | **$250k–300k** | [Senior Account Executive – B2B High‑Ticket Closer (Remote)](https://gno-partners.breezy.hr/p/88775600a00c-senior-account-executive-b2b-high-ticket-closer-remote) | GNO Partners | United States, United Kingdom, Canada | 12-23 |
 | **€150k–200k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72) | Stuut | United Kingdom | 12-23 |
+| **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **£100k–112k** | [Senior Account Executive](https://syndigo.com/open-positions/?gh_jid=6306441004) | Syndigo | United Kingdom | 12-23 |
+| **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **€69.6k–120k** | [Talent Operations & Enablement Partner](https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d) | n8n | Germany, Estonia, Latvia +17 | 12-23 |
 | **£72.2k–94.2k** | [Technical Account Manager, EMEA](https://job-boards.greenhouse.io/spycloud/jobs/8242515003) | SpyCloud | United Kingdom | 12-23 |
 | **£55k–65k** | [AI Clinical Application Specialist, UK&I](https://deephealth.recruitee.com/o/ai-clinical-application-specialist-uki) | DeepHealth | United Kingdom | 12-23 |
-| **£37k–59k** | [Customer Support Escalation Specialist](https://job-boards.greenhouse.io/distrokid/jobs/4552213009) | DistroKid | Europe, Latin America, United Kingdom | 12-23 |
 | **£31.2k–35.8k** | [Community Coordinator - Engagement (Scotland Code Club)](https://apply.workable.com/j/DB15470DCD) | Raspberry Pi Foundation | United Kingdom | 12-23 |
 | **£75k–150k** | [Founding Forward Deployed Engineer, Europe](https://jobs.ashbyhq.com/siftstack/df53dc83-4139-48a6-a613-9013bc967e12) | Sift Stack | United Kingdom | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
@@ -118,7 +123,7 @@
 | **$9,000–10.5k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/cff3940f-9c8e-4b91-8d90-dc2c3711f2e2) | Wing Assistant | United Kingdom | 12-09 |
 | **$9,000–10.5k/month** | [Strategic Initiatives Lead – Office of the CEO](https://jobs.lever.co/getwingapp/7b114b87-a8d4-4ccd-9301-ea3b3e9d9f97) | Wing Assistant | United Kingdom | 12-09 |
 | **$9,000–10.5k/month** | [Strategy & Operations Lead](https://jobs.lever.co/getwingapp/53d75929-bfa4-4844-8f46-224e1d4c0ce9) | Wing Assistant | United Kingdom | 12-09 |
-| **£65k–80k** | [Sales Manager (Motor Dealers)](https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8978515002) | Tandem Bank | United Kingdom | 12-09 |
+| **£65k–80k** | [Sales Manager (Motor Dealers)](https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8978517002) | Tandem Bank | United Kingdom | 12-09 |
 | **€60k–90k** | [Senior Product Engineer (GCP)](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a) | LocalStack | Spain, Poland, Portugal +1 | 12-09 |
 | **$75k–83k** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059211101) | Public Library of Science | United Kingdom, United States | 12-09 |
 | **£35k–40k** | [Project Manager, Wind Operations (United Kingdom)](https://skyspecs.breezy.hr/p/00c99c58e5f0-project-manager-wind-operations-united-kingdom) | SkySpecs | United Kingdom | 12-09 |
@@ -189,12 +194,7 @@
 | **$130k–170k** | [Engineering Manager](https://jobs.ashbyhq.com/siena/d978919a-c34f-4465-96f2-66b8277df894) | Siena AI | Europe, Portugal, Poland +4 | 11-26 |
 | **€100k–115k** | [Customer Success Engineer](https://jobs.ashbyhq.com/vClusterLabs/b071e601-0352-42c5-aa35-5597fd7a044d) | vCluster Labs | EMEA | 11-26 |
 | **€90k–115k** | [Senior Data Scientist - Research EU/UK (m/f/x)](https://makersite.io/o/senior-data-scientist-research-euuk-mfx-1) | Makersite | EU, United Kingdom | 11-26 |
-| **$225k–265k** | [Head of Finance](https://jobs.ashbyhq.com/bluedot/47959970-15c9-4e18-85e2-7d0c9380c857) | BlueDot Impact | United States, United Kingdom | 11-25 |
-| **$225k–265k** | [Head of Legal](https://jobs.ashbyhq.com/bluedot/72274ed7-66f0-43c6-b04a-5d44542ee671) | BlueDot Impact | United States, United Kingdom | 11-25 |
-| **$225k–265k** | [Head of People](https://jobs.ashbyhq.com/bluedot/cdf4d0a9-0213-482a-94c7-5179917ec3e7) | BlueDot Impact | United States, United Kingdom | 11-25 |
 | **£99k–140k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/blitzy/4f487357-948c-4441-a158-bb73e460e6b0) | Blitzy | United Kingdom | 11-25 |
 | **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |
 | **£50k–70k** | [Senior Product Owner](https://job-boards.greenhouse.io/nmi/jobs/5493463008) | NMI | United Kingdom | 11-25 |
 | **$3,000–4,000/month** | [Video Editor at AIOS — Remote, $3,000-$4,000/month (contract)](https://jobs.ashbyhq.com/aios/184e0d4c-d575-47ab-9145-cd3345242b7a) | AIOS | United Kingdom | 11-25 |
-| **£119k–198k** | [FDE](https://job-boards.greenhouse.io/tailscale/jobs/4754872005) | Tailscale | United Kingdom | 11-24 |
-| **€100k–160k** | [Strategic Partner Manager - EMEA](https://jobs.ashbyhq.com/hivemq/cd9b676f-45d9-4857-b197-0cd020cdb370) | HiveMQ | Germany, United Kingdom | 11-24 |

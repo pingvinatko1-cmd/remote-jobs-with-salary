@@ -1,10 +1,12 @@
 # Remote jobs: Design
 
-105 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+99 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
+| **$105k–145k** | [Senior Designer – Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568791009) | Comfrt | Country not stated | 12-24 |
+| **$90k–130k** | [Apparel Technical Designer - Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568787009) | Comfrt | Country not stated | 12-24 |
 | **$212k–265k** | [Staff Product Designer, Design Systems](https://jobs.ashbyhq.com/headway/3e71f549-4318-48ff-9be6-57ffc5f3aece) | Headway | Country not stated | 12-23 |
 | **$212k–265k** | [Staff Product Designer, Care Partnerships](https://jobs.ashbyhq.com/headway/cac935f2-d86c-4d9b-ac62-e16e127dd2fe) | Headway | Country not stated | 12-23 |
 | **$180k–225k** | [Senior Product Designer, Patient Growth](https://jobs.ashbyhq.com/headway/946817b1-b706-4a02-9ead-973435789d70) | Headway | Country not stated | 12-23 |
@@ -39,8 +41,8 @@
 | **$189k–236k** | [Product Design Manager: Networking & Console](https://job-boards.greenhouse.io/tailscale/jobs/4765258005) | Tailscale | United States | 12-16 |
 | **$139k–235k** | [Senior UX Designer, Marketing](https://job-boards.greenhouse.io/gitlab/jobs/8987667002) | GitLab | Canada, United States | 12-16 |
 | **C$253k–316k** | [Product Design Manager: Networking & Console](https://job-boards.greenhouse.io/tailscale/jobs/4765249005) | Tailscale | Canada | 12-16 |
-| **$137k–183k** | [User Experience Design Manager](https://job-boards.greenhouse.io/hudl/jobs/8223848) | Hudl | United States | 12-16 |
 | **$146k–183k** | [Product Designer, Aperture](https://job-boards.greenhouse.io/tailscale/jobs/4764947005) | Tailscale | United States | 12-16 |
+| **$137k–183k** | [User Experience Design Manager](https://job-boards.greenhouse.io/hudl/jobs/8223848) | Hudl | United States | 12-16 |
 | **C$196k–245k** | [Product Designer, Aperture](https://job-boards.greenhouse.io/tailscale/jobs/4764951005) | Tailscale | Canada | 12-16 |
 | **$80k–150k** | [Performance Ad Designer, Paid Social](https://jobs.ashbyhq.com/hercules/2c37d950-a273-4d4e-a837-f0dd7aee1d32) | Hercules | North America | 12-16 |
 | **$80k–100k** | [UI/UX Designer](https://jobs.ashbyhq.com/hudu/de96420b-481f-4e5e-819f-677e62c30fb5) | Hudu | United States | 12-16 |
@@ -101,11 +103,3 @@
 | **$140k–175k** | [Lead Product Designer](https://apply.workable.com/j/85D8DE2CE4) | WeatherBug | United States | 11-25 |
 | **$150k–175k** | [Senior Product Designer](https://jobs.ashbyhq.com/welltheory/37de8ad0-ef2a-4ed7-860c-e54ee15d2033) | WellTheory | United States | 11-25 |
 | **C$165k–200k** | [Product Design Manager](https://jobs.ashbyhq.com/maintainx/756e3c64-b1aa-4eda-bdc9-7ba0cad430a6) | MaintainX (An Autodesk Company) | Canada | 11-25 |
-| **C$75k–95k** | [Senior/Principal UX Designer - Talent Pipeline](https://apply.workable.com/j/61BD09F275) | Smoking Gun Interactive | Canada | 11-25 |
-| **$190k–230k** | [Staff Product Designer (US based)](https://job-boards.greenhouse.io/flodesk/jobs/5494075008) | Flodesk | United States | 11-24 |
-| **$162k–225k** | [Senior Product Designer, Growth](https://careers.upstart.com/jobs?gh_jid=8415529) | Upstart | United States | 11-24 |
-| **$174k–205k** | [Lead Product Designer - Incubator](https://jobs.ashbyhq.com/surveymonkey/785c943f-fb1b-47a8-acba-1d40625596ee) | SurveyMonkey | United States | 11-24 |
-| **$112k–144k** | [Senior Content Designer](https://jobs.ashbyhq.com/virtahealth/40f09821-fb32-4edd-b07a-f268bfaa083e) | Virta Health | Country not stated | 11-24 |
-| **C$156k–184k** | [Lead Product Designer - Incubator](https://jobs.ashbyhq.com/surveymonkey/64857f1e-f183-4c90-9d42-b1acd6de3d15) | SurveyMonkey | Canada | 11-24 |
-| **C$85k–115k** | [Learning Designer](https://job-boards.greenhouse.io/correlationone/jobs/6270623004) | Correlation One | Canada | 11-24 |
-| **C$50k–70k** | [UI Artist (Implementor)](https://apply.workable.com/j/313B19E82B) | Smoking Gun Interactive | Canada | 11-24 |

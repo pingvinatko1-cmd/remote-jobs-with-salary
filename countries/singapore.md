@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Singapore
 
-27 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+28 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$100k–130k** | [Web3 Ecosystem Partnerships Lead](https://jobs.lever.co/xsolla/2f52db68-b892-47ea-bfdc-e46a4c55a3de) | Xsolla | China, Taiwan, South Korea +2 | 12-22 |

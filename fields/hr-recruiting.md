@@ -1,9 +1,14 @@
 # Remote jobs: HR & recruiting
 
-153 remote jobs with the salary listed, updated 2026-12-24. [Back to the full list](../README.md)
+150 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **C$215k–250k** | [Talent Attraction & Experience Lead (Contract)](https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a) | Cohere | Canada | 12-24 |
+| **$125k–155k** | [Director, Human Resources & Multi-Site Clinic Operations](https://apply.workable.com/j/63FE22D4B3) | SerenityAG | United States | 12-24 |
+| **$80k–100k** | [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/52e80e97-9831-4a8f-bf49-eb59c5fc52c6) | Jerry.ai | United States, Canada | 12-24 |
+| **$80k–100k** | [People Operations & Compliance Specialist](https://jobs.ashbyhq.com/Jerry.ai/1910aac9-aa5e-473e-9024-08bf99a6bfe4) | Jerry.ai | United States, Canada | 12-24 |
+| **$80k–100k** | [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/954a4fb4-49d9-4c1d-aafd-5aed255e879b) | Jerry.ai | United States, Canada | 12-24 |
 | **$152k–205k** | [GTM Recruiter](https://jobs.ashbyhq.com/render/44c43364-3f66-48b1-a906-35356ff70a53) | Render | United States | 12-23 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
@@ -25,10 +30,8 @@
 | **$70k–90k** | [Divisional Recruiter](https://apply.workable.com/j/7268693672) | Experience Senior Living | United States | 12-21 |
 | **$71.4k–80k** | [Recruiting Manager (1 year Timebound)](https://apply.workable.com/j/4A1461319E) | Evidence Action | United States | 12-21 |
 | **$26–33/hour** | [HR Project Specialist (3 month contract)](https://job-boards.greenhouse.io/judihealth/jobs/5501637008) | Judi Health | Country not stated | 12-21 |
-| **$50k–60k** | [Recruiting Coordinator](https://jobs.ashbyhq.com/talkiatry/31a50354-00d2-4785-b8aa-3192d91a5e32) | Talkiatry | Country not stated | 12-21 |
 | **$55–70/hour** | [Business Recruiter](https://jobs.ashbyhq.com/videa.ai/30cbf93f-12eb-4c68-94e1-206430ae1e68) | Videa | United States | 12-20 |
 | **$190k–252k** | [Director of Talent Acquisition, Production Site Operations](https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007) | Anduril Industries | Country not stated | 12-19 |
-| **$80k–100k** | [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/7a6502de-d500-40ee-b4a0-df55e2719eb5) | Jerry.ai | United States, Canada | 12-19 |
 | **$225k–300k** | [Vice President, Human Resources](https://job-boards.greenhouse.io/precisionaq/jobs/6298521004) | Precision AQ | United States | 12-18 |
 | **$175k–236k** | [Director of Recruiting Operations Consulting](https://jobs.ashbyhq.com/Ashby/2a405d8b-11e8-4337-878a-d11e8ef002c7) | Ashby | United States, Canada | 12-18 |
 | **$122k–179k** | [Recruiter, GTM](https://jobs.ashbyhq.com/rescale/f80701df-80cf-45cd-8465-19edc610bb85) | Rescale | United States | 12-18 |
@@ -64,8 +67,6 @@
 | **$115k–145k** | [Technical & GTM Recruiter](https://jobs.ashbyhq.com/astra/b42bb1ed-f6bb-4ba1-929b-915ff2fd93bb) | Astra | United States | 12-14 |
 | **$110k–130k** | [People Business Partner](https://job-boards.greenhouse.io/karbon/jobs/6292059004) | Karbon | United States | 12-14 |
 | **$100k–110k** | [Talent Acquisition Specialist](https://job-boards.greenhouse.io/electrosoft/jobs/4551021009) | Electrosoft | Country not stated | 12-14 |
-| **$80k–100k** | [People Operations & Compliance Specialist](https://jobs.ashbyhq.com/Jerry.ai/3e0349e8-b5f2-434d-b827-c1200e89ef47) | Jerry.ai | United States, Canada | 12-14 |
-| **$80k–100k** | [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/216bd256-b6b9-4586-8854-9bb506dea961) | Jerry.ai | United States, Canada | 12-14 |
 | **$90k–100k** | [Principal Recruiter, Corporate & Leadership Talent](https://job-boards.greenhouse.io/biermanautismcenters/jobs/4552249009) | Bierman Autism Centers | Country not stated | 12-14 |
 | **€50k–80k** | [People Lead](https://jobs.ashbyhq.com/nebuly/e3a830fc-091f-492e-86e7-44c0281432c8) | Nebuly | Country not stated | 12-14 |
 | **C$50k–55k** | [People & Culture Coordinator (Internship)](https://job-boards.greenhouse.io/cardata/jobs/4551578009) | Cardata | Canada | 12-14 |
@@ -152,8 +153,4 @@
 | **$1,250–2,150/month** | [Recruitment & Market Development Associate - Job Code: 1796073117735](https://apply.workable.com/j/ED0652CE46) | Coconut | Country not stated | 11-30 |
 | **$950–1,100/month** | [People Operations & Performance Associate - Bilingual, Fully Remote](https://apply.workable.com/j/1A17CB1E0B) | Valatam | Country not stated | 11-30 |
 | **$300k–500k** | [VP, Strategic Partnerships - Clinical Trial Recruitment](https://job-boards.greenhouse.io/impiricus/jobs/5494995008) | Impiricus | United States | 11-25 |
-| **$225k–265k** | [Head of People](https://jobs.ashbyhq.com/bluedot/cdf4d0a9-0213-482a-94c7-5179917ec3e7) | BlueDot Impact | United States, United Kingdom | 11-25 |
 | **$160k–180k** | [Director, People Strategy](https://genedx.com/careers/openings?gh_jid=4758511005) | GeneDx | Country not stated | 11-25 |
-| **$150k–180k** | [People Business Partner, GTM](https://jobs.ashbyhq.com/livekit/bae45a6a-bec3-42b2-bb31-5545253f25ed) | LiveKit | United States | 11-24 |
-| **$114k–145k** | [Recruiting Operations Manager](https://job-boards.greenhouse.io/yipitdata/jobs/8304674) | YipitData | United States | 11-24 |
-| **$18–25/hour** | [Associate Talent Manager](https://jobs.ashbyhq.com/pearpop/ef9127ef-c2b8-4000-b440-5e0be4bb5fd1) | Pearpop | United States | 11-24 |
