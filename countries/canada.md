@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Canada
 
-564 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+546 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -137,7 +137,6 @@
 | **C$64k–72k** | [Incident Communications Specialist](https://anovia.breezy.hr/p/64147f149492-incident-communications-specialist) | Anovia | Canada | 12-18 |
 | **C$50k–55k** | [Bilingual Customer Content Specialist](https://job-boards.eu.greenhouse.io/cision/jobs/5082076101) | Cision | Canada | 12-18 |
 | **$340k–415k** | [Engineering Manager, FDE Agentic Platform](https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512) | Cohere | Canada | 12-17 |
-| **$166k–386k** | [Member of Technical Staff, Data Platform](https://jobs.ashbyhq.com/gc-ai/7bb77fc2-ce5d-469f-841b-8b5be75939ab) | GC AI | United States, Canada | 12-17 |
 | **C$364k–520k** | [Director, Trust & Safety](https://jobs.ashbyhq.com/docker/b9b3a768-5162-4f96-8260-3dc0a8c71842) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **C$338k–483k** | [Principal Security Engineer](https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **$210k–310k** | [Staff Data Scientist, Fraud](https://jobs.ashbyhq.com/apollo/f70d3dbf-9267-491a-99d7-291fea625ca1) | Apollo.io | United States, Canada | 12-17 |
@@ -202,7 +201,6 @@
 | **C$80k–100k** | [Office Manager, Administrator, Canada](https://www.revmed.com/careers-list/?gh_jid=8236425003) | Revolution Medicines | Canada | 12-16 |
 | **C$73k–84k** | [Accountant](https://www.purposemed.com/careers/open?gh_jid=4765154005) | PurposeMed | Canada | 12-16 |
 | **C$55k–70k** | [Media Buyer](https://jobs.ashbyhq.com/829studios/930754aa-c9d6-4271-bd55-58f738c39ea6) | 829 Studios | Canada | 12-16 |
-| **$180k–430k** | [Member of Technical Staff, Applied AI](https://jobs.ashbyhq.com/gc-ai/329e8968-ad7b-426a-9649-12cf5f454eb1) | GC AI | United States, Canada | 12-15 |
 | **$239k–299k** | [Senior Engineering Manager - Fraud](https://job-boards.greenhouse.io/mercury/jobs/6293627004) | Mercury | United States, Canada | 12-15 |
 | **$229k–286k** | [Staff Product Designer - Personal Banking](https://job-boards.greenhouse.io/mercury/jobs/6291979004) | Mercury | United States, Canada | 12-15 |
 | **$240k–284k** | [Staff Software Engineer, Cloud, Direct Revenue (AI Native)](https://job-boards.greenhouse.io/life360/jobs/8986971002) | Life360 | United States, Canada | 12-15 |
@@ -275,7 +273,7 @@
 | **C$140k–171k** | [Senior Growth Marketing Manager (DemGen)](https://jobs.ashbyhq.com/localstack/ed82ebf1-6b42-4345-8906-a8538bb19358) | LocalStack | Canada | 12-13 |
 | **$7,500/month** | [Remote Sales Rep – Earn up to $450/Meeting, Free AI Training & Certification](https://jobs.ashbyhq.com/sellfire/70923af1-7a6e-4a5e-86d4-6a727bf35129) | Sellfire | Canada, Jamaica | 12-13 |
 | **C$350k–400k** | [Directeur(trice) de comptes principal(e) – Secteur public (Montréal et Est du Canada) / Senior Account Executive - Public Sector (Montreal & Eastern Canada)](https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5) | Cohere | Canada | 12-12 |
-| **$186k–221k** | [Senior Detection and Deception Engineer, Applied AI, Intelligence](https://job-boards.greenhouse.io/censys/jobs/8982830002) | Censys | Canada, United States | 12-12 |
+| **C$186k–221k** | [Senior Detection and Deception Engineer, Applied AI, Intelligence](https://job-boards.greenhouse.io/censys/jobs/8982830002) | Censys | Canada, United States | 12-12 |
 | **C$350k–400k** | [Sr. Counsel, Public Sector Contracting](https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4) | Cohere | Canada | 12-11 |
 | **C$350k–400k** | [Senior Counsel, Product and Technology](https://jobs.ashbyhq.com/cohere/0bc4957d-5504-417f-89d3-65cd3c843ac1) | Cohere | Canada, United States | 12-11 |
 | **$225k–260k** | [Senior Staff Frontend Engineer](https://job-boards.greenhouse.io/censys/jobs/8983324002) | Censys | Canada, United States | 12-11 |
@@ -425,7 +423,7 @@
 | **C$152k–190k** | [Senior Manager, Investor Relations](https://jobs.ashbyhq.com/wealthsimple/16932a79-ab82-4b86-9c81-84a5b7300568) | Wealthsimple Technologies | Canada | 12-04 |
 | **C$123k–180k** | [Senior AI Platform Developer](https://jobs.ashbyhq.com/maintainx/93d1f85f-0b8a-4916-9051-2f437cf5c4e2) | MaintainX (An Autodesk Company) | Canada | 12-04 |
 | **C$120k–160k** | [Manager, Product Education and Customer Learning](https://job-boards.greenhouse.io/versaterm/jobs/5480718008) | Versaterm | Canada | 12-04 |
-| **$74k–109k** | [People Services Partner, Operations & Enablement](https://job-boards.greenhouse.io/tailscale/jobs/4761029005) | Tailscale | Canada, United States | 12-04 |
+| **$74k–109k** | [People Services Partner, Operations & Enablement](https://job-boards.greenhouse.io/tailscale/jobs/4761029005) | Tailscale | Canada | 12-04 |
 | **C$101k–151k** | [GTM Enablement Lead](https://job-boards.greenhouse.io/affirm/jobs/8222343003) | Affirm | Canada | 12-04 |
 | **C$101k–151k** | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Affirm | Canada | 12-04 |
 | **C$142k–150k** | [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448622) | Instacart | Canada | 12-04 |
@@ -506,8 +504,8 @@
 | **C$133k–163k** | [Senior Security Engineer](https://jobs.ashbyhq.com/HighlightTA/9563b594-f5f0-4c63-a457-d05db8fbdd33) | HighlightTA | Canada | 12-01 |
 | **C$123k–160k** | [Software Engineer, AI/ML Infrastructure](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb) | Thumbtack | Canada | 12-01 |
 | **C$120k–155k** | [IT Manager](https://jobs.ashbyhq.com/mecka.ai/20c9c82d-6e5b-48bd-9883-4c14338bddbf) | Mecka | Canada, United States | 12-01 |
-| **C$100k–150k** | [HCP Access - Product Manager](https://jobs.lever.co/veeva/f209147a-063b-4c0f-a7a3-78f54494848d) | Veeva | Canada | 12-01 |
 | **C$120k–150k** | [Legal Solutions Architect, Pre Sales](https://jobs.ashbyhq.com/spellbook.com/3ab656f3-6285-4871-8134-b0b40e929a55) | Spellbook | Canada | 12-01 |
+| **C$100k–150k** | [HCP Access - Product Manager](https://jobs.lever.co/veeva/f209147a-063b-4c0f-a7a3-78f54494848d) | Veeva | Canada | 12-01 |
 | **C$125k–135k** | [Senior Growth Manager, SEO/AEO & CRO](https://job-boards.greenhouse.io/practicebetter/jobs/5495310008) | Practice Better | Canada | 12-01 |
 | **C$82k–106k** | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940) | Samsara | Canada | 12-01 |
 | **C$86.2k–102k** | [QA Engineer III (Internal Systems)](https://jobs.ashbyhq.com/solink/53c73aac-304c-4a2e-b714-57741cdcff7e) | Solink | Canada | 12-01 |
@@ -552,19 +550,3 @@
 | **C$125k–160k** | [Développeur.euse frontend senior (React) - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5264915007) | Workleap | Canada | 11-26 |
 | **C$120k–150k** | [Field Marketing Manager](https://jobs.ashbyhq.com/HighlightTA/b9fc9883-792b-4dd4-843a-ab875f6cbd7c) | HighlightTA | Canada | 11-26 |
 | **C$71.4k–93.7k** | [Functional Consultant, D365 Customer Engagement](https://jobs.lever.co/lvs1/762b90c8-cc4b-4023-b5bf-abc4c6542b79) | Long View Systems | Canada | 11-26 |
-| **$230k–290k** | [Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d) | Render | United States, Canada | 11-25 |
-| **$169k–265k** | [Engineering Manager, Analytics](https://job-boards.greenhouse.io/lithic/jobs/6271487004) | Lithic | United States, Canada | 11-25 |
-| **C$280k–349k** | [Director, Solutions Engineering](https://jobs.ashbyhq.com/solink/1f79c85a-fed6-449a-98fa-7047f48bde98) | Solink | Canada | 11-25 |
-| **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
-| **$119k–189k** | [Solutions Consultant / Commercial](https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9) | Ramp | United States, Canada | 11-25 |
-| **C$165k–200k** | [Product Design Manager](https://jobs.ashbyhq.com/maintainx/756e3c64-b1aa-4eda-bdc9-7ba0cad430a6) | MaintainX (An Autodesk Company) | Canada | 11-25 |
-| **C$131k–177k** | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366661?gh_jid=8366661) | Dropbox | Canada | 11-25 |
-| **C$113k–146k** | [Marketing Ops Manager I](https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647) | Samsara | Canada | 11-25 |
-| **C$117k–146k** | [Senior Software Engineer, Platform](https://job-boards.greenhouse.io/planetlabs/jobs/8396492) | Planet | Canada | 11-25 |
-| **C$95k–135k** | [Field Support Representative - Canada](https://jobs.ashbyhq.com/skydio/f2df8f22-5d73-4439-b136-ad8b2b88b2da) | Skydio | Canada | 11-25 |
-| **$70k–83k** | [Policy Analyst & Committee Lead](https://engagedhr.teamtailor.com/jobs/8796666-policy-analyst-committee-lead) | Engaged | Canada | 11-25 |
-| **C$88k–110k** | [Implementation QA Specialist](https://job-boards.greenhouse.io/clariticloudinc/jobs/8217153003) | Clariti Cloud | Canada | 11-25 |
-| **C$70k–110k** | [Growth Partner](https://021-strategic.breezy.hr/p/1e230352bee6-growth-partner) | ZeroToOne Strategic | Canada | 11-25 |
-| **C$92k–107k** | [Program Manager](https://job-boards.greenhouse.io/correlationone/jobs/6271078004) | Correlation One | Canada | 11-25 |
-| **C$40k–50k** | [Patient Care Receptionist (Remote)](https://jobs.ashbyhq.com/sailorhealth/0925ca23-e1f0-4962-8c71-ea7177a6f568) | Sailor Health | Canada | 11-25 |
-| **C$40k–50k** | [Care Concierge (Remote)](https://jobs.ashbyhq.com/sailorhealth/273f9d66-c9b3-4760-bd46-6071abe7778b) | Sailor Health | Canada | 11-25 |

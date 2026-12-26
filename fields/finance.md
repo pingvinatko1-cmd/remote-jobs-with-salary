@@ -1,6 +1,6 @@
 # Remote jobs: Finance
 
-247 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+240 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -244,10 +244,3 @@
 | **$1,000–1,400/month** | [Bookkeeper/Accountant & Admin (AU experience required / XERO)](https://apply.workable.com/j/0D900F7434) | D2B | Philippines | 11-30 |
 | **$696–1,044/month** | [Accounting Associate](https://apply.workable.com/j/C990442435) | Valatam | Country not stated | 11-30 |
 | **$696–1,044/month** | [Junior Bookkeeping Assistant](https://apply.workable.com/j/4D03B9F1BE) | Valatam | Country not stated | 11-30 |
-| **$150k–214k** | [Strategic Finance and Corporate Development Director](https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4756958005) | GHX | United States | 11-25 |
-| **$115k–140k** | [Accounting Manager, GovCon Client Portfolio](https://urrly.breezy.hr/p/5e9d08e2a272-accounting-manager-govcon-client-portfolio) | Urrly | United States | 11-25 |
-| **$110k–120k** | [Tax Compliance and Reporting Manager](https://job-boards.greenhouse.io/momentumfinancialservicesgroup/jobs/5493008008) | Momentum Financial Services Group | United States | 11-25 |
-| **$96k–120k** | [Senior Accountant](https://jobs.ashbyhq.com/snapdocs/ace1e893-0ece-458e-985a-249fc033f750) | Snapdocs | United States | 11-25 |
-| **$75k–100k** | [Staff Accountant](https://job-boards.greenhouse.io/cambiareducation/jobs/4514795009) | Cambiar Education | Country not stated | 11-25 |
-| **$31–36/hour** | [Seasonal Tax & Accounting Support Specialist](https://jobs.ashbyhq.com/collective/cbd7e87e-c846-4198-bd14-1e921df5298d) | Collective | United States | 11-25 |
-| **$55k–72.5k** | [Coding & Billing Specialist](https://job-boards.greenhouse.io/imaginepediatrics/jobs/4758666005) | Imagine Pediatrics | United States | 11-25 |

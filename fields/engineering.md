@@ -1,6 +1,6 @@
 # Remote jobs: Engineering
 
-365 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+358 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -119,9 +119,9 @@
 | **€136k–162k** | [Senior Observability Architect / Netherlands / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) | Grafana Labs | Netherlands | 12-17 |
 | **€140k–160k** | [Senior Observability Architect / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) | Grafana Labs | Germany | 12-17 |
 | **$140k–155k** | [Senior Project Engineer I](https://apply.workable.com/j/551375AA9E) | Convergent Energy and Power | United States | 12-17 |
+| **$125k–150k** | [GTM Engineer](https://jobs.ashbyhq.com/easyllama.com/8d0f6ffe-9e20-493f-a8fe-d0453a9d3ba5) | EasyLlama | Country not stated | 12-17 |
 | **$140k–150k** | [Catalog Engineer (Remote)](https://www.mks2.com/job/6298213004?gh_jid=6298213004) | MKS2 Technologies | Country not stated | 12-17 |
 | **$125k–150k** | [Graph Engineer (Remote)](https://www.mks2.com/job/6298212004?gh_jid=6298212004) | MKS2 Technologies | Country not stated | 12-17 |
-| **$125k–150k** | [GTM Engineer](https://jobs.ashbyhq.com/easyllama.com/8d0f6ffe-9e20-493f-a8fe-d0453a9d3ba5) | EasyLlama | Country not stated | 12-17 |
 | **$237k–374k** | [Senior Director, Engineering - ICM](https://jobs.ashbyhq.com/captivateiq/8bfe0daa-7688-41a8-8219-d7d53793d930) | CaptivateIQ | United States, Canada | 12-16 |
 | **$230k–368k** | [Senior Engineering Manager, Core Segments](https://careers.toasttab.com/jobs?gh_jid=8485098) | Toast | United States | 12-16 |
 | **$280k–340k** | [Global Head of Design, Engineering, and Construction](https://job-boards.greenhouse.io/anthropic/jobs/5511457008) | Anthropic | United States | 12-16 |
@@ -362,10 +362,3 @@
 | **$130k–170k** | [Engineering Manager](https://jobs.ashbyhq.com/siena/d978919a-c34f-4465-96f2-66b8277df894) | Siena AI | Europe, Portugal, Poland +4 | 11-26 |
 | **£50k–70k** | [Senior Tools Engineer](https://companiongroupltd.recruitee.com/o/senior-tools-engineer-1) | Companion Group | Country not stated | 11-26 |
 | **€45k–65k** | [Product Engineer](https://jobs.ashbyhq.com/inato/c5e9553e-4b83-4b87-ba9a-e757a3a0eab4) | Inato | France | 11-26 |
-| **$150k–250k** | [Niva - Head of Engineering](https://jobs.ashbyhq.com/Silver/9dd41fbf-e375-4c81-ba36-59df20984a77) | Silver.dev | Argentina, Brazil | 11-25 |
-| **$206k–241k** | [Senior Federal Attack Engineer](https://jobs.ashbyhq.com/horizon3ai/63819292-c4ac-4de6-be3d-83430d866271) | Horizon3 | United States | 11-25 |
-| **$140k–190k** | [GTM Engineer, Growth](https://jobs.lever.co/loopreturns/e0f0018f-774f-468f-8697-ae5ccef04a85) | Loop | United States | 11-25 |
-| **$110k–155k** | [Senior Water Resources Engineer (Rail)](https://job-boards.greenhouse.io/olsson/jobs/5494774008) | Olsson | Country not stated | 11-25 |
-| **$120k–147k** | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/northbeam/jobs/4731365006) | Northbeam | United States | 11-25 |
-| **$80k–130k** | [Water Resources Engineer (Rail)](https://job-boards.greenhouse.io/olsson/jobs/5494742008) | Olsson | Country not stated | 11-25 |
-| **$60k–72k** | [Arrouya - Product Engineer](https://jobs.ashbyhq.com/Silver/d3752d86-6e1d-4b4b-ab01-ff890ebe18e3) | Silver.dev | Country not stated | 11-25 |

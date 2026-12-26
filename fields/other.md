@@ -1,9 +1,12 @@
 # Remote jobs: Other
 
-1,532 remote jobs with the salary listed, updated 2026-12-25. The newest 1,000: [Back to the full list](../README.md)
+1,477 remote jobs with the salary listed, updated 2026-12-26. The newest 1,000: [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$80k–90k** | [Client Transition Specialist](https://jobs.ashbyhq.com/savvy/4cb891b2-9cb6-4e36-a58b-bb1530a98334) | Savvy | United States | 12-25 |
+| **$70k–80k** | [Senior Client Associate](https://jobs.ashbyhq.com/savvy/20f40b25-3250-4f74-a988-8759aa1326df) | Savvy | United States | 12-25 |
+| **$70k–75k** | [Senior Client Associate (West Coast)](https://jobs.ashbyhq.com/savvy/73ef2323-ba19-453c-a2c7-15eedf053cb9) | Savvy | United States | 12-25 |
 | **$293k–544k** | [Director, Sales Engineering](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5088375101) | Veeam Software | United States | 12-24 |
 | **$150k–250k** | [Head of Research & Development](https://job-boards.greenhouse.io/aegisventures/jobs/4686251006) | Aegis Ventures | Country not stated | 12-24 |
 | **$60–120/hour** | [AI Trainer (Mathematics & Statistics)](https://apply.workable.com/j/270BABCB94) | Prointegrate | United States | 12-24 |
@@ -81,16 +84,13 @@
 | **$90k–100k** | [Sales Enablement and Training Manager](https://jobs.ashbyhq.com/centerfield/acf7d2e1-f982-40e7-a54f-8dbcd6a31277) | Centerfield | United States | 12-23 |
 | **$79.6k–99.5k** | [Technology III](http://www.cannondesign.com/careers/?gh_jid=8999371002) | CannonDesign | United States | 12-23 |
 | **$65k–95k** | [CNC Repair and Installation Specialist - Delaware](https://apply.workable.com/j/E70542BE43) | Phillips | United States | 12-23 |
-| **$80k–90k** | [Client Transition Specialist](https://jobs.ashbyhq.com/savvy/4cb891b2-9cb6-4e36-a58b-bb1530a98334) | Savvy | United States | 12-23 |
 | **$70k–90k** | [Employee Relations Specialist](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4567240009) | Patriot Growth Insurance Services | Country not stated | 12-23 |
 | **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d)](https://nachhilfeunterricht.teamtailor.com/jobs/8940017-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d) | Nachhilfeunterricht | Germany | 12-23 |
 | **€20–40/hour** | [Online University Tutor – Help Students Prepare for Winter Semester Exams](https://nachhilfeunterricht.teamtailor.com/jobs/8939934-online-university-tutor-help-students-prepare-for-winter-semester-exams) | Nachhilfeunterricht | Germany | 12-23 |
 | **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d) / Remote & flexible Zeiteinteilung](https://nachhilfeunterricht.teamtailor.com/jobs/8939897-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d-remote-flexible-zeiteinteilung) | Nachhilfeunterricht | Austria, Germany | 12-23 |
 | **$70k–82k** | [Manager, Technical Account Management](https://jobs.lever.co/wpromote/75d1ad5b-fbc0-4ee2-8620-67c1e6b96e61) | Wpromote X Giant Spoon | United States | 12-23 |
 | **€60k–75k** | [Data Privacy Compliance Specialist](https://deephealth.recruitee.com/o/data-privacy-compliance-specialist) | DeepHealth | Country not stated | 12-23 |
-| **$70k–80k** | [Senior Client Associate](https://jobs.ashbyhq.com/savvy/20f40b25-3250-4f74-a988-8759aa1326df) | Savvy | United States | 12-23 |
 | **$48.4k–77.7k** | [Risk & Compliance Analyst](https://job-boards.greenhouse.io/kapitus/jobs/4568029009) | Kapitus | United States | 12-23 |
-| **$70k–75k** | [Senior Client Associate (West Coast)](https://jobs.ashbyhq.com/savvy/73ef2323-ba19-453c-a2c7-15eedf053cb9) | Savvy | United States | 12-23 |
 | **$4,000–5,500/month** | [Sr. CRO Specialist](https://apply.workable.com/j/0E413D2EA9) | Shameless Foods | Country not stated | 12-23 |
 | **$60k–65k** | [Resident Insurance & Compliance Solutions Advisor](https://jobs.ashbyhq.com/second-nature/e50bf1d6-365f-4d22-aa60-a9d7ae1985dc) | Second Nature | United States | 12-23 |
 | **$26.5–30/hour** | [RCM Correspondence Specialist](https://genedx.com/careers/openings?gh_jid=4766941005) | GeneDx | Country not stated | 12-23 |
@@ -209,7 +209,6 @@
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **$130k–165k** | [Director, Local Market Development](https://job-boards.greenhouse.io/axios/jobs/8502456) | Axios | Country not stated | 12-21 |
 | **$145k–165k** | [Manager / Associate Director, Statistical Programming](https://apply.workable.com/j/9DF40484A4) | Rho | United States | 12-21 |
-| **€130k–150k** | [Head of Business Expansion](https://jobs.ashbyhq.com/joko/2232e778-7e20-41c8-a8d6-9750b8b5567c) | Joko | France, Spain | 12-21 |
 | **$120k–155k** | [Manager, Regulatory CMC](https://jobs.lever.co/orcabiosystems/15b0f6cb-319b-4608-8436-166dc1b08325) | Orca Bio | Country not stated | 12-21 |
 | **$130k–150k** | [Senior Manager, Benefits](https://job-boards.greenhouse.io/midihealth/jobs/4766378005) | Midi Health | Country not stated | 12-21 |
 | **$130k–150k** | [Senior Manager, Product Quality Complaints](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5499899008) | Praxis Precision Medicines | United States | 12-21 |
@@ -542,6 +541,7 @@
 | **$80k–100k** | [Estimator I - Data Centers](https://jobs.lever.co/networkconnex/f4d22d3f-eb1f-4533-9e17-3880bf48e605) | Network Connex | United States | 12-16 |
 | **$80k–100k** | [Creator Community Manager, TikTok Shop & Trybe](https://apply.workable.com/j/762C29AFBA) | BugMD | United States | 12-16 |
 | **$25–45/hour** | [Remote Business Analyst, Excel and Forecasting (US) - Remote](https://apply.workable.com/j/9A4F5836B1) | Prointegrate | United States | 12-16 |
+| **$30–45/hour** | [Virtual Office Assistant](https://apply.workable.com/j/6BCC534A84) | Cresilon | United States | 12-16 |
 | **C$102k–132k** | [Lead Pro Success Specialist, Pro Tools](https://jobs.ashbyhq.com/thumbtack/7ebd4c7e-45a8-4fd3-92cd-3d91c9e205ae) | Thumbtack | Canada | 12-16 |
 | **€4,711–7,115/month** | [Manager Wonen Gehandicaptenzorg - Wilp](https://werkenbij.zozijn.nl/o/manager-wonen-gehandicaptenzorg-wilp-1) | Zozijn | Country not stated | 12-16 |
 | **£38k–70k** | [Senior Cinematic Artist](https://apply.workable.com/j/2382CD65FC) | Lockwood Publishing | United Kingdom, Portugal | 12-16 |

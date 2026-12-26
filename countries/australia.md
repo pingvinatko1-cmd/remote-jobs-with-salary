@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Australia
 
-31 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+28 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -32,6 +32,3 @@
 | **A$156k–205k** | [Senior Account Executive, Growth - Australia](https://jobs.ashbyhq.com/temporal/9f141e4a-ff92-4b3a-8cce-93520d2c4114) | Temporal Technologies | Australia | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
-| **A$190k–250k** | [Expression of Interest: Account Executive (AUS)](https://assignar.breezy.hr/p/453402f967d9-expression-of-interest-account-executive-aus) | Assignar | Australia | 11-26 |
-| **A$216k–294k** | [Senior Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/7ed1ea74-5e23-46af-91e0-0b94d822ea2b) | Teleport | Australia | 11-25 |
-| **A$135k** | [Behavioral Threat Assessment Manager, Australia (Remote)](https://job-boards.greenhouse.io/concentric/jobs/4731954006) | Concentric | Australia | 11-25 |

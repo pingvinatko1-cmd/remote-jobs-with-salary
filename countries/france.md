@@ -1,6 +1,6 @@
 # Remote jobs open to people in: France
 
-88 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+83 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -14,7 +14,6 @@
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€127k–150k** | [Senior Solutions Engineer / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) | Grafana Labs | France | 12-21 |
-| **€130k–150k** | [Head of Business Expansion](https://jobs.ashbyhq.com/joko/2232e778-7e20-41c8-a8d6-9750b8b5567c) | Joko | France, Spain | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
 | **$58–66/hour** | [MSR Project - French (France) Quality Control](https://jobs.lever.co/weloglobal/aac37c7b-107d-453f-8d1a-e94c2035771b) | Welo Global | France | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
@@ -86,9 +85,5 @@
 | **$120k–200k** | [Product Marketing Manager](https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610) | Matter Labs | Europe, United States | 11-26 |
 | **$150k–187k** | [Software Engineer, Node](https://jobs.ashbyhq.com/matter-labs/23235c26-230f-42fe-a538-1a82dc18ca92) | Matter Labs | Europe, United States | 11-26 |
 | **$130k–170k** | [Engineering Manager](https://jobs.ashbyhq.com/siena/d978919a-c34f-4465-96f2-66b8277df894) | Siena AI | Europe, Portugal, Poland +4 | 11-26 |
-| **€100k–115k** | [Customer Success Engineer](https://jobs.ashbyhq.com/vClusterLabs/b071e601-0352-42c5-aa35-5597fd7a044d) | vCluster Labs | EMEA | 11-26 |
-| **€90k–115k** | [Senior Data Scientist - Research EU/UK (m/f/x)](https://makersite.io/o/senior-data-scientist-research-euuk-mfx-1) | Makersite | EU, United Kingdom | 11-26 |
 | **€85k–100k** | [Senior AI Engineer](https://jobs.ashbyhq.com/inato/6059da1d-8e0e-4d3b-81f6-2dab6bc72cd7) | Inato | France | 11-26 |
 | **€45k–65k** | [Product Engineer](https://jobs.ashbyhq.com/inato/c5e9553e-4b83-4b87-ba9a-e757a3a0eab4) | Inato | France | 11-26 |
-| **$15.6/hour** | [Sterrennacht Catalan - Audio Transcription Generalist](https://jobs.lever.co/weloglobal/d8a9c8c8-160f-4205-bd5a-6773cbc77484) | Welo Global | Spain, Andorra, France +1 | 11-26 |
-| **€60k–95k** | [Pre-Sales Solutions Engineer (EU)](https://job-boards.greenhouse.io/parsecautomationcorp/jobs/5491583008) | Parsec Automation | Europe | 11-25 |

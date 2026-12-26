@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Singapore
 
-28 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+28 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|

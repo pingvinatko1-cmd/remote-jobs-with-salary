@@ -1,6 +1,6 @@
 # Remote jobs: HR & recruiting
 
-150 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+148 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -152,5 +152,3 @@
 | **C$180k–230k** | [Director of Human Resources](https://jobs.ashbyhq.com/AeroVect/d774db13-6d61-4abf-81c2-db264d44cc25) | AeroVect | Canada | 11-30 |
 | **$1,250–2,150/month** | [Recruitment & Market Development Associate - Job Code: 1796073117735](https://apply.workable.com/j/ED0652CE46) | Coconut | Country not stated | 11-30 |
 | **$950–1,100/month** | [People Operations & Performance Associate - Bilingual, Fully Remote](https://apply.workable.com/j/1A17CB1E0B) | Valatam | Country not stated | 11-30 |
-| **$300k–500k** | [VP, Strategic Partnerships - Clinical Trial Recruitment](https://job-boards.greenhouse.io/impiricus/jobs/5494995008) | Impiricus | United States | 11-25 |
-| **$160k–180k** | [Director, People Strategy](https://genedx.com/careers/openings?gh_jid=4758511005) | GeneDx | Country not stated | 11-25 |

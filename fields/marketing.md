@@ -1,9 +1,10 @@
 # Remote jobs: Marketing
 
-470 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+451 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-25 |
 | **$200k–230k** | [Senior Manager, Business Operations (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/6baca842-f074-4d98-a1b7-ae8e4bb50a4e) | Jerry.ai | United States | 12-24 |
 | **$131k–192k** | [Manager, Strategic Sourcing - Marketing, Creative & Production](https://job-boards.greenhouse.io/doordashusa/jobs/8512872) | DoorDash USA | United States | 12-24 |
 | **$120k–165k** | [Senior Conversion Copywriter, Growth](https://jobs.ashbyhq.com/Jerry.ai/dce5fdfc-9acf-4fbd-b689-e2bfea9e6c38) | Jerry.ai | United States, Canada | 12-24 |
@@ -12,7 +13,6 @@
 | **$100k–145k** | [Conversion Copywriter, Growth](https://jobs.ashbyhq.com/Jerry.ai/5b61d775-0bea-4f5c-b92d-ebb56235ed0e) | Jerry.ai | United States, Canada | 12-24 |
 | **C$118k–148k** | [Creative Producer, Social Media](https://jobs.ashbyhq.com/wealthsimple/8327546e-d4f5-41c1-937e-203ce21b30b5) | Wealthsimple Technologies | Canada | 12-24 |
 | **C$118k–148k** | [Lead, Social Media](https://jobs.ashbyhq.com/wealthsimple/832ea3b8-9efd-4407-b38c-18f9ba85907b) | Wealthsimple Technologies | Canada | 12-24 |
-| **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-23 |
 | **$250k–310k** | [Head of Growth](https://jobs.ashbyhq.com/stuut-ai/f921c17f-200c-44b2-ba61-c1b7c88f6fb6) | Stuut | Country not stated | 12-23 |
 | **$204k–262k** | [Lifecycle Marketing Lead](https://jobs.ashbyhq.com/render/ab540c88-9eab-4d4b-8f14-8c566b87a186) | Render | United States | 12-23 |
 | **$200k–240k** | [Head of Communications, Monarch](https://jobs.ashbyhq.com/monarchmoney/1d3a0ee7-eb63-4cbe-9355-1c59d621f13b) | Monarch Money | Country not stated | 12-23 |
@@ -47,8 +47,8 @@
 | **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$219k–276k** | [Director, Product Marketing](https://job-boards.greenhouse.io/nextroll/jobs/8987136002) | NextRoll | United States | 12-22 |
 | **$171k–245k** | [Director, Web Experiences & Growth](https://jobs.ashbyhq.com/kong/3bf9db1f-c161-465d-a6a0-28ae9a42dfd4) | Kong | United States | 12-22 |
-| **$215k–224k** | [Director, Analyst Relations and Communications](https://job-boards.greenhouse.io/acquia/jobs/8498456) | Acquia | Country not stated | 12-22 |
 | **$127k–223k** | [Senior Program Manager, Marketing Operations](https://job-boards.greenhouse.io/ethoslife/jobs/8992867002) | Ethos Life | United States | 12-22 |
+| **$200k–215k** | [Director, Analyst Relations and Communications](https://job-boards.greenhouse.io/acquia/jobs/8498456) | Acquia | Country not stated | 12-22 |
 | **$175k–215k** | [Senior Communications Manager](https://jobs.ashbyhq.com/fieldguide/49a9bd41-a124-447f-8e88-05f64bbb3153) | Fieldguide | United States | 12-22 |
 | **$150k–200k** | [Growth Marketer](https://job-boards.greenhouse.io/planetscale/jobs/4563115009) | PlanetScale | United States | 12-22 |
 | **$180k–200k** | [Senior Lifecycle Marketing Manager](https://jobs.ashbyhq.com/imprint/19a0774c-f7fa-4227-ac6d-0d7f3b14bf5b) | Imprint | Country not stated | 12-22 |
@@ -191,8 +191,8 @@
 | **$150k–180k** | [Growth Lead](https://www.ceros.com/jobs?gh_jid=8489436) | Ceros | United States | 12-15 |
 | **$150k–180k** | [Growth Marketing Lead](https://www.ceros.com/jobs?gh_jid=8487575) | Ceros | United States | 12-15 |
 | **$140k–165k** | [Sr Product Marketing Manager](https://statusphere.breezy.hr/p/31a7663bf9bd-sr-product-marketing-manager) | Statusphere | United States | 12-15 |
-| **$106k–135k** | [Global Channel Marketing Manager](https://jobs.ashbyhq.com/harmonic-security-inc/a00b7189-958a-43ae-a035-f6617445c546) | Harmonic Security | United States | 12-15 |
 | **$115k–135k** | [Product Marketing Manager (B2B)](https://www.salsify.com/careers/current-listings?gh_jid=8985074002) | Salsify | United States | 12-15 |
+| **$106k–135k** | [Global Channel Marketing Manager](https://jobs.ashbyhq.com/harmonic-security-inc/a00b7189-958a-43ae-a035-f6617445c546) | Harmonic Security | United States | 12-15 |
 | **$113k–126k** | [Product Marketing Manager - RevolutionEHR](https://apply.workable.com/j/A8BDEB9516) | PracticeTek | United States | 12-15 |
 | **$90k–115k** | [Marketing Automation Specialist](https://jobs.ashbyhq.com/onebrief/c224cace-e6c3-4c48-a897-70320c95e98b) | Onebrief | United States | 12-15 |
 | **$90k–110k** | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Right Hook Digital | United States | 12-15 |
@@ -241,6 +241,7 @@
 | **$175k–231k** | [Senior Product Marketing Manager, Technology & Telecommunications](https://www.qualtrics.com/careers/us/en/job/8477859?gh_jid=8477859) | Qualtrics | United States | 12-11 |
 | **$187k–230k** | [Senior Product Marketing Manager, MSP/MSSP](https://jobs.ashbyhq.com/horizon3ai/c7422552-6b73-44f9-8239-ef676d5bb11a) | Horizon3 | United States | 12-11 |
 | **$125k–225k** | [Director of Marketing - Clinical Data](https://jobs.lever.co/veeva/161a7400-5f08-4589-a34c-7cfb33d99054) | Veeva | United States | 12-11 |
+| **$160k–180k** | [Director, Customer Communications](https://www.kaseya.com/careers/jobs/id/6261106004/?gh_jid=6261106004) | Kaseya | United States | 12-11 |
 | **$151k–180k** | [Integrated Marketing Manager Verticals](https://job-boards.greenhouse.io/life360/jobs/8983674002) | Life360 | United States | 12-11 |
 | **$149k–175k** | [Senior Product Marketing Manager (maternity leave coverage)](https://www.salsify.com/careers/current-listings?gh_jid=8983553002) | Salsify | United States | 12-11 |
 | **$175k** | [Director, Lifecycle Marketing](https://jobs.ashbyhq.com/going/0095e055-2b79-4dab-878b-4b723b873b8f) | Going | Country not stated | 12-11 |
@@ -452,25 +453,5 @@
 | **$150k–200k** | [Head of Growth](https://job-boards.greenhouse.io/cofertility/jobs/4525308009) | Cofertility | Country not stated | 11-27 |
 | **$100k–145k** | [Field Marketing Manager](https://jobs.ashbyhq.com/ethyca/b0080b4f-adf5-4eb9-8027-dbba7ae3707b) | Ethyca | United States, Canada | 11-27 |
 | **C$110k–130k** | [SEO & AEO Manager](https://jobs.ashbyhq.com/Float/4511fbc0-8a5a-4c5b-8d15-a3f88e5db479) | Float | Canada | 11-27 |
-| **$180k–220k** | [Partner Development Manager, Growth](https://jobs.ashbyhq.com/openrouter/aaedc311-8b0c-40a0-af13-df82ba10f6af) | OpenRouter | United States | 11-26 |
 | **$120k–200k** | [Product Marketing Manager](https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610) | Matter Labs | Europe, United States | 11-26 |
-| **$120k–145k** | [Growth Marketer](https://jobs.ashbyhq.com/goodparty/445f8392-c97b-452e-873e-6df5839b3506) | GoodParty.org | United States | 11-26 |
 | **C$120k–150k** | [Field Marketing Manager](https://jobs.ashbyhq.com/HighlightTA/b9fc9883-792b-4dd4-843a-ab875f6cbd7c) | HighlightTA | Canada | 11-26 |
-| **$75k–90k** | [Field Marketing Manager](https://job-boards.eu.greenhouse.io/cision/jobs/5016490101) | Cision | United States | 11-26 |
-| **€60k–75k** | [Organic Growth & Content Manager](https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058) | Cosuno | Germany | 11-26 |
-| **$235k–302k** | [Director, Demand Generation](https://jobs.ashbyhq.com/clickup/f27802b9-4928-442f-98f7-d8ed0101d20a) | ClickUp | United States | 11-25 |
-| **$172k–258k** | [Product Marketing Lead](https://jobs.ashbyhq.com/xbowcareers/4c83234b-5ab4-4871-8010-97829ac99d2c) | XBOW | United States | 11-25 |
-| **$170k–242k** | [Associate Director, Marketing Operations](https://job-boards.greenhouse.io/freenome/jobs/8959380002) | Freenome | Country not stated | 11-25 |
-| **$178k–242k** | [Associate Director, Market Access Marketing](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6271506004) | Definium Therapeutics | Country not stated | 11-25 |
-| **$152k–206k** | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366660?gh_jid=8366660) | Dropbox | United States | 11-25 |
-| **$160k–195k** | [Director, Product Marketing](https://job-boards.greenhouse.io/rapidsos/jobs/5300755007) | RapidSOS | United States | 11-25 |
-| **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
-| **$145k–185k** | [Senior Marketing Analytics Manager](https://jobs.ashbyhq.com/horizon3ai/514b35bc-b3cd-461f-b9e9-240afe61d6f1) | Horizon3 | United States | 11-25 |
-| **$133k–180k** | [Senior Manager, Content & Brand](https://job-boards.greenhouse.io/lifted/jobs/8215729003) | Lifted | Country not stated | 11-25 |
-| **$140k–165k** | [Growth Manager, Customer Expansion](https://job-boards.greenhouse.io/engine/jobs/8203854003) | Engine | United States | 11-25 |
-| **$133k–160k** | [Senior Manager, Demand Generation](https://job-boards.greenhouse.io/lifted/jobs/8215728003) | Lifted | Country not stated | 11-25 |
-| **$102k–130k** | [Senior Demand Generation Marketing Manager](https://job-boards.greenhouse.io/wrike/jobs/4758576005) | Wrike | United States | 11-25 |
-| **C$131k–177k** | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366661?gh_jid=8366661) | Dropbox | Canada | 11-25 |
-| **C$113k–146k** | [Marketing Ops Manager I](https://www.samsara.com/company/careers/roles/8417647?gh_jid=8417647) | Samsara | Canada | 11-25 |
-| **$80k–90k** | [Organic Social Media Manager](https://job-boards.greenhouse.io/unybrands/jobs/6271372004) | Unybrands | United States | 11-25 |
-| **C$70k–110k** | [Growth Partner](https://021-strategic.breezy.hr/p/1e230352bee6-growth-partner) | ZeroToOne Strategic | Canada | 11-25 |

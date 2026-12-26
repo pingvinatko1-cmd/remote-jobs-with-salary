@@ -1,6 +1,6 @@
 # Remote jobs: Product
 
-231 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+224 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -206,8 +206,8 @@
 | **$170k–210k** | [Senior Product Manager, GPX](https://jobs.ashbyhq.com/junipersquare/001c1727-ca24-4a8e-beaa-2fd9e5df1d21) | Juniper Square | United States | 12-01 |
 | **$177k–205k** | [Senior Product Manager, Authoring](https://job-boards.greenhouse.io/pathstream/jobs/8221094003) | Pathstream | Country not stated | 12-01 |
 | **$160k–205k** | [Senior Product Manager](https://jobs.ashbyhq.com/ascertain/e6be1760-d17e-4270-bd0b-1194926c56f7) | Ascertain | Country not stated | 12-01 |
-| **$120k–200k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/32e771ef-646e-44d1-a3d0-0d3498add81c) | Veeva | United States | 12-01 |
 | **$160k–200k** | [Staff Product Manager](https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc) | Clarium | United States | 12-01 |
+| **$120k–200k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/32e771ef-646e-44d1-a3d0-0d3498add81c) | Veeva | United States | 12-01 |
 | **$120k–190k** | [Senior Product Manager](https://jobs.ashbyhq.com/Vetcove/ab52e312-c206-4a8f-8fa2-7a2be5bafbe7) | Vetcove | Country not stated | 12-01 |
 | **$140k–160k** | [Senior Product Manager- Clinical Intelligence](https://reveleer.breezy.hr/p/af4b2e0855a8-senior-product-manager-clinical-intelligence) | Reveleer | United States | 12-01 |
 | **C$130k–180k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/57db602c-5666-4214-a891-5a193eeebb2b) | Veeva | Canada | 12-01 |
@@ -225,13 +225,6 @@
 | **C$299k–380k** | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4) | Hopper | Canada | 11-28 |
 | **$170k–200k** | [Founding Product Manager - US Remote](https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06) | Voize | United States | 11-28 |
 | **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |
-| **$180k–225k** | [Senior Product Manager, Fulfilment](https://jobs.ashbyhq.com/Nivoda/b397194f-02cd-45be-a61b-20c7f25ad5a2) | Nivoda | Netherlands, United States, United Kingdom | 11-26 |
 | **$110k–221k** | [Sr Product Manager - Quantitative Growth](https://jobs.ashbyhq.com/kraken.com/2153d50f-f1f4-4c0e-9a9d-ebb4755302ee) | Kraken | United States | 11-26 |
 | **$160k–190k** | [Growth Product Manager, HTS Media](https://jobs.ashbyhq.com/hopper/7b58a6d2-9c40-4445-865a-48830a0c657e) | Hopper | United States | 11-26 |
 | **C$215k–255k** | [Growth Product Manager, HTS Media](https://jobs.ashbyhq.com/hopper/5c5f8b6b-ca9c-4347-85b3-fe7770723d8a) | Hopper | Canada | 11-26 |
-| **$200k–250k** | [Lead Product Manager, Financial Institutions](https://jobs.ashbyhq.com/trm-labs/bb550764-270b-40c6-9979-2df01e7e71b3) | TRM Labs | United States | 11-25 |
-| **$200k–250k** | [Lead Product Manager](https://jobs.ashbyhq.com/trm-labs/dc7f3f21-1057-4f61-adb7-3cb34367c912) | TRM Labs | United States | 11-25 |
-| **$110k–221k** | [Sr Product Manager - Retention](https://jobs.ashbyhq.com/kraken.com/d4d961c3-f4cb-4baa-a846-be3e527bd8fa) | Kraken | United States | 11-25 |
-| **$185k–195k** | [Group Product Manager, Investor Experience](https://job-boards.greenhouse.io/yipitdata/jobs/8264908) | YipitData | United States | 11-25 |
-| **$120k–160k** | [Senior Product Manager](https://job-boards.greenhouse.io/careaccess/jobs/4523638009) | Care Access | United States | 11-25 |
-| **£50k–70k** | [Senior Product Owner](https://job-boards.greenhouse.io/nmi/jobs/5493463008) | NMI | United Kingdom | 11-25 |

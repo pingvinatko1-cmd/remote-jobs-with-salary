@@ -1,6 +1,6 @@
 # Remote jobs with the salary listed
 
-**6,408 remote jobs from 1,914 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-25.
+**6,204 remote jobs from 1,885 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-26.
 
 - The jobs come from the companies' own hiring pages, and every link goes to the company.
 - Fully remote only. Hybrid jobs are left out.
@@ -9,20 +9,21 @@
 
 ## By field
 
-[Software](fields/software.md) (593) · [Data & AI](fields/data-ai.md) (410) · [Product](fields/product.md) (231) · [Design](fields/design.md) (99) · [Engineering](fields/engineering.md) (365) · [Marketing](fields/marketing.md) (470) · [Sales](fields/sales.md) (1,169) · [Customer success](fields/customer-success.md) (299) · [Finance](fields/finance.md) (247) · [HR & recruiting](fields/hr-recruiting.md) (150) · [Legal](fields/legal.md) (124) · [Healthcare](fields/healthcare.md) (285) · [Operations & projects](fields/operations-projects.md) (434) · [Other](fields/other.md) (1,532)
+[Software](fields/software.md) (572) · [Data & AI](fields/data-ai.md) (400) · [Product](fields/product.md) (224) · [Design](fields/design.md) (93) · [Engineering](fields/engineering.md) (358) · [Marketing](fields/marketing.md) (451) · [Sales](fields/sales.md) (1,137) · [Customer success](fields/customer-success.md) (288) · [Finance](fields/finance.md) (240) · [HR & recruiting](fields/hr-recruiting.md) (148) · [Legal](fields/legal.md) (119) · [Healthcare](fields/healthcare.md) (273) · [Operations & projects](fields/operations-projects.md) (424) · [Other](fields/other.md) (1,477)
 
 ## By country
 
 Most of these jobs are open to people in the United States. Jobs open to people in other countries:
 
-[Canada](countries/canada.md) (564) · [United Kingdom](countries/united-kingdom.md) (194) · [Germany](countries/germany.md) (118) · [Spain](countries/spain.md) (115) · [Ireland](countries/ireland.md) (93) · [France](countries/france.md) (88) · [Mexico](countries/mexico.md) (86) · [Poland](countries/poland.md) (85) · [Italy](countries/italy.md) (83) · [Portugal](countries/portugal.md) (82) · [Netherlands](countries/netherlands.md) (77) · [Philippines](countries/philippines.md) (75) · [Austria](countries/austria.md) (75) · [Brazil](countries/brazil.md) (75) · [Romania](countries/romania.md) (72) · [Colombia](countries/colombia.md) (69) · [Argentina](countries/argentina.md) (63) · [Chile](countries/chile.md) (54) · [South Africa](countries/south-africa.md) (46) · [India](countries/india.md) (33) · [Australia](countries/australia.md) (31) · [Singapore](countries/singapore.md) (28)
+[Canada](countries/canada.md) (546) · [United Kingdom](countries/united-kingdom.md) (187) · [Germany](countries/germany.md) (114) · [Spain](countries/spain.md) (109) · [Ireland](countries/ireland.md) (90) · [Mexico](countries/mexico.md) (84) · [France](countries/france.md) (83) · [Poland](countries/poland.md) (82) · [Italy](countries/italy.md) (79) · [Portugal](countries/portugal.md) (79) · [Philippines](countries/philippines.md) (74) · [Netherlands](countries/netherlands.md) (73) · [Austria](countries/austria.md) (72) · [Brazil](countries/brazil.md) (72) · [Romania](countries/romania.md) (69) · [Colombia](countries/colombia.md) (67) · [Argentina](countries/argentina.md) (60) · [Chile](countries/chile.md) (52) · [South Africa](countries/south-africa.md) (46) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (28) · [Singapore](countries/singapore.md) (28)
 
 ## Newest jobs open outside the US
 
-884 jobs in all. The newest 50, at most three per company:
+855 jobs in all. The newest 50, at most three per company:
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/ba81f63b101a-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-25 |
 | **C$200k–300k** | [Principal Hydrotechnical Engineer / Surface Water & Mine Water Management](https://apply.workable.com/j/994F562EE9) | Equilibrium | Canada | 12-24 |
 | **C$218k–273k** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766948005) | Tailscale | Canada | 12-24 |
 | **C$218k–273k** | [Senior Director Commercial Excellence, Canada](https://www.revmed.com/careers-list/?gh_jid=8242562003) | Revolution Medicines | Canada | 12-24 |
@@ -37,11 +38,10 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$42.5k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a) | WeTravel | Italy | 12-24 |
 | **£29.8k–32.5k** | [Client Liaison Manager (Rehabilitation Case Management)](https://healthcaremanagement-1748525036.teamtailor.com/jobs/8944140-client-liaison-manager-rehabilitation-case-management) | Health & Care Management LTD (HCML) | United Kingdom | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
-| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines | 12-24 |
 | **£198k–237k** | [Senior Solutions Engineer, Enterprise](https://job-boards.greenhouse.io/tailscale/jobs/4766955005) | Tailscale | United Kingdom | 12-23 |
 | **£100k–170k** | [Value Engineer - UK](https://job-boards.greenhouse.io/ujet/jobs/4761325005) | UJET | Canada | 12-23 |
-| **€100k–200k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/c237dcf2-c39a-41a4-b3fd-c4604a613a8d) | Veeva | Germany | 12-23 |
 | **€150k–200k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/stuut-ai/ab923b39-5cc5-4a25-b9db-4080abaddc72) | Stuut | United Kingdom | 12-23 |
+| **€100k–200k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/c237dcf2-c39a-41a4-b3fd-c4604a613a8d) | Veeva | Germany | 12-23 |
 | **€90k–190k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/f3797225-261c-4c05-afb6-9c8845b56b8b) | Veeva | France | 12-23 |
 | **C$200k–250k** | [Mid-Enterprise Account Executive, Toronto](https://jobs.ashbyhq.com/horizon3ai/b6e245ff-09ec-4b61-bf01-5c7df28ccbce) | Horizon3 | Canada | 12-23 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
@@ -78,16 +78,21 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$65–70/hour** | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5337445007) | BlueSky Telepsych | United States | 12-26 |
+| **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-25 |
+| **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 12-25 |
 | **$160k–190k** | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson & Mendes LLP | United States | 12-25 |
 | **$80k–160k** | [Account Executive, Fire/EMS](https://jobs.ashbyhq.com/brinc/c889bede-9d41-41c2-9f20-2d0c0bf0cac1) | BRINC | United States | 12-25 |
+| **$117k–131k** | [Strategy & Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | United States | 12-25 |
+| **$100k–120k** | [Account Executive - Remote](https://apply.workable.com/j/1C6D63E433) | FIXD Automotive | United States | 12-25 |
 | **$293k–544k** | [Director, Sales Engineering](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5088375101) | Veeam Software | United States | 12-24 |
 | **$263k–318k** | [Associate General Counsel, Life Sciences Division](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5518869008) | Datavant | United States | 12-24 |
 | **$200k–280k** | [Principal ASIC Package Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520176008) | K2 Space | United States | 12-24 |
 | **$190k–280k** | [Principal ASIC Physical Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520178008) | K2 Space | United States | 12-24 |
 | **$190k–280k** | [Principal ASIC Synthesis and Timing Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520180008) | K2 Space | United States | 12-24 |
 | **$186k–268k** | [Account Executive, Commercial (Pacific Time Zone)](https://jobs.ashbyhq.com/airwallex/20c5d721-0975-40a7-b34e-33418d0f7212) | Airwallex | United States | 12-24 |
-| **$180k–260k** | [Senior Software Engineer, Full Stack / Product Engineering](https://jobs.ashbyhq.com/trm-labs/92d3b3fe-284b-4d68-890f-b5b26b64bd98) | TRM Labs | United States | 12-24 |
 | **$131k–260k** | [Sr. Automation Engineer](https://www.samsara.com/company/careers/roles/8393895?gh_jid=8393895) | Samsara | United States | 12-24 |
+| **$180k–260k** | [Senior Software Engineer, Full Stack / Product Engineering](https://jobs.ashbyhq.com/trm-labs/92d3b3fe-284b-4d68-890f-b5b26b64bd98) | TRM Labs | United States | 12-24 |
 | **$221k–258k** | [Enterprise Account Executive US Central (Remote US Central)](https://jobs.ashbyhq.com/n8n/5c5e6ff6-bca2-42fc-ba05-b69519d67bb9) | n8n | United States | 12-24 |
 | **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
 | **$60–120/hour** | [AI Trainer (ML Engineering)](https://apply.workable.com/j/C1CD225366) | Prointegrate | United States | 12-24 |
@@ -123,11 +128,6 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$125k–150k** | [Business Development Manager - Corporate](https://job-boards.greenhouse.io/consumeredge/jobs/6306220004) | Consumer Edge | United States | 12-24 |
 | **$105k–130k** | [Sr. Linux Administrator](https://job-boards.greenhouse.io/apiphani/jobs/5230571007) | Apiphani | United States | 12-24 |
 | **$100k–130k** | [Project / Release Manager](https://jobs.ashbyhq.com/hudu/49c4acc2-2088-4a3e-9ad9-7e4576fa7c1b) | Hudu | United States | 12-24 |
-| **$110k–125k** | [Senior Software QA Tester - Contingent](https://apply.workable.com/j/5D06E250DB) | Aretum | United States | 12-24 |
-| **$100k–120k** | [Scrum Master](https://boards.greenhouse.io/capitaltg/jobs/5336748007?gh_jid=5336748007) | Capital Technology Group | United States | 12-24 |
-| **$94.2k–118k** | [Sr. Consultant - Smart Buildings](http://www.cannondesign.com/careers/?gh_jid=8999417002) | CannonDesign | United States | 12-24 |
-| **$45–55/hour** | [Senior Account Executive, Tampa Bay / FL Central Gulf Coast (FL)](https://maleda-tech.breezy.hr/p/2c8a4fa51d98-senior-account-executive-tampa-bay-fl-central-gulf-coast-fl) | Maleda Tech | United States | 12-24 |
-| **$90k–110k** | [Franchise Business Consultant](https://job-boards.greenhouse.io/empowerbrands/jobs/5520036008) | Empower Brands | United States | 12-24 |
 
 ## How it is made
 

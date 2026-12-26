@@ -1,6 +1,6 @@
 # Remote jobs: Design
 
-99 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+93 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -41,8 +41,8 @@
 | **$189k–236k** | [Product Design Manager: Networking & Console](https://job-boards.greenhouse.io/tailscale/jobs/4765258005) | Tailscale | United States | 12-16 |
 | **$139k–235k** | [Senior UX Designer, Marketing](https://job-boards.greenhouse.io/gitlab/jobs/8987667002) | GitLab | Canada, United States | 12-16 |
 | **C$253k–316k** | [Product Design Manager: Networking & Console](https://job-boards.greenhouse.io/tailscale/jobs/4765249005) | Tailscale | Canada | 12-16 |
-| **$146k–183k** | [Product Designer, Aperture](https://job-boards.greenhouse.io/tailscale/jobs/4764947005) | Tailscale | United States | 12-16 |
 | **$137k–183k** | [User Experience Design Manager](https://job-boards.greenhouse.io/hudl/jobs/8223848) | Hudl | United States | 12-16 |
+| **$146k–183k** | [Product Designer, Aperture](https://job-boards.greenhouse.io/tailscale/jobs/4764947005) | Tailscale | United States | 12-16 |
 | **C$196k–245k** | [Product Designer, Aperture](https://job-boards.greenhouse.io/tailscale/jobs/4764951005) | Tailscale | Canada | 12-16 |
 | **$80k–150k** | [Performance Ad Designer, Paid Social](https://jobs.ashbyhq.com/hercules/2c37d950-a273-4d4e-a837-f0dd7aee1d32) | Hercules | North America | 12-16 |
 | **$80k–100k** | [UI/UX Designer](https://jobs.ashbyhq.com/hudu/de96420b-481f-4e5e-819f-677e62c30fb5) | Hudu | United States | 12-16 |
@@ -97,9 +97,3 @@
 | **$91.4k–124k** | [Senior Brand Designer](https://job-boards.greenhouse.io/boulevard/jobs/4731995006) | Boulevard | United States | 12-01 |
 | **$75k–110k** | [Instructional Designer](https://apply.workable.com/j/3ABE491C84) | Sand Cherry Associates | United States | 12-01 |
 | **$183k–323k** | [Head of Content Design, Conversion & Growth](https://job-boards.greenhouse.io/ethoslife/jobs/8957561002) | Ethos Life | United States | 11-30 |
-| **$190k–280k** | [Staff Product Designer, Agentic Experiences](https://jobs.ashbyhq.com/assured/edec46b0-ebcd-471a-a44a-bb2721041bb6) | Assured | Country not stated | 11-25 |
-| **$190k–280k** | [Staff Product Designer, Claim Services](https://jobs.ashbyhq.com/assured/2d41f005-2af4-438b-ab6d-9156c8f31367) | Assured | Country not stated | 11-25 |
-| **$190k–280k** | [Staff Product Designer](https://jobs.ashbyhq.com/assured/7be0651f-9f3e-4194-82d4-bcc00e2b48d0) | Assured | Country not stated | 11-25 |
-| **$140k–175k** | [Lead Product Designer](https://apply.workable.com/j/85D8DE2CE4) | WeatherBug | United States | 11-25 |
-| **$150k–175k** | [Senior Product Designer](https://jobs.ashbyhq.com/welltheory/37de8ad0-ef2a-4ed7-860c-e54ee15d2033) | WellTheory | United States | 11-25 |
-| **C$165k–200k** | [Product Design Manager](https://jobs.ashbyhq.com/maintainx/756e3c64-b1aa-4eda-bdc9-7ba0cad430a6) | MaintainX (An Autodesk Company) | Canada | 11-25 |

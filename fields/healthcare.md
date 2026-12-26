@@ -1,9 +1,10 @@
 # Remote jobs: Healthcare
 
-285 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+273 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$65–70/hour** | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5337445007) | BlueSky Telepsych | United States | 12-26 |
 | **$43–44/hour** | [Registered Nurse, Triage (weekends)](https://job-boards.greenhouse.io/accompanyhealth/jobs/4568540009) | Accompany Health | United States | 12-24 |
 | **$160–175/hour** | [Virtual Psychiatric Mental Health Nurse Practitioner (PHMNP)](https://job-boards.greenhouse.io/amaehealth/jobs/4568036009) | Amae Health | United States | 12-23 |
 | **$260k** | [Medical Director, Women’s Health](https://jobs.ashbyhq.com/counsel/69fd8440-cb85-4baf-804a-c4948063ac28) | Counsel Health | United States | 12-23 |
@@ -13,10 +14,10 @@
 | **$131k–146k** | [Psychiatric Nurse Practitioner (Remote, NY)](https://jobs.ashbyhq.com/hellobrightline/0b71eacd-1c20-48fd-9ae0-583b7922d57d) | Brightline | United States | 12-23 |
 | **$30–60/hour** | [Medical Writer (Pharmaceutical)](https://apply.workable.com/j/374A1E1AE7) | Prointegrate | United States | 12-23 |
 | **$115k–120k** | [Licensed Clinical Social Worker (LCSW)](https://apply.workable.com/j/6C9F95A640) | Gotham Enterprises | United States | 12-23 |
+| **$115k–120k** | [Licensed Marriage & Family Therapist (LMFT)](https://apply.workable.com/j/93FADF1CEF) | Gotham Enterprises | United States | 12-23 |
+| **$115k–120k** | [Licensed Clinical Professional Counselor (LCPC)](https://apply.workable.com/j/C4AF78DC69) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marriage and Family Therapist (LMFT)](https://apply.workable.com/j/04C5DDBE94) | Gotham Enterprises | United States, Jordan | 12-23 |
 | **$115k–120k** | [Licensed Professional Counselor (LPC)](https://apply.workable.com/j/6854860ABC) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Clinical Professional Counselor (LCPC)](https://apply.workable.com/j/C4AF78DC69) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Marriage & Family Therapist (LMFT)](https://apply.workable.com/j/93FADF1CEF) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Mental Health Counselor (LMHC)](https://apply.workable.com/j/FCF0884533) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marital and Family Therapist (LMFT)](https://apply.workable.com/j/277FFECD3D) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Clinical Mental Health Counselor (LCMHC)](https://apply.workable.com/j/1B018509D5) | Gotham Enterprises | United States, Lebanon | 12-23 |
@@ -41,8 +42,8 @@
 | **$120k–140k** | [VIM: Clinical Care Coordinator (RN)](https://jobs.ashbyhq.com/shaper/f03fa739-be8b-4c62-9055-125533df5023) | Shaper Capital | United States | 12-22 |
 | **$60–65/hour** | [Virtual PT (Physical Therapist) Arizona K-12 Schools](https://apply.workable.com/j/B24B84A28A) | Fullmind | United States | 12-22 |
 | **$130k** | [Physician Liaison Manager](https://job-boards.greenhouse.io/metroveincenters/jobs/4563224009) | Metro Vein Centers | Country not stated | 12-22 |
-| **$115k–120k** | [Licensed Professional Clinical Counselor (LPCC)](https://apply.workable.com/j/565375C411) | Gotham Enterprises | United States | 12-22 |
 | **$115k–120k** | [Licensed Independent Clinical Social Worker (LICSW)](https://apply.workable.com/j/E897905BC1) | Gotham Enterprises | United States | 12-22 |
+| **$115k–120k** | [Licensed Professional Clinical Counselor (LPCC)](https://apply.workable.com/j/565375C411) | Gotham Enterprises | United States | 12-22 |
 | **$115k–120k** | [Licensed Clinical Marriage and Family Therapist (LCMFT)](https://apply.workable.com/j/17FD714C31) | Gotham Enterprises | United States | 12-22 |
 | **$72.6k–103k** | [Bilingual Registered Nurse - Oscar Virtual Care](https://oscarhealth.com/careers/jobs?gh_jid=8471265) | Oscar Health | Country not stated | 12-22 |
 | **$60k–80k** | [Alaska / Full Time Mental Health Therapist / Telehealth](https://job-boards.greenhouse.io/joinaffect/jobs/5518403008) | Affect | United States | 12-22 |
@@ -58,7 +59,6 @@
 | **$70k** | [Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC- Wisconsin)](https://jobs.lever.co/lyrahealth/afa0baee-fdcb-4887-a5db-a80e2ad48f78) | Lyra Health | United States | 12-21 |
 | **$70k** | [Mental Health Therapist - Telehealth (Unrestricted License LSCSW, LCMFT, LCPC- Kansas)](https://jobs.lever.co/lyrahealth/7e0eaf12-4972-4384-96d1-89adc77b10d7) | Lyra Health | United States | 12-21 |
 | **$70k** | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LICSW, LMFT, LPC - Alabama)](https://jobs.lever.co/lyrahealth/750e4049-28b1-47c3-97ed-4d8bcb1a4b08) | Lyra Health | United States | 12-21 |
-| **$65–70/hour** | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5330829007) | BlueSky Telepsych | United States | 12-19 |
 | **$85–140/hour** | [Mental Health Therapist, 1099 - Florida](https://boards.greenhouse.io/octave/jobs/8992957002?gh_jid=8992957002) | Octave | United States | 12-18 |
 | **$100–120/hour** | [Medical Social Worker - Per Diem](https://apply.workable.com/j/38F976ECF8) | Caringhand Home Health Solutions | United States | 12-18 |
 | **$54–71/hour** | [Part Time Remote Child and Family Therapist (LMFT/LCSW/LPCC) - Illinois Licensed](https://jobs.ashbyhq.com/claritypediatrics/6904cd3d-ebb3-4091-941b-573c3d93041c) | Clarity Pediatrics | United States | 12-18 |
@@ -277,15 +277,3 @@
 | **$115k–120k** | [Licensed Professional Mental Health Counselor (LPMHC)](https://apply.workable.com/j/8D69740D27) | Gotham Enterprises | United States | 11-30 |
 | **$115k–120k** | [Telehealth Mental Health Therapist (LMFT, LCSW, LPC)](https://apply.workable.com/j/6010E36F1E) | Gotham Enterprises | United States | 11-27 |
 | **$80–120/hour** | [Psychiatrist](https://apply.workable.com/j/B6586AD1A2) | Prointegrate | United States | 11-26 |
-| **$115k–120k** | [Licensed Certified Social Worker-Clinical (LCSW-C)](https://apply.workable.com/j/A841B718C4) | Gotham Enterprises | United States | 11-26 |
-| **$115k–120k** | [Licensed Mental Health Therapist (LMFT, LCSW, LPC)](https://apply.workable.com/j/7C484DF87F) | Gotham Enterprises | United States | 11-26 |
-| **$40–54/hour** | [Occupational Therapist](https://jobs.ashbyhq.com/expressable/989e4138-15f0-4235-85ae-5d9c503ad4f3) | Expressable | United States | 11-26 |
-| **$67k–79k** | [Occupational Therapist](https://jobs.ashbyhq.com/expressable/7d186e02-854c-4c7f-9d96-40d3dbd5f3d5) | Expressable | United States | 11-26 |
-| **$50k–75k** | [Associate Mental Health Counselor](https://apply.workable.com/j/7D8602B237) | Gotham Enterprises | United States | 11-26 |
-| **$50k–75k** | [Associate Mental Health Therapist](https://apply.workable.com/j/6A91CA64E5) | Gotham Enterprises | United States | 11-26 |
-| **$200/hour** | [Collaborating / Supervising Physician (contract) - OH](https://job-boards.greenhouse.io/workithealth/jobs/4512469009) | Workit Health | United States | 11-25 |
-| **$200/hour** | [Collaborating / Supervising Physician (contract) - OK](https://job-boards.greenhouse.io/workithealth/jobs/4511513009) | Workit Health | United States | 11-25 |
-| **$200k–280k** | [Clinical Director - Healthcare Advocacy (MD/DO)](https://jobs.ashbyhq.com/sailorhealth/0606ce6c-26c4-4f6f-ac28-15a48e5c9445) | Sailor Health | United States | 11-25 |
-| **$110–130/hour** | [Registered Nurse](https://apply.workable.com/j/7A393A04DC) | Best Home Health Providers | United States | 11-25 |
-| **$155k–175k** | [Medical Science Liaison (Upper Midwest)](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5493767008) | Praxis Precision Medicines | United States | 11-25 |
-| **$45–55/hour** | [Licensed Practical/Vocational Nurse](https://apply.workable.com/j/5A183DC324) | Best Home Health Providers | United States | 11-25 |

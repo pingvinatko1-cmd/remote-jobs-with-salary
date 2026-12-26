@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Brazil
 
-75 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+72 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -76,6 +76,3 @@
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **$90k–160k** | [Engineering Manager (BR based only)](https://jobs.ashbyhq.com/double/0ace607e-5930-4733-81a7-e5ec88a10346) | Double | Brazil | 11-27 |
-| **$150k–250k** | [Niva - Head of Engineering](https://jobs.ashbyhq.com/Silver/9dd41fbf-e375-4c81-ba36-59df20984a77) | Silver.dev | Argentina, Brazil | 11-25 |
-| **$95k–190k** | [Senior Performance Marketing Manager](https://jobs.ashbyhq.com/aleph/a0baa358-487e-4fba-ba69-883afafa6ece) | Aleph | Americas | 11-25 |
-| **C$140k–160k** | [Senior Security Engineer, Internet Scanning & Detection](https://job-boards.greenhouse.io/securityscorecard/jobs/8417741) | SecurityScorecard | Latin America | 11-25 |

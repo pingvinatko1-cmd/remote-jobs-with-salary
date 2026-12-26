@@ -1,6 +1,6 @@
 # Remote jobs: Legal
 
-124 remote jobs with the salary listed, updated 2026-12-25. [Back to the full list](../README.md)
+119 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -123,8 +123,3 @@
 | **$175k–190k** | [Associate General Counsel](https://apply.workable.com/j/1C0D286E25) | Convergent Energy and Power | United States | 11-30 |
 | **A$200k–250k** | [Commercial Counsel (AU)](https://jobs.ashbyhq.com/crosby/38eb2bd5-add5-4966-84ab-2c279ca0f0c8) | Crosby | Country not stated | 11-30 |
 | **$85k–115k** | [Corporate & Intellectual Property (IP) Paralegal](https://job-boards.greenhouse.io/comfrt/jobs/4523059009) | Comfrt | Country not stated | 11-30 |
-| **$235k–316k** | [Senior Associate General Counsel, Labor, Employment, Medical Staff & Litigation](https://jobs.lever.co/includedhealth/f635450a-e326-4916-8669-9cec0c62a4ae) | Included Health | Country not stated | 11-25 |
-| **$218k–300k** | [Lead Product Counsel (AI, Data & Privacy)](https://job-boards.greenhouse.io/postscript/jobs/8962991002) | Postscript | Country not stated | 11-25 |
-| **$190k–250k** | [Director of Legal Affairs (WMP)](https://apply.workable.com/j/822F954FA6) | with WM Partners' Portfolio Companies | United States | 11-25 |
-| **$118k–130k** | [Contracts Manager](https://jobs.lever.co/saviynt/173e2687-88d0-43f7-b51c-251fd5f16848) | Saviynt | United States | 11-25 |
-| **$2,300–2,500/month** | [Litigation Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/96082F0A55) | Briefcase Legal Support | Peru | 11-25 |
