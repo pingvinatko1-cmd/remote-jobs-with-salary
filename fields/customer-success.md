@@ -1,6 +1,6 @@
 # Remote jobs: Customer success
 
-288 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+286 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -212,7 +212,6 @@
 | **C$163k–221k** | [Senior Developer Support Engineer, Object Storage](https://jobs.dropbox.com/listing/8430026?gh_jid=8430026) | Dropbox | Canada | 12-04 |
 | **$135k–150k** | [Senior Implementation Engineer, Customer Success](https://job-boards.greenhouse.io/hypori/jobs/6281394004) | Hypori | United States | 12-04 |
 | **$126k–149k** | [IT Support Manager](https://job-boards.greenhouse.io/habitathealth/jobs/5502837008) | Habitat Health | Country not stated | 12-04 |
-| **$108k–130k** | [Client Success Manager, Payer Retrieval](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5498855008) | Datavant | United States | 12-04 |
 | **$79k–129k** | [Customer Success Manager, Central](https://apply.workable.com/j/3C49BB44B6) | Evolv Technologies | United States | 12-04 |
 | **S$112k–140k** | [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://jobs.ashbyhq.com/semgrep/24668903-d414-42b8-880f-26c94e93b6ca) | Semgrep | Singapore | 12-04 |
 | **$66.3k–100k** | [Implementation Consultant](https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457) | Samsara | United States | 12-04 |
@@ -291,4 +290,3 @@
 | **C$100k–110k** | [Customer Success Manager](https://apply.workable.com/j/8C3964253A) | Valsoft | Canada, United States | 11-27 |
 | **SEK 600k–650k** | [Customer Success Manager - Nordic Speaker (REMOTE)](https://jobs.ashbyhq.com/instructure/ee3a7057-d1b0-4450-b6a5-d1e65cf03230) | Instructure | Sweden | 11-27 |
 | **$55k** | [Commercial Health Customer Service Representative- Remote](https://jobs.lever.co/evry-health/8a686838-ff21-480a-8ccb-bd96eb7bacfd) | Evry Health | Country not stated | 11-27 |
-| **$140k–180k** | [Founding Customer Success Engineer](https://jobs.ashbyhq.com/tracebit/44c9e07e-4205-4058-9676-28112c4c8da6) | Tracebit | United States | 11-26 |

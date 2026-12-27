@@ -1,6 +1,6 @@
 # Remote jobs: Product
 
-224 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+221 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -225,6 +225,3 @@
 | **C$299k–380k** | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4) | Hopper | Canada | 11-28 |
 | **$170k–200k** | [Founding Product Manager - US Remote](https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06) | Voize | United States | 11-28 |
 | **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |
-| **$110k–221k** | [Sr Product Manager - Quantitative Growth](https://jobs.ashbyhq.com/kraken.com/2153d50f-f1f4-4c0e-9a9d-ebb4755302ee) | Kraken | United States | 11-26 |
-| **$160k–190k** | [Growth Product Manager, HTS Media](https://jobs.ashbyhq.com/hopper/7b58a6d2-9c40-4445-865a-48830a0c657e) | Hopper | United States | 11-26 |
-| **C$215k–255k** | [Growth Product Manager, HTS Media](https://jobs.ashbyhq.com/hopper/5c5f8b6b-ca9c-4347-85b3-fe7770723d8a) | Hopper | Canada | 11-26 |

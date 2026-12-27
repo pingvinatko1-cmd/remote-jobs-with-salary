@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Colombia
 
-67 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+67 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@
 | **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **MXN 900k–1100k** | [Senior DevOps Engineer](https://jobs.ashbyhq.com/peek/cbe203be-0915-46ab-8685-5b697a13a3b3) | Peek | Mexico, Chile, Colombia | 12-15 |
 | **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Mexico, Peru | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
@@ -67,7 +67,7 @@
 | **$45–60/hour** | [SAP Record to Report Architect](https://jobs.ashbyhq.com/tessera-labs/fe3ae1cb-92f3-4451-a02e-a96e24413114) | Tessera Labs | Brazil, Argentina, Chile +2 | 12-02 |
 | **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |
 | **$60k–80k** | [Senior Quality Engineer](https://apply.workable.com/j/C9CA43609B) | LawnStarter | Brazil, United States, Colombia | 12-02 |
-| **$125k–175k** | [Senior Vice President of Compliance](https://apply.workable.com/j/6F77537E8A) | World Business Lenders | Colombia, United States | 12-01 |
+| **$125k–175k** | [Senior Vice President of Compliance](https://apply.workable.com/j/6F77537E8A) | World Business Lenders | United States, Colombia | 12-01 |
 | **$39k–67.4k** | [Controller: High Standards. Tight Deadlines. Real Impact.](https://prosper-cfo.breezy.hr/p/2b898f699386-controller-high-standards-tight-deadlines--real-impact) | Prosper CFO | Brazil, Argentina, Colombia +1 | 11-30 |
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |

@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Brazil
 
-72 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+72 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
 | **BRL 481k–574k** | [Product Solutions Engineer](https://jobs.ashbyhq.com/oscilar/9e122580-3e16-4e08-b080-2c6f8fab210f) | Oscilar | Brazil | 12-15 |
 | **BRL 506k–571k** | [Staff Product Designer, AI Agents](https://jobs.ashbyhq.com/oscilar/37ecbaeb-e792-486b-aa47-f67c0a11b936) | Oscilar | Brazil | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$85k–125k** | [Staff Software Engineer, Product](https://apply.workable.com/j/F1BA12FA99) | LawnStarter | Brazil, United States, Colombia | 12-14 |

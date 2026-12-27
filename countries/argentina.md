@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Argentina
 
-60 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+60 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|

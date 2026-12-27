@@ -1,6 +1,6 @@
 # Remote jobs: Other
 
-1,477 remote jobs with the salary listed, updated 2026-12-26. The newest 1,000: [Back to the full list](../README.md)
+1,473 remote jobs with the salary listed, updated 2026-12-27. The newest 1,000: [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | **$100k–120k** | [Benefits Manager](https://job-boards.greenhouse.io/clearlinktechnologiesllc/jobs/4738251006) | Clearlink Technologies | Country not stated | 12-23 |
 | **$80k–120k** | [Vascular Clinical Specialist (Indianapolis, IN)](https://jobs.lever.co/penumbrainc/8e676c6f-b39f-4f98-8188-79b1509abd91) | Penumbra | United States | 12-23 |
 | **$115k–120k** | [Licensed Mental Health Practitioner (LMHP)](https://apply.workable.com/j/8E6ECAAE39) | Gotham Enterprises | United States | 12-23 |
+| **$105k–115k** | [Cyber Security Analyst](https://job-boards.greenhouse.io/lts/jobs/4555411009) | LTS | United States | 12-23 |
 | **$85k–115k** | [Claims Supervisor, Vendor Management](https://jobs.ashbyhq.com/kin/9b86fc94-9f33-4dc7-83d7-e2e9601edac8) | Kin Insurance | United States | 12-23 |
 | **$100k–115k** | [Strategic Initiatives Lead](https://apply.workable.com/j/CED69FCCEA) | Pro-Human AI Coalition | United States | 12-23 |
 | **$98k–110k** | [Sr. HRIS Analyst](https://veracyte.com/job-detail?gh_jid=5327244007) | Veracyte | Country not stated | 12-23 |
@@ -335,6 +336,7 @@
 | **$110k–170k** | [Senior Exploration Geologist, Quebec (P.Geo. required)](https://job-boards.greenhouse.io/koboldmetals/jobs/4765978005) | KoBold Metals | Canada | 12-18 |
 | **$140k–170k** | [Senior Field Application Scientist, West AMR](https://job-boards.greenhouse.io/quantumsi25/jobs/6301537004) | Quantum-Si | Country not stated | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
+| **$120k–160k** | [Creative Director](https://mark43.com/list-job/8501879?gh_jid=8501879) | Mark43 | Country not stated | 12-18 |
 | **$89.5k–151k** | [Senior Partner Services Manager](https://www.samsara.com/company/careers/roles/7996946?gh_jid=7996946) | Samsara | United States | 12-18 |
 | **$115k–150k** | [Manager, Practice Health (Remote)](https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9) | Aledade | United States | 12-18 |
 | **$120k–150k** | [Anaplan Administrator](https://job-boards.greenhouse.io/ecoatmgazelle/jobs/5511685008) | ecoATM / Gazelle | Country not stated | 12-18 |
@@ -541,7 +543,6 @@
 | **$80k–100k** | [Estimator I - Data Centers](https://jobs.lever.co/networkconnex/f4d22d3f-eb1f-4533-9e17-3880bf48e605) | Network Connex | United States | 12-16 |
 | **$80k–100k** | [Creator Community Manager, TikTok Shop & Trybe](https://apply.workable.com/j/762C29AFBA) | BugMD | United States | 12-16 |
 | **$25–45/hour** | [Remote Business Analyst, Excel and Forecasting (US) - Remote](https://apply.workable.com/j/9A4F5836B1) | Prointegrate | United States | 12-16 |
-| **$30–45/hour** | [Virtual Office Assistant](https://apply.workable.com/j/6BCC534A84) | Cresilon | United States | 12-16 |
 | **C$102k–132k** | [Lead Pro Success Specialist, Pro Tools](https://jobs.ashbyhq.com/thumbtack/7ebd4c7e-45a8-4fd3-92cd-3d91c9e205ae) | Thumbtack | Canada | 12-16 |
 | **€4,711–7,115/month** | [Manager Wonen Gehandicaptenzorg - Wilp](https://werkenbij.zozijn.nl/o/manager-wonen-gehandicaptenzorg-wilp-1) | Zozijn | Country not stated | 12-16 |
 | **£38k–70k** | [Senior Cinematic Artist](https://apply.workable.com/j/2382CD65FC) | Lockwood Publishing | United Kingdom, Portugal | 12-16 |
@@ -1003,4 +1004,3 @@
 | **$211k–391k** | [Cloud Alliance Manager (Remote: US East Coast)](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5047463101) | Veeam Software | United States | 12-08 |
 | **$245k–305k** | [Security Technology Consultant](https://job-boards.greenhouse.io/anthropic/jobs/5501601008) | Anthropic | United States | 12-08 |
 | **$210k–260k** | [Director, State Government Affairs - California & Western Region](https://jobs.ashbyhq.com/hims-and-hers/65736ee5-9a61-4253-a28e-5e13396d82d3) | Hims & Hers | United States | 12-08 |
-| **$200k–255k** | [Senior Manager, Technical Security & Compliance](https://jobs.ashbyhq.com/plenful/4576f750-e8a0-4b26-a065-195986ee48e6) | Plenful | Country not stated | 12-08 |

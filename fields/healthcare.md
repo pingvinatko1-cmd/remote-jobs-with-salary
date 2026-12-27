@@ -1,6 +1,6 @@
 # Remote jobs: Healthcare
 
-273 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+271 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -13,14 +13,14 @@
 | **$120k–150k** | [Telehealth Psychiatric Physician Assistant - Eating Disorders (EST - Remote)](https://jobs.ashbyhq.com/equip/7b3e1de8-4ec1-4115-b1d5-c682526d2835) | Equip Health | United States | 12-23 |
 | **$131k–146k** | [Psychiatric Nurse Practitioner (Remote, NY)](https://jobs.ashbyhq.com/hellobrightline/0b71eacd-1c20-48fd-9ae0-583b7922d57d) | Brightline | United States | 12-23 |
 | **$30–60/hour** | [Medical Writer (Pharmaceutical)](https://apply.workable.com/j/374A1E1AE7) | Prointegrate | United States | 12-23 |
+| **$115k–120k** | [Licensed Mental Health Counselor (LMHC)](https://apply.workable.com/j/FCF0884533) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Clinical Social Worker (LCSW)](https://apply.workable.com/j/6C9F95A640) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Marriage & Family Therapist (LMFT)](https://apply.workable.com/j/93FADF1CEF) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Clinical Professional Counselor (LCPC)](https://apply.workable.com/j/C4AF78DC69) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marriage and Family Therapist (LMFT)](https://apply.workable.com/j/04C5DDBE94) | Gotham Enterprises | United States, Jordan | 12-23 |
 | **$115k–120k** | [Licensed Professional Counselor (LPC)](https://apply.workable.com/j/6854860ABC) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Mental Health Counselor (LMHC)](https://apply.workable.com/j/FCF0884533) | Gotham Enterprises | United States | 12-23 |
-| **$115k–120k** | [Licensed Marital and Family Therapist (LMFT)](https://apply.workable.com/j/277FFECD3D) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Clinical Mental Health Counselor (LCMHC)](https://apply.workable.com/j/1B018509D5) | Gotham Enterprises | United States, Lebanon | 12-23 |
+| **$115k–120k** | [Licensed Marital and Family Therapist (LMFT)](https://apply.workable.com/j/277FFECD3D) | Gotham Enterprises | United States | 12-23 |
+| **$115k–120k** | [Licensed Clinical Professional Counselor (LCPC)](https://apply.workable.com/j/C4AF78DC69) | Gotham Enterprises | United States | 12-23 |
+| **$115k–120k** | [Licensed Marriage & Family Therapist (LMFT)](https://apply.workable.com/j/93FADF1CEF) | Gotham Enterprises | United States | 12-23 |
 | **$38–55/hour** | [Outpatient Mental Health Therapist (Idaho- Part Time)](https://magnolia-care-services-inc.breezy.hr/p/4508d0a1840d-outpatient-mental-health-therapist-idaho-part-time) | Nolia Health | United States | 12-23 |
 | **$38–55/hour** | [Outpatient Mental Health Therapist (Texas- Part Time)](https://magnolia-care-services-inc.breezy.hr/p/b991c162b7ba-outpatient-mental-health-therapist-texas-part-time) | Nolia Health | United States | 12-23 |
 | **$38–55/hour** | [Outpatient Mental HealthTherapist (CA/WA Full-Time/Part-Time)](https://magnolia-care-services-inc.breezy.hr/p/d39538c14e7b-outpatient-mental-healththerapist-ca-wa-full-time-part-time) | Nolia Health | United States | 12-23 |
@@ -275,5 +275,3 @@
 | **$110k–150k** | [Telehealth Physician Assistant - Eating Disorders (Pacific Time Zone - Remote)](https://jobs.ashbyhq.com/equip/b7221aba-3937-4194-bba6-ba19b3002261) | Equip Health | United States | 11-30 |
 | **$110k–150k** | [Telehealth Family Nurse Practitioner - Eating Disorders (PST-Remote)](https://jobs.ashbyhq.com/equip/69add376-ce00-4f3a-adad-e44e8e685743) | Equip Health | United States | 11-30 |
 | **$115k–120k** | [Licensed Professional Mental Health Counselor (LPMHC)](https://apply.workable.com/j/8D69740D27) | Gotham Enterprises | United States | 11-30 |
-| **$115k–120k** | [Telehealth Mental Health Therapist (LMFT, LCSW, LPC)](https://apply.workable.com/j/6010E36F1E) | Gotham Enterprises | United States | 11-27 |
-| **$80–120/hour** | [Psychiatrist](https://apply.workable.com/j/B6586AD1A2) | Prointegrate | United States | 11-26 |

@@ -1,6 +1,6 @@
 # Remote jobs: Software
 
-572 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+565 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -61,8 +61,8 @@
 | **A$170k–210k** | [Senior DevOps Engineer](https://climavision.breezy.hr/p/f69f38b5e671-senior-devops-engineer) | Climavision | Australia | 12-22 |
 | **$100k–135k** | [Full Stack Engineer](https://job-boards.greenhouse.io/oddball/jobs/8241644003) | Oddball | Country not stated | 12-22 |
 | **$100k–130k** | [Software Engineer (AWS / Python)](https://job-boards.greenhouse.io/evio/jobs/4766664005) | Evio | United States | 12-22 |
-| **$115k–130k** | [Software Engineer II - Compliance Engineering](https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8242050003) | Octane | Country not stated | 12-22 |
 | **$90k–130k** | [Database Developer](https://job-boards.greenhouse.io/oddball/jobs/8241891003) | Oddball | Country not stated | 12-22 |
+| **$115k–130k** | [Software Engineer II - Compliance Engineering](https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8242050003) | Octane | Country not stated | 12-22 |
 | **$85k–115k** | [Systems Integration Engineer (Building Automation Systems) (Arlington, VA - REMOTE - TRAVEL)](https://chinook-systems.breezy.hr/p/f44e97285bfa-systems-integration-engineer-building-automation-systems-arlington-va-remote-travel) | Chinook Systems | United States | 12-22 |
 | **$200k–300k** | [Security Engineer, Infrastructure Security](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) | Baseten | Country not stated | 12-21 |
 | **$200k–300k** | [Security Engineer, Product Security](https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a) | Baseten | Country not stated | 12-21 |
@@ -85,7 +85,6 @@
 | **$110k–135k** | [Security Engineer, Application Security and Identity](https://job-boards.greenhouse.io/realchemistry/jobs/5507823008) | Real Chemistry | United States | 12-21 |
 | **€110k–122k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/34a0b2ea-76e1-4f61-93bb-f6dd79b2ab69) | Gorgias | United Kingdom | 12-21 |
 | **$110k–130k** | [Cloud Systems Engineer - Infrastructure](https://apply.workable.com/j/E280D07E6D) | TherapyNotes.com | United States | 12-21 |
-| **$114k–128k** | [Software Engineer (AWS Connect)](https://job-boards.greenhouse.io/navapbc/jobs/4562240009) | Nava | Country not stated | 12-21 |
 | **$115k–125k** | [Application Programmer (EBS) - DLA](https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5517617008) | Horizon Industries | Country not stated | 12-21 |
 | **$120k–125k** | [DevOps Engineer (Remote Opportunity)](https://mind-computing.breezy.hr/p/187b06ef33dc-devops-engineer-remote-opportunity) | Mind Computing | United States | 12-21 |
 | **$105k–115k** | [AWS Developer (Remote Opportunity)](https://mind-computing.breezy.hr/p/cd2ee695f262-aws-developer-remote-opportunity) | Mind Computing | United States | 12-21 |
@@ -408,8 +407,8 @@
 | **$165k–180k** | [Senior Software Engineer / Framework](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6280152004) | ExtraHop | United States | 12-07 |
 | **$130k–180k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/b43cacdc-341b-461f-b8cd-be5145222de4) | vCluster Labs | United States, Canada | 12-07 |
 | **$145k–170k** | [Integrations Engineer](https://job-boards.greenhouse.io/eve/jobs/4538970009) | Eve | United States | 12-07 |
-| **$150k–170k** | [Cloud Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531625009) | Voyager Technologies | United States | 12-07 |
 | **$138k–170k** | [Senior Cloud Engineer](https://jobs.ashbyhq.com/gridunity/f9e550c5-3cc3-4fa5-898b-fc029127eaa4) | GridUnity | Country not stated | 12-07 |
+| **$150k–170k** | [Cloud Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531625009) | Voyager Technologies | United States | 12-07 |
 | **$136k–160k** | [Senior Software Engineer](https://job-boards.greenhouse.io/merceradvisors/jobs/5501709008) | Mercer Advisors | United States | 12-07 |
 | **$95k–145k** | [Security Engineer](https://jobs.lever.co/veeva/1716a82a-2aed-4473-8bc1-76fd683cd8b3) | Veeva | United States | 12-07 |
 | **$112k–137k** | [Senior Software Engineer, Platform Core Services](https://apply.workable.com/j/E29DF30664) | Canopy | United States | 12-07 |
@@ -570,9 +569,3 @@
 | **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
 | **C$153k–213k** | [Senior Software Engineer, Backend (Trust Infra)](https://job-boards.greenhouse.io/affirm/jobs/8199163003) | Affirm | Canada | 11-27 |
 | **£60k–105k** | [Software Engineer](https://jobs.ashbyhq.com/griffin/41f7a49a-cd20-47b0-98d7-f8218b927461) | Griffin | United Kingdom | 11-27 |
-| **$147k–238k** | [Senior Backend Engineer - ClickPipes Platform](https://jobs.ashbyhq.com/clickhouse/5d974c58-7b42-4a5b-bb85-419e45e51d3b) | ClickHouse | Germany, Poland, Portugal +5 | 11-26 |
-| **$150k–187k** | [Software Engineer, Node](https://jobs.ashbyhq.com/matter-labs/23235c26-230f-42fe-a538-1a82dc18ca92) | Matter Labs | Europe, United States | 11-26 |
-| **C$125k–160k** | [Senior Frontend Developer (React) - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5264917007) | ShareGate | Canada | 11-26 |
-| **C$125k–160k** | [Senior Frontend Developer (React) - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5264913007) | Workleap | Canada | 11-26 |
-| **C$125k–160k** | [Développeur.euse frontend senior (React) - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5264915007) | Workleap | Canada | 11-26 |
-| **€65k–85k** | [Senior DevOps Engineer (m/w/d)](https://celebratecompany.recruitee.com/o/senior-devops-engineer-mfd) | celebrate company | Country not stated | 11-26 |

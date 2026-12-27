@@ -1,6 +1,6 @@
 # Remote jobs: Data & AI
 
-400 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+398 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -172,7 +172,7 @@
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
 | **$35–50/hour** | [Corporate & M&A Paralegal Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/1687b5b8e324-corporate-m-a-paralegal-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$35–50/hour** | [Litigation Paralegal Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/ff6492dcfc91-litigation-paralegal-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-15 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **$40–45/hour** | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | Instacart | United States | 12-15 |
 | **$40–45/hour** | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | Instacart | United States | 12-15 |
 | **$35–45/hour** | [Clinical Documentation Integrity Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/42b9d62f55a4-clinical-documentation-integrity-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
@@ -274,11 +274,11 @@
 | **$120k–140k** | [Data Scientist - Revenue Analytics](https://prizepicks.com/position?gh_jid=8226840003) | PrizePicks | United States | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Country not stated | 12-09 |
 | **$14–18/hour** | [AI Language Specialist / Spanish L2 Expertise](https://apply.workable.com/j/FC873E07FE) | Volga Partners | United States | 12-09 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | Philippines, India, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, India +2 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Philippines, India, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, India, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, India, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | India, Philippines, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +2 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Malay L2 Expertise](https://apply.workable.com/j/B7E41CCD9B) | Volga Partners | Country not stated | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Romanian L2 Expertise](https://apply.workable.com/j/19E4B85559) | Volga Partners | Country not stated | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | Country not stated | 12-09 |
@@ -350,7 +350,6 @@
 | **$80–100/hour** | [Senior Business Intelligence Engineer – Looker & Google Cloud](https://ontrac-solutions-llc.breezy.hr/p/87aaf143feeb-senior-business-intelligence-engineer-looker-google-cloud) | Ontrac Solutions | United States | 12-03 |
 | **$145k–155k** | [Director, Servicing AI & Strategic Projects](https://jobs.lever.co/goodleap/922fb9d5-9600-4457-837f-3f2b00fbecc4) | GoodLeap | United States | 12-03 |
 | **$110k–150k** | [Actuarial Data Scientist – Insurance Analytics](https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8957643002) | EPIC Brokers | United States | 12-03 |
-| **$30–35/hour** | [Data Management Assistant](https://apply.workable.com/j/A68C6BED7A) | Dragonfly Cares | United States | 12-03 |
 | **$20.5–27/hour** | [AI-Enabled Clinical Documentation Specialist (Chart Prep)](https://job-boards.greenhouse.io/accompanyhealth/jobs/4532791009) | Accompany Health | United States | 12-03 |
 | **$240k–300k** | [Institute Fellow – Medicaid Policy, Financing & Analytics](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499736008) | American Institutes for Research | United States | 12-02 |
 | **$184k–276k** | [Senior Software Engineer - Machine Learning - Learned Autonomy Behavior](https://job-boards.greenhouse.io/latitude/jobs/8439533) | Latitude AI | United States | 12-02 |
@@ -403,4 +402,3 @@
 | **€35–37.5/hour** | [Snowflake Data Engineer with fluent German](https://jobs.fromjimmy.com/o/snowflake-data-engineer-with-fluent-german) | Jimmy Technologies | Country not stated | 11-27 |
 | **€35–37.5/hour** | [Databricks Data Engineer with fluent German](https://jobs.fromjimmy.com/o/databricks-data-engineer-with-fluent-german) | Jimmy Technologies | Country not stated | 11-27 |
 | **€56k–66k** | [Senior Fullstack Data Analyst (Commercial Analytics)](https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13) | Pleo | United Kingdom, Denmark, Portugal +1 | 11-27 |
-| **€85k–100k** | [Senior AI Engineer](https://jobs.ashbyhq.com/inato/6059da1d-8e0e-4d3b-81f6-2dab6bc72cd7) | Inato | France | 11-26 |

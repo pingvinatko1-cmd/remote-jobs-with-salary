@@ -1,6 +1,6 @@
 # Remote jobs: Engineering
 
-358 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+352 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -91,8 +91,8 @@
 | **$115k–200k** | [Senior Specialist, Developer Marketing](https://jobs.ashbyhq.com/cohere/a93438a6-e299-4c39-b603-9143f283989f) | Cohere | United States, Canada | 12-18 |
 | **$150k–190k** | [Senior Mechanical Design Engineer - Rapid Concept Engineering](https://job-boards.greenhouse.io/oklo/jobs/6299406004) | Oklo | United States | 12-18 |
 | **$150k–190k** | [Senior Process Engineer - Rapid Concept Engineering](https://job-boards.greenhouse.io/oklo/jobs/6299395004) | Oklo | United States | 12-18 |
-| **$165k–190k** | [Senior Avionics Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518812009) | Voyager Technologies | United States | 12-18 |
 | **$160k–190k** | [Solutions Architect](https://jobs.ashbyhq.com/inngest/eb74a6b6-03fa-44f0-9741-34fbc926a2ec) | Inngest | United States | 12-18 |
+| **$165k–190k** | [Senior Avionics Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518812009) | Voyager Technologies | United States | 12-18 |
 | **$150k–190k** | [Senior Manager NERC Compliance Engineering](https://ins-engineering.com/careers?gh_jid=4541481009) | Intelligent NRG Solutions | United States | 12-18 |
 | **$139k–183k** | [Senior Supplier Industrialization Engineering, Mechanical, Sentry](https://boards.greenhouse.io/andurilindustries/jobs/5331131007?gh_jid=5331131007) | Anduril Industries | United States | 12-18 |
 | **$125k–180k** | [Fuel Fabrication Nuclear Regulatory Engineer II](https://job-boards.greenhouse.io/oklo/jobs/6239671004) | Oklo | United States | 12-18 |
@@ -119,9 +119,9 @@
 | **€136k–162k** | [Senior Observability Architect / Netherlands / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004) | Grafana Labs | Netherlands | 12-17 |
 | **€140k–160k** | [Senior Observability Architect / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004) | Grafana Labs | Germany | 12-17 |
 | **$140k–155k** | [Senior Project Engineer I](https://apply.workable.com/j/551375AA9E) | Convergent Energy and Power | United States | 12-17 |
-| **$125k–150k** | [GTM Engineer](https://jobs.ashbyhq.com/easyllama.com/8d0f6ffe-9e20-493f-a8fe-d0453a9d3ba5) | EasyLlama | Country not stated | 12-17 |
 | **$140k–150k** | [Catalog Engineer (Remote)](https://www.mks2.com/job/6298213004?gh_jid=6298213004) | MKS2 Technologies | Country not stated | 12-17 |
 | **$125k–150k** | [Graph Engineer (Remote)](https://www.mks2.com/job/6298212004?gh_jid=6298212004) | MKS2 Technologies | Country not stated | 12-17 |
+| **$125k–150k** | [GTM Engineer](https://jobs.ashbyhq.com/easyllama.com/8d0f6ffe-9e20-493f-a8fe-d0453a9d3ba5) | EasyLlama | Country not stated | 12-17 |
 | **$237k–374k** | [Senior Director, Engineering - ICM](https://jobs.ashbyhq.com/captivateiq/8bfe0daa-7688-41a8-8219-d7d53793d930) | CaptivateIQ | United States, Canada | 12-16 |
 | **$230k–368k** | [Senior Engineering Manager, Core Segments](https://careers.toasttab.com/jobs?gh_jid=8485098) | Toast | United States | 12-16 |
 | **$280k–340k** | [Global Head of Design, Engineering, and Construction](https://job-boards.greenhouse.io/anthropic/jobs/5511457008) | Anthropic | United States | 12-16 |
@@ -356,9 +356,3 @@
 | **$190k–270k** | [Legal Engineer (Immigration)](https://jobs.ashbyhq.com/lawhive/166564a7-c5d0-42fd-b050-660d79dc8f61) | Lawhive | United States | 11-27 |
 | **$190k–270k** | [Legal Engineer (Family Law)](https://jobs.ashbyhq.com/lawhive/62a82c7d-128a-4c93-801c-e8886a4479ab) | Lawhive | United States | 11-27 |
 | **$90k–160k** | [Engineering Manager (BR based only)](https://jobs.ashbyhq.com/double/0ace607e-5930-4733-81a7-e5ec88a10346) | Double | Brazil | 11-27 |
-| **$400k–500k** | [VP, Engineering - Data Center Design](https://jobs.ashbyhq.com/Lambda/8d9e41af-f726-43dc-adec-8b29f8074202) | Lambda | United States | 11-26 |
-| **$200k–300k** | [Data Center Systems Engineer](https://apply.workable.com/j/FD8215C0B0) | Runware | United States | 11-26 |
-| **£145k–208k** | [Product Engineer](https://jobs.ashbyhq.com/tem/193d4c92-f586-4b56-8a13-6c1704e1e88b) | Tem | United Kingdom | 11-26 |
-| **$130k–170k** | [Engineering Manager](https://jobs.ashbyhq.com/siena/d978919a-c34f-4465-96f2-66b8277df894) | Siena AI | Europe, Portugal, Poland +4 | 11-26 |
-| **£50k–70k** | [Senior Tools Engineer](https://companiongroupltd.recruitee.com/o/senior-tools-engineer-1) | Companion Group | Country not stated | 11-26 |
-| **€45k–65k** | [Product Engineer](https://jobs.ashbyhq.com/inato/c5e9553e-4b83-4b87-ba9a-e757a3a0eab4) | Inato | France | 11-26 |

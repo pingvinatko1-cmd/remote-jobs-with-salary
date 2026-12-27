@@ -1,6 +1,6 @@
 # Remote jobs with the salary listed
 
-**6,204 remote jobs from 1,885 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-26.
+**6,160 remote jobs from 1,876 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-27.
 
 - The jobs come from the companies' own hiring pages, and every link goes to the company.
 - Fully remote only. Hybrid jobs are left out.
@@ -9,21 +9,21 @@
 
 ## By field
 
-[Software](fields/software.md) (572) · [Data & AI](fields/data-ai.md) (400) · [Product](fields/product.md) (224) · [Design](fields/design.md) (93) · [Engineering](fields/engineering.md) (358) · [Marketing](fields/marketing.md) (451) · [Sales](fields/sales.md) (1,137) · [Customer success](fields/customer-success.md) (288) · [Finance](fields/finance.md) (240) · [HR & recruiting](fields/hr-recruiting.md) (148) · [Legal](fields/legal.md) (119) · [Healthcare](fields/healthcare.md) (273) · [Operations & projects](fields/operations-projects.md) (424) · [Other](fields/other.md) (1,477)
+[Software](fields/software.md) (565) · [Data & AI](fields/data-ai.md) (398) · [Product](fields/product.md) (221) · [Design](fields/design.md) (93) · [Engineering](fields/engineering.md) (352) · [Marketing](fields/marketing.md) (449) · [Sales](fields/sales.md) (1,128) · [Customer success](fields/customer-success.md) (286) · [Finance](fields/finance.md) (240) · [HR & recruiting](fields/hr-recruiting.md) (148) · [Legal](fields/legal.md) (119) · [Healthcare](fields/healthcare.md) (271) · [Operations & projects](fields/operations-projects.md) (417) · [Other](fields/other.md) (1,473)
 
 ## By country
 
 Most of these jobs are open to people in the United States. Jobs open to people in other countries:
 
-[Canada](countries/canada.md) (546) · [United Kingdom](countries/united-kingdom.md) (187) · [Germany](countries/germany.md) (114) · [Spain](countries/spain.md) (109) · [Ireland](countries/ireland.md) (90) · [Mexico](countries/mexico.md) (84) · [France](countries/france.md) (83) · [Poland](countries/poland.md) (82) · [Italy](countries/italy.md) (79) · [Portugal](countries/portugal.md) (79) · [Philippines](countries/philippines.md) (74) · [Netherlands](countries/netherlands.md) (73) · [Austria](countries/austria.md) (72) · [Brazil](countries/brazil.md) (72) · [Romania](countries/romania.md) (69) · [Colombia](countries/colombia.md) (67) · [Argentina](countries/argentina.md) (60) · [Chile](countries/chile.md) (52) · [South Africa](countries/south-africa.md) (46) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (28) · [Singapore](countries/singapore.md) (28)
+[Canada](countries/canada.md) (536) · [United Kingdom](countries/united-kingdom.md) (182) · [Germany](countries/germany.md) (110) · [Spain](countries/spain.md) (105) · [Ireland](countries/ireland.md) (87) · [Mexico](countries/mexico.md) (84) · [Poland](countries/poland.md) (78) · [France](countries/france.md) (77) · [Italy](countries/italy.md) (75) · [Portugal](countries/portugal.md) (75) · [Philippines](countries/philippines.md) (73) · [Brazil](countries/brazil.md) (72) · [Netherlands](countries/netherlands.md) (69) · [Austria](countries/austria.md) (69) · [Colombia](countries/colombia.md) (67) · [Romania](countries/romania.md) (66) · [Argentina](countries/argentina.md) (60) · [Chile](countries/chile.md) (52) · [South Africa](countries/south-africa.md) (46) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (28) · [Singapore](countries/singapore.md) (28)
 
 ## Newest jobs open outside the US
 
-855 jobs in all. The newest 50, at most three per company:
+841 jobs in all. The newest 50, at most three per company:
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/ba81f63b101a-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-25 |
+| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-26 |
 | **C$200k–300k** | [Principal Hydrotechnical Engineer / Surface Water & Mine Water Management](https://apply.workable.com/j/994F562EE9) | Equilibrium | Canada | 12-24 |
 | **C$218k–273k** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766948005) | Tailscale | Canada | 12-24 |
 | **C$218k–273k** | [Senior Director Commercial Excellence, Canada](https://www.revmed.com/careers-list/?gh_jid=8242562003) | Revolution Medicines | Canada | 12-24 |
@@ -78,6 +78,7 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$140k–165k** | [Territory Manager (Eastern Washington)](https://jobs.ashbyhq.com/halter/e5f1548e-6dfa-4607-95f3-d96b60be1242) | Halter | United States | 12-26 |
 | **$65–70/hour** | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5337445007) | BlueSky Telepsych | United States | 12-26 |
 | **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-25 |
 | **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 12-25 |
@@ -127,7 +128,6 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$120k–150k** | [Senior Ruby on Rails Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336708007?gh_jid=5336708007) | Capital Technology Group | United States | 12-24 |
 | **$125k–150k** | [Business Development Manager - Corporate](https://job-boards.greenhouse.io/consumeredge/jobs/6306220004) | Consumer Edge | United States | 12-24 |
 | **$105k–130k** | [Sr. Linux Administrator](https://job-boards.greenhouse.io/apiphani/jobs/5230571007) | Apiphani | United States | 12-24 |
-| **$100k–130k** | [Project / Release Manager](https://jobs.ashbyhq.com/hudu/49c4acc2-2088-4a3e-9ad9-7e4576fa7c1b) | Hudu | United States | 12-24 |
 
 ## How it is made
 

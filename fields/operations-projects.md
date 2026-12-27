@@ -1,11 +1,11 @@
 # Remote jobs: Operations & projects
 
-424 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+417 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-26 |
 | **$117k–131k** | [Strategy & Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | United States | 12-25 |
-| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/ba81f63b101a-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-25 |
 | **$200k–230k** | [Senior Manager, Business Operations (Org Transformation)](https://jobs.ashbyhq.com/Jerry.ai/35883183-8240-43a3-9442-85497b4686f6) | Jerry.ai | United States | 12-24 |
 | **$165k–215k** | [Director, Revenue Operations](https://www.thorn.org/careers/application/?gh_jid=8991923002) | Thorn | United States | 12-24 |
 | **$150k–170k** | [IT Operations Technical Lead](https://job-boards.greenhouse.io/axle/jobs/5336665007) | Axle | Country not stated | 12-24 |
@@ -155,7 +155,6 @@
 | **$105k–135k** | [Continuous Improvement Project Manager](https://tulip.co/careers/job-posting/?gh_jid=8237357003) | Tulip Interfaces | United States | 12-16 |
 | **$90k–100k** | [Senior Platform Operations Coordinator, Ads Marketplace](https://job-boards.greenhouse.io/life360/jobs/8989640002) | Life360 | United States | 12-16 |
 | **$90k–100k** | [Workforce Management, Program Manager](https://www.rightwayhealthcare.com/jobs?gh_jid=8230107003) | Rightway | Country not stated | 12-16 |
-| **$33–40/hour** | [Intake Coordinator](https://apply.workable.com/j/6FDA9263B8) | Dragonfly Cares | United States | 12-16 |
 | **$26–36/hour** | [Budget & Contracts Coordinator](https://apply.workable.com/j/25962DEF28) | Flourish Research | United States | 12-16 |
 | **C$90k–100k** | [Service Operations Lead](https://apply.workable.com/j/7F9D04C0E8) | Valsoft | Country not stated | 12-16 |
 | **C$80k–100k** | [Office Manager, Administrator, Canada](https://www.revmed.com/careers-list/?gh_jid=8236425003) | Revolution Medicines | Canada | 12-16 |
@@ -374,7 +373,6 @@
 | **$80k–97.5k** | [Senior Analyst, Insurance Operations](https://jobs.ashbyhq.com/Lemonade/dbcbf2ec-62b9-4a0c-9a43-1220481adc1b) | Lemonade | Country not stated | 12-03 |
 | **£60k–70k** | [Program Manager – Global Clients](https://securitas.teamtailor.com/jobs/8838918-program-manager-global-clients) | Securitas | United Kingdom, Ireland | 12-03 |
 | **$65k–85k** | [Digital Health Project Coordinator](https://mcdglobalhealth.recruitee.com/o/digital-health-project-coordinator) | MCD Global Health | Country not stated | 12-03 |
-| **$29–36/hour** | [Virtual Assistant](https://apply.workable.com/j/62C16EDF9F) | Dragonfly Cares | United States | 12-03 |
 | **$145k–200k** | [Business Operations Manager](https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009) | Medallion | Country not stated | 12-02 |
 | **$155k–185k** | [Director, Strategy & Operations](https://urrly.breezy.hr/p/64c920903624-director-strategy-operations) | Urrly | United States | 12-02 |
 | **$150k–170k** | [Technical Program Manager - FedRAMP](https://job-boards.greenhouse.io/pingidentity/jobs/8958765002) | Ping Identity | United States | 12-02 |
@@ -423,8 +421,3 @@
 | **$4–5/hour** | [Patient Experience Coordinator (International)](https://jobs.ashbyhq.com/allarahealth/19198e74-08b8-4361-b52f-571b678d75fe) | Allara | Philippines | 11-30 |
 | **$155k–250k** | [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | Cohere | Canada, United States | 11-27 |
 | **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons | Philippines, Dominican Republic | 11-27 |
-| **$159k–231k** | [Senior Manager, GTM Strategy & Planning (15-Month Contract)](https://jobs.ashbyhq.com/1password/d8094ce5-97a1-4c81-8ea7-72b681adfd1e) | 1Password | United States, Canada | 11-26 |
-| **$70–85/hour** | [Senior Project Manager](https://apply.workable.com/j/FE3DFE7EBA) | Spirit Omega | Canada | 11-26 |
-| **C$70–85/hour** | [Senior Project Manager](https://apply.workable.com/j/FE3DFE7EBA) | Spirit Omega | Canada | 11-26 |
-| **$7,000–8,000/month** | [Amazon Business- Amazon Operations Manager](https://apply.workable.com/j/516863E6FD) | JobRack | Country not stated | 11-26 |
-| **C$34k–54k** | [Senior Project Coordinator](https://apply.workable.com/j/5C805F1D6C) | Foundation | Country not stated | 11-26 |

@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Canada
 
-546 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+536 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -503,7 +503,6 @@
 | **C$140k–165k** | [Senior Data Engineer](https://jobs.ashbyhq.com/bankjoy/7825ba08-c26e-42f8-844e-2055ee02134e) | Bankjoy | Canada | 12-01 |
 | **C$133k–163k** | [Senior Security Engineer](https://jobs.ashbyhq.com/HighlightTA/9563b594-f5f0-4c63-a457-d05db8fbdd33) | HighlightTA | Canada | 12-01 |
 | **C$123k–160k** | [Software Engineer, AI/ML Infrastructure](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb) | Thumbtack | Canada | 12-01 |
-| **C$120k–155k** | [IT Manager](https://jobs.ashbyhq.com/mecka.ai/20c9c82d-6e5b-48bd-9883-4c14338bddbf) | Mecka | Canada, United States | 12-01 |
 | **C$120k–150k** | [Legal Solutions Architect, Pre Sales](https://jobs.ashbyhq.com/spellbook.com/3ab656f3-6285-4871-8134-b0b40e929a55) | Spellbook | Canada | 12-01 |
 | **C$100k–150k** | [HCP Access - Product Manager](https://jobs.lever.co/veeva/f209147a-063b-4c0f-a7a3-78f54494848d) | Veeva | Canada | 12-01 |
 | **C$125k–135k** | [Senior Growth Manager, SEO/AEO & CRO](https://job-boards.greenhouse.io/practicebetter/jobs/5495310008) | Practice Better | Canada | 12-01 |
@@ -541,12 +540,3 @@
 | **C$100k–110k** | [Customer Success Manager](https://apply.workable.com/j/8C3964253A) | Valsoft | Canada, United States | 11-27 |
 | **C$60k–80k** | [Account Executive](https://microhabitat.breezy.hr/p/503652ee76b5-account-executive) | MicroHabitat | Canada | 11-27 |
 | **C$65k–80k** | [Account Executive, SMB/Government](https://pagefreezer-software-inc.breezy.hr/p/6a6bb2cb8ce1-account-executive-smb-government) | Pagefreezer | Canada | 11-27 |
-| **$159k–231k** | [Senior Manager, GTM Strategy & Planning (15-Month Contract)](https://jobs.ashbyhq.com/1password/d8094ce5-97a1-4c81-8ea7-72b681adfd1e) | 1Password | United States, Canada | 11-26 |
-| **C$215k–255k** | [Growth Product Manager, HTS Media](https://jobs.ashbyhq.com/hopper/5c5f8b6b-ca9c-4347-85b3-fe7770723d8a) | Hopper | Canada | 11-26 |
-| **$70–85/hour** | [Senior Project Manager](https://apply.workable.com/j/FE3DFE7EBA) | Spirit Omega | Canada | 11-26 |
-| **C$70–85/hour** | [Senior Project Manager](https://apply.workable.com/j/FE3DFE7EBA) | Spirit Omega | Canada | 11-26 |
-| **C$125k–160k** | [Senior Frontend Developer (React) - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5264917007) | ShareGate | Canada | 11-26 |
-| **C$125k–160k** | [Senior Frontend Developer (React) - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5264913007) | Workleap | Canada | 11-26 |
-| **C$125k–160k** | [Développeur.euse frontend senior (React) - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5264915007) | Workleap | Canada | 11-26 |
-| **C$120k–150k** | [Field Marketing Manager](https://jobs.ashbyhq.com/HighlightTA/b9fc9883-792b-4dd4-843a-ab875f6cbd7c) | HighlightTA | Canada | 11-26 |
-| **C$71.4k–93.7k** | [Functional Consultant, D365 Customer Engagement](https://jobs.lever.co/lvs1/762b90c8-cc4b-4023-b5bf-abc4c6542b79) | Long View Systems | Canada | 11-26 |

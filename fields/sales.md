@@ -1,9 +1,10 @@
 # Remote jobs: Sales
 
-1,137 remote jobs with the salary listed, updated 2026-12-26. The newest 1,000: [Back to the full list](../README.md)
+1,128 remote jobs with the salary listed, updated 2026-12-27. The newest 1,000: [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$140k–165k** | [Territory Manager (Eastern Washington)](https://jobs.ashbyhq.com/halter/e5f1548e-6dfa-4607-95f3-d96b60be1242) | Halter | United States | 12-26 |
 | **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 12-25 |
 | **$80k–160k** | [Account Executive, Fire/EMS](https://jobs.ashbyhq.com/brinc/c889bede-9d41-41c2-9f20-2d0c0bf0cac1) | BRINC | United States | 12-25 |
 | **$90k–120k** | [Senior Business Development Representative](https://jobs.ashbyhq.com/savvy/f6d47ba3-040e-45b2-9996-e98791dd0426) | Savvy | United States | 12-25 |
@@ -314,8 +315,8 @@
 | **$166k–185k** | [Senior Account Executive (US West)](https://jobs.ashbyhq.com/coder/5d6b0aba-e35b-4a1b-babb-b755bcc0ca63) | Coder | United States | 12-17 |
 | **$146k–182k** | [Account Executive, Commercial (Eastern Time Zone)](https://jobs.ashbyhq.com/airwallex/cc04eca2-aca3-4ba0-834e-b9a7918954c2) | Airwallex | United States | 12-17 |
 | **$150k–180k** | [Sales Executive, Pharma](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5513079008) | Datavant | United States | 12-17 |
-| **$165k–175k** | [Partnerships Manager, Go-To-Market](https://jobs.ashbyhq.com/onebrief/2b925025-2341-486d-8068-fdafef2c1ba4) | Onebrief | United States | 12-17 |
 | **$155k–175k** | [Senior Salesforce Certified Presales Solution Engineer – Salesforce Solutions](https://job-boards.greenhouse.io/formativgroup/jobs/4558055009) | FormativGroup | United States | 12-17 |
+| **$165k–175k** | [Partnerships Manager, Go-To-Market](https://jobs.ashbyhq.com/onebrief/2b925025-2341-486d-8068-fdafef2c1ba4) | Onebrief | United States | 12-17 |
 | **$140k–170k** | [Senior Account Manager, Life Sciences](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5507947008) | Datavant | United States | 12-17 |
 | **$130k–165k** | [Territory Manager - Pittsburgh, PA](https://job-boards.greenhouse.io/mineralystherapeutics/jobs/5513656008) | Mineralys Therapeutics | United States | 12-17 |
 | **$120k–155k** | [Specialty Sales Representative - Charleston, WV](https://job-boards.greenhouse.io/arspharmaceuticalsoperationsinc/jobs/5512111008) | ARS Pharmaceuticals Operations | United States | 12-17 |
@@ -1003,4 +1004,3 @@
 | **$140k–175k** | [Senior Enterprise AI Account Executive](https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8438948) | Collibra | United States | 12-02 |
 | **$130k–175k** | [Account Manager](https://jobs.ashbyhq.com/pylon/9537f549-db29-4379-aa69-477808109df5) | Pylon | Country not stated | 12-02 |
 | **$160k–175k** | [Enterprise Account Executive](https://job-boards.greenhouse.io/arkestroinc/jobs/5314187007) | Arkestro | United States | 12-02 |
-| **$152k–167k** | [Account Executive](https://jobs.lever.co/repurposeglobal/bdf863bb-2037-4d98-bb99-af12807714c4) | rePurpose Global | United States | 12-02 |

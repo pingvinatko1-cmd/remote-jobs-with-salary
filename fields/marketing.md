@@ -1,6 +1,6 @@
 # Remote jobs: Marketing
 
-451 remote jobs with the salary listed, updated 2026-12-26. [Back to the full list](../README.md)
+449 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -453,5 +453,3 @@
 | **$150k–200k** | [Head of Growth](https://job-boards.greenhouse.io/cofertility/jobs/4525308009) | Cofertility | Country not stated | 11-27 |
 | **$100k–145k** | [Field Marketing Manager](https://jobs.ashbyhq.com/ethyca/b0080b4f-adf5-4eb9-8027-dbba7ae3707b) | Ethyca | United States, Canada | 11-27 |
 | **C$110k–130k** | [SEO & AEO Manager](https://jobs.ashbyhq.com/Float/4511fbc0-8a5a-4c5b-8d15-a3f88e5db479) | Float | Canada | 11-27 |
-| **$120k–200k** | [Product Marketing Manager](https://jobs.ashbyhq.com/matter-labs/170b6cbf-5f77-4c83-9243-82bb7dd86610) | Matter Labs | Europe, United States | 11-26 |
-| **C$120k–150k** | [Field Marketing Manager](https://jobs.ashbyhq.com/HighlightTA/b9fc9883-792b-4dd4-843a-ab875f6cbd7c) | HighlightTA | Canada | 11-26 |
