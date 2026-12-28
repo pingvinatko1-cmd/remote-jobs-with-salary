@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Brazil
 
-72 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+71 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$130k–170k** | [Technical Recruiter - Engineering](https://jobs.ashbyhq.com/trm-labs/d90d2ac3-d58d-4b63-b229-d2b09a4d8385) | TRM Labs | United States, Brazil | 12-27 |
 | **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
 | **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
 | **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/3C81782ECB) | Volga Partners | Latin America | 12-24 |
@@ -74,5 +75,3 @@
 | **$120k–150k** | [Niva - Software Engineer](https://jobs.ashbyhq.com/Silver/284da88a-0ded-4af7-9745-0d9afed3c0a3) | Silver.dev | Argentina, Brazil | 12-01 |
 | **$39k–67.4k** | [Controller: High Standards. Tight Deadlines. Real Impact.](https://prosper-cfo.breezy.hr/p/2b898f699386-controller-high-standards-tight-deadlines--real-impact) | Prosper CFO | Brazil, Argentina, Colombia +1 | 11-30 |
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
-| **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
-| **$90k–160k** | [Engineering Manager (BR based only)](https://jobs.ashbyhq.com/double/0ace607e-5930-4733-81a7-e5ec88a10346) | Double | Brazil | 11-27 |

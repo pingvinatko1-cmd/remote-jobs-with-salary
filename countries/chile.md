@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Chile
 
-52 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+51 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -55,4 +55,3 @@
 | **$45–60/hour** | [SAP Record to Report Architect](https://jobs.ashbyhq.com/tessera-labs/fe3ae1cb-92f3-4451-a02e-a96e24413114) | Tessera Labs | Brazil, Argentina, Chile +2 | 12-02 |
 | **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
-| **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |

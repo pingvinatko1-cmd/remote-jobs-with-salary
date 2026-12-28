@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Philippines
 
-73 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+72 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -47,11 +47,11 @@
 | **$12.5k–16.6k** | [Scheduling Specialist](https://jobs.ashbyhq.com/annaautismcare/e72ddb93-3963-4800-b55e-bcb1364b632e) | Anna Autism Care | Philippines | 12-10 |
 | **$9,600–14.4k** | [Executive Operations Assistant - H.K.](https://weassist-io.breezy.hr/p/72c92f7a8996-executive-operations-assistant-h-k) | WeAssist.io | Philippines | 12-10 |
 | **$9,600–14.4k** | [Sales & Operations Manager](https://weassist-io.breezy.hr/p/e36ebb3b22e8-sales-operations-manager) | WeAssist.io | Philippines | 12-10 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | India, Philippines, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Romania +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Ukraine +2 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Philippines +2 | 12-09 |
 | **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +2 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, India +2 | 12-09 |
 | **PHP 90k–110k/month** | [Paid Ads Manager (Lowes & Home Depot)](https://jobs.ashbyhq.com/multiplymii/f1f38da5-3529-43e0-9e23-6b74b9b083fe) | MultiplyMii | Philippines | 12-09 |
 | **PHP 45k–50k/month** | [Customer Service & Dispatcher](https://jobs.ashbyhq.com/multiplymii/7c9eb794-136d-4898-b461-67bdb7ef35de) | MultiplyMii | Philippines | 12-09 |
 | **$1,800–3,000/month** | [IT Lead / System Administrator - Offshore](https://jobs.ashbyhq.com/codes-health/bfe982d4-8816-4cb5-a0a7-58ca57177ccb) | Codes Health | Philippines | 12-08 |
@@ -76,4 +76,3 @@
 | **$900–1,400/month** | [Order Fulfillment Coordinator](https://jobs.lever.co/assist-world/dfbaca12-ccf8-40de-a54a-97119840cb69) | Assist World | Philippines, South Africa | 11-30 |
 | **$1,000–1,400/month** | [Bookkeeper/Accountant & Admin (AU experience required / XERO)](https://apply.workable.com/j/0D900F7434) | D2B | Philippines | 11-30 |
 | **$4–5/hour** | [Patient Experience Coordinator (International)](https://jobs.ashbyhq.com/allarahealth/19198e74-08b8-4361-b52f-571b678d75fe) | Allara | Philippines | 11-30 |
-| **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons | Philippines, Dominican Republic | 11-27 |

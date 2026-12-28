@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Mexico
 
-84 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+83 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -87,4 +87,3 @@
 | **$150k–220k** | [Product Manager](https://job-boards.greenhouse.io/pipetechnologies/jobs/4526932009) | Pipe Technologies | North America | 11-30 |
 | **$39k–67.4k** | [Controller: High Standards. Tight Deadlines. Real Impact.](https://prosper-cfo.breezy.hr/p/2b898f699386-controller-high-standards-tight-deadlines--real-impact) | Prosper CFO | Brazil, Argentina, Colombia +1 | 11-30 |
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
-| **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |

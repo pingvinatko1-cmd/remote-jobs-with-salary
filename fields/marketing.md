@@ -1,9 +1,10 @@
 # Remote jobs: Marketing
 
-449 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+443 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$70k–85k** | [Performance Marketing Specialist, Activation](https://job-boards.greenhouse.io/fictiv/jobs/9000421002) | Fictiv | United States | 12-28 |
 | **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-25 |
 | **$200k–230k** | [Senior Manager, Business Operations (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/6baca842-f074-4d98-a1b7-ae8e4bb50a4e) | Jerry.ai | United States | 12-24 |
 | **$131k–192k** | [Manager, Strategic Sourcing - Marketing, Creative & Production](https://job-boards.greenhouse.io/doordashusa/jobs/8512872) | DoorDash USA | United States | 12-24 |
@@ -92,7 +93,6 @@
 | **S$7,800–11k/month** | [Customer Growth Lead](https://jobs.lever.co/getwingapp/fb4a966f-0015-4aa1-a914-644e0ea2e5ed) | Wing Assistant | Singapore | 12-21 |
 | **$40–48/hour** | [Field Marketing Manager](https://job-boards.greenhouse.io/bpcs/jobs/8506639) | Blueprint Technologies | Country not stated | 12-21 |
 | **$75k–93k** | [Enrollment Marketing Consultant](https://job-boards.greenhouse.io/encoura/jobs/4560689009) | Encoura | United States | 12-21 |
-| **$70k–85k** | [Performance Marketing Specialist, Activation](https://job-boards.greenhouse.io/fictiv/jobs/8990059002) | Fictiv | United States | 12-21 |
 | **$65.9k–82.4k** | [Event Marketing Manager (US)](https://jobs.lever.co/pointclickcare/6437f2af-64d3-4832-834a-3f61227fb9f0) | PointClickCare | United States | 12-21 |
 | **$55k–75k** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager) | MailerLite | Country not stated | 12-21 |
 | **$4,000–5,000/month** | [Marketing Director](https://apply.workable.com/j/5BB7D26284) | Carazo Enterprise SL | Country not stated | 12-21 |
@@ -306,6 +306,7 @@
 | **$175k–231k** | [Senior Product Marketing Manager, Health Plans](https://www.qualtrics.com/careers/us/en/job/8460704?gh_jid=8460704) | Qualtrics | United States | 12-08 |
 | **$175k–231k** | [Technical Senior Product Marketing Manager, XM Data & AI Platform](https://www.qualtrics.com/careers/us/en/job/8460628?gh_jid=8460628) | Qualtrics | United States | 12-08 |
 | **$186k–227k** | [Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)](https://job-boards.greenhouse.io/life360/jobs/8975439002) | Life360 | United States, Canada | 12-08 |
+| **$175k–200k** | [Director, Product & Marketing Analytics](https://www.kaseya.com/careers/jobs/id/6240723004/?gh_jid=6240723004) | Kaseya | United States | 12-08 |
 | **$160k–200k** | [US Field Marketing & Events Manager](https://jobs.ashbyhq.com/euphoric/76dd55ca-a570-4470-8aa5-ac0f5b505511) | Euphoric Global | United States | 12-08 |
 | **$165k–185k** | [Senior Director, Enterprise Growth (Agency Sales)](https://jobs.lever.co/wpromote/802cd548-eeda-48d0-9cd1-182ac952d0fe) | Wpromote X Giant Spoon | United States | 12-08 |
 | **$146k–183k** | [Tech Lead Manager, Consumer Growth](https://www.niche.com/about/jobs?gh_jid=6212065004) | Niche | Country not stated | 12-08 |
@@ -446,10 +447,3 @@
 | **$80k–95k** | [Social Media Manager](https://apply.workable.com/j/97BE0DAB46) | REE Medical | United States | 11-30 |
 | **$160k–213k** | [Senior Product Marketing Manager](https://jobs.ashbyhq.com/runpod/8a439e35-2c11-4378-9d39-cb83d8f3867b) | Runpod | United States | 11-29 |
 | **$140k–170k** | [Senior Marketing Manager](https://job-boards.greenhouse.io/keebo/jobs/5495906008) | Keebo | United States | 11-28 |
-| **$99.4k–114k** | [Senior Insights Analyst, Content (NPR Music)](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754364005) | NPR | Country not stated | 11-28 |
-| **$220k–225k** | [Principal, Enterprise Growth](https://incubeta-global.breezy.hr/p/7610e3aee95101-principal-enterprise-growth) | Incubeta | United States | 11-27 |
-| **$110k–221k** | [Affiliate Growth Lead, Prop Trading - Kraken Pro (US)](https://jobs.ashbyhq.com/kraken.com/c9af6dfa-b61f-4092-bf5e-ba40b0d502cf) | Kraken | United States | 11-27 |
-| **$150k–200k** | [Head of Brand](https://job-boards.greenhouse.io/cofertility/jobs/4525357009) | Cofertility | Country not stated | 11-27 |
-| **$150k–200k** | [Head of Growth](https://job-boards.greenhouse.io/cofertility/jobs/4525308009) | Cofertility | Country not stated | 11-27 |
-| **$100k–145k** | [Field Marketing Manager](https://jobs.ashbyhq.com/ethyca/b0080b4f-adf5-4eb9-8027-dbba7ae3707b) | Ethyca | United States, Canada | 11-27 |
-| **C$110k–130k** | [SEO & AEO Manager](https://jobs.ashbyhq.com/Float/4511fbc0-8a5a-4c5b-8d15-a3f88e5db479) | Float | Canada | 11-27 |

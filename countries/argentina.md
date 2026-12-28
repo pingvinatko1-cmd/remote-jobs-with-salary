@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Argentina
 
-60 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+59 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -63,4 +63,3 @@
 | **$120k–150k** | [Niva - Software Engineer](https://jobs.ashbyhq.com/Silver/284da88a-0ded-4af7-9745-0d9afed3c0a3) | Silver.dev | Argentina, Brazil | 12-01 |
 | **$39k–67.4k** | [Controller: High Standards. Tight Deadlines. Real Impact.](https://prosper-cfo.breezy.hr/p/2b898f699386-controller-high-standards-tight-deadlines--real-impact) | Prosper CFO | Brazil, Argentina, Colombia +1 | 11-30 |
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
-| **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |

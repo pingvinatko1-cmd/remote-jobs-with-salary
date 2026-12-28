@@ -1,6 +1,6 @@
 # Remote jobs: Sales
 
-1,128 remote jobs with the salary listed, updated 2026-12-27. The newest 1,000: [Back to the full list](../README.md)
+1,122 remote jobs with the salary listed, updated 2026-12-28. The newest 1,000: [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -195,6 +195,7 @@
 | **$60k–100k** | [Business Development Representative](https://job-boards.greenhouse.io/clearlinktechnologiesllc/jobs/4735347006) | Clearlink Technologies | Country not stated | 12-21 |
 | **$80k–95k** | [Senior Analyst, Strategic Partnerships](https://oneacrefund.org/vacancies/?gh_jid=8506185) | One Acre Fund | United States | 12-21 |
 | **$70k–90k** | [Meta Ads Account Manager](https://jobs.ashbyhq.com/stryker-digital/baf18c32-986f-426e-8ac4-418817b60bbb) | Stryker Digital | United States | 12-21 |
+| **$75k–90k** | [Business Development Representative](https://apply.workable.com/j/2F7A4F92F8) | Tutored by Teachers | United States | 12-21 |
 | **$80k–85k** | [Sales Account Executive, EdTech](https://apply.workable.com/j/97CE0BE337) | JoVE | United States | 12-21 |
 | **€50k–75k** | [Partnerships Manager, France](https://jobs.ashbyhq.com/substack/46137788-a255-4dec-b32a-733a62ad8224) | Substack | France | 12-21 |
 | **€50k–75k** | [Partnerships Manager, Spain](https://jobs.ashbyhq.com/substack/ac10efc1-db13-4207-9e87-63b0284a312f) | Substack | Spain | 12-21 |
@@ -213,11 +214,11 @@
 | **$350k–400k** | [AVP, Mid-Enterprise Sales, East](https://jobs.ashbyhq.com/horizon3ai/b21caf99-ab43-4a2d-b475-f7fd06223d63) | Horizon3 | United States | 12-18 |
 | **$268k–362k** | [Executive Sales Director-East](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6301476004) | Definium Therapeutics | Country not stated | 12-18 |
 | **$268k–362k** | [Executive Sales Director-West](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6301528004) | Definium Therapeutics | Country not stated | 12-18 |
-| **£230k–275k** | [Enterprise Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4764779005) | Tailscale | United Kingdom | 12-18 |
 | **$300k–350k** | [Strategic Account Executive (Payments)](https://jobs.ashbyhq.com/oscilar/3746e53b-e62a-48ee-a7c5-81a6206e05d0) | Oscilar | Country not stated | 12-18 |
 | **$130k–325k** | [Senior Director, Wealth Advisor Partnerships](https://job-boards.greenhouse.io/privatehealthmanagement/jobs/5508284008) | Private Health Management | Country not stated | 12-18 |
 | **$230k–300k** | [Strategic Account Executive](https://job-boards.greenhouse.io/gleanwork/jobs/4761944005) | Glean | Canada | 12-18 |
 | **$260k–300k** | [Solutions Consultant](https://jobs.ashbyhq.com/within.ai/7b7523e2-ec2b-4566-bf0b-247c49e6b0ab) | Within | United States | 12-18 |
+| **£197k–230k** | [Enterprise Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4764779005) | Tailscale | United Kingdom | 12-18 |
 | **$221k–287k** | [Enterprise Account Executive US East (Remote US East)](https://jobs.ashbyhq.com/n8n/12e7fd49-28e6-4156-b485-abcb14aca6ca) | n8n | United States | 12-18 |
 | **$221k–280k** | [Solutions Engineer, Startup Programs](https://jobs.ashbyhq.com/Ashby/17b670f6-4371-4f6b-8094-14ad36485fe9) | Ashby | United States, Canada | 12-18 |
 | **€200k–230k** | [Channel Account Manager - Middle East](https://www.doppel.com/company/careers/jobs/4560312009?gh_jid=4560312009) | Doppel | Country not stated | 12-18 |
@@ -352,7 +353,7 @@
 | **$80k–95k** | [Manager, Provider Partnerships - Pee Dee Region, SC](https://jobs.ashbyhq.com/talkiatry/ac8d3da9-9eac-411b-88eb-472cefd01fab) | Talkiatry | United States | 12-17 |
 | **$80k–95k** | [Public Sector Account Manager - Healthcare Staffing](https://apply.workable.com/j/3DD20FF6E8) | Cynet | United States | 12-17 |
 | **$75k–85k** | [Account Executive, Mid Market (EAST REGION)](https://www.avetta.com/careers/job?gh_jid=8237861003) | Avetta | United States | 12-17 |
-| **$75k–85k** | [Mid Market Account Executive](https://job-boards.greenhouse.io/yubico/jobs/4557435009) | Yubico | United States | 12-17 |
+| **$75k–85k** | [Mid Market Account Executive](https://job-boards.greenhouse.io/yubico/jobs/4557444009) | Yubico | United States | 12-17 |
 | **$55k–80k** | [Field Sales Development Representative](https://jobs.ashbyhq.com/Vendelux/7bc76ec3-af2d-4573-9195-688e7e7309c1) | Vendelux | United States | 12-17 |
 | **$65k–75k** | [Sales Account Executive](https://apply.workable.com/j/2785E40A3B) | Vivant | United States | 12-17 |
 | **$20–27/hour** | [International Sales Support](https://job-boards.greenhouse.io/cadwell/jobs/4552204009) | Cadwell | United States | 12-17 |
@@ -654,8 +655,8 @@
 | **€163k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6288718004) | Algolia | France | 12-10 |
 | **$160k–210k** | [Account Executive, Enterprise](https://jobs.ashbyhq.com/snowflake/ee88e395-1dc9-49a2-80c3-d1726ddfcd09) | Snowflake | United States | 12-10 |
 | **$160k–200k** | [Sr Sales Engineer I (West)](https://job-boards.greenhouse.io/dataiku/jobs/6275319004) | Dataiku | United States | 12-10 |
-| **$150k–200k** | [Senior Solutions Engineer](https://jobs.ashbyhq.com/spruceid/8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a) | SpruceID | United States | 12-10 |
 | **$189k–200k** | [Account Director, Large Enterprise (AMER - Central)](https://jobs.ashbyhq.com/openai/f6a06a20-116e-436c-b2e1-f479bad729c6) | OpenAI | United States | 12-10 |
+| **$150k–200k** | [Senior Solutions Engineer](https://jobs.ashbyhq.com/spruceid/8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a) | SpruceID | United States | 12-10 |
 | **$132k–198k** | [Strategic Account Executive (West)](https://jobs.ashbyhq.com/optro/0238be26-d8e1-490f-acef-35c4db1eb296) | Optro | United States | 12-10 |
 | **$175k–195k** | [Vice President Sales, Strategic Employer Accounts](https://job-boards.greenhouse.io/helloheart/jobs/8981313002) | Hello Heart | United States | 12-10 |
 | **$159k–190k** | [Partner Sales Manager](https://www.fivetran.com/careers/job?gh_jid=8231862003) | Fivetran | United States | 12-10 |
@@ -1003,4 +1004,3 @@
 | **$140k–175k** | [Acumatica Solutions Engineer](https://job-boards.greenhouse.io/blytheco/jobs/5499178008) | Blytheco | United States | 12-02 |
 | **$140k–175k** | [Senior Enterprise AI Account Executive](https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8438948) | Collibra | United States | 12-02 |
 | **$130k–175k** | [Account Manager](https://jobs.ashbyhq.com/pylon/9537f549-db29-4379-aa69-477808109df5) | Pylon | Country not stated | 12-02 |
-| **$160k–175k** | [Enterprise Account Executive](https://job-boards.greenhouse.io/arkestroinc/jobs/5314187007) | Arkestro | United States | 12-02 |

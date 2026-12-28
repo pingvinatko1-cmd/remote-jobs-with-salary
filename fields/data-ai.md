@@ -1,6 +1,6 @@
 # Remote jobs: Data & AI
 
-398 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+391 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -9,7 +9,6 @@
 | **$60–90/hour** | [Critical Writing Expert (AI Consulting)](https://apply.workable.com/j/DD853AAE7B) | Aligned Labs | Country not stated | 12-24 |
 | **$110k–130k** | [DevOps/Data Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336720007?gh_jid=5336720007) | Capital Technology Group | Country not stated | 12-24 |
 | **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
-| **$65k–80k** | [Data and Analytics Analyst](https://job-boards.greenhouse.io/neweratech/jobs/8974855002) | New Era Technology | Country not stated | 12-24 |
 | **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
 | **$25–35/hour** | [Specialist Physicians - Clinical AI Evaluation / Global Remote](https://apply.workable.com/j/DA970D12C8) | Volga Partners | Country not stated | 12-24 |
 | **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global Remote](https://apply.workable.com/j/A495DEA56A) | Volga Partners | Country not stated | 12-24 |
@@ -274,11 +273,11 @@
 | **$120k–140k** | [Data Scientist - Revenue Analytics](https://prizepicks.com/position?gh_jid=8226840003) | PrizePicks | United States | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Country not stated | 12-09 |
 | **$14–18/hour** | [AI Language Specialist / Spanish L2 Expertise](https://apply.workable.com/j/FC873E07FE) | Volga Partners | United States | 12-09 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | India, Philippines, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Romania +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Ukraine +2 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Philippines +2 | 12-09 |
 | **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +2 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, India +2 | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Malay L2 Expertise](https://apply.workable.com/j/B7E41CCD9B) | Volga Partners | Country not stated | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Romanian L2 Expertise](https://apply.workable.com/j/19E4B85559) | Volga Partners | Country not stated | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | Country not stated | 12-09 |
@@ -322,7 +321,6 @@
 | **$4–6/hour** | [AI Language Specialist / Hindi L2 Expertise](https://apply.workable.com/j/1B88C72A24) | Volga Partners | Country not stated | 12-08 |
 | **$4–6/hour** | [AI Language Specialist / Indonesian L2 Expertise](https://apply.workable.com/j/E3A0E19FBE) | Volga Partners | Country not stated | 12-08 |
 | **$400k–500k** | [VP, AI Factory Construction](https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834) | Lambda | United States | 12-07 |
-| **$214k–286k** | [Sr. Machine Learning Engineer](https://job-boards.greenhouse.io/pinterestjobadvertisements/jobs/8458064) | Pinterest | United States | 12-07 |
 | **$200k–280k** | [Principal ML Architect](https://job-boards.greenhouse.io/hearst/jobs/4533983009) | Hearst | United States | 12-07 |
 | **$250k–270k** | [Director of AI/ML Platform](https://jobs.ashbyhq.com/G2/1efe638d-32bf-4800-9175-90a20704030c) | G2 | United States | 12-07 |
 | **$168k–235k** | [Staff Machine Learning Engineer](https://job-boards.greenhouse.io/hearst/jobs/4534003009) | Hearst | United States | 12-07 |
@@ -397,8 +395,3 @@
 | **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$220k–260k** | [Head of Machine Learning](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) | Playlab | Country not stated | 11-28 |
-| **$150k–250k** | [Founding AI GTM Lead](https://jobs.ashbyhq.com/neudata/49e7c544-6cfb-44b2-bea9-80c4d242f8d4) | Neudata | United States | 11-27 |
-| **C$125k–170k** | [Senior AI Engineer](https://jobs.ashbyhq.com/datatonic/71edb50f-2600-450e-8fbd-ad3d9fb8d73c) | Datatonic | Canada | 11-27 |
-| **€35–37.5/hour** | [Snowflake Data Engineer with fluent German](https://jobs.fromjimmy.com/o/snowflake-data-engineer-with-fluent-german) | Jimmy Technologies | Country not stated | 11-27 |
-| **€35–37.5/hour** | [Databricks Data Engineer with fluent German](https://jobs.fromjimmy.com/o/databricks-data-engineer-with-fluent-german) | Jimmy Technologies | Country not stated | 11-27 |
-| **€56k–66k** | [Senior Fullstack Data Analyst (Commercial Analytics)](https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13) | Pleo | United Kingdom, Denmark, Portugal +1 | 11-27 |

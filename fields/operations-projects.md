@@ -1,9 +1,14 @@
 # Remote jobs: Operations & projects
 
-417 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+419 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$120k–160k** | [Project Manager – Grid Interconnection](https://ins-engineering.com/careers?gh_jid=4567586009) | Intelligent NRG Solutions | United States | 12-27 |
+| **$100k–150k** | [Remote Project Manager-Structural & Miscellaneous Steel](https://kimmel-associates.breezy.hr/p/43364600acf0-remote-project-manager-structural-miscellaneous-steel) | Kimmel & Associates | United States | 12-27 |
+| **$100k–135k** | [Steel Project Manager](https://kimmel-associates.breezy.hr/p/62e87cb7ba05-steel-project-manager) | Kimmel & Associates | United States | 12-27 |
+| **$95k–105k** | [Manager of Security Operations](https://apply.workable.com/j/1FE53AC275) | Cyber 429 | United States | 12-27 |
+| **$25–32/hour** | [Registrar Operations Specialist](https://job-boards.greenhouse.io/cotullaeducation/jobs/5513618008) | Cotulla Education | Country not stated | 12-27 |
 | **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-26 |
 | **$117k–131k** | [Strategy & Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | United States | 12-25 |
 | **$200k–230k** | [Senior Manager, Business Operations (Org Transformation)](https://jobs.ashbyhq.com/Jerry.ai/35883183-8240-43a3-9442-85497b4686f6) | Jerry.ai | United States | 12-24 |
@@ -192,7 +197,6 @@
 | **$160k–178k** | [Senior Manager Commercial Operations](https://job-boards.greenhouse.io/elitetechnology/jobs/5495907008) | Elite Technology | United States | 12-14 |
 | **$150k–175k** | [IT Solutions Operations Director](https://vertage.recruitee.com/o/it-solutions-operations-director) | Vertage | Country not stated | 12-14 |
 | **$128k–173k** | [Operations and AI Enablement Manager, Remote](https://jobs.lever.co/aledade/c9b1675e-7c94-4dcc-bf7d-b639c280bae5) | Aledade | United States | 12-14 |
-| **$135k–170k** | [Technical Program Manager](https://job-boards.greenhouse.io/fortrobotics/jobs/4764405005) | FORT Robotics | Country not stated | 12-14 |
 | **$119k–155k** | [Enterprise Quality Program Manager (Remote)](https://job-boards.greenhouse.io/atwellgroup/jobs/5324491007) | Atwell | Country not stated | 12-14 |
 | **$130k–150k** | [Project Manager](https://jobs.ashbyhq.com/lumin-digital/54d216d9-c7b4-4ac9-bc70-ce2c04be20e4) | Lumin Digital | United States | 12-14 |
 | **$120k–150k** | [Manager, Contract Operations](https://job-boards.greenhouse.io/helloheart/jobs/8984002002) | Hello Heart | United States | 12-14 |
@@ -419,5 +423,3 @@
 | **$696–1,044/month** | [Operations & Project Associate - Fully Remote, Bilingual](https://apply.workable.com/j/AFE90F61D2) | Valatam | Country not stated | 11-30 |
 | **$696–1,044/month** | [Junior Executive Assistant](https://apply.workable.com/j/0686B35923) | Valatam | Country not stated | 11-30 |
 | **$4–5/hour** | [Patient Experience Coordinator (International)](https://jobs.ashbyhq.com/allarahealth/19198e74-08b8-4361-b52f-571b678d75fe) | Allara | Philippines | 11-30 |
-| **$155k–250k** | [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | Cohere | Canada, United States | 11-27 |
-| **$20k–24k** | [Account Coordinator (Amazon)](https://jobs.ashbyhq.com/envision-horizons/9c6b93ac-c774-41dc-b904-0cb64d28b74d) | Envision Horizons | Philippines, Dominican Republic | 11-27 |

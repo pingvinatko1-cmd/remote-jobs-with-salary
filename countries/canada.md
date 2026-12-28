@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Canada
 
-536 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+526 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -530,13 +530,3 @@
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
 | **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
-| **C$299k–380k** | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4) | Hopper | Canada | 11-28 |
-| **$155k–250k** | [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | Cohere | Canada, United States | 11-27 |
-| **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
-| **C$153k–213k** | [Senior Software Engineer, Backend (Trust Infra)](https://job-boards.greenhouse.io/affirm/jobs/8199163003) | Affirm | Canada | 11-27 |
-| **$100k–145k** | [Field Marketing Manager](https://jobs.ashbyhq.com/ethyca/b0080b4f-adf5-4eb9-8027-dbba7ae3707b) | Ethyca | United States, Canada | 11-27 |
-| **C$125k–170k** | [Senior AI Engineer](https://jobs.ashbyhq.com/datatonic/71edb50f-2600-450e-8fbd-ad3d9fb8d73c) | Datatonic | Canada | 11-27 |
-| **C$110k–130k** | [SEO & AEO Manager](https://jobs.ashbyhq.com/Float/4511fbc0-8a5a-4c5b-8d15-a3f88e5db479) | Float | Canada | 11-27 |
-| **C$100k–110k** | [Customer Success Manager](https://apply.workable.com/j/8C3964253A) | Valsoft | Canada, United States | 11-27 |
-| **C$60k–80k** | [Account Executive](https://microhabitat.breezy.hr/p/503652ee76b5-account-executive) | MicroHabitat | Canada | 11-27 |
-| **C$65k–80k** | [Account Executive, SMB/Government](https://pagefreezer-software-inc.breezy.hr/p/6a6bb2cb8ce1-account-executive-smb-government) | Pagefreezer | Canada | 11-27 |

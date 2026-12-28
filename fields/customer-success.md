@@ -1,6 +1,6 @@
 # Remote jobs: Customer success
 
-286 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+283 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -24,8 +24,8 @@
 | **$160k–220k** | [GTM Engineer, Customer Success](https://jobs.ashbyhq.com/nooks/c9ca14f6-94a3-4c3f-a82d-4835eac80541) | Nooks | United States | 12-22 |
 | **$150k–203k** | [Director, Customer Success](https://boards.eu.greenhouse.io/nice/jobs/5087547101?gh_jid=5087547101) | NICE | United States | 12-22 |
 | **$145k–165k** | [Senior Strategic Customer Success Manager](https://jobs.ashbyhq.com/socure/0dbf0789-e0fd-4e73-a897-cd2285e3af2a) | Socure | United States | 12-22 |
-| **$120k–140k** | [Senior Customer Success Manager (US)](https://jobs.ashbyhq.com/beam-up/7520df0c-a73a-4237-ad6c-6ed2813c7bd6) | Beam | United States | 12-22 |
 | **$80k–140k** | [Customer Success Manager (BCBA Preferred) - Remote](https://jobs.ashbyhq.com/alpacahealth/272e3cf3-9869-40fe-8b5a-70b8368f18a3) | Alpaca Health | United States | 12-22 |
+| **$120k–140k** | [Senior Customer Success Manager (US)](https://jobs.ashbyhq.com/beam-up/7520df0c-a73a-4237-ad6c-6ed2813c7bd6) | Beam | United States | 12-22 |
 | **$102k–138k** | [Notice Support Lead](https://jobs.ashbyhq.com/check-technologies/62e611e9-a097-4024-b191-398ad36f5e7e) | Check | United States | 12-22 |
 | **$41.23–62.75/hour** | [Program Manager, Affiliate Ecosystem Support (Contract)](https://job-boards.greenhouse.io/wikimedia/jobs/8501752) | Wikimedia Foundation | Country not stated | 12-22 |
 | **$90k–120k** | [Customer Success Manager (US)](https://jobs.ashbyhq.com/beam-up/66ffad68-9106-4a5b-a6a6-278d51a1cae1) | Beam | United States | 12-22 |
@@ -287,6 +287,3 @@
 | **$21.63–26.92/hour** | [Customer Support Analyst II - Automation](https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4759222005) | GHX | United States | 11-30 |
 | **$20–21/hour** | [Member Support Specialist - Bilingual German (Full Time)](https://job-boards.greenhouse.io/ww/jobs/5496704008) | Weight Watchers | United States | 11-30 |
 | **$85k–115k** | [Customer Success Manager](https://jobs.ashbyhq.com/kairon-health/70e82147-163d-46a7-9ec9-3bab2c263541) | Kairon Health | United States | 11-29 |
-| **C$100k–110k** | [Customer Success Manager](https://apply.workable.com/j/8C3964253A) | Valsoft | Canada, United States | 11-27 |
-| **SEK 600k–650k** | [Customer Success Manager - Nordic Speaker (REMOTE)](https://jobs.ashbyhq.com/instructure/ee3a7057-d1b0-4450-b6a5-d1e65cf03230) | Instructure | Sweden | 11-27 |
-| **$55k** | [Commercial Health Customer Service Representative- Remote](https://jobs.lever.co/evry-health/8a686838-ff21-480a-8ccb-bd96eb7bacfd) | Evry Health | Country not stated | 11-27 |

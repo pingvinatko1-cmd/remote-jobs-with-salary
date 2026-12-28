@@ -1,6 +1,6 @@
 # Remote jobs with the salary listed
 
-**6,160 remote jobs from 1,876 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-27.
+**6,125 remote jobs from 1,864 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-28.
 
 - The jobs come from the companies' own hiring pages, and every link goes to the company.
 - Fully remote only. Hybrid jobs are left out.
@@ -9,17 +9,17 @@
 
 ## By field
 
-[Software](fields/software.md) (565) · [Data & AI](fields/data-ai.md) (398) · [Product](fields/product.md) (221) · [Design](fields/design.md) (93) · [Engineering](fields/engineering.md) (352) · [Marketing](fields/marketing.md) (449) · [Sales](fields/sales.md) (1,128) · [Customer success](fields/customer-success.md) (286) · [Finance](fields/finance.md) (240) · [HR & recruiting](fields/hr-recruiting.md) (148) · [Legal](fields/legal.md) (119) · [Healthcare](fields/healthcare.md) (271) · [Operations & projects](fields/operations-projects.md) (417) · [Other](fields/other.md) (1,473)
+[Software](fields/software.md) (560) · [Data & AI](fields/data-ai.md) (391) · [Product](fields/product.md) (217) · [Design](fields/design.md) (93) · [Engineering](fields/engineering.md) (351) · [Marketing](fields/marketing.md) (443) · [Sales](fields/sales.md) (1,122) · [Customer success](fields/customer-success.md) (283) · [Finance](fields/finance.md) (239) · [HR & recruiting](fields/hr-recruiting.md) (150) · [Legal](fields/legal.md) (118) · [Healthcare](fields/healthcare.md) (270) · [Operations & projects](fields/operations-projects.md) (419) · [Other](fields/other.md) (1,469)
 
 ## By country
 
 Most of these jobs are open to people in the United States. Jobs open to people in other countries:
 
-[Canada](countries/canada.md) (536) · [United Kingdom](countries/united-kingdom.md) (182) · [Germany](countries/germany.md) (110) · [Spain](countries/spain.md) (105) · [Ireland](countries/ireland.md) (87) · [Mexico](countries/mexico.md) (84) · [Poland](countries/poland.md) (78) · [France](countries/france.md) (77) · [Italy](countries/italy.md) (75) · [Portugal](countries/portugal.md) (75) · [Philippines](countries/philippines.md) (73) · [Brazil](countries/brazil.md) (72) · [Netherlands](countries/netherlands.md) (69) · [Austria](countries/austria.md) (69) · [Colombia](countries/colombia.md) (67) · [Romania](countries/romania.md) (66) · [Argentina](countries/argentina.md) (60) · [Chile](countries/chile.md) (52) · [South Africa](countries/south-africa.md) (46) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (28) · [Singapore](countries/singapore.md) (28)
+[Canada](countries/canada.md) (526) · [United Kingdom](countries/united-kingdom.md) (176) · [Germany](countries/germany.md) (107) · [Spain](countries/spain.md) (100) · [Ireland](countries/ireland.md) (84) · [Mexico](countries/mexico.md) (83) · [Poland](countries/poland.md) (75) · [France](countries/france.md) (74) · [Italy](countries/italy.md) (73) · [Philippines](countries/philippines.md) (72) · [Brazil](countries/brazil.md) (71) · [Portugal](countries/portugal.md) (71) · [Netherlands](countries/netherlands.md) (66) · [Austria](countries/austria.md) (66) · [Colombia](countries/colombia.md) (66) · [Romania](countries/romania.md) (64) · [Argentina](countries/argentina.md) (59) · [Chile](countries/chile.md) (51) · [South Africa](countries/south-africa.md) (44) · [India](countries/india.md) (34) · [Australia](countries/australia.md) (28) · [Singapore](countries/singapore.md) (28)
 
 ## Newest jobs open outside the US
 
-841 jobs in all. The newest 50, at most three per company:
+826 jobs in all. The newest 50, at most three per company:
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -78,6 +78,19 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$70k–85k** | [Performance Marketing Specialist, Activation](https://job-boards.greenhouse.io/fictiv/jobs/9000421002) | Fictiv | United States | 12-28 |
+| **$150k–240k** | [Senior Cloud Platform Engineer - Control Plane](https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d) | ClickHouse | United States | 12-27 |
+| **$130k–170k** | [Technical Recruiter - Engineering](https://jobs.ashbyhq.com/trm-labs/d90d2ac3-d58d-4b63-b229-d2b09a4d8385) | TRM Labs | United States, Brazil | 12-27 |
+| **$120k–160k** | [Project Manager – Grid Interconnection](https://ins-engineering.com/careers?gh_jid=4567586009) | Intelligent NRG Solutions | United States | 12-27 |
+| **$120k–160k** | [Project Manager – Power Delivery Engineering](https://ins-engineering.com/careers?gh_jid=4567621009) | Intelligent NRG Solutions | United States | 12-27 |
+| **$100k–150k** | [Remote Project Manager-Structural & Miscellaneous Steel](https://kimmel-associates.breezy.hr/p/43364600acf0-remote-project-manager-structural-miscellaneous-steel) | Kimmel & Associates | United States | 12-27 |
+| **$100k–135k** | [Steel Project Manager](https://kimmel-associates.breezy.hr/p/62e87cb7ba05-steel-project-manager) | Kimmel & Associates | United States | 12-27 |
+| **$120k–130k** | [Vice President, Healthcare Practice Finance](https://urrly.breezy.hr/p/9b7c0d4ecff2-vice-president-healthcare-practice-finance) | Urrly | United States | 12-27 |
+| **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-27 |
+| **$95k–105k** | [Manager of Security Operations](https://apply.workable.com/j/1FE53AC275) | Cyber 429 | United States | 12-27 |
+| **$37.5–50/hour** | [Recruiter](https://job-boards.greenhouse.io/mossconsulting/jobs/4569608009) | Moss Consulting | United States | 12-27 |
+| **$90k–100k** | [Building Automations Engineer-Mechanical Construction](https://kimmel-associates.breezy.hr/p/de33a54f603f-building-automations-engineer-mechanical-construction) | Kimmel & Associates | United States | 12-27 |
+| **$22–28/hour** | [Admissions Representative](https://job-boards.greenhouse.io/northpointrecoveryholdingsllc/jobs/5519950008) | Northpoint Recovery Holdings | United States | 12-27 |
 | **$140k–165k** | [Territory Manager (Eastern Washington)](https://jobs.ashbyhq.com/halter/e5f1548e-6dfa-4607-95f3-d96b60be1242) | Halter | United States | 12-26 |
 | **$65–70/hour** | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5337445007) | BlueSky Telepsych | United States | 12-26 |
 | **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-25 |
@@ -115,19 +128,6 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$132k–198k** | [Senior Revenue Analytics Analyst](https://job-boards.greenhouse.io/gitlab/jobs/8999384002) | GitLab | United States | 12-24 |
 | **$150k–197k** | [GRC & Security Lead](https://jobs.ashbyhq.com/Meadow/74a6403c-cb9f-40c3-9617-36928b81834e) | Meadow | United States | 12-24 |
 | **$131k–192k** | [Manager, Strategic Sourcing - Marketing, Creative & Production](https://job-boards.greenhouse.io/doordashusa/jobs/8512872) | DoorDash USA | United States | 12-24 |
-| **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
-| **$148k–185k** | [Manager, National Field Account Management](https://careers.cargurus.com/us/en/job/8494511?gh_jid=8494511) | CarGurus | United States | 12-24 |
-| **$150k–185k** | [Principal Economist, Healthcare Systems, Value, & Policy](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5519427008) | American Institutes for Research | United States | 12-24 |
-| **$139k–180k** | [Technical Product Manager, Data Acquisition & Egress](https://jobs.lever.co/aledade/ba9ff8b4-d3c8-46f8-9e41-c7d5b4e167e3) | Aledade | United States | 12-24 |
-| **$120k–180k** | [Creative Generalist](https://jobs.ashbyhq.com/vizcom/f8d81022-b76c-44a3-904d-94c2758e475b) | Vizcom | United States | 12-24 |
-| **$135k–169k** | [Deployment Strategist](https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007) | Harness | United States | 12-24 |
-| **$132k–166k** | [Sr. Product Manager - Revenue Cycle Management](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e) | PointClickCare | United States | 12-24 |
-| **$112k–161k** | [Account Manager](https://www.thorn.org/careers/application/?gh_jid=8998035002) | Thorn | United States | 12-24 |
-| **$140k–160k** | [Territory Manager (Southwest Oregon)](https://jobs.ashbyhq.com/halter/57c3dc1b-14b5-49c5-99d5-284bf1937b2c) | Halter | United States | 12-24 |
-| **$125k–155k** | [Director, Human Resources & Multi-Site Clinic Operations](https://apply.workable.com/j/63FE22D4B3) | SerenityAG | United States | 12-24 |
-| **$120k–150k** | [Senior Ruby on Rails Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336708007?gh_jid=5336708007) | Capital Technology Group | United States | 12-24 |
-| **$125k–150k** | [Business Development Manager - Corporate](https://job-boards.greenhouse.io/consumeredge/jobs/6306220004) | Consumer Edge | United States | 12-24 |
-| **$105k–130k** | [Sr. Linux Administrator](https://job-boards.greenhouse.io/apiphani/jobs/5230571007) | Apiphani | United States | 12-24 |
 
 ## How it is made
 

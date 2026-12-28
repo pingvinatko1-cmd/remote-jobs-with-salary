@@ -1,9 +1,11 @@
 # Remote jobs: Engineering
 
-352 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+351 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$120k–160k** | [Project Manager – Power Delivery Engineering](https://ins-engineering.com/careers?gh_jid=4567621009) | Intelligent NRG Solutions | United States | 12-27 |
+| **$90k–100k** | [Building Automations Engineer-Mechanical Construction](https://kimmel-associates.breezy.hr/p/de33a54f603f-building-automations-engineer-mechanical-construction) | Kimmel & Associates | United States | 12-27 |
 | **$200k–280k** | [Principal ASIC Package Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520176008) | K2 Space | United States | 12-24 |
 | **$190k–280k** | [Principal ASIC Physical Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520178008) | K2 Space | United States | 12-24 |
 | **$190k–280k** | [Principal ASIC Synthesis and Timing Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520180008) | K2 Space | United States | 12-24 |
@@ -353,6 +355,3 @@
 | **€20–40/hour** | [IT Tutor – Software Engineering & Web Development](https://nachhilfeunterricht.teamtailor.com/jobs/8813574-it-tutor-software-engineering-web-development-20-40-hour) | Nachhilfeunterricht | Germany | 11-30 |
 | **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
 | **$133k–163k** | [Electrical Engineer, Project Power Delivery](https://job-boards.greenhouse.io/relae/jobs/5309891007) | Relae | United States | 11-29 |
-| **$190k–270k** | [Legal Engineer (Immigration)](https://jobs.ashbyhq.com/lawhive/166564a7-c5d0-42fd-b050-660d79dc8f61) | Lawhive | United States | 11-27 |
-| **$190k–270k** | [Legal Engineer (Family Law)](https://jobs.ashbyhq.com/lawhive/62a82c7d-128a-4c93-801c-e8886a4479ab) | Lawhive | United States | 11-27 |
-| **$90k–160k** | [Engineering Manager (BR based only)](https://jobs.ashbyhq.com/double/0ace607e-5930-4733-81a7-e5ec88a10346) | Double | Brazil | 11-27 |

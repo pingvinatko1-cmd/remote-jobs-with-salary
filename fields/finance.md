@@ -1,9 +1,10 @@
 # Remote jobs: Finance
 
-240 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+239 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$120k–130k** | [Vice President, Healthcare Practice Finance](https://urrly.breezy.hr/p/9b7c0d4ecff2-vice-president-healthcare-practice-finance) | Urrly | United States | 12-27 |
 | **$26–33/hour** | [Project Accounting Analyst](https://job-boards.greenhouse.io/apexcompanies/jobs/5520034008) | Apex Companies | Country not stated | 12-24 |
 | **$230k–280k** | [Revenue Accountant](https://jobs.ashbyhq.com/modal/ac089ee9-8db7-4b42-91cc-f5529feeceba) | Modal | United States | 12-23 |
 | **$128k–210k** | [Senior Manager, Financial Crime Investigations & Intelligence](https://jobs.ashbyhq.com/airwallex/2f7dd735-114e-48a8-9cad-4df35708d71b) | Airwallex | United States | 12-23 |
@@ -11,7 +12,6 @@
 | **$125k–175k** | [Tax Manager - Real Estate](https://jobs.ashbyhq.com/hall-cpa/7bc9fd02-aee8-4f49-be63-beab65efd3bc) | Hall CPA PLLC | United States | 12-23 |
 | **$125k–175k** | [Tax Manager - Partnerships and Syndications](https://jobs.ashbyhq.com/hall-cpa/1d491206-69f5-433f-acfc-26a978b4811e) | Hall CPA PLLC | United States | 12-23 |
 | **$120k–144k** | [Tax Manager](https://careers.cookunity.com/open-roles?gh_jid=8242786003) | CookUnity | United States | 12-23 |
-| **$120k–130k** | [Vice President, Healthcare Practice Finance](https://urrly.breezy.hr/p/9b7c0d4ecff2-vice-president-healthcare-practice-finance) | Urrly | United States | 12-23 |
 | **$80k–125k** | [Underwriter, Commercial Lines](https://jobs.ashbyhq.com/mgtinsurance/c3209420-1778-4548-badf-b2ffc8e6c545) | MGT Insurance | United States | 12-23 |
 | **$100k–115k** | [Senior Accountant](https://apply.workable.com/j/286CD1184D) | Bethenny Media | United States | 12-23 |
 | **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-23 |
@@ -66,7 +66,6 @@
 | **$156k–186k** | [Corporate Finance Manager, FP&A](https://job-boards.greenhouse.io/life360/jobs/8989678002) | Life360 | United States, Canada | 12-17 |
 | **$140k–160k** | [Controller](https://urrly.breezy.hr/p/a21d73148e46-controller) | Urrly | United States | 12-17 |
 | **$115k–125k** | [Manager, Financial Planning & Analysis (FP&A), Managed & Digital Services](https://job-boards.greenhouse.io/neweratech/jobs/8976309002) | New Era Technology | Country not stated | 12-17 |
-| **$100k–120k** | [Staff Accountant](https://jobs.ashbyhq.com/onebrief/d5958677-e086-4a0c-ae21-1b528adba659) | Onebrief | United States | 12-17 |
 | **C$110k–160k** | [Sr. Payroll Administrator (Canada)](https://jobs.ashbyhq.com/clipboard/ca28883d-395d-4e22-9fdb-d79bdd19718f) | Clipboard | Canada | 12-17 |
 | **$80k–100k** | [Senior Deal Desk Specialist](https://jobs.ashbyhq.com/clickup/056efe3c-764d-4f1d-8e28-c2dbb3f16011) | ClickUp | United States | 12-17 |
 | **$82.9k–97.3k** | [Senior Cost & Inventory Accountant](https://job-boards.greenhouse.io/olly/jobs/4765541005) | OLLY | Country not stated | 12-17 |

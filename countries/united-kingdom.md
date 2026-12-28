@@ -1,6 +1,6 @@
 # Remote jobs open to people in: United Kingdom
 
-182 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+176 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -18,7 +18,6 @@
 | **£72.2k–94.2k** | [Technical Account Manager, EMEA](https://job-boards.greenhouse.io/spycloud/jobs/8242515003) | SpyCloud | United Kingdom | 12-23 |
 | **£55k–65k** | [AI Clinical Application Specialist, UK&I](https://deephealth.recruitee.com/o/ai-clinical-application-specialist-uki) | DeepHealth | United Kingdom | 12-23 |
 | **£31.2k–35.8k** | [Community Coordinator - Engagement (Scotland Code Club)](https://apply.workable.com/j/DB15470DCD) | Raspberry Pi Foundation | United Kingdom | 12-23 |
-| **£75k–150k** | [Founding Forward Deployed Engineer, Europe](https://jobs.ashbyhq.com/siftstack/df53dc83-4139-48a6-a613-9013bc967e12) | Sift Stack | United Kingdom | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$195k–255k** | [VP of Communications](https://jobs.ashbyhq.com/trm-labs/990968db-cc8d-4658-b0cd-1c4387953c97) | TRM Labs | United States, United Kingdom | 12-21 |
 | **£158k** | [Commercial New Business Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4766233005) | Tailscale | United Kingdom | 12-21 |
@@ -30,8 +29,8 @@
 | **€110k–122k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/34a0b2ea-76e1-4f61-93bb-f6dd79b2ab69) | Gorgias | United Kingdom | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$220k–405k** | [Member of Technical Staff (Detection & Response Engineer)](https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938) | Perplexity | United States, United Kingdom, Serbia +1 | 12-18 |
-| **£230k–275k** | [Enterprise Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4764779005) | Tailscale | United Kingdom | 12-18 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
+| **£197k–230k** | [Enterprise Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4764779005) | Tailscale | United Kingdom | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
 | **$222k–255k** | [Product Manager - New york](https://jobs.ashbyhq.com/conveo/6e0d5190-7a85-4210-8038-f9878d29a40f) | Conveo | United States, United Kingdom | 12-18 |
 | **$153k–214k** | [Senior Developer, Machine Identity](https://jobs.ashbyhq.com/1password/1bf5a045-3f1a-44b7-a7d3-e7dae6bc3a16) | 1Password | United States, United Kingdom, Canada | 12-18 |
@@ -181,8 +180,3 @@
 | **£28.1k–38k** | [Sales Development Representative, EMEA](https://job-boards.greenhouse.io/spycloud/jobs/8219503003) | SpyCloud | United Kingdom | 11-30 |
 | **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
-| **$230k** | [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) | RevenueCat | EMEA, Americas | 11-27 |
-| **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |
-| **$99.1k–168k** | [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://jobs.ashbyhq.com/trm-labs/f5e7509e-ac58-43c9-a65d-54be4d9e44ad) | TRM Labs | EMEA, United States, United Kingdom | 11-27 |
-| **£60k–105k** | [Software Engineer](https://jobs.ashbyhq.com/griffin/41f7a49a-cd20-47b0-98d7-f8218b927461) | Griffin | United Kingdom | 11-27 |
-| **€56k–66k** | [Senior Fullstack Data Analyst (Commercial Analytics)](https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13) | Pleo | United Kingdom, Denmark, Portugal +1 | 11-27 |

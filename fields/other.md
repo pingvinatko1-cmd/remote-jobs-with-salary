@@ -1,9 +1,11 @@
 # Remote jobs: Other
 
-1,473 remote jobs with the salary listed, updated 2026-12-27. The newest 1,000: [Back to the full list](../README.md)
+1,469 remote jobs with the salary listed, updated 2026-12-28. The newest 1,000: [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$133k–152k** | [Senior Salesforce Administrator](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4764639005) | NPR | Country not stated | 12-27 |
+| **$22–28/hour** | [Admissions Representative](https://job-boards.greenhouse.io/northpointrecoveryholdingsllc/jobs/5519950008) | Northpoint Recovery Holdings | United States | 12-27 |
 | **$80k–90k** | [Client Transition Specialist](https://jobs.ashbyhq.com/savvy/4cb891b2-9cb6-4e36-a58b-bb1530a98334) | Savvy | United States | 12-25 |
 | **$70k–80k** | [Senior Client Associate](https://jobs.ashbyhq.com/savvy/20f40b25-3250-4f74-a988-8759aa1326df) | Savvy | United States | 12-25 |
 | **$70k–75k** | [Senior Client Associate (West Coast)](https://jobs.ashbyhq.com/savvy/73ef2323-ba19-453c-a2c7-15eedf053cb9) | Savvy | United States | 12-25 |
@@ -51,7 +53,6 @@
 | **$101k–162k** | [Senior Pricing Analyst](https://careers.toasttab.com/jobs?gh_jid=8495179) | Toast | United States | 12-23 |
 | **$110k–160k** | [Senior Manager, Safety and Risk](https://thronelabs.breezy.hr/p/5b85b1f47722-senior-manager-safety-and-risk) | Throne Labs | United States | 12-23 |
 | **$127k–160k** | [HRIS Technical Administrator](https://jobs.lever.co/cagents/a878a9d7-d426-4d90-9f40-3ae1101382f7) | CAI | United States | 12-23 |
-| **$125k–155k** | [Director, Academic Engagement](https://minerva-project.breezy.hr/p/81beef38ff57-director-academic-engagement) | Minerva Project | United States | 12-23 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **$115k–150k** | [Creative Advocate](https://jobs.ashbyhq.com/vizcom/91626b26-7f74-4959-bd59-ad82bd8a9da4) | Vizcom | United States | 12-23 |
 | **€120k–140k** | [Evangelist](https://www.asana.com/jobs/apply/8512417?gh_jid=8512417) | Asana | Germany | 12-23 |
@@ -363,7 +364,6 @@
 | **S$120k–156k** | [Senior Paid Media Specialist, Google Ads](https://jobs.lever.co/getwingapp/fc35762f-cf84-406d-9463-f7bfe94f90c6) | Wing Assistant | Singapore | 12-18 |
 | **$110k–115k** | [Professional Relations Liaison](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4560503009) | Eating Recovery Center | Country not stated | 12-18 |
 | **$87.3k–114k** | [Principal Associate Compliance Manager](https://job-boards.greenhouse.io/missionlane/jobs/8993172002) | Mission Lane | United States | 12-18 |
-| **$90k–110k** | [Estimator I](https://jobs.lever.co/networkconnex/e6bc6a4f-50fc-4120-a6cf-dd19586585f3) | Network Connex | Country not stated | 12-18 |
 | **HKD 660k–862k** | [Senior Paid Media Specialist, Google Ads](https://jobs.lever.co/getwingapp/2728d1c0-27af-40de-bb63-9bf21b99fe43) | Wing Assistant | Hong Kong | 12-18 |
 | **$68.5k–110k** | [Delivery Manager Lead, Animal Nutrition Group](https://job-boards.greenhouse.io/datacor/jobs/5321382007) | Datacor | United States | 12-18 |
 | **C$125k–155k** | [Senior Advisor, Wealth Management (Service) Quebec Clients](https://jobs.ashbyhq.com/wealthsimple/ee805999-124c-402c-a826-a87bb3c2c980) | Wealthsimple Technologies | Canada | 12-18 |
@@ -903,7 +903,7 @@
 | **$150k–160k** | [National Accounts Director-East](https://deephealth.recruitee.com/o/national-accounts-director-east) | DeepHealth | Country not stated | 12-10 |
 | **$120k–150k** | [Senior Researcher, Transportation, Public Health, and Safety](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505932008) | American Institutes for Research | United States | 12-10 |
 | **$140k–150k** | [AVP, L&A Transaction Risk](https://app.careerpuck.com/job-board/fortitudegroupholdingsllc/job/5320987007?gh_jid=5320987007) | Fortitude Re | Country not stated | 12-10 |
-| **$120k–150k** | [Senior Estimator-General Construction](https://kimmel-associates.breezy.hr/p/cada4617157e-senior-estimator-general-construction) | Kimmel & Associates | United States | 12-10 |
+| **$120k–150k** | [Senior Estimator-General Construction](https://kimmel-associates.breezy.hr/p/d59888992d21-senior-estimator-general-construction) | Kimmel & Associates | United States | 12-10 |
 | **$120k–140k** | [R&D Manager (Primal Harvest)](https://apply.workable.com/j/D02471FAA5) | with WM Partners' Portfolio Companies | United States | 12-10 |
 | **$120k–135k** | [Launch Copy Supervisor](https://jobs.lever.co/avalerehealth/a27eb9b2-8d38-4604-a452-ab04523a1f78) | Avalere Health | United States | 12-10 |
 | **$106k–131k** | [Senior Health Plan Success Manager](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/ddc27565-017c-4850-b1d8-e6c6cb783943) | Spring Health | Country not stated | 12-10 |

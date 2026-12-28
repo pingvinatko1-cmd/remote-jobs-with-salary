@@ -1,9 +1,10 @@
 # Remote jobs: Legal
 
-119 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+118 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-27 |
 | **$160k–190k** | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson & Mendes LLP | United States | 12-25 |
 | **$263k–318k** | [Associate General Counsel, Life Sciences Division](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5518869008) | Datavant | United States | 12-24 |
 | **$105k–150k** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/546536c7-c182-4e6f-9c06-a1215333210a) | Jerry.ai | Canada, United States | 12-24 |
@@ -14,7 +15,6 @@
 | **$230k–311k** | [Director, R & D Counsel](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6305854004) | Definium Therapeutics | Country not stated | 12-23 |
 | **$220k–270k** | [Associate General Counsel](https://jobs.ashbyhq.com/acquisition/6cd24206-f3ee-4718-88ce-c6fd2db745bc) | Acquisition.com | United States | 12-23 |
 | **$120k–180k** | [Contracts Manager](https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7) | Harvey | Country not stated | 12-23 |
-| **$140k–175k** | [Corporate Counsel, Commercial (Technology)](https://job-boards.greenhouse.io/yubico/jobs/4566252009) | Yubico | United States | 12-23 |
 | **$32–33/hour** | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | SentinelOne | United States | 12-23 |
 | **$50k–60k** | [Contracts Manager - Columbus, OH](https://apply.workable.com/j/437BB2209C) | Choice Property Resources | United States | 12-23 |
 | **$130k–170k** | [Operations Manager, Lawyer Network](https://jobs.ashbyhq.com/atticus/2efab9fd-cc16-497a-b50b-b93d01aea6f9) | Atticus | Country not stated | 12-22 |
@@ -32,7 +32,6 @@
 | **$214k–315k** | [Senior Corporate Counsel, Cybersecurity](https://job-boards.greenhouse.io/doordashusa/jobs/8496930) | DoorDash USA | United States | 12-17 |
 | **$188k–282k** | [Senior Counsel](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8986049002) | Adaptive Biotechnologies | Country not stated | 12-17 |
 | **$95k–110k** | [Paralegal, Litigation](https://jobs.ashbyhq.com/hims-and-hers/ddcb5d9a-ee93-459e-96cc-c9ea14d682bc) | Hims & Hers | United States | 12-17 |
-| **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-17 |
 | **$105k** | [Budgets and Contracts Manager](https://job-boards.greenhouse.io/headlandsresearch/jobs/4558396009) | Headlands Research | Country not stated | 12-17 |
 | **$83k–92k** | [Contract Specialist – EMR Modernization](https://mcdglobalhealth.recruitee.com/o/contract-specialist-emr-modernization) | MCD Global Health | Country not stated | 12-17 |
 | **$205k–328k** | [Product Counsel / Senior Product Counsel](https://careers.toasttab.com/jobs?gh_jid=8494814) | Toast | United States | 12-16 |

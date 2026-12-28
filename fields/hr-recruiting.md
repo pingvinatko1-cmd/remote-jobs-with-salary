@@ -1,9 +1,11 @@
 # Remote jobs: HR & recruiting
 
-148 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+150 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$130k–170k** | [Technical Recruiter - Engineering](https://jobs.ashbyhq.com/trm-labs/d90d2ac3-d58d-4b63-b229-d2b09a4d8385) | TRM Labs | United States, Brazil | 12-27 |
+| **$37.5–50/hour** | [Recruiter](https://job-boards.greenhouse.io/mossconsulting/jobs/4569608009) | Moss Consulting | United States | 12-27 |
 | **C$215k–250k** | [Talent Attraction & Experience Lead (Contract)](https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a) | Cohere | Canada | 12-24 |
 | **$125k–155k** | [Director, Human Resources & Multi-Site Clinic Operations](https://apply.workable.com/j/63FE22D4B3) | SerenityAG | United States | 12-24 |
 | **$80k–100k** | [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/52e80e97-9831-4a8f-bf49-eb59c5fc52c6) | Jerry.ai | United States, Canada | 12-24 |

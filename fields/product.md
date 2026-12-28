@@ -1,6 +1,6 @@
 # Remote jobs: Product
 
-221 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+217 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -84,7 +84,6 @@
 | **$173k–206k** | [Senior Product Manager, Ads Platform](https://job-boards.greenhouse.io/life360/jobs/8989216002) | Life360 | United States, Canada | 12-16 |
 | **$143k–193k** | [Product Manager](https://job-boards.greenhouse.io/afresh/jobs/6294243004) | Afresh | Country not stated | 12-16 |
 | **$160k–190k** | [Senior Product Manager (J.D.)](https://job-boards.greenhouse.io/syllo/jobs/4541297009) | Syllo | Country not stated | 12-16 |
-| **$185k** | [Senior Product Manager (Performance)](https://jobs.ashbyhq.com/teamworks/06689074-a9e5-4c6d-8209-3bee15b936d0) | Teamworks | United States | 12-16 |
 | **$140k–180k** | [Product Manager – Ambulatory EEG & Partner Integration](https://job-boards.greenhouse.io/cadwell/jobs/4548339009) | Cadwell | Country not stated | 12-16 |
 | **$140k–150k** | [Product Manager, AI Voice](https://job-boards.greenhouse.io/bswift/jobs/4734257006) | Bswift | United States | 12-16 |
 | **$100k–130k** | [Product Manager](https://jobs.ashbyhq.com/hudu/fa361248-7260-4b1b-8800-2e7f37deaccd) | Hudu | United States | 12-16 |
@@ -95,8 +94,8 @@
 | **$221k–233k** | [Senior Product Manager - Persistent Agents, Platform](https://instacart.careers/job/?gh_jid=8487516) | Instacart | United States | 12-15 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **$200k–225k** | [Product Manager](https://jobs.ashbyhq.com/hims-and-hers/67ee2d18-aa50-45cb-9dbf-787184aaabab) | Hims & Hers | United States | 12-15 |
+| **$150k–210k** | [Senior Product Manager, Advocate](https://www.rightwayhealthcare.com/jobs?gh_jid=8232629003) | Rightway | United States | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
-| **$140k–190k** | [Senior Product Manager, Advocate](https://www.rightwayhealthcare.com/jobs?gh_jid=8232629003) | Rightway | United States | 12-15 |
 | **$160k–190k** | [Senior Product Manager](https://job-boards.greenhouse.io/syllo/jobs/4541304009) | Syllo | Country not stated | 12-15 |
 | **C$194k–205k** | [Senior Product Manager - Persistent Agents, Platform](https://instacart.careers/job/?gh_jid=8487549) | Instacart | Canada | 12-15 |
 | **$120k–130k** | [Product Manager](https://www.evertrue.com/career-positions?gh_jid=8234592003) | EverTrue | United States | 12-15 |
@@ -221,7 +220,4 @@
 | **€100k–180k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/c58eaf6d-4a64-4d0c-8939-5f00703a526e) | Veeva | Germany | 11-30 |
 | **€80k–150k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/199b1d12-378c-44c8-8ff3-1f01b9105245) | Veeva | Spain | 11-30 |
 | **$6,000–8,000/month** | [AI Product Manager](https://apply.workable.com/j/BD71830EA2) | Sur | Country not stated | 11-30 |
-| **$220k–280k** | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/9098d914-9b2c-45a0-a56c-975819194041) | Hopper | United States | 11-28 |
-| **C$299k–380k** | [Senior Product Manager, Offers & Loyalty Partnerships](https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4) | Hopper | Canada | 11-28 |
 | **$170k–200k** | [Founding Product Manager - US Remote](https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06) | Voize | United States | 11-28 |
-| **€125k–197k** | [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) | n8n | Germany, Norway, Estonia +16 | 11-27 |

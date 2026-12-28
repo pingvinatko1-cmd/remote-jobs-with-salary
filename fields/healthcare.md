@@ -1,6 +1,6 @@
 # Remote jobs: Healthcare
 
-271 remote jobs with the salary listed, updated 2026-12-27. [Back to the full list](../README.md)
+270 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -66,7 +66,6 @@
 | **$54–71/hour** | [Part Time Remote Child and Family Therapist (LMFT/LCSW/LPCC) - Washington Licensed](https://jobs.ashbyhq.com/claritypediatrics/26af142f-3f66-4296-8de1-6a612dca74a1) | Clarity Pediatrics | United States | 12-18 |
 | **$70k–85k** | [Remote - Certified Diabetes Educator (CDE or CDCES) - RN - RDN - RD](https://apply.workable.com/j/A9676B8167) | CareHarmony | United States | 12-18 |
 | **$50k–60k** | [Admissions Counselor](https://jobs.ashbyhq.com/campus/e95e520e-9114-4033-9511-f31d009d7642) | Campus | United States | 12-18 |
-| **$25–27/hour** | [Pharmacy Technician](https://job-boards.greenhouse.io/accompanyhealth/jobs/4554907009) | Accompany Health | United States | 12-18 |
 | **$275k–325k** | [Regional Medical Director](https://jobs.ashbyhq.com/pearlhealth/64142cb7-c71c-488d-8f63-878d672bd781) | Pearl Health | United States | 12-17 |
 | **$80–140/hour** | [Mental Health Therapist, 1099- Pennsylvania](https://boards.greenhouse.io/octave/jobs/8990719002?gh_jid=8990719002) | Octave | United States | 12-17 |
 | **$224k–249k** | [Director, Specialty Pharmacy Liaison Operations](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5477902008) | Praxis Precision Medicines | United States | 12-17 |
