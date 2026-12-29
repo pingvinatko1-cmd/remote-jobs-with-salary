@@ -1,9 +1,18 @@
 # Remote jobs: Data & AI
 
-391 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+395 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$210k–262k** | [Senior Customer AI Engineer - Token Factory](https://careers.nebius.com/?gh_jid=5082350101) | Nebius | United States | 12-28 |
+| **$184k–242k** | [Principal Engineer, AI Agents, Harnesses and Applied AI](https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304189004) | Rush Street Interactive | United States | 12-28 |
+| **$180k–240k** | [Senior Research Engineer](https://job-boards.greenhouse.io/system/jobs/6307231004) | System | United States | 12-28 |
+| **$170k–227k** | [Staff Data Engineer](https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c) | Gravie | Country not stated | 12-28 |
+| **$200k–220k** | [Director, AI Product](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8517456?gh_jid=8517456) | Madison Reed | United States | 12-28 |
+| **$60–80/hour** | [Equity Research Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/acac5327726f-equity-research-expert-ai-training) | Beech Valley Solutions | United States | 12-28 |
+| **$129k–161k** | [GTM AI Engineer](https://job-boards.greenhouse.io/gomotive/jobs/8992802002) | Motive | United States | 12-28 |
+| **$135k–145k** | [Senior Business Intelligence Manager, Operations](https://job-boards.greenhouse.io/manscaped/jobs/5520828008) | MANSCAPED | United States | 12-28 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-28 |
 | **$200k–230k** | [Staff Data Scientist (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/16966959-8840-4de2-b04c-b1a8195de1af) | Jerry.ai | United States | 12-24 |
 | **$132k–198k** | [Senior Revenue Analytics Analyst](https://job-boards.greenhouse.io/gitlab/jobs/8999384002) | GitLab | United States | 12-24 |
 | **$60–90/hour** | [Critical Writing Expert (AI Consulting)](https://apply.workable.com/j/DD853AAE7B) | Aligned Labs | Country not stated | 12-24 |
@@ -167,11 +176,9 @@
 | **$50–70/hour** | [Deal Desk Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/98e896048a8f-deal-desk-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$55–65/hour** | [Guidewire PolicyCenter Data Analyst](https://job-boards.greenhouse.io/formativgroup/jobs/4554652009) | FormativGroup | United States | 12-15 |
 | **$45–65/hour** | [RFP & Proposal Management Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/879a806b1185-rfp-proposal-management-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
-| **$85k–115k** | [Data Integration Senior Associate](https://jobs.lever.co/lyrahealth/28f09312-525e-4226-a972-627f8a2be928) | Lyra Health | United States | 12-15 |
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
 | **$35–50/hour** | [Corporate & M&A Paralegal Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/1687b5b8e324-corporate-m-a-paralegal-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
 | **$35–50/hour** | [Litigation Paralegal Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/ff6492dcfc91-litigation-paralegal-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **$40–45/hour** | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | Instacart | United States | 12-15 |
 | **$40–45/hour** | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | Instacart | United States | 12-15 |
 | **$35–45/hour** | [Clinical Documentation Integrity Expert - AI Training](https://beech-valley-solutions.breezy.hr/p/42b9d62f55a4-clinical-documentation-integrity-expert-ai-training) | Beech Valley Solutions | United States | 12-15 |
@@ -216,6 +223,7 @@
 | **C$130k–180k** | [Principal Consultant, Data Engineer](https://job-boards.greenhouse.io/lovelytics/jobs/4551568009) | Lovelytics | Canada | 12-14 |
 | **$107k–118k** | [Data Analyst II, Provider Operations](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/85e54fec-15b3-4985-80c6-946c31101c8a) | Spring Health | Country not stated | 12-14 |
 | **C$117k–152k** | [Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587) | Samsara | Canada | 12-14 |
+| **PLN 120–160/hour** | [Data & AI Engineer (Senior)](https://digitalforms.recruitee.com/o/data-ai-engineer-senior) | Digital Forms | Country not stated | 12-14 |
 | **PLN 95–135/hour** | [Data & AI Engineer (Mid)](https://digitalforms.recruitee.com/o/data-ai-engineer-mid) | Digital Forms | Country not stated | 12-14 |
 | **PLN 75–110/hour** | [Data Analyst (Senior)](https://digitalforms.recruitee.com/o/data-analyst-senior) | Digital Forms | Country not stated | 12-14 |
 | **PLN 60–85/hour** | [Data Analyst (Mid)](https://digitalforms.recruitee.com/o/data-analyst-mid) | Digital Forms | Country not stated | 12-14 |
@@ -273,11 +281,11 @@
 | **$120k–140k** | [Data Scientist - Revenue Analytics](https://prizepicks.com/position?gh_jid=8226840003) | PrizePicks | United States | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Country not stated | 12-09 |
 | **$14–18/hour** | [AI Language Specialist / Spanish L2 Expertise](https://apply.workable.com/j/FC873E07FE) | Volga Partners | United States | 12-09 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Romania +2 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | Philippines, India, Poland +2 | 12-09 |
 | **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Ukraine +2 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Philippines +2 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, Philippines, India +2 | 12-09 |
 | **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +2 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, India +2 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, India, Ukraine +2 | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Malay L2 Expertise](https://apply.workable.com/j/B7E41CCD9B) | Volga Partners | Country not stated | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Romanian L2 Expertise](https://apply.workable.com/j/19E4B85559) | Volga Partners | Country not stated | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | Country not stated | 12-09 |
@@ -328,6 +336,7 @@
 | **$104k–174k** | [Data Engineering Manager (Req 1341)](https://job-boards.greenhouse.io/pathward/jobs/6276452004) | Pathward, N.A. | Country not stated | 12-07 |
 | **$134k–168k** | [Senior Security Automation Engineer, AI & Business Processes](https://job-boards.greenhouse.io/zscaler/jobs/5319126007) | Zscaler | United States | 12-07 |
 | **$120k–155k** | [Data Scientist (15.52)](https://apply.workable.com/j/B91772F04E) | OCT Consulting | United States | 12-07 |
+| **$120k–140k** | [Data Architect](https://www.skillsoft.com/about/job/apply?id=4760189005&gh_jid=4760189005) | Skillsoft | United States | 12-07 |
 | **€62k–75k** | [Product Analytics Engineer - Health Tech](https://apply.workable.com/j/57675717C7) | Isla | Country not stated | 12-07 |
 | **$250k–290k** | [Staff Machine Learning Engineer](https://jobs.ashbyhq.com/clubhouse/710b4ede-4f87-422c-9e2a-85c34b3d82bb) | Clubhouse | United States | 12-04 |
 | **$197k–255k** | [Sr. Data Scientist, Business Analytics](https://jobs.ashbyhq.com/thumbtack/b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b) | Thumbtack | United States | 12-04 |
@@ -358,17 +367,13 @@
 | **$175k–230k** | [Sr. Machine Learning Systems Engineer](https://jobs.ashbyhq.com/akasa/125dd2de-dd31-4363-a0e3-770da2314fb6) | AKASA | United States | 12-02 |
 | **$170k–220k** | [Senior Data and Analytics Manager](https://job-boards.greenhouse.io/acuitymd/jobs/6278473004) | AcuityMD | United States | 12-02 |
 | **$150k–180k** | [Data Engineer](https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009) | Pipe Technologies | North America | 12-02 |
-| **£107k–134k** | [Staff AI Engineer, Grafana AI/ML / United Kingdom / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004) | Grafana Labs | United Kingdom | 12-02 |
 | **$98k–170k** | [AI Automation Engineer](https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659) | OpenSesame | Country not stated | 12-02 |
 | **$98k–170k** | [Applied AI Engineer, Internal Automation](https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728) | OpenSesame | Country not stated | 12-02 |
 | **$125k–165k** | [Senior Data Analyst](https://job-boards.greenhouse.io/formhealth/jobs/5494617008) | Form Health | Country not stated | 12-02 |
 | **$120k–164k** | [Senior Data Engineer](https://job-boards.greenhouse.io/robotsandpencils/jobs/5497844008) | Robots and Pencils | United States | 12-02 |
-| **€121k–151k** | [Staff AI Engineer, Grafana AI/ML / Ireland / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004) | Grafana Labs | Ireland | 12-02 |
-| **€113k–141k** | [Staff AI Engineer, Grafana AI/ML / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004) | Grafana Labs | Germany | 12-02 |
 | **$100k–150k** | [Customer Experience - 5th hire, build with AI](https://jobs.ashbyhq.com/kovo/7167d120-b7b4-4ed4-a206-80d72a2c85dd) | Kovo | United States | 12-02 |
 | **$100k–140k** | [Senior Analyst, Operations Strategy & Business Intelligence (US)](https://www.codeandtheory.com/careers/8967993002?gh_jid=8967993002) | Code and Theory | United States | 12-02 |
 | **$70k–140k** | [Consultant - Master Data Management](https://jobs.lever.co/veeva/03fb6d3a-54fd-4be4-b4e6-563660c79fa5) | Veeva | United States | 12-02 |
-| **€96.8k–121k** | [Staff AI Engineer, Grafana AI/ML / Spain / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004) | Grafana Labs | Spain | 12-02 |
 | **PLN 120–140/hour** | [Data Engineer](https://thecodest.recruitee.com/o/data-engineer-8) | Codest | Country not stated | 12-02 |
 | **$220k–280k** | [Analytics Manager, Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039111003) | Affirm | United States | 12-01 |
 | **$180k–250k** | [SDET, Agentic AI (Desktop Apps)](https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc) | Deepgram | United States | 12-01 |
@@ -394,4 +399,3 @@
 | **C$140k–180k** | [Research Engineer: Clinical Simulation & Agent Evals](https://job-boards.greenhouse.io/leagueinc/jobs/6274687004) | League | Canada | 11-30 |
 | **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |
-| **$220k–260k** | [Head of Machine Learning](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) | Playlab | Country not stated | 11-28 |

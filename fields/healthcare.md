@@ -1,9 +1,132 @@
 # Remote jobs: Healthcare
 
-270 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+391 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$150–175/hour** | [Telemedicine Primary Care Physician (1099 Independent Contractor)](https://jobs.ashbyhq.com/doctronic/1291b14f-59f2-480f-9173-756d95fa4131) | Doctronic | United States | 12-28 |
+| **$135–145/hour** | [Part-Time Physician (Bilingual Spanish) - Virtual Urgent Care](https://oscarhealth.com/careers/jobs?gh_jid=8518004) | Oscar Health | Country not stated | 12-28 |
+| **$90–140/hour** | [Mental Health Therapist, 1099 - Maryland](https://boards.greenhouse.io/octave/jobs/9000843002?gh_jid=9000843002) | Octave | United States | 12-28 |
+| **$85–140/hour** | [Mental Health Therapist, 1099 - New York](https://boards.greenhouse.io/octave/jobs/8988526002?gh_jid=8988526002) | Octave | United States | 12-28 |
+| **$125–135/hour** | [Physician (Part-Time), Virtual Health Assessment (2x10) 8a-7p](https://oscarhealth.com/careers/jobs?gh_jid=8517743) | Oscar Health | Country not stated | 12-28 |
+| **$125–135/hour** | [Physician - Virtual Urgent Care (Part-Time)](https://oscarhealth.com/careers/jobs?gh_jid=8380033) | Oscar Health | Country not stated | 12-28 |
+| **$85–130/hour** | [Mental Health Therapist, 1099 - Illinois](https://boards.greenhouse.io/octave/jobs/9000962002?gh_jid=9000962002) | Octave | United States | 12-28 |
+| **$227k–255k** | [Physician - Virtual Urgent Care (7 days on, 7 days off)](https://oscarhealth.com/careers/jobs?gh_jid=8517992) | Oscar Health | Country not stated | 12-28 |
+| **$240k–250k** | [Physician - Virtual Health Assessment](https://oscarhealth.com/careers/jobs?gh_jid=8517734) | Oscar Health | Country not stated | 12-28 |
+| **$100–120/hour** | [Family Medicine Physician (MD)](https://apply.workable.com/j/53660B9C07) | Prointegrate | United States | 12-28 |
+| **$130k–150k** | [Business Solutions Consultant, Pharmacy Benefit Management](https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8987663002) | EPIC Brokers | United States | 12-28 |
+| **$50–70/hour** | [Clinical Psychologist](https://apply.workable.com/j/FD57CA26DE) | Prointegrate | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Utah (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/6c21ea87-a51f-4b9a-add4-483fecd0777b) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Hawaii (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5ee6d357-9dcb-426e-88a8-9205d8ff59b9) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Indiana (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/14748701-6316-44aa-adf2-897ca15e8f32) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Iowa (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/e735d662-78ec-416b-9fb9-0316d0695fa9) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Mississippi (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8e720bf1-2751-45be-978e-a2853adfb0f9) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Kansas (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/e6d76cb3-91ef-45e5-b1fa-819d447bdfde) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – New York (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/2b71f646-8354-4811-a66f-f58b556cfdf3) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – New Hampshire (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8b94719a-2f09-4bbf-a757-5fcd1286e749) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Nabi Registered Dietitian – General Nutrition (Part-Time)](https://jobs.ashbyhq.com/nabihealth/364351cf-6fe0-4cf9-be4b-e3993a8c6fd5) | Nabi | Country not stated | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Vermont (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5b3903b4-6955-4dff-8431-a8fe10c2005b) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Part-Time (Remote)](https://jobs.ashbyhq.com/nabihealth/27f0a075-f050-4311-9a98-fb13e11eed53) | Nabi | Country not stated | 12-28 |
+| **$48–63/hour** | [Nabi Registered Dietitian – Advanced Practice (Part-Time)](https://jobs.ashbyhq.com/nabihealth/9803370d-9b2e-41a5-831e-c6232ba8842d) | Nabi | Country not stated | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Alabama (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/f0b7e9f6-2a03-4270-89c0-b6d3f947061a) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Alaska (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/c65e7f91-26a3-47a5-88a0-0920c6fcf706) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Arizona (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8b46d575-db85-4f74-89bd-c1d5ee9f6278) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Arkansas (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/4f4eb487-fa35-4862-b374-d6595246eb30) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – California (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/f2a9639e-fd77-4058-9402-d10f126cd96b) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Colorado (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/a9f15947-e9e5-4d3c-bcd9-0fe24bab2414) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Connecticut (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8731e4b5-03e2-4dd5-9adc-a4190c967aa5) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Delaware (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/65fc570c-f665-41c9-b48c-cb3501f69802) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Florida (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/eda755b9-f5d4-4a35-890f-a06e7fccf58d) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Georgia (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/46ddfce9-736c-47a5-b5c4-bb9fbeddd890) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Idaho (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/38dfe9e8-e8ab-4037-8e76-cdf61d292d18) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Illinois (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/c6eb162e-20b7-4a34-ad97-72932ae9dc72) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Kentucky (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/7c5b11d6-48c8-406e-9c0b-673706df79e1) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Louisiana (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/c526df75-76d4-4007-bc58-4cab146cea0c) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Maine (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8b7df0f6-5eed-4039-9071-a6124d19c97f) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Massachusetts (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/21ad7f41-23cb-4757-8692-5cb949abcfeb) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Oregon (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/ce578bf1-1d80-4446-ac88-be9b540dbea2) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Maryland (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/43eded5d-d7f9-4a9a-85eb-25e578f1989f) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Michigan (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8ff90ef2-71d4-4746-bbc0-64fb647398cf) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Minnesota (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/100a091d-7168-476d-a85a-8936ec2907f3) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Missouri (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5c33f33a-7d7f-4031-971e-a76cfd9085ba) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Montana (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9e287f55-6c7d-4d3d-b01c-85f7a378d1a4) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Nebraska (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/ff1a96e0-9430-489e-8f55-28aed6f4e0b5) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Nevada (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/1d7377f6-f19e-43b8-aa17-001c73706ffc) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – New Jersey (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/3c1b3f97-5bc4-4d61-abc1-ebaa8f0f8b85) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – New Mexico (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/ce7e99fa-b023-45c6-89d4-ffb57a7ceb94) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – North Carolina (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/df2faff2-00a9-4565-8e31-85ea6644e773) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – North Dakota (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/3d4e02af-5f9a-4e42-8be2-178ee263b4aa) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Ohio (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/f7f10a1e-b08d-4fe6-8a14-74cf958cd945) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Oklahoma (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/c520c084-c063-49c6-9e23-47d45ce7de76) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Pennsylvania (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/7fc6e042-97bc-4076-97d2-52c723e3953f) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Rhode Island (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/31ff3f65-9a4e-43de-a5a2-fe2f538de078) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – South Carolina (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/e150665f-db82-45e5-960c-efdaa67c2756) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – South Dakota (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/90289d8c-e5d4-4118-84bb-f71d54ae9351) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Tennessee (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/ee8b68ef-0a14-4780-8329-3ee6be640024) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Washington (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/28cab1fe-2845-43e9-8f90-3f3d4520ba41) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Texas (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/95e485b9-fb80-4323-ae9f-92fbe70b05a5) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Virginia (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/62115b8d-25a1-4d73-90f0-a3ed72ea3888) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – West Virginia (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/2eb7d2c3-20f3-4e59-aac3-4d8e637b0f8b) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Wisconsin (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/93048970-a798-4a74-a901-2306306f3a7c) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Registered Dietitian – Wyoming (Part-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/b2f0e732-03ff-4650-8bdb-b0c097d9b7b4) | Nabi | United States | 12-28 |
+| **$43–63/hour** | [Nabi Registered Dietitian – Eating Disorder Care (Part-Time)](https://jobs.ashbyhq.com/nabihealth/65331737-86e9-4b97-8af2-3981f3fa0e60) | Nabi | Country not stated | 12-28 |
+| **$50–60/hour** | [Licensed Practical/Vocational Nurse- Spanish Speaker](https://apply.workable.com/j/802BDAB856) | Affinity Hospice Care | United States | 12-28 |
+| **$43–48/hour** | [Nabi Registered Dietitian – Early Career (Part-Time)](https://jobs.ashbyhq.com/nabihealth/a29ece5a-e9e1-46a5-a7f9-57094fde0b02) | Nabi | Country not stated | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Washington (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/ab818789-e2be-4536-b602-a220a8fdeefe) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Hawaii (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/cffae5cb-0b7f-458b-a9ac-393172038f2f) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – New Hampshire (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/0c381f5e-b978-4523-9785-082a429c8e12) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Alaska (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/d13877b7-2640-414e-af8b-99706e0db4a0) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Virginia (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/26cd3aa4-8794-4504-ab84-56109b9fa23e) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – New Mexico (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/8c375436-359a-4c05-8b7a-ff9cfb6871e6) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Ohio (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/519b0088-f927-4ea0-ad5c-981db5e6167a) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Michigan (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/1154ae4c-7945-4de1-a4e3-6affa57dd5fe) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Pennsylvania (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/87ee060a-b56b-4af0-90ce-acd769563b15) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – California (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9b68a58f-72d4-4f60-a85a-714550b2b472) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – North Dakota (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/1420e668-34ab-4464-b942-f760fbaad394) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Full-Time (Remote)](https://jobs.ashbyhq.com/nabihealth/09a2616f-8e2e-4c89-af68-3bcc8b0fdacf) | Nabi | Country not stated | 12-28 |
+| **$68.9k–88.4k** | [Nabi Registered Dietitian – Eating Disorder Care (Full-Time)](https://jobs.ashbyhq.com/nabihealth/61a69908-3079-40d1-a0b9-0bd3e2f1ef71) | Nabi | Country not stated | 12-28 |
+| **$68.9k–88.4k** | [Nabi Registered Dietitian – General Nutrition (Full-Time)](https://jobs.ashbyhq.com/nabihealth/e2a929f3-d4a4-478a-ac8c-0eef888a9372) | Nabi | Country not stated | 12-28 |
+| **$68.9k–88.4k** | [Nabi Registered Dietitian – Advanced Practice (Full-Time)](https://jobs.ashbyhq.com/nabihealth/7601111d-1864-4423-a0ed-55bfefae4d32) | Nabi | Country not stated | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Maryland (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/3d9a92d1-1a1b-42d9-8355-feba39ca583e) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Arizona (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/40c39883-c68e-40a2-84d9-e9dee0c49cdc) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Alabama (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/69dc38e6-7a82-4bd5-aa3a-e50b0a318afd) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Arkansas (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/b4dbbf50-b46a-4107-88a1-6252024ed498) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Colorado (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/49fe3ba9-5bbf-40ab-ae1b-16722f7620d3) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Connecticut (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/1e3323ca-b32c-475c-9438-c36304806066) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Delaware (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/795e47a8-a4e9-4e6e-9978-c203be0412a7) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Florida (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/7bba079c-b9cc-4a00-b816-f93925112755) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Georgia (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9de96ba7-689c-4e3d-86e6-a67a163ee59e) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Idaho (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/da28897f-ea48-4175-8050-320fe2a727cd) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Illinois (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/0ca657be-56e5-4803-8f90-e8d0952baee9) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Indiana (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/a3af3301-f270-43f9-8ce0-7be204bcf603) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Iowa (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9cd355d0-e687-4718-b653-21f7a3bc8ba7) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Kansas (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/716dc7f6-8be3-4e37-be65-299012ff86a5) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Kentucky (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/1bab1bdf-5b64-467c-aca0-95af3cd8c682) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Louisiana (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5eeafcbb-9986-47c2-9f9c-39030b48b8f8) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Utah (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9d6515c0-87e9-454c-8814-e9d534f4c976) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Maine (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/2e11a62c-9d2f-4ad1-8bfd-f614f1f515d7) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Massachusetts (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5bca844e-0cdb-4f76-bfee-7b040990a691) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Minnesota (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/ee0312a5-e99b-457a-a62d-32ed25d681ca) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Mississippi (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/e2b6c88b-1b86-4739-a93b-3cdd823b9a26) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Missouri (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/4b9d7fd7-75dd-4550-968f-7d9be4c3e686) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Montana (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/580ea495-f78b-413c-878a-6919dc48bc99) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Nebraska (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/80727886-2905-43e6-ab58-26a507a60972) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Nevada (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/6b6c7352-7fd8-4c27-a3c9-1966730b415c) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – New Jersey (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/abdf3929-b47b-4593-9045-c806f1f74459) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – New York (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/fa45fa21-2ce7-4e4d-a01c-ced3dacbc2ef) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – North Carolina (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/b3735321-d881-4239-8413-e0d54d32a070) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Oklahoma (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5a52a7ab-ec8c-4a9c-a1f5-46fd39ee1d87) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Oregon (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9e1ae3d2-723b-474b-9bde-4418619cad0b) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Rhode Island (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/fa9d1841-b9df-4d51-96ff-afd9135954dd) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – South Carolina (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/9fb5406b-fa34-4ea0-959d-cccd7aea88f7) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – South Dakota (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/5af436b8-01f6-48be-871c-6e8f91324483) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Tennessee (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/d3c0ce8a-b1fd-4046-b51a-3a462f1fbde0) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Texas (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/cb323da6-ff3b-4a39-9e9b-d018a9eae634) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Vermont (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/c48dadb2-f63e-4370-a70c-d0e45e5b8923) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – West Virginia (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/690c6f52-77ed-4223-81e3-7072ad3c8a23) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Wisconsin (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/db6da7f9-d7b3-4664-8b24-9dc699e0c7df) | Nabi | United States | 12-28 |
+| **$62.4k–88.4k** | [Registered Dietitian – Wyoming (Full-Time, Remote)](https://jobs.ashbyhq.com/nabihealth/e590a939-ca61-46c8-8896-74810e1480c1) | Nabi | United States | 12-28 |
+| **$62.4k–68.9k** | [Nabi Registered Dietitian – Early Career (Full-Time)](https://jobs.ashbyhq.com/nabihealth/828d891e-47fa-41a3-aa71-2754b191f669) | Nabi | Country not stated | 12-28 |
 | **$65–70/hour** | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5337445007) | BlueSky Telepsych | United States | 12-26 |
 | **$43–44/hour** | [Registered Nurse, Triage (weekends)](https://job-boards.greenhouse.io/accompanyhealth/jobs/4568540009) | Accompany Health | United States | 12-24 |
 | **$160–175/hour** | [Virtual Psychiatric Mental Health Nurse Practitioner (PHMNP)](https://job-boards.greenhouse.io/amaehealth/jobs/4568036009) | Amae Health | United States | 12-23 |
@@ -12,7 +135,6 @@
 | **$120k–150k** | [Telehealth Psychiatric Nurse Practitioner - Eating Disorders (EST - Remote)](https://jobs.ashbyhq.com/equip/6d15ac1c-7783-4b43-8961-721910014550) | Equip Health | United States | 12-23 |
 | **$120k–150k** | [Telehealth Psychiatric Physician Assistant - Eating Disorders (EST - Remote)](https://jobs.ashbyhq.com/equip/7b3e1de8-4ec1-4115-b1d5-c682526d2835) | Equip Health | United States | 12-23 |
 | **$131k–146k** | [Psychiatric Nurse Practitioner (Remote, NY)](https://jobs.ashbyhq.com/hellobrightline/0b71eacd-1c20-48fd-9ae0-583b7922d57d) | Brightline | United States | 12-23 |
-| **$30–60/hour** | [Medical Writer (Pharmaceutical)](https://apply.workable.com/j/374A1E1AE7) | Prointegrate | United States | 12-23 |
 | **$115k–120k** | [Licensed Mental Health Counselor (LMHC)](https://apply.workable.com/j/FCF0884533) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Clinical Social Worker (LCSW)](https://apply.workable.com/j/6C9F95A640) | Gotham Enterprises | United States | 12-23 |
 | **$115k–120k** | [Licensed Marriage and Family Therapist (LMFT)](https://apply.workable.com/j/04C5DDBE94) | Gotham Enterprises | United States, Jordan | 12-23 |
@@ -49,7 +171,6 @@
 | **$60k–80k** | [Alaska / Full Time Mental Health Therapist / Telehealth](https://job-boards.greenhouse.io/joinaffect/jobs/5518403008) | Affect | United States | 12-22 |
 | **$19–23/hour** | [Pharmacy Care Coordinator (Contract to Perm)](https://job-boards.greenhouse.io/evergreennephrology/jobs/4766546005) | Evergreen Nephrology | Country not stated | 12-22 |
 | **$45–55/hour** | [Licensed Practical/Vocational Nurse - Per Diem](https://apply.workable.com/j/52669F24B1) | Caringhand Home Health Solutions | United States | 12-21 |
-| **$90k–100k** | [Patient Advocate Nurse](https://app.careerpuck.com/job-board/prenuvo/job/4765973005?gh_jid=4765973005) | Prenuvo | United States | 12-21 |
 | **$35–45/hour** | [Texas Associate Therapist (LPC-A only)](https://job-boards.greenhouse.io/daybreakhealth/jobs/5333524007) | Daybreak Health | United States | 12-21 |
 | **$60k–80k** | [Iowa / Mental Health Therapist / Telehealth](https://job-boards.greenhouse.io/joinaffect/jobs/5505982008) | Affect | United States | 12-21 |
 | **$78k** | [Mental Health Therapist - Telehealth (Unrestricted LCSW, LMFT, LPC - Colorado)](https://jobs.lever.co/lyrahealth/9096edf8-45a3-4e8c-8ab2-ab64d9f142d7) | Lyra Health | United States | 12-21 |

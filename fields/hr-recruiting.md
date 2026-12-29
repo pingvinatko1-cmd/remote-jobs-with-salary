@@ -1,10 +1,16 @@
 # Remote jobs: HR & recruiting
 
-150 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+154 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$130k–170k** | [Technical Recruiter - Engineering](https://jobs.ashbyhq.com/trm-labs/d90d2ac3-d58d-4b63-b229-d2b09a4d8385) | TRM Labs | United States, Brazil | 12-27 |
+| **$15–20/hour** | [Entry Level Recruiter](https://home-genius-exteriors.breezy.hr/p/921517f16415-entry-level-recruiter) | Home Genius Exteriors | United States | 12-29 |
+| **$15–20/hour** | [Sales Recruiter](https://home-genius-exteriors.breezy.hr/p/5ceab902ec3c-sales-recruiter) | Home Genius Exteriors | United States | 12-29 |
+| **$125k–175k** | [Senior Corporate Talent Acquisition Partner](https://jobs.ashbyhq.com/abby-care/c038aba0-7315-4738-adf9-8863eeb0c0e4) | Abby Care | Country not stated | 12-28 |
+| **$137k–171k** | [Director, Human Resources Business Partnerships](http://www.cannondesign.com/careers/?gh_jid=9000412002) | CannonDesign | United States | 12-28 |
+| **$70k–112k** | [Provider Recruiting Associate - Therapy](https://job-boards.greenhouse.io/usenourish/jobs/5520617008) | Nourish | Country not stated | 12-28 |
+| **$50k–60k** | [Talent Acquisition Specialist](https://adolescent-wellness-academy.breezy.hr/p/399ba592ed13-talent-acquisition-specialist) | Adolescent Wellness Academy | United States | 12-28 |
+| **$130k–170k** | [Technical Recruiter - Engineering](https://jobs.ashbyhq.com/trm-labs/d90d2ac3-d58d-4b63-b229-d2b09a4d8385) | TRM Labs | United States | 12-27 |
 | **$37.5–50/hour** | [Recruiter](https://job-boards.greenhouse.io/mossconsulting/jobs/4569608009) | Moss Consulting | United States | 12-27 |
 | **C$215k–250k** | [Talent Attraction & Experience Lead (Contract)](https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a) | Cohere | Canada | 12-24 |
 | **$125k–155k** | [Director, Human Resources & Multi-Site Clinic Operations](https://apply.workable.com/j/63FE22D4B3) | SerenityAG | United States | 12-24 |
@@ -64,7 +70,6 @@
 | **$65k–75k** | [Recruiter](https://t3-services-group.breezy.hr/p/bab706cd74eb-recruiter) | T3 Services Group | United States | 12-16 |
 | **$140k–175k** | [Senior People Business Partner](https://job-boards.greenhouse.io/merceradvisors/jobs/5464798008) | Mercer Advisors | United States | 12-15 |
 | **$102k–151k** | [GTM Recruiter](https://jobs.ashbyhq.com/plaid/43e5792e-272d-4f6f-8f88-7ae1c30c4bcf) | Plaid | United States | 12-15 |
-| **$25–35/hour** | [Temporary High-Volume Recruiter (AI Focus)](https://job-boards.greenhouse.io/clearlinktechnologiesllc/jobs/4735641006) | Clearlink Technologies | Country not stated | 12-15 |
 | **$160k–190k** | [Senior Recruiter](https://jobs.ashbyhq.com/tilthq/9110c406-da3d-439d-aa32-db4e2d63bf6a) | Tilt Finance | United States, Canada | 12-14 |
 | **$115k–145k** | [Technical & GTM Recruiter](https://jobs.ashbyhq.com/astra/b42bb1ed-f6bb-4ba1-929b-915ff2fd93bb) | Astra | United States | 12-14 |
 | **$110k–130k** | [People Business Partner](https://job-boards.greenhouse.io/karbon/jobs/6292059004) | Karbon | United States | 12-14 |
@@ -87,7 +92,6 @@
 | **$66.4k–126k** | [HR Systems Analyst](https://www.wave.com/en/careers/job/6288371004?gh_jid=6288371004) | Wave | Country not stated | 12-10 |
 | **$82.1k–108k** | [Recruiter, High-Volume Sales and Outreach](https://job-boards.greenhouse.io/welbehealth/jobs/8981473002) | WelbeHealth | United States | 12-10 |
 | **C$90k–110k** | [Senior Recruiter](https://job-boards.greenhouse.io/podean/jobs/4547439009) | Podean | Canada | 12-10 |
-| **$66.3k–75k** | [Recruiting Coordinator](https://jobs.ashbyhq.com/Commure/1471c8b0-390b-4467-8183-820c97f5081a) | Commure | United States | 12-10 |
 | **$650–800/week** | [HR Admin - Job Code: 1796771886229](https://apply.workable.com/j/F406A8A46F) | Coconut | Country not stated | 12-10 |
 | **C$50k–55k** | [People Experience Coordinator](https://job-boards.greenhouse.io/lush/jobs/8474257) | Lush Handmade Cosmetics | North America | 12-10 |
 | **$165k–185k** | [Human Resources Director](https://apply.workable.com/j/D4B090A7DA) | Associated Veterinary Partners | United States | 12-09 |

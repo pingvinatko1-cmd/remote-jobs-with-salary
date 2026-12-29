@@ -1,9 +1,10 @@
 # Remote jobs: Design
 
-93 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+91 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$1,000–1,200/month** | [1219 - E-commerce Graphic Designer](https://careers.gofasti.com/job-application/6306856004?gh_jid=6306856004) | GoFasti | Country not stated | 12-28 |
 | **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
 | **$105k–145k** | [Senior Designer – Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568791009) | Comfrt | Country not stated | 12-24 |
 | **$90k–130k** | [Apparel Technical Designer - Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568787009) | Comfrt | Country not stated | 12-24 |
@@ -26,15 +27,12 @@
 | **$203k–253k** | [Sr. Director, Product Design](https://www.niche.com/about/jobs?gh_jid=6300754004) | Niche | Country not stated | 12-18 |
 | **$150k–180k** | [UI/UX Designer](https://thinkofus.org/who-we-are/careers/job-position?gh_jid=4736183006) | Think of Us | Country not stated | 12-18 |
 | **$138k–160k** | [Director, Visual Design - Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500581) | DEPT® | United States | 12-18 |
-| **$122k–150k** | [Associate Director, Visual Design - Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500613) | DEPT® | United States | 12-18 |
-| **$120k–148k** | [Associate Director, Visual Design - Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500635) | DEPT® | United States | 12-18 |
+| **$120k–148k** | [Associate Director, Visual Design B2B- Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500635) | DEPT® | United States | 12-18 |
 | **$96k–128k** | [Principal, Visual Design](https://job-boards.greenhouse.io/dept/jobs/8500658) | DEPT® | United States | 12-18 |
 | **$80k–90k** | [Senior Project Manager at Social Impact-Focused Design Agency](https://radishlab.recruitee.com/o/senior-project-manager) | Radish Lab | Country not stated | 12-18 |
 | **$80k–90k** | [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://radishlab.recruitee.com/o/senior-ui-ux-designer) | Radish Lab | Country not stated | 12-18 |
-| **$53k–68k** | [Associate, Visual Design - Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500798) | DEPT® | United States | 12-18 |
 | **$180k–220k** | [Staff Product Designer](https://jobs.ashbyhq.com/apollo-graphql/51e65fff-f254-4423-b9b4-bd1da4eade7b) | Apollo GraphQL | United States, Canada | 12-17 |
 | **$95k–185k** | [Senior Brand Designer](https://job-boards.greenhouse.io/databento/jobs/8497207) | Databento | United States | 12-17 |
-| **$90k–160k** | [Senior Product Designer](https://www.nextiva.com/company/careers-listing?gh_jid=8989286002) | Nextiva | United States | 12-17 |
 | **$120k–155k** | [UX Researcher and Designer Verifiable Credentials](https://apply.workable.com/j/EE9BF4DBD1) | Flexion | United States | 12-17 |
 | **C$73.6k–92k** | [Graphic & Motion Designer, Growth](https://jobs.ashbyhq.com/wealthsimple/d7faccd9-76a6-4b22-85c0-bb5d522fd7f2) | Wealthsimple Technologies | Canada | 12-17 |
 | **$220k–280k** | [Principal Product Designer (TS/SCI required)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4736898006) | STR | Country not stated | 12-16 |

@@ -1,14 +1,19 @@
 # Remote jobs open to people in: Brazil
 
-71 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+70 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$130k–170k** | [Technical Recruiter - Engineering](https://jobs.ashbyhq.com/trm-labs/d90d2ac3-d58d-4b63-b229-d2b09a4d8385) | TRM Labs | United States, Brazil | 12-27 |
+| **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
+| **$140k–160k** | [RevOps Solutions Architect](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-28 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-28 |
+| **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-28 |
+| **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +8 | 12-28 |
 | **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
 | **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
 | **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/3C81782ECB) | Volga Partners | Latin America | 12-24 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
+| **$170k** | [Director of Lifecycle Marketing](https://jobs.ashbyhq.com/circle/92b23aa4-6bc2-4340-9c56-90f9b39253f1) | Circle | Latin America, North America, United States | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Argentina, Brazil, Colombia +1 | 12-23 |
@@ -24,7 +29,6 @@
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **$100k–150k** | [Country Manager - LATAM](https://jobs.ashbyhq.com/mecka.ai/34ac9972-974c-48fa-a38e-9a6ff4b78887) | Mecka | Mexico, Brazil, Colombia | 12-18 |
-| **$24k** | [Customer Support Representative (Weekend and Overnight Coverage: Fri–Tue) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/30551f02-2e26-49e3-b587-a35d023e9d28) | WeTravel | Latin America | 12-18 |
 | **$1,100–1,700/month** | [Chief of Staff](https://jobs.lever.co/assist-world/5dedbb1e-0c69-4553-a498-c3d5d813294b) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **$1,100–1,300/month** | [Customer Service Representative](https://jobs.lever.co/assist-world/7dd9eed4-a3f0-420f-82a1-90656d45dd71) | Assist World | Colombia, Argentina, Uruguay +5 | 12-18 |
 | **$400–700/month** | [Collections, Invoicing & Admin Specialist (Part-Time)](https://jobs.lever.co/assist-world/5cc1ea0b-0197-4fa1-ae4c-ebf8e3869b14) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
@@ -33,17 +37,14 @@
 | **$5,500–7,000/month** | [Deployment Engineer, Developer Support](https://apply.workable.com/j/B876E4819C) | Sur | Argentina, Mexico, Colombia +3 | 12-17 |
 | **$65k–75k** | [Associate II, Fund Administration (Core IS)](https://jobs.ashbyhq.com/junipersquare/e28771f6-522a-4473-9eeb-b07a2a6a7ea9) | Juniper Square | Americas, United States, Canada | 12-17 |
 | **$16k–27k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/b33b6c51-ea36-479f-bd35-595844f1951f) | Clipboard | Latin America | 12-17 |
-| **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-17 |
 | **$1,200–1,400/month** | [Social Media Manager & Content Lead (English/Spanish) - LATAM](https://apply.workable.com/j/D3A8CC5234) | Valatam | Latin America | 12-17 |
 | **$230k–260k** | [Senior Account Executive - AMER (Remote)](https://job-boards.greenhouse.io/customerio/jobs/8487610) | Customer.io | Americas | 12-16 |
-| **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
+| **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
-| **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |
 | **BRL 481k–574k** | [Product Solutions Engineer](https://jobs.ashbyhq.com/oscilar/9e122580-3e16-4e08-b080-2c6f8fab210f) | Oscilar | Brazil | 12-15 |
 | **BRL 506k–571k** | [Staff Product Designer, AI Agents](https://jobs.ashbyhq.com/oscilar/37ecbaeb-e792-486b-aa47-f67c0a11b936) | Oscilar | Brazil | 12-15 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$85k–125k** | [Staff Software Engineer, Product](https://apply.workable.com/j/F1BA12FA99) | LawnStarter | Brazil, United States, Colombia | 12-14 |
@@ -55,7 +56,6 @@
 | **$75k–100k** | [Lead Analytics Engineer, Data Governance & Platform](https://apply.workable.com/j/B4FD7E6F26) | LawnStarter | Brazil, United States, Colombia | 12-10 |
 | **$60k–70k** | [Client Support Specialist III](https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7) | Juniper Square | Americas, United States, Canada | 12-10 |
 | **BRL 230k–270k** | [Senior Corporate Governance Specialist, Americas](https://jobs.ashbyhq.com/oyster/cba540f6-860c-428d-b52b-e3d3aef7ce8d) | Oyster | Colombia, Costa Rica, Chile +4 | 12-10 |
-| **$140k–160k** | [CPQ Architect](https://jobs.ashbyhq.com/go-nimbly/86b15196-d2ec-4da8-b31e-7cb14b9307d1) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-09 |
 | **$60k–100k** | [Senior Security Engineer](https://jobs.ashbyhq.com/sierra-studio/754a732c-dd80-4ea2-832e-2bd1d088306b) | Sierra Studio | Brazil | 12-09 |
 | **$4/hour** | [Bellatrix: English Portuguese (BR) Lyric Translation Reviewer](https://jobs.lever.co/weloglobal/9b0d2970-3be9-4724-8a5b-604cfe68d284) | Welo Global | Brazil | 12-09 |
 | **$4/hour** | [Bellatrix: Spanish Portuguese (BR) Lyric Translation Reviewer](https://jobs.lever.co/weloglobal/5bb4bf94-952a-4c25-87ff-f4c3e628a505) | Welo Global | Brazil | 12-09 |
@@ -74,4 +74,3 @@
 | **$60k–80k** | [Senior Quality Engineer](https://apply.workable.com/j/C9CA43609B) | LawnStarter | Brazil, United States, Colombia | 12-02 |
 | **$120k–150k** | [Niva - Software Engineer](https://jobs.ashbyhq.com/Silver/284da88a-0ded-4af7-9745-0d9afed3c0a3) | Silver.dev | Argentina, Brazil | 12-01 |
 | **$39k–67.4k** | [Controller: High Standards. Tight Deadlines. Real Impact.](https://prosper-cfo.breezy.hr/p/2b898f699386-controller-high-standards-tight-deadlines--real-impact) | Prosper CFO | Brazil, Argentina, Colombia +1 | 11-30 |
-| **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |

@@ -1,9 +1,12 @@
 # Remote jobs open to people in: Spain
 
-100 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+100 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
+| **€39.5k–52k** | [Backend Python Developer (Mid/Senior) - DSP Processing](https://apply.workable.com/j/F1ABAA30A1) | BMAT Music Innovators | Spain | 12-28 |
+| **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +8 | 12-28 |
 | **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
@@ -28,7 +31,6 @@
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5326378007) | ShareGate | EMEA | 12-18 |
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5326374007) | Workleap | EMEA | 12-18 |
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
-| **€35k–40k** | [Tech Business Development Manager](https://apply.workable.com/j/58A881402E) | Codurance | Spain | 12-18 |
 | **C$364k–520k** | [Director, Trust & Safety](https://jobs.ashbyhq.com/docker/b9b3a768-5162-4f96-8260-3dc0a8c71842) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **C$338k–483k** | [Principal Security Engineer](https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **€233k–280k** | [Staff Machine Learning Engineer, Pricing and Customization](https://jobs.ashbyhq.com/hopper/c26fd4a6-a361-4086-b498-3713a1bc9759) | Hopper | Spain | 12-17 |
@@ -38,10 +40,9 @@
 | **€75k–90k** | [Senior Partner Development Manager - Hospitality Partnerships](https://jobs.ashbyhq.com/lightspeedhq/5b6a8237-9f59-4046-a726-9f2363059e9b) | Lightspeed Commerce | Spain | 12-17 |
 | **$33k–36k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - Spain Remote](https://jobs.ashbyhq.com/wetravel/ec14e345-9c32-4455-9a6a-83d63d9f78a2) | WeTravel | Spain | 12-17 |
 | **$270k–370k** | [Regional Director, Project Controls, AMER](https://jobs.ashbyhq.com/volta/0374262f-6d1a-4b24-a6d9-09068df95e76) | Volta | United States, Ireland, Germany +1 | 12-16 |
-| **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
+| **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **€86k–122k** | [Senior Software Engineer, Backend (Analytics Engineering EU)](https://job-boards.greenhouse.io/affirm/jobs/8228475003) | Affirm | Spain | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
-| **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
 | **€150k–300k** | [SMB Sales Director Commercial - Southern EU](https://jobs.lever.co/veeva/6ca3c453-73c4-479a-ae5b-ecd101c77c58) | Veeva | France, Spain, Italy | 12-15 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
@@ -94,7 +95,6 @@
 | **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **€96.8k–121k** | [Staff AI Engineer, Grafana AI/ML / Spain / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004) | Grafana Labs | Spain | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **€130k–250k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/64068e50-c041-4df0-af43-b1cab4835665) | Veeva | Spain | 12-01 |
 | **$135k–250k** | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085) | LiveKit | EMEA, North America | 12-01 |

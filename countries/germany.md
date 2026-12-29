@@ -1,9 +1,11 @@
 # Remote jobs open to people in: Germany
 
-107 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+106 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
+| **€65k–85k** | [Senior CRM & Lifecycle Manager](https://jobs.ashbyhq.com/cosuno/d20c292b-ec7e-4f3c-9b1e-5ba70b025472) | Cosuno | Germany | 12-28 |
 | **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
 | **€42k–60k** | [Implementierungsspezialist:in - in Berlin](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-berlin) | Momo Medical | Germany | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
@@ -19,7 +21,7 @@
 | **€20–40/hour** | [Online-Nachhilfelehrer:in für die Grundschule (m/w/d) / Remote & flexible Zeiteinteilung](https://nachhilfeunterricht.teamtailor.com/jobs/8939897-online-nachhilfelehrer-in-fur-die-grundschule-m-w-d-remote-flexible-zeiteinteilung) | Nachhilfeunterricht | Austria, Germany | 12-23 |
 | **€3,000–4,500/month** | [Client Success Manager Germany](https://jobs.floryn.com/o/client-success-manager-germany-mwd) | Floryn | Germany | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
-| **€70.6k–111k** | [Enterprise Account Executive – Banking (DACH)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
+| **€70.6k–111k** | [Enterprise Account Executive – Banking (German Speaker)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
@@ -43,9 +45,8 @@
 | **€42k–60k** | [Implementierungsspezialist:in - in München (Pionierrolle)](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-munchen-pionierrolle) | Momo Medical | Germany | 12-17 |
 | **$270k–370k** | [Regional Director, Project Controls, AMER](https://jobs.ashbyhq.com/volta/0374262f-6d1a-4b24-a6d9-09068df95e76) | Volta | United States, Ireland, Germany +1 | 12-16 |
 | **€200k–253k** | [Account Executive (Enterprise), DACH](https://jobs.ashbyhq.com/Redis/b45d7df2-556c-4ac0-b4c3-1a4901baf659) | Redis | Germany | 12-16 |
-| **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
+| **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
-| **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **€90k–110k** | [Sr. Talent Acquisition Partner (Customer Engineering)](https://jobs.ashbyhq.com/vClusterLabs/226eaa25-7524-4ff6-ad7d-cc08149fbae9) | vCluster Labs | Germany, United Kingdom | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
@@ -96,7 +97,6 @@
 | **€150k–180k** | [Sales Director, Central EMEA](https://jobs.ashbyhq.com/temporal/797b2b7c-a7f6-4a9a-a092-232ed6dacc53) | Temporal Technologies | Germany | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **€117k–146k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8412691) | Planet | Germany | 12-02 |
-| **€113k–141k** | [Staff AI Engineer, Grafana AI/ML / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004) | Grafana Labs | Germany | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **€20–40/hour** | [Drawing Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831713-drawing-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
@@ -104,7 +104,6 @@
 | **€170k–300k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/ad9cf4ea-31e0-4cac-82d4-cc84ef8c3993) | Veeva | Germany | 12-01 |
 | **$135k–250k** | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085) | LiveKit | EMEA, North America | 12-01 |
 | **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
-| **€108k–144k** | [Manager, Security Engineering](https://job-boards.greenhouse.io/tenableinc/jobs/5497856008) | Tenable | Germany | 12-01 |
 | **€90k–120k** | [Team Lead Talent Acquisition (f/m/d)](https://jobs.ashbyhq.com/cosuno/28d833a9-e68c-4f8e-8f7f-337617eddd8b) | Cosuno | Germany | 12-01 |
 | **€100k–180k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/c58eaf6d-4a64-4d0c-8939-5f00703a526e) | Veeva | Germany | 11-30 |
 | **$130k–160k** | [Forward Deployed Engineer (TS/SCI)](https://accrete-ai.breezy.hr/p/effb0bb2cdc8-forward-deployed-engineer-ts-sci) | Accrete | Germany | 11-30 |

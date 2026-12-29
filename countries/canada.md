@@ -1,9 +1,18 @@
 # Remote jobs open to people in: Canada
 
-526 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+533 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$70k–80k** | [Staff Accountant](https://planful.com/jobs/careers-list/?gh_jid=9001244002) | Planful | North America | 12-29 |
+| **$165k–195k** | [Senior Solutions Consultant](https://jobs.ashbyhq.com/trulioo/8a98a67e-d159-40a6-9962-f8377a765f39) | Trulioo | United States, Canada | 12-28 |
+| **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
+| **$120k–166k** | [Sales Strategy & Operations Analyst](https://jobs.ashbyhq.com/Ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d) | Ashby | United States, United Kingdom, Canada +1 | 12-28 |
+| **C$120k–160k** | [Senior Backend Engineer (EST)](https://jobs.ashbyhq.com/HUMAN/4993795f-6763-4f1f-a014-0499ca5026fe) | HUMAN | Canada | 12-28 |
+| **C$115k–145k** | [Sales Engineer](https://jobs.ashbyhq.com/Slide/9d28bad5-f1fc-4c8a-a15e-cc3c13db9487) | Slide | Canada | 12-28 |
+| **C$115k–145k** | [Spécialiste en prévente technique](https://jobs.ashbyhq.com/Slide/ea9236d4-6d24-4865-8305-88e474b649c3) | Slide | Canada | 12-28 |
+| **$80k–100k** | [Account Manager](https://jobs.ashbyhq.com/compoundcontentstudio/d5ce7da0-be8a-404f-be02-1c5e05e29b7e) | Compound Content Studio | United States, Canada | 12-28 |
+| **C$107k–134k** | [Senior Technical Program Manager, Cybersecurity](https://jobs.ashbyhq.com/marqeta-inc/a86ef6bd-6e68-41da-897f-0d0e673c0c23) | Marqeta | Canada | 12-28 |
 | **C$200k–300k** | [Principal Geotechnical Engineer / Tailings & Mine Waste / Heap Leach experience](https://apply.workable.com/j/4F42500A60) | Equilibrium | United States, Canada | 12-24 |
 | **C$200k–300k** | [Principal Hydrotechnical Engineer / Surface Water & Mine Water Management](https://apply.workable.com/j/994F562EE9) | Equilibrium | Canada | 12-24 |
 | **C$218k–273k** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766948005) | Tailscale | Canada | 12-24 |
@@ -33,6 +42,7 @@
 | **$145k–175k** | [Senior Networking Systems Engineer- Scanning](https://job-boards.greenhouse.io/censys/jobs/8999230002) | Censys | Canada, United States | 12-23 |
 | **C$200k–250k** | [Mid-Enterprise Account Executive, Toronto](https://jobs.ashbyhq.com/horizon3ai/b6e245ff-09ec-4b61-bf01-5c7df28ccbce) | Horizon3 | Canada | 12-23 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
+| **$170k** | [Director of Lifecycle Marketing](https://jobs.ashbyhq.com/circle/92b23aa4-6bc2-4340-9c56-90f9b39253f1) | Circle | Latin America, North America, United States | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$111k–137k** | [Substation Protection & Controls Engineer III](https://revamp-engineering-inc.breezy.hr/p/113f6764a554-substation-protection-controls-engineer-iii) | Revamp Engineering | United States, Canada | 12-23 |
@@ -182,17 +192,16 @@
 | **$173k–206k** | [Senior Product Manager, Ads Platform](https://job-boards.greenhouse.io/life360/jobs/8989216002) | Life360 | United States, Canada | 12-16 |
 | **$182k–203k** | [Associate Principal Electrical Engineer – Interconnection Studies](https://revamp-engineering-inc.breezy.hr/p/ae75fc38b733-associate-principal-electrical-engineer-interconnection-studies) | Revamp Engineering | United States, Canada | 12-16 |
 | **$150k–198k** | [Manager of Mid-Market Customer Success - Americas](https://jobs.ashbyhq.com/Ashby/d16b386a-bc30-412e-8859-1c35f7c19235) | Ashby | United States, Canada | 12-16 |
+| **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$168k–187k** | [Associate Principal Electrical Engineer – BESS Design](https://revamp-engineering-inc.breezy.hr/p/5fa70c0ccce2-associate-principal-electrical-engineer-bess-design) | Revamp Engineering | United States, Canada | 12-16 |
 | **$147k–187k** | [Senior Electrical Engineer - Power System Studies](https://revamp-engineering-inc.breezy.hr/p/902940647620-senior-electrical-engineer-power-system-studies) | Revamp Engineering | United States, Canada | 12-16 |
 | **C$196k–245k** | [Product Designer, Aperture](https://job-boards.greenhouse.io/tailscale/jobs/4764951005) | Tailscale | Canada | 12-16 |
 | **$133k–169k** | [Senior Substation Engineer](https://revamp-engineering-inc.breezy.hr/p/39e413d537da-senior-substation-engineer) | Revamp Engineering | United States, Canada | 12-16 |
 | **$80k–150k** | [Performance Ad Designer, Paid Social](https://jobs.ashbyhq.com/hercules/2c37d950-a273-4d4e-a837-f0dd7aee1d32) | Hercules | North America | 12-16 |
 | **$114k–141k** | [Substation Physical Designer III](https://revamp-engineering-inc.breezy.hr/p/2f0502766f66-substation-physical-designer-iii) | Revamp Engineering | United States, Canada | 12-16 |
-| **$99.8k–140k** | [​​Civil Design Engineer II/III​](https://revamp-engineering-inc.breezy.hr/p/fa6daa9be116-civil-design-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-16 |
 | **$97.6k–139k** | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Quora | United States, Canada | 12-16 |
 | **$50–65/hour** | [Contract GTM Recruiter](https://jobs.ashbyhq.com/owner/8319a971-7eef-4a50-84d0-1c5f8ede8878) | Owner.com | United States, Canada | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
-| **$99.8k–127k** | [​​Civil Design Engineer II/III - Hydraulics & Hydrology​](https://revamp-engineering-inc.breezy.hr/p/8192802729e7-civil-design-engineer-ii-iii-hydraulics-hydrology) | Revamp Engineering | Anywhere | 12-16 |
 | **C$130k–160k** | [Senior Manager, Growth Marketing](https://jobs.ashbyhq.com/Felix/c7d4f1ef-76da-48c1-a122-384009acfd2e) | Felix | Canada | 12-16 |
 | **$69k–104k** | [SaaS Implementation - Business Change Consultant (Variable Ops Experience Required)](https://jobs.ashbyhq.com/Tekion/126ca651-5c0a-493e-88c5-e86b1588d62b) | Tekion | Canada | 12-16 |
 | **C$102k–132k** | [Lead Pro Success Specialist, Pro Tools](https://jobs.ashbyhq.com/thumbtack/7ebd4c7e-45a8-4fd3-92cd-3d91c9e205ae) | Thumbtack | Canada | 12-16 |
@@ -241,6 +250,7 @@
 | **C$290k–350k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/airbyte/9af619c8-163a-4170-bac6-6ceee93558fe) | Airbyte | Canada | 12-14 |
 | **$175k–225k** | [Staff Data Engineer - Semantic Layer/Ontology](https://job-boards.greenhouse.io/robotsandpencils/jobs/5509351008) | Robots and Pencils | Canada, United States | 12-14 |
 | **$215k** | [Senior Product Partnerships Manager (Remote within USA or Canada)](https://jobs.ashbyhq.com/duck-duck-go/dc1027ae-8f6a-44eb-b116-f945d2f95fad) | DuckDuckGo | United States, Canada | 12-14 |
+| **$160k–210k** | [Senior Platform Engineer](https://jobs.ashbyhq.com/aptible/a45c2875-3c76-4bc9-942e-15724111caf8) | Aptible | North America | 12-14 |
 | **$166k–207k** | [Engineering Manager, Execution](http://www.circleci.com/careers/jobs/8980088002/?gh_jid=8980088002) | CircleCI | United States, Canada | 12-14 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$158k–198k** | [Regional Sales Director](https://jobs.ashbyhq.com/illumio/60bfb6e3-c3c7-4bfb-bfb9-8bc55ed1f840) | Illumio | Canada | 12-14 |
@@ -458,10 +468,8 @@
 | **C$95k–115k** | [Senior Search Specialist](https://thirdandgrove.breezy.hr/p/3fabed860da4-senior-search-specialist) | Third and Grove | Canada, United States | 12-03 |
 | **C$88.1k–110k** | [Senior Customer Success Manager, Enterprise](https://jobs.ashbyhq.com/loopio/c2231475-06af-492c-956e-ec3af5f30313) | Loopio | Canada | 12-03 |
 | **C$73k–91.2k** | [(Canada) Software Implementation Consultant - Clinical & Pharmacy](https://jobs.lever.co/pointclickcare/83ca2463-47c9-4efe-82fe-6e9dd288a48b) | PointClickCare | Canada | 12-03 |
-| **C$70k–90k** | [Paid Search Specialist](https://jobs.ashbyhq.com/829studios/03e04404-f452-41c3-944f-31ab55ca9294) | 829 Studios | Canada | 12-03 |
 | **C$56.3k–66.3k** | [New Business Account Executive](https://jobs.ashbyhq.com/surveymonkey/5fecc03b-b5d4-4808-bb04-4041f6b78781) | SurveyMonkey | Canada | 12-03 |
 | **$155k–365k** | [Manager of Technical Writing](https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f) | Cohere | Canada, United States | 12-02 |
-| **$208k–341k** | [Senior Staff Product Manager, Core Primitives](https://jobs.ashbyhq.com/temporal/7592248c-719a-485c-a1a9-9285f99ed56b) | Temporal Technologies | United States, Canada | 12-02 |
 | **$201k–251k** | [Engineering Manager - Payroll](https://job-boards.greenhouse.io/mercury/jobs/6278482004) | Mercury | United States, Canada | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$180k–210k** | [Senior Manager, Demand Generation](https://jobs.ashbyhq.com/captivateiq/3a92e092-ca5f-4ca0-b6c7-f72eccc5a386) | CaptivateIQ | United States, Canada | 12-02 |
@@ -527,6 +535,5 @@
 | **C$55k–110k** | [Producer - GameSim - Pipeline](https://apply.workable.com/j/DA79208557) | Keywords Studios | Canada | 11-30 |
 | **C$84.8k–106k** | [Principal Solutions Analyst](https://jobs.lever.co/pointclickcare/45a2f3a8-82cb-479f-8a97-69b97ee0fa58) | PointClickCare | Canada | 11-30 |
 | **C$71.4k–93.7k** | [Technical Consultant, D365 Finance & Operations](https://jobs.lever.co/lvs1/fc2edd63-1106-4b02-aecc-41d72e69cb2b) | Long View Systems | Canada | 11-30 |
-| **$76k–210k** | [RevOps Engineer](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) | Aleph | Americas | 11-29 |
 | **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
 | **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |

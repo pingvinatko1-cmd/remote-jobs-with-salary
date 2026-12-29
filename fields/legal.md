@@ -1,10 +1,14 @@
 # Remote jobs: Legal
 
-118 remote jobs with the salary listed, updated 2026-12-28. [Back to the full list](../README.md)
+121 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-27 |
+| **$280k–340k** | [Deputy General Counsel](https://jobs.ashbyhq.com/pearlhealth/736e62fe-cb48-42a9-8939-52d4293446d7) | Pearl Health | United States | 12-28 |
+| **$215k–240k** | [Associate General Counsel](https://job-boards.greenhouse.io/pairteam/jobs/9000812002) | Pair Team | United States | 12-28 |
+| **$90k–150k** | [Humanitarian Immigration and/or Removal Attorney - TVisa, UVisa & VAWA (Remote)](https://apply.workable.com/j/F38FF13765) | Mangone Law Firm | United States | 12-28 |
+| **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-28 |
+| **$14–18/hour** | [Bilingual Immigration Legal Team Coordinator (English-Spanish) - Remote](https://apply.workable.com/j/3090250E09) | Mangone Law Firm | Country not stated | 12-28 |
 | **$160k–190k** | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson & Mendes LLP | United States | 12-25 |
 | **$263k–318k** | [Associate General Counsel, Life Sciences Division](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5518869008) | Datavant | United States | 12-24 |
 | **$105k–150k** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/546536c7-c182-4e6f-9c06-a1215333210a) | Jerry.ai | Canada, United States | 12-24 |
@@ -15,6 +19,7 @@
 | **$230k–311k** | [Director, R & D Counsel](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6305854004) | Definium Therapeutics | Country not stated | 12-23 |
 | **$220k–270k** | [Associate General Counsel](https://jobs.ashbyhq.com/acquisition/6cd24206-f3ee-4718-88ce-c6fd2db745bc) | Acquisition.com | United States | 12-23 |
 | **$120k–180k** | [Contracts Manager](https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7) | Harvey | Country not stated | 12-23 |
+| **$140k–175k** | [Corporate Counsel, Commercial (Technology)](https://job-boards.greenhouse.io/yubico/jobs/4566252009) | Yubico | United States | 12-23 |
 | **$32–33/hour** | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | SentinelOne | United States | 12-23 |
 | **$50k–60k** | [Contracts Manager - Columbus, OH](https://apply.workable.com/j/437BB2209C) | Choice Property Resources | United States | 12-23 |
 | **$130k–170k** | [Operations Manager, Lawyer Network](https://jobs.ashbyhq.com/atticus/2efab9fd-cc16-497a-b50b-b93d01aea6f9) | Atticus | Country not stated | 12-22 |
@@ -76,13 +81,11 @@
 | **$102k–152k** | [Paralegal](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8969411002) | Adaptive Biotechnologies | Country not stated | 12-08 |
 | **$115k–151k** | [Legal Operations Specialist](https://jobs.ashbyhq.com/horizon3ai/0a0b6e01-4267-416d-83be-c4e020a60eee) | Horizon3 | United States | 12-08 |
 | **$96.1k–120k** | [Staff Attorney, Senior Staff Attorney, Senior Counsel, Abortion Criminal Defense Initiative](https://job-boards.greenhouse.io/aclu/jobs/8971260002) | ACLU | Country not stated | 12-08 |
-| **$90k–115k** | [Associate Attorney](https://apply.workable.com/j/DE7A75B4FF) | Mandarich Law Group, LLP | United States | 12-08 |
 | **$260k–300k** | [Director, Product Counsel](https://jobs.ashbyhq.com/collective/9dea4a7f-9f94-4f19-b88a-2ce17306e1bf) | Collective | United States | 12-07 |
 | **$190k–220k** | [Counsel, Legislation and Government Relations](https://jobs.ashbyhq.com/clipboard/a0f00278-2c03-4545-bee4-096f570de387) | Clipboard | United States | 12-07 |
 | **$125k–153k** | [Public Sector Contracts Specialist](https://job-boards.greenhouse.io/purestorage/jobs/8446617) | Everpure | United States | 12-07 |
 | **$135k–145k** | [Senior Counsel](https://job-boards.greenhouse.io/branch/jobs/8225869003) | Branch | United States | 12-07 |
 | **$75k–80k** | [Paralegal](https://job-boards.greenhouse.io/branch/jobs/8227809003) | Branch | United States | 12-07 |
-| **$14–18/hour** | [Bilingual Immigration Legal Team Coordinator (English-Spanish) - Remote](https://apply.workable.com/j/520049AAEE) | Mangone Law Firm | Country not stated | 12-07 |
 | **$180k–215k** | [Senior Business Immigration Attorney - Enterprise Accounts](https://jobs.ashbyhq.com/manifest-law/c9135e09-9640-4c7f-86ed-2e8057f7e04e) | Manifest Law | United States | 12-05 |
 | **$150k–195k** | [Business Immigration Attorney - Enterprise Accounts](https://jobs.ashbyhq.com/manifest-law/3339525d-152e-4e7d-9b97-9489073b9286) | Manifest Law | United States | 12-05 |
 | **$18–20/hour** | [Legal Intern, Contracts - Spring 2027](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) | Golden Hippo | Country not stated | 12-05 |
