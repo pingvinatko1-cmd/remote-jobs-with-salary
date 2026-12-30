@@ -1,22 +1,21 @@
 # Remote jobs open to people in: India
 
-33 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+32 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$110k–130k** | [Technical Sales Manager - Process Equipment](https://german-american-chambers-of-commerce.breezy.hr/p/21cdbe0c9b6d-technical-sales-manager-process-equipment) | German American Chambers of Commerce | India | 12-28 |
-| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines, South Africa, India +1 | 12-28 |
+| **$110k–130k** | [Technical Sales Manager - Process Equipment](https://german-american-chambers-of-commerce.breezy.hr/p/21cdbe0c9b6d-technical-sales-manager-process-equipment) | German American Chambers of Commerce | India | 12-29 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **INR 2000k–3000k** | [Founding Lead, Client Onboarding & Implementation](https://jobs.lever.co/getwingapp/259fe333-2dc8-4661-8a99-4d43e60562cf) | Wing Assistant | India | 12-19 |
-| **$180k–250k** | [Senior Software Engineer, Control Plane](https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1) | LanceDB | Asia-Pacific, Canada, United States | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **INR 6410k–9615k** | [Sr. Backend Engineer](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8) | Zapier | India | 12-18 |
 | **INR 4900k–6100k** | [Principal Technical Recruiter](https://jobs.ashbyhq.com/apollo/955e0a4e-1c33-4200-9e10-31d5f869b688) | Apollo.io | India | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$50k–65k** | [Senior Applied AI Engineer, Clinical Data](https://comprehensive-rehab-consultants.breezy.hr/p/267609fd036a-senior-applied-ai-engineer-clinical-data) | Comprehensive Rehab Consultants | India, Pakistan | 12-15 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
@@ -24,11 +23,11 @@
 | **$156k–210k** | [Manager, AI Ops & Platform Engineering](https://ensono.com/company/careers/jobs-board/?gh_jid=4761224005) | Ensono | India, United Kingdom, United States | 12-09 |
 | **INR 833k–971k/month** | [Business Strategy & Execution Lead](https://jobs.lever.co/getwingapp/a697dcbb-0e04-4cea-b75a-e641dc74e1c3) | Wing Assistant | India | 12-09 |
 | **INR 833k–971k/month** | [Senior Manager, Strategy & Operations](https://jobs.lever.co/getwingapp/beed07d5-da9a-4f30-ab35-97062f9dd73b) | Wing Assistant | India | 12-09 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | Philippines, India, Poland +2 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Ukraine +2 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, Philippines, India +2 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +2 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, India, Ukraine +2 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Philippines, Romania +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, India, Ukraine +2 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Philippines +2 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, India, Poland +2 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Ukraine, Poland +2 | 12-09 |
 | **$4.5/hour** | [Bellatrix: Punjabi English Lyric Translation Reviewer](https://jobs.lever.co/weloglobal/8d8abe0f-af02-4e44-8a0f-240f98714b7b) | Welo Global | India | 12-09 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |

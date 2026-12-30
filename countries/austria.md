@@ -1,10 +1,12 @@
 # Remote jobs open to people in: Austria
 
-65 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+66 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
+| **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
+| **€20–40/hour** | [Digital Marketing Tutor (m/f/d) – Online & Flexible](https://nachhilfeunterricht.teamtailor.com/jobs/8950889-digital-marketing-tutor-m-f-d-online-flexible-20-40-hour) | Nachhilfeunterricht | Austria | 12-29 |
+| **€15–30/hour** | [Secondary Education Teacher – Winter Tutoring Classes](https://nachhilfeunterricht.teamtailor.com/jobs/8950943-secondary-education-teacher-winter-tutoring-classes) | Nachhilfeunterricht | Austria | 12-29 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
@@ -25,6 +27,7 @@
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
@@ -67,5 +70,3 @@
 | **€20–40/hour** | [Childhood English Teacher- Remote](https://nachhilfeunterricht.teamtailor.com/jobs/8813324-childhood-english-teacher-remote) | Nachhilfeunterricht | Austria | 11-30 |
 | **€20–40/hour** | [Learning Support Teacher – Flexible Part-Time Work](https://nachhilfeunterricht.teamtailor.com/jobs/8813131-learning-support-teacher-flexible-part-time-work) | Nachhilfeunterricht | Austria | 11-30 |
 | **€15–35/hour** | [Private English tutor (Remote)](https://nachhilfeunterricht.teamtailor.com/jobs/8813321-private-english-tutor-remote) | Nachhilfeunterricht | Austria | 11-30 |
-| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
-| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |

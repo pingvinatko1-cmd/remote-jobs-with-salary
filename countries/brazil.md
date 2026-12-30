@@ -1,12 +1,14 @@
 # Remote jobs open to people in: Brazil
 
-70 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+73 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$225k–265k** | [Staff Software Engineer, Application Security](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) | Juniper Square | Americas, United States, Canada | 12-30 |
+| **$140k–165k** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://job-boards.greenhouse.io/customerio/jobs/8518376) | Customer.io | Americas | 12-29 |
 | **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
 | **$140k–160k** | [RevOps Solutions Architect](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-28 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Colombia, Mexico, Brazil +1 | 12-28 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Brazil +1 | 12-28 |
 | **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-28 |
 | **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +8 | 12-28 |
 | **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
@@ -40,6 +42,7 @@
 | **$1,200–1,400/month** | [Social Media Manager & Content Lead (English/Spanish) - LATAM](https://apply.workable.com/j/D3A8CC5234) | Valatam | Latin America | 12-17 |
 | **$230k–260k** | [Senior Account Executive - AMER (Remote)](https://job-boards.greenhouse.io/customerio/jobs/8487610) | Customer.io | Americas | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Colombia, Brazil, United States | 12-15 |

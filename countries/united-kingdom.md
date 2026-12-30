@@ -1,14 +1,19 @@
 # Remote jobs open to people in: United Kingdom
 
-176 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+178 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **£35k–40k** | [Electrical Equipment Tester](https://careers.guardianelectrical.co.uk/jobs/8911447-electrical-equipment-tester) | PTSG Electrical Safety Division | United Kingdom | 12-30 |
+| **£132k** | [Deputy Platform Architect](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75) | Tem | United Kingdom | 12-29 |
 | **£70k–88k** | [Technical Account Manager](https://jobs.ashbyhq.com/hackerone/50455343-fa6a-4ccb-bafa-4560ccc45148) | HackerOne | United Kingdom | 12-29 |
+| **£81.7k** | [Senior Security Analyst](https://jobs.ashbyhq.com/tem/4c643625-7ec6-4c22-ac37-c0a8ab27a854) | Tem | United Kingdom | 12-29 |
+| **£60k–80k** | [Senior Elixir Engineer](https://apply.workable.com/j/EDFDF3B878) | Driftrock | United Kingdom | 12-29 |
+| **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
+| **£35k–55k** | [Customer Success Manager – FleetScout](https://activate-group-limited.breezy.hr/p/5581077429e101-customer-success-manager-fleetscout) | Activate Group | United Kingdom | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **£120k–168k** | [Senior Product Manager](https://job-boards.greenhouse.io/affirm/jobs/8240896003) | Affirm | United Kingdom | 12-28 |
 | **$120k–166k** | [Sales Strategy & Operations Analyst](https://jobs.ashbyhq.com/Ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d) | Ashby | United States, United Kingdom, Canada +1 | 12-28 |
-| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
 | **$40k–70k** | [Program Manager, Shop Builder](https://jobs.lever.co/xsolla/efdc3f6a-3eed-4460-a260-038f28efcf47) | Xsolla | United Kingdom | 12-24 |
 | **£29.8k–32.5k** | [Client Liaison Manager (Rehabilitation Case Management)](https://healthcaremanagement-1748525036.teamtailor.com/jobs/8944140-client-liaison-manager-rehabilitation-case-management) | Health & Care Management LTD (HCML) | United Kingdom | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
@@ -28,7 +33,6 @@
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **C$170k–230k** | [Senior Software Engineer, Database](https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf) | InfluxData | United States, United Kingdom, Italy | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
-| **£72.4k–109k** | [Frontend Engineer](https://jobs.lever.co/airalo/a6fdb454-6ef4-4b39-ae50-d233edd863c1) | Airalo | United Kingdom | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€110k–122k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/34a0b2ea-76e1-4f61-93bb-f6dd79b2ab69) | Gorgias | United Kingdom | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
@@ -63,6 +67,7 @@
 | **£71.6k–95.6k** | [Technical Partner Manager, Platform & Technology Partners - London](https://jobs.ashbyhq.com/gorgias/4d9cf155-6eec-4441-92a5-defece723554) | Gorgias | United Kingdom | 12-17 |
 | **£158k–218k** | [Director, Strategy & Development](https://job-boards.greenhouse.io/affirm/jobs/8221683003) | Affirm | United Kingdom | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **€90k–110k** | [Sr. Talent Acquisition Partner (Customer Engineering)](https://jobs.ashbyhq.com/vClusterLabs/226eaa25-7524-4ff6-ad7d-cc08149fbae9) | vCluster Labs | Germany, United Kingdom | 12-16 |
 | **£38k–70k** | [Senior Cinematic Artist](https://apply.workable.com/j/2382CD65FC) | Lockwood Publishing | United Kingdom, Portugal | 12-16 |
@@ -129,7 +134,6 @@
 | **€60k–90k** | [Senior Product Engineer (GCP)](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a) | LocalStack | Spain, Poland, Portugal +1 | 12-09 |
 | **$75k–83k** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059211101) | Public Library of Science | United Kingdom, United States | 12-09 |
 | **£35k–40k** | [Project Manager, Wind Operations (United Kingdom)](https://skyspecs.breezy.hr/p/00c99c58e5f0-project-manager-wind-operations-united-kingdom) | SkySpecs | United Kingdom | 12-09 |
-| **£35k–40k** | [Electrical Equipment Tester](https://careers.guardianelectrical.co.uk/jobs/8858900-electrical-equipment-tester) | PTSG Electrical Safety Division | United Kingdom | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative Germany (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/d9525894-155c-4db5-a301-2f7606ecfd92) | RoomPriceGenie | Germany, Portugal, Belgium +3 | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative DACH (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/a58e63a7-06f0-4781-90cf-95d9a644dd5e) | RoomPriceGenie | Germany, Portugal, Austria +2 | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
@@ -178,5 +182,3 @@
 | **$55k–60k** | [Content Marketing Specialist](https://jobs.ashbyhq.com/peek/38bb2a2e-b511-4db4-a7c8-1eebe42e2e03) | Peek | United Kingdom | 12-01 |
 | **€77k–116k** | [Country Marketing Lead, UK & Ireland](https://jobs.ashbyhq.com/whoop/7e70b063-2094-4be1-a888-01aad911ba6a) | Whoop | Ireland, United Kingdom | 11-30 |
 | **£28.1k–38k** | [Sales Development Representative, EMEA](https://job-boards.greenhouse.io/spycloud/jobs/8219503003) | SpyCloud | United Kingdom | 11-30 |
-| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
-| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |

@@ -1,15 +1,54 @@
 # Remote jobs: Software
 
-579 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+597 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$225k–265k** | [Staff Software Engineer, Application Security](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) | Juniper Square | Americas, United States, Canada | 12-30 |
+| **$170k–300k** | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) | Eon | United States | 12-29 |
+| **$100k–300k** | [Lead Offensive Security Engineer (Specular)](https://jobs.ashbyhq.com/cogent-security/f82de854-36e8-44f0-8d26-bc4abf9b2be5) | Cogent Security | United States | 12-29 |
+| **$230k–270k** | [Staff Backend Engineer, Growth](https://jobs.ashbyhq.com/horizon3ai/a169e09f-57f7-4200-86cc-94d98e0fbd4f) | Horizon3 | United States | 12-29 |
+| **$225k–270k** | [Principal Software Engineer](https://voxel51.com/jd/?4767428005&gh_jid=4767428005) | Voxel51 | Country not stated | 12-29 |
+| **$180k–250k** | [Staff Full Stack Software Engineer](https://clever-real-estate.breezy.hr/p/b03c4c5ce1ad-staff-full-stack-software-engineer) | Clever Real Estate | United States | 12-29 |
+| **$150k–250k** | [Software Engineer, Platform Engineering](https://apply.workable.com/j/95D034CC87) | Prointegrate | United States | 12-29 |
+| **$166k–248k** | [Security Engineer, Incident Response & Detection](https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f) | Prefect | Country not stated | 12-29 |
+| **$170k–235k** | [Senior Software Engineer (UI)](https://jobs.ashbyhq.com/simspace-corporation/a2207a59-0130-4f86-b745-fc55efb790fc) | SimSpace | United States | 12-29 |
+| **$190k–230k** | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/85016540-bb4c-4d6f-8040-766a509ec6d5) | Astra | United States | 12-29 |
+| **$125k–230k** | [Backend Engineer](https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56) | Astra | United States | 12-29 |
+| **$180k–230k** | [Senior Forward Deployed Engineer](https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705) | Commure | United States | 12-29 |
+| **$199k–230k** | [Senior Backend Engineer, Growth](https://jobs.ashbyhq.com/horizon3ai/365934de-404e-4ed1-9cff-5a7569491ddc) | Horizon3 | United States | 12-29 |
+| **$165k–230k** | [Staff Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/89f41bd4-4fd6-4757-ace4-79b21e2d19dd) | SimSpace | United States | 12-29 |
+| **$187k–220k** | [Senior Security Engineer, Insider Trust](https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264) | Robinhood | United States | 12-29 |
+| **$140k–220k** | [VMware Network & Security Engineer (NSX / vDefend / Avi)](https://apply.workable.com/j/89EB6C8577) | PGTEK | United States | 12-29 |
+| **$140k–220k** | [VMware VCF Automation Engineer (Aria Automation / vRA / vRO)](https://apply.workable.com/j/78F650249E) | PGTEK | United States | 12-29 |
+| **$180k–200k** | [Senior Software Engineer (Applied AI)](https://jobs.ashbyhq.com/teamworks/165b6ecf-c32e-4fdd-9adc-e70f133af3bf) | Teamworks | United States | 12-29 |
+| **$185k–200k** | [Senior Principal Software Engineer, Network Intelligence](https://jobs.ashbyhq.com/Vultr/9b15ce70-e289-4aca-b4bf-1bff33858b4f) | Vultr | United States | 12-29 |
+| **$145k–195k** | [Senior Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/20af2627-bd11-4779-8862-06cd0a2fd2fd) | SimSpace | United States | 12-29 |
+| **$150k–190k** | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0) | Commure | United States | 12-29 |
+| **$135k–182k** | [Senior Software Engineer I- Backend/Data](https://jobs.lever.co/aledade/2a8a3700-184d-4abb-bbc7-2c1bbcd7e603) | Aledade | United States | 12-29 |
+| **$140k–175k** | [Forward Deployed Engineer (Denver)](https://assignar.breezy.hr/p/63a721b0f07e-forward-deployed-engineer-denver) | Assignar | United States | 12-29 |
+| **£132k** | [Deputy Platform Architect](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75) | Tem | United Kingdom | 12-29 |
+| **$122k–153k** | [Senior Software Engineer, AI Engineering](https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f) | Kin Insurance | Country not stated | 12-29 |
+| **$100k–150k** | [Software Engineer II](https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0) | Payscale | United States | 12-29 |
+| **$110k–140k** | [Software Engineer, AI Engineering](https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b) | Kin Insurance | Country not stated | 12-29 |
+| **$100k–140k** | [Senior Cloud Infrastructure Engineer (Azure & AWS)](https://job-boards.greenhouse.io/pointc/jobs/5513138008) | Point C | United States | 12-29 |
+| **$115k–135k** | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | Ncontracts | Country not stated | 12-29 |
+| **C$154k–193k** | [Senior Software Developer, Family Products](https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225) | Wealthsimple Technologies | Canada, United States | 12-29 |
+| **$85k–115k** | [Systems Integration Engineer (Building Automation Systems) (Arlington, VA - REMOTE - TRAVEL)](https://chinook-systems.breezy.hr/p/f44e97285bfa-systems-integration-engineer-building-automation-systems-arlington-va-remote-travel) | Chinook Systems | United States | 12-29 |
+| **$100k–110k** | [Quality Assurance Automation Engineer Lead](https://job-boards.greenhouse.io/pointc/jobs/5519114008) | Point C | United States | 12-29 |
+| **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
+| **€35–40/hour** | [Senior Frontend Engineer (Next.js / Agentic AI)](https://jobs.lever.co/scale3c/5f67316e-5827-4349-bdab-910332eb4e77) | ScaleTech | Lithuania | 12-29 |
+| **$2,500–5,000/month** | [Senior DevOps Engineer / SRE (100% Remote)](https://powerprozesse.recruitee.com/o/senior-devops-engineer-sre-100-remote-2) | Powerprozesse | Country not stated | 12-29 |
+| **$3,200–3,700/month** | [1221 - Fullstack Developer (.Net & Angular)](https://careers.gofasti.com/job-application/6307430004?gh_jid=6307430004) | GoFasti | Country not stated | 12-29 |
+| **$1,500–3,000/month** | [Fullstack-Developer (100% Remote)](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-8) | Powerprozesse | Country not stated | 12-29 |
+| **$1,500–3,000/month** | [Software-Architect / System-Designer (100% Remote)](https://powerprozesse.recruitee.com/o/software-architect-system-designer-100-remote-7) | Powerprozesse | Country not stated | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 Fullstack-Developer (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-deutsch-flieend-2) | Powerprozesse | Country not stated | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/softwareentwickler-fur-datenmigration-und-kunden-onboarding-100-remote-deutsch-flieend-2) | Powerprozesse | Country not stated | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 Product Engineer / Entwickler (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/product-engineer-entwickler-100-remote-deutsch-flieend-2) | Powerprozesse | Country not stated | 12-29 |
 | **$211k–248k** | [Principal Security Architect](https://job-boards.greenhouse.io/engine/jobs/8238135003) | Engine | United States | 12-28 |
 | **$150k–240k** | [Senior Backend Engineer](https://jobs.ashbyhq.com/scribe/28031cc3-1043-47ee-b856-4732c6fb04cb) | Scribe | United States | 12-28 |
 | **$154k–237k** | [Staff Corporate Security Engineer](https://jobs.ashbyhq.com/brightwheel/248c591c-7392-4729-892f-6e6f4dffd741) | Brightwheel | United States | 12-28 |
-| **$190k–230k** | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | United States | 12-28 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
-| **$176k–210k** | [Software Engineer, GTM Systems](https://jobs.ashbyhq.com/oscilar/cd2e794c-d18d-4a5a-b30b-3781677e6161) | Oscilar | Country not stated | 12-28 |
 | **$152k–182k** | [IT Security Architect II](https://jobs.lever.co/allegiantair/46828d61-1f50-438d-9864-4fc73963c777) | Allegiant | United States | 12-28 |
 | **$150k–170k** | [Senior Microsoft Security Engineer](https://apply.workable.com/j/6093260D31) | Cyber 429 | United States | 12-28 |
 | **$128k–165k** | [Software Engineer II](https://job-boards.greenhouse.io/roo/jobs/5520900008) | Roo | Country not stated | 12-28 |
@@ -23,7 +62,6 @@
 | **$150k–200k** | [Founding Software Engineer](https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995) | Neuroscale AI | Country not stated | 12-27 |
 | **$131k–260k** | [Sr. Automation Engineer](https://www.samsara.com/company/careers/roles/8393895?gh_jid=8393895) | Samsara | United States | 12-24 |
 | **$180k–260k** | [Senior Software Engineer, Full Stack / Product Engineering](https://jobs.ashbyhq.com/trm-labs/92d3b3fe-284b-4d68-890f-b5b26b64bd98) | TRM Labs | United States | 12-24 |
-| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
 | **$60–120/hour** | [Math Programmer (Lean 4)](https://apply.workable.com/j/FAAB0106D0) | Prointegrate | United States | 12-24 |
 | **$163k–204k** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | United States | 12-24 |
 | **C$218k–273k** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766948005) | Tailscale | Canada | 12-24 |
@@ -37,9 +75,7 @@
 | **$153k–207k** | [Senior Software Engineer II- Full Stack](https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671) | Aledade | United States | 12-23 |
 | **$162k–202k** | [Staff Product Security Engineer](https://jobs.ashbyhq.com/delinea/c3fe6861-88d6-4d2e-b313-535a8e3158e0) | Delinea | United States, Canada | 12-23 |
 | **$150k–200k** | [Software Engineer, Digital Operations](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4551535009) | BETA Technologies | Canada, United States | 12-23 |
-| **$152k–190k** | [Staff Site Reliability Engineer](https://ionq.com/job?gh_jid=6304524004) | IonQ | United States | 12-23 |
 | **$170k–190k** | [Senior Software Engineer - Fullstack, US Remote](https://jobs.ashbyhq.com/brigit/dadfe50a-a234-481c-b284-3050d135d8ae) | Brigit | United States | 12-23 |
-| **$135k–182k** | [Senior Software Engineer I- Backend/Data](https://jobs.lever.co/aledade/353a0ece-d7b7-4f90-b487-dd1006f6488a) | Aledade | United States | 12-23 |
 | **$155k–170k** | [Software Engineer - Fullstack, US Remote](https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c) | Brigit | United States | 12-23 |
 | **$124k–167k** | [Software Engineer II- Front End](https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940) | Aledade | United States | 12-23 |
 | **$124k–167k** | [Software Engineer II- Backend/Data](https://jobs.lever.co/aledade/04cb61d8-73b6-4d9d-bb32-3c93c5f33142) | Aledade | United States | 12-23 |
@@ -78,7 +114,6 @@
 | **$100k–130k** | [Software Engineer (AWS / Python)](https://job-boards.greenhouse.io/evio/jobs/4766664005) | Evio | United States | 12-22 |
 | **$115k–130k** | [Software Engineer II - Compliance Engineering](https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8242050003) | Octane | Country not stated | 12-22 |
 | **$90k–130k** | [Database Developer](https://job-boards.greenhouse.io/oddball/jobs/8241891003) | Oddball | Country not stated | 12-22 |
-| **$85k–115k** | [Systems Integration Engineer (Building Automation Systems) (Arlington, VA - REMOTE - TRAVEL)](https://chinook-systems.breezy.hr/p/f44e97285bfa-systems-integration-engineer-building-automation-systems-arlington-va-remote-travel) | Chinook Systems | United States | 12-22 |
 | **PLN 90–120/hour** | [Backend Developer (Senior)](https://digitalforms.recruitee.com/o/backend-developer-senior) | Digital Forms | Country not stated | 12-22 |
 | **PLN 75–100/hour** | [iOS Developer (Senior)](https://digitalforms.recruitee.com/o/ios-developer-senior) | Digital Forms | Country not stated | 12-22 |
 | **PLN 75–100/hour** | [Android Developer (Senior)](https://digitalforms.recruitee.com/o/android-developer-senior) | Digital Forms | Country not stated | 12-22 |
@@ -95,7 +130,6 @@
 | **$266k–292k** | [Software Developer](https://job-boards.greenhouse.io/tubitv/jobs/8507265) | Tubi | United States | 12-21 |
 | **$189k–278k** | [Senior Product Security Engineer](https://jobs.ashbyhq.com/goteleport/6c1b98cd-e867-4b8e-a46c-d3ef09c64e24) | Teleport | United States | 12-21 |
 | **$215k–275k** | [Staff Forward Deployed Engineer](https://jobs.ashbyhq.com/StandardBots/91a6f3b5-2db0-438d-9d4a-4dff9d9e898b) | Standard Bots | United States | 12-21 |
-| **$180k–250k** | [Staff Full Stack Software Engineer](https://clever-real-estate.breezy.hr/p/b03c4c5ce1ad-staff-full-stack-software-engineer) | Clever Real Estate | United States | 12-21 |
 | **$196k–230k** | [Senior Backend Engineer, GraphQL](https://careers.airbnb.com/positions/8502470?gh_jid=8502470) | Airbnb | United States | 12-21 |
 | **C$230k–330k** | [Product Security Engineer, North Security](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) | Cohere | Canada, United States | 12-21 |
 | **$213k–229k** | [Senior Software Engineer - SRE](https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb) | Material Security | Country not stated | 12-21 |
@@ -105,7 +139,6 @@
 | **C$170k–230k** | [Senior Software Engineer, Database](https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf) | InfluxData | United States, United Kingdom, Italy | 12-21 |
 | **$142k–160k** | [Senior Security Engineer - App Sec](https://jobs.ashbyhq.com/kin/60f67a3b-829e-43c9-aa07-6a07454142e6) | Kin Insurance | Country not stated | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
-| **£72.4k–109k** | [Frontend Engineer](https://jobs.lever.co/airalo/a6fdb454-6ef4-4b39-ae50-d233edd863c1) | Airalo | United Kingdom | 12-21 |
 | **$125k–135k** | [Pega Developer (Remote Opportunity)](https://mind-computing.breezy.hr/p/78f89090625d-pega-developer-remote-opportunity) | Mind Computing | United States | 12-21 |
 | **$110k–135k** | [Security Engineer, Application Security and Identity](https://job-boards.greenhouse.io/realchemistry/jobs/5507823008) | Real Chemistry | United States | 12-21 |
 | **€110k–122k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/34a0b2ea-76e1-4f61-93bb-f6dd79b2ab69) | Gorgias | United Kingdom | 12-21 |
@@ -119,7 +152,6 @@
 | **€83.7k–92.5k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/6da89509-a8be-429b-96f6-4a96d73386c0) | Gorgias | Romania | 12-21 |
 | **€83.6k–92.4k** | [Senior FullStack Engineer](https://jobs.ashbyhq.com/gorgias/d8c3a53f-9678-4d37-ac41-6ee085cffcd4) | Gorgias | Italy | 12-21 |
 | **$30–45/hour** | [Roblox Developer](https://apply.workable.com/j/4584950A2D) | Sawhorse Productions | United States | 12-21 |
-| **€56.8k–85.2k** | [Frontend Engineer](https://jobs.lever.co/airalo/1316295c-5525-42a4-8762-84a136e7f205) | Airalo | Spain | 12-21 |
 | **$65k–87k** | [Junior Java Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996229002) | T-Rex Solutions | Country not stated | 12-21 |
 | **$70k–80k** | [Email Developer, Associate](https://job-boards.greenhouse.io/nutrafol/jobs/4765774005) | Nutrafol | United States | 12-21 |
 | **C$76.6k–95.7k** | [(Canada) Software Implementation Consultant II - Financial](https://jobs.lever.co/pointclickcare/f1d4ca63-b465-499c-9a9c-a2ac603977df) | PointClickCare | Canada | 12-21 |
@@ -145,7 +177,7 @@
 | **$195k–255k** | [Senior Software Engineer, Backend (Code Standards)](https://job-boards.greenhouse.io/affirm/jobs/8230078003) | Affirm | United States | 12-18 |
 | **$195k–255k** | [Senior Software Engineer, Backend (PBA - Core)](https://job-boards.greenhouse.io/affirm/jobs/8040404003) | Affirm | United States | 12-18 |
 | **$205k–255k** | [Senior/Staff Software Engineer, Agent Platform (Remote)](https://job-boards.greenhouse.io/terzo/jobs/4559879009) | Terzo | United States | 12-18 |
-| **$180k–250k** | [Senior Software Engineer, Control Plane](https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1) | LanceDB | Asia-Pacific, Canada, United States | 12-18 |
+| **$180k–250k** | [Senior Software Engineer, Control Plane](https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1) | LanceDB | United States, Canada, Singapore +1 | 12-18 |
 | **$174k–245k** | [Lead Avionics & Software Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4517883009) | Voyager Technologies | United States | 12-18 |
 | **$180k–240k** | [Software Engineer - Full Stack](https://job-boards.greenhouse.io/redcellpartners/jobs/5331450007) | Red Cell Partners | Country not stated | 12-18 |
 | **$239k** | [Staff Security Engineer, Agentic](https://jobs.ashbyhq.com/duck-duck-go/75e9682a-a4e8-496d-a1a8-e91c36be4a89) | DuckDuckGo | Country not stated | 12-18 |
@@ -170,6 +202,7 @@
 | **$100k–125k** | [Senior React Native / React Developer (Fully Remote)](https://the-dyrt.breezy.hr/p/59d619678db0-senior-react-native-react-developer-fully-remote) | The Dyrt | United States | 12-18 |
 | **C$130k–150k** | [DevOps Engineer](https://job-boards.greenhouse.io/cardata/jobs/4556958009) | Cardata | Canada | 12-18 |
 | **INR 6410k–9615k** | [Sr. Backend Engineer](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8) | Zapier | India | 12-18 |
+| **€56.8k–85.2k** | [iOS Developer](https://jobs.lever.co/airalo/d18fd62e-2073-4b53-ac1e-408dda4667a8) | Airalo | Spain | 12-18 |
 | **€47.8k–59.8k** | [Software Engineer (L2) Supernetwork](https://job-boards.greenhouse.io/twilio/jobs/8494651) | Twilio | Estonia | 12-18 |
 | **$400k–500k** | [Vice President, Software Engineering - Monetization](https://about.nextdoor.com/careers-list/?gh_jid=8497161) | Nextdoor | United States | 12-17 |
 | **$325k–410k** | [Staff Software Engineer, Platform Team](https://jobs.ashbyhq.com/voleon/82ce474c-3763-4d72-bd9e-5f5cac00900f) | The Voleon Group | United States | 12-17 |
@@ -190,8 +223,6 @@
 | **$160k–180k** | [Offensive Security Engineer, Adversary Emulation](https://jobs.ashbyhq.com/lumin-digital/c686df46-af64-4ba5-98c6-2560eedf11cd) | Lumin Digital | United States | 12-17 |
 | **$140k–175k** | [Application and Cloud Security Engineer](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764911005) | Re:Build Manufacturing | United States | 12-17 |
 | **$135k–170k** | [Senior Software Engineer](https://jobs.ashbyhq.com/focus/bf1d79db-4ecb-42a5-9ab6-ec361596501d) | Focus | Country not stated | 12-17 |
-| **$136k–153k** | [Senior Security Engineer (ISSO/Infrastructure)](https://job-boards.greenhouse.io/navapbc/jobs/4559192009) | Nava | Country not stated | 12-17 |
-| **$120k–150k** | [Backend Software Engineer, Integrations](https://apply.workable.com/j/689A5DA113) | Chooch | United States | 12-17 |
 | **$120k–150k** | [DevOps / Cloud Engineer](https://apply.workable.com/j/BFE69A503F) | Chooch | United States | 12-17 |
 | **$120k–150k** | [Frontend Engineer, Product UI](https://apply.workable.com/j/E14D05C5CD) | Chooch | United States | 12-17 |
 | **$112k–140k** | [Senior eLearning Developer](https://jobs.ashbyhq.com/delinea/a6399bef-8c48-435a-826a-372b79539baf) | Delinea | United States | 12-17 |
@@ -220,7 +251,7 @@
 | **$160k–190k** | [Senior Software Engineer, AI](https://job-boards.greenhouse.io/rapidsos/jobs/5314908007) | RapidSOS | United States | 12-16 |
 | **$75–88/hour** | [ABAP / ODATA Developer](https://apply.workable.com/j/965E26ED71) | Spirit Omega | Country not stated | 12-16 |
 | **$158k–178k** | [Mobile App Engineer (React Native)](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4556114009) | Beacon Biosignals | United States | 12-16 |
-| **$140k–175k** | [Forward Deployed Engineer (Denver)](https://assignar.breezy.hr/p/63a721b0f07e-forward-deployed-engineer-denver) | Assignar | United States | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$108k–155k** | [Senior DevOps Engineer - (US Night Shift 10pm - 6am)](https://boards.eu.greenhouse.io/nice/jobs/5079824101?gh_jid=5079824101) | NICE | United States | 12-16 |
 | **$120k–140k** | [Director of Software Development](https://apply.workable.com/j/EF8D09F96F) | HSI | United States | 12-16 |
 | **€86k–122k** | [Senior Software Engineer, Backend (Analytics Engineering EU)](https://job-boards.greenhouse.io/affirm/jobs/8228475003) | Affirm | Spain | 12-16 |
@@ -251,7 +282,6 @@
 | **$156k–176k** | [QA Automation Engineer, Oracle ERP](https://job-boards.greenhouse.io/discord/jobs/8987422002) | Discord | United States | 12-15 |
 | **$104k–163k** | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/meridianlink/f3de6ecb-b3b7-48b6-b061-b4f9255ba0bd) | MeridianLink | United States | 12-15 |
 | **$140k–160k** | [Senior Software Engineer (Education)](https://job-boards.greenhouse.io/centralreach/jobs/4545508009) | CentralReach | United States | 12-15 |
-| **$130k–160k** | [Senior Software Engineer - Identity Graph](https://jobs.ashbyhq.com/delinea/971d3679-f8fe-40e2-a387-d6dc51dd9e07) | Delinea | United States | 12-15 |
 | **$115k–160k** | [Senior Software Engineer (Backend, C#/.NET)](https://climavision.breezy.hr/p/5bf12940b6cc-senior-software-engineer-backend-c-net) | Climavision | United States | 12-15 |
 | **$120k–160k** | [Teamcenter Developer](https://apply.workable.com/j/126BF87280) | Saalex | United States | 12-15 |
 | **$110k–150k** | [Expert Mainframe Systems Programmer - VSE](https://ensono.com/company/careers/jobs-board/?gh_jid=4761337005) | Ensono | United States | 12-15 |
@@ -265,13 +295,7 @@
 | **€4,000–6,000/month** | [BACKEND DEVELOPER (JAVA)](https://litit.recruitee.com/o/backend-developer-java) | LITIT | Country not stated | 12-15 |
 | **€4,000–6,000/month** | [FULL-STACK DEVELOPER (JAVA AND ANGULAR)](https://litit.recruitee.com/o/full-stack-developer-java-and-angular) | LITIT | Country not stated | 12-15 |
 | **€3,500–5,000/month** | [FRONT-END DEVELOPER (ANGULAR)](https://litit.recruitee.com/o/front-end-developer-angular-2) | LITIT | Country not stated | 12-15 |
-| **$2,500–5,000/month** | [Senior DevOps Engineer / SRE (100% Remote)](https://powerprozesse.recruitee.com/o/senior-devops-engineer-sre-100-remote-1) | Powerprozesse | Country not stated | 12-15 |
 | **MXN 900k–1100k** | [Senior DevOps Engineer](https://jobs.ashbyhq.com/peek/cbe203be-0915-46ab-8685-5b697a13a3b3) | Peek | Mexico, Chile, Colombia | 12-15 |
-| **$1,500–3,000/month** | [🇩🇪 Product Engineer / Entwickler (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/product-engineer-entwickler-100-remote-deutsch-flieend-1) | Powerprozesse | Country not stated | 12-15 |
-| **$1,500–3,000/month** | [🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/softwareentwickler-fur-datenmigration-und-kunden-onboarding-100-remote-deutsch-flieend-1) | Powerprozesse | Country not stated | 12-15 |
-| **$1,500–3,000/month** | [🇩🇪 Fullstack-Developer (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-deutsch-flieend-1) | Powerprozesse | Country not stated | 12-15 |
-| **$1,500–3,000/month** | [Software-Architect / System-Designer (100% Remote)](https://powerprozesse.recruitee.com/o/software-architect-system-designer-100-remote-6) | Powerprozesse | Country not stated | 12-15 |
-| **$1,500–3,000/month** | [Fullstack-Developer (100% Remote)](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-7) | Powerprozesse | Country not stated | 12-15 |
 | **$7–8/hour** | [Credit Card Customer Support (Back End)](https://jobs.ashbyhq.com/EYT/24dea24c-ac5a-4a26-b8ad-e6cef9dc96a1) | Extend Your Team | Philippines | 12-15 |
 | **$250k–300k** | [Staff Security Operations Engineer, Detection & Response](https://job-boards.greenhouse.io/youcom/jobs/5506844008) | You.com | United States | 12-14 |
 | **$186k–265k** | [Staff Software Engineer, AI-Native Systems](https://jobs.ashbyhq.com/wheel/e0995e7f-077b-43e2-b8c6-a45e98ccb77d) | Wheel | United States | 12-14 |
@@ -313,6 +337,7 @@
 | **PLN 55–75/hour** | [QA Engineer – Manual (Senior)](https://digitalforms.recruitee.com/o/qa-engineer-manual-senior) | Digital Forms | Country not stated | 12-14 |
 | **PLN 45–65/hour** | [QA Engineer – Manual (Mid)](https://digitalforms.recruitee.com/o/qa-engineer-manual-mid) | Digital Forms | Country not stated | 12-14 |
 | **$207k–259k** | [Sr Staff Site Reliability Engineer](https://job-boards.greenhouse.io/archer56/jobs/8233611003) | Archer | Country not stated | 12-12 |
+| **$150k–200k** | [Forward Deployed Engineer (Design + BIM)](https://jobs.ashbyhq.com/augrade/481cbe52-58af-433c-b224-6e91bc91fbd6) | Augrade | United Arab Emirates | 12-12 |
 | **$220k–331k** | [Staff Software Engineer (Developer Experience)](https://jobs.ashbyhq.com/amplitude/a3332f8c-ad59-4693-b517-697b5030d521) | Amplitude | Country not stated | 12-11 |
 | **$290k–320k** | [Director of Infrastructure & SRE](https://jobs.ashbyhq.com/sentilink/321c698b-dff4-414c-9c11-3ae6e8cdca56) | SentiLink | United States | 12-11 |
 | **$225k–310k** | [Senior Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/voleon/06b71069-99ef-44d4-a890-b47584f35c0d) | The Voleon Group | United States | 12-11 |
@@ -429,8 +454,8 @@
 | **$165k–180k** | [Senior Software Engineer / Framework](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6280152004) | ExtraHop | United States | 12-07 |
 | **$130k–180k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/b43cacdc-341b-461f-b8cd-be5145222de4) | vCluster Labs | United States, Canada | 12-07 |
 | **$145k–170k** | [Integrations Engineer](https://job-boards.greenhouse.io/eve/jobs/4538970009) | Eve | United States | 12-07 |
-| **$150k–170k** | [Cloud Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531625009) | Voyager Technologies | United States | 12-07 |
 | **$138k–170k** | [Senior Cloud Engineer](https://jobs.ashbyhq.com/gridunity/f9e550c5-3cc3-4fa5-898b-fc029127eaa4) | GridUnity | Country not stated | 12-07 |
+| **$150k–170k** | [Cloud Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531625009) | Voyager Technologies | United States | 12-07 |
 | **$136k–160k** | [Senior Software Engineer](https://job-boards.greenhouse.io/merceradvisors/jobs/5501709008) | Mercer Advisors | United States | 12-07 |
 | **$95k–145k** | [Security Engineer](https://jobs.lever.co/veeva/1716a82a-2aed-4473-8bc1-76fd683cd8b3) | Veeva | United States | 12-07 |
 | **$112k–137k** | [Senior Software Engineer, Platform Core Services](https://apply.workable.com/j/E29DF30664) | Canopy | United States | 12-07 |
@@ -442,7 +467,6 @@
 | **$210k–250k** | [Staff Information Security Engineer](https://jobs.ashbyhq.com/serverobotics/8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc) | Serve Robotics | United States, Canada | 12-05 |
 | **$210k–250k** | [Staff Cloud Security Engineer](https://jobs.ashbyhq.com/serverobotics/05b97d79-b3d2-453d-b505-e5a5e20ddfa6) | Serve Robotics | United States, Canada | 12-05 |
 | **$210k–250k** | [Staff Product Security Engineer](https://jobs.ashbyhq.com/serverobotics/937c9d76-c7b4-4019-a32e-93a3a0cfdf42) | Serve Robotics | United States, Canada | 12-05 |
-| **$160k–200k** | [Senior Software Engineer](https://jobs.ashbyhq.com/ChartHop/bd27addb-5e0f-48a5-b93e-d903b4a8e76c) | ChartHop | United States | 12-05 |
 | **$230k–290k** | [Staff Software Engineer, Full Stack (App Experience)](https://job-boards.greenhouse.io/affirm/jobs/8216745003) | Affirm | United States | 12-04 |
 | **$193k–284k** | [Staff Security Engineer](https://apply.workable.com/j/3EE8906C79) | Panorama Education | United States | 12-04 |
 | **$200k–250k** | [Lead Security Engineer](https://job-boards.greenhouse.io/future/jobs/4760737005) | Future | Country not stated | 12-04 |
@@ -486,7 +510,6 @@
 | **$170k–190k** | [Sr. Software Engineer (Fullstack/Backend)](https://jobs.ashbyhq.com/hims-and-hers/89b79149-e97a-48b8-b411-3fbf01274bb5) | Hims & Hers | United States | 12-03 |
 | **$70–90/hour** | [Senior Oracle EPM Cloud Developer – Planning (PBCS/EPBCS)](https://job-boards.greenhouse.io/formativgroup/jobs/4531634009) | FormativGroup | United States | 12-03 |
 | **$155k–185k** | [Sr. Software Engineer-1 (REMOTE)](https://jobs.ashbyhq.com/instructure/4c1d17ad-80cc-4f21-862b-002882f3558d) | Instructure | United States | 12-03 |
-| **$157k–184k** | [Senior Software Engineer, Developer Platform](https://job-boards.greenhouse.io/chainguard/jobs/4733549006) | Chainguard | United States | 12-03 |
 | **$130k–180k** | [Web SDK Engineer](https://fingerprint.com/careers/jobs/apply/?gh_jid=6279832004) | Fingerprint | Country not stated | 12-03 |
 | **$110k–180k** | [Senior Salesforce Developer](https://jobs.ashbyhq.com/angi/5496803b-c513-412f-bb85-ee193431b295) | Angi | United States | 12-03 |
 | **$144k–180k** | [Senior Software Engineer (GCP)](https://job-boards.greenhouse.io/rise8/jobs/5316189007) | Rise8 | Country not stated | 12-03 |
@@ -509,13 +532,11 @@
 | **$240k–270k** | [Senior Agentic Security Engineer](https://jobs.ashbyhq.com/voleon/132671bc-4b35-4300-ac33-310c35020907) | The Voleon Group | United States | 12-02 |
 | **$200k–230k** | [AEM Full-stack Architect](https://jobs.lever.co/bounteous/4ea9e323-e08e-4442-8ab5-0f8fe3583972) | Bounteous | United States | 12-02 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$165k–230k** | [Staff Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/89f41bd4-4fd6-4757-ace4-79b21e2d19dd) | SimSpace | United States | 12-02 |
 | **$165k–227k** | [Senior Software Engineer](https://job-boards.greenhouse.io/doximity/jobs/8396204) | Doximity | United States | 12-02 |
 | **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
 | **$160k–215k** | [Senior Cloud Security Engineer](https://jobs.ashbyhq.com/wellth/62c652d8-8056-416c-a8ca-b8a25dcd6eb4) | Wellth | Country not stated | 12-02 |
 | **$175k–205k** | [Senior Software Engineer](https://job-boards.greenhouse.io/datagrail/jobs/8220120003) | DataGrail | United States | 12-02 |
 | **$135k–200k** | [Software Engineer, Money Team](https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6) | Rescale | North America | 12-02 |
-| **$145k–195k** | [Senior Site Reliability Engineer - Public Cloud](https://jobs.ashbyhq.com/simspace-corporation/20af2627-bd11-4779-8862-06cd0a2fd2fd) | SimSpace | United States | 12-02 |
 | **A$216k–294k** | [Staff Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/ff95c6b2-7b00-46ac-bf6e-f6b903d83daf) | Teleport | Australia | 12-02 |
 | **$117k–171k** | [Senior Software Engineer (Security)](https://job-boards.greenhouse.io/wikimedia/jobs/8432041) | Wikimedia Foundation | Country not stated | 12-02 |
 | **$126k–165k** | [Senior Platform Architect, US](https://jobs.ashbyhq.com/temporal/524e7348-28bd-424e-910e-fa6bd2e6d34c) | Temporal Technologies | United States | 12-02 |
@@ -566,12 +587,9 @@
 | **C$86.2k–102k** | [QA Engineer III (Internal Systems)](https://jobs.ashbyhq.com/solink/53c73aac-304c-4a2e-b714-57741cdcff7e) | Solink | Canada | 12-01 |
 | **$1,500–2,100/month** | [Monday.com & Domo Developer/Workflow Automation Specialist - Remote, USA Support](https://apply.workable.com/j/B25EA49089) | Bit by Bit | United States | 12-01 |
 | **PHP 85k–95k/month** | [WordPress Developer](https://jobs.ashbyhq.com/multiplymii/cce76453-1ef5-4dd6-b095-43f21c114cda) | MultiplyMii | Philippines | 12-01 |
-| **$208k–312k** | [Security Software Engineer, Detection & Response](https://job-boards.greenhouse.io/vercel/jobs/6273062004) | Vercel | United States | 11-30 |
 | **$210k–284k** | [Staff Developer Advocate – Content](https://jobs.ashbyhq.com/livekit/16b01eae-6f54-4265-8313-66805bfba2e3) | LiveKit | United States | 11-30 |
-| **$195k–268k** | [Senior Staff Security Assurance Engineer - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002) | Databricks | United States | 11-30 |
 | **$178k–250k** | [Senior or Staff Security Engineer](https://job-boards.greenhouse.io/acuitymd/jobs/6274263004) | AcuityMD | United States | 11-30 |
 | **$206k–243k** | [Senior Backend Engineer, Attack Engineering](https://jobs.ashbyhq.com/horizon3ai/6111dc7c-af8e-4102-b7cd-13b026a0df4e) | Horizon3 | United States | 11-30 |
-| **$160k–240k** | [Software Engineer (Full-Stack) - Mid to Senior Level](https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62) | Runpod | United States | 11-30 |
 | **$150k–230k** | [Senior Software Engineer - Cloud Infrastructure](https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da) | ClickHouse | United States, Canada | 11-30 |
 | **$153k–214k** | [Senior Developer, Enterprise Tenants and Policies](https://jobs.ashbyhq.com/1password/46c7281c-2514-43f4-bcc2-1586d13a3ab2) | 1Password | United States, Canada | 11-30 |
 | **$140k–210k** | [Senior Full-Stack Software Developer](https://jobs.ashbyhq.com/finni-health/4074934b-1008-4fb0-9c99-e9cf9ca32e3c) | Finni Health | United States, Canada | 11-30 |

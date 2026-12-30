@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Australia
 
-27 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+27 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -10,12 +10,12 @@
 | **A$170k–210k** | [Senior DevOps Engineer](https://climavision.breezy.hr/p/f69f38b5e671-senior-devops-engineer) | Climavision | Australia | 12-22 |
 | **$60.9–69.3/hour** | [MSR Project - Chinese Quality Control](https://jobs.lever.co/weloglobal/b459c51b-d3bb-450b-9155-3f91a2afbb86) | Welo Global | Australia | 12-21 |
 | **A$128k–175k** | [Partnerships Manager AUNZ](https://jobs.ashbyhq.com/substack/c34cdc5a-20c9-4ecf-bde9-b78922381e37) | Substack | Australia | 12-21 |
-| **$180k–250k** | [Senior Software Engineer, Control Plane](https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1) | LanceDB | Asia-Pacific, Canada, United States | 12-18 |
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
 | **$250k–300k** | [Senior Director, Regulatory Affairs](https://job-boards.greenhouse.io/veratherapeuticsinc/jobs/4556967009) | Vera Therapeutics | Australia | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **A$100k–120k** | [Enterprise Business Development Representative - AUS](https://jobs.ashbyhq.com/sardine/5161b671-9f45-4561-9939-a0ac68321796) | Sardine | Australia | 12-15 |
 | **A$193k–254k** | [Staff Solutions Architect, Australia](https://jobs.ashbyhq.com/temporal/c27920f1-14ee-4e93-862e-ae781fe68211) | Temporal Technologies | Australia | 12-14 |

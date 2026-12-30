@@ -1,13 +1,13 @@
 # Remote jobs open to people in: Spain
 
-100 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+100 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **€39.5k–52k** | [Backend Python Developer (Mid/Senior) - DSP Processing](https://apply.workable.com/j/F1ABAA30A1) | BMAT Music Innovators | Spain | 12-28 |
 | **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +8 | 12-28 |
-| **$185k–250k** | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | LangChain | Europe, United States | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
@@ -20,7 +20,6 @@
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€90k–110k** | [Senior Machine Learning Engineer, Pricing & Customization](https://jobs.ashbyhq.com/hopper/6b8e4790-8e62-4ea4-8673-3f902659ebe3) | Hopper | Spain | 12-21 |
 | **$47.85–54.45/hour** | [MSR Project - Spanish (Spain) Quality Control](https://jobs.lever.co/weloglobal/ab8f72f3-b359-4149-a928-77ae8fa0975e) | Welo Global | Spain | 12-21 |
-| **€56.8k–85.2k** | [Frontend Engineer](https://jobs.lever.co/airalo/1316295c-5525-42a4-8762-84a136e7f205) | Airalo | Spain | 12-21 |
 | **€50k–75k** | [Partnerships Manager, Spain](https://jobs.ashbyhq.com/substack/ac10efc1-db13-4207-9e87-63b0284a312f) | Substack | Spain | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
@@ -28,6 +27,7 @@
 | **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **€93k–116k** | [International Accounting Manager](https://www.fivetran.com/careers/job?gh_jid=8236649003) | Fivetran | EMEA, Ireland | 12-18 |
 | **€90k–100k** | [Product Manager](https://job-boards.greenhouse.io/asg/jobs/8970771002) | ASG | EU, United Kingdom | 12-18 |
+| **€56.8k–85.2k** | [iOS Developer](https://jobs.lever.co/airalo/d18fd62e-2073-4b53-ac1e-408dda4667a8) | Airalo | Spain | 12-18 |
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5326378007) | ShareGate | EMEA | 12-18 |
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5326374007) | Workleap | EMEA | 12-18 |
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
@@ -41,6 +41,7 @@
 | **$33k–36k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - Spain Remote](https://jobs.ashbyhq.com/wetravel/ec14e345-9c32-4455-9a6a-83d63d9f78a2) | WeTravel | Spain | 12-17 |
 | **$270k–370k** | [Regional Director, Project Controls, AMER](https://jobs.ashbyhq.com/volta/0374262f-6d1a-4b24-a6d9-09068df95e76) | Volta | United States, Ireland, Germany +1 | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
+| **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **€86k–122k** | [Senior Software Engineer, Backend (Analytics Engineering EU)](https://job-boards.greenhouse.io/affirm/jobs/8228475003) | Affirm | Spain | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
@@ -86,6 +87,7 @@
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€86k–122k** | [Senior Site Reliability Engineer (SRE & Platform Reliability)](https://job-boards.greenhouse.io/affirm/jobs/8218344003) | Affirm | Spain | 12-04 |
 | **€52k–63k** | [People Technology Analyst / Spain / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280757004) | Grafana Labs | Spain | 12-04 |
+| **€45k–60k** | [IT System Lead – Application Operations (100% Remote)](https://ambit.teamtailor.com/en/jobs/8840802-it-system-lead-application-operations-100-remote) | Ambit Iberia | Portugal, Spain | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **€110k–155k** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/5ae670d9-cb6b-409c-bd54-f9a7e4d47eda) | Hopper | Spain | 12-03 |
 | **€86k–108k** | [Regional Sales Director](https://jobs.ashbyhq.com/illumio/625cdf13-5b93-4de2-b718-4df308d12bd1) | Illumio | Spain | 12-03 |
@@ -102,5 +104,3 @@
 | **€45k–60k** | [Sales Development Representative (fluent in German)](https://machinio.breezy.hr/p/fba0161285a6-sales-development-representative-fluent-in-german) | Machinio | Spain, Portugal | 12-01 |
 | **€80k–150k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/199b1d12-378c-44c8-8ff3-1f01b9105245) | Veeva | Spain | 11-30 |
 | **€50k–80k** | [Project Manager Consultant - Clinical Data Services](https://jobs.lever.co/veeva/92aaa1f1-38ef-485b-aad1-cb1de36f9ce4) | Veeva | Spain | 11-30 |
-| **$160k–190k** | [Computer Vision Engineer – Edge & Pipeline](https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8) | Augmodo | EU, Canada, United States +1 | 11-29 |
-| **$155k–185k** | [Computer Vision Engineer – Features & Products](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) | Augmodo | EU, Canada, United States +1 | 11-29 |

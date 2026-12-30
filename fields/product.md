@@ -1,14 +1,15 @@
 # Remote jobs: Product
 
-221 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+221 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$150k–225k** | [Product Lead, Growth](https://jobs.ashbyhq.com/maximustribe/3db9329b-416c-4af4-9293-43685bd0fd41) | Maximus Health | United States | 12-29 |
+| **$164k–205k** | [Director, Product Management, AI Factory](https://job-boards.greenhouse.io/armada/jobs/5518624008) | Armada | United States | 12-29 |
+| **$139k–180k** | [Technical Product Manager, Patient Outreach](https://jobs.lever.co/aledade/16ed8858-fb66-4cfb-a534-ffd03109bbe6) | Aledade | United States | 12-29 |
 | **£120k–168k** | [Senior Product Manager](https://job-boards.greenhouse.io/affirm/jobs/8240896003) | Affirm | United Kingdom | 12-28 |
 | **$144k–205k** | [Staff Product Manager](https://job-boards.greenhouse.io/zscaler/jobs/5336490007) | Zscaler | United States | 12-28 |
 | **$170k–190k** | [Senior Product Manager - Growth](https://jobs.ashbyhq.com/Nivoda/7699acde-d3f6-4add-96d1-6f3b8299a1fe) | Nivoda | United States | 12-28 |
-| **$170k–190k** | [Senior AI Product Manager](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8517448?gh_jid=8517448) | Madison Reed | United States | 12-28 |
 | **$90k–100k** | [Haas Fabrication Sales/Product Manager](https://apply.workable.com/j/984AF5751D) | Phillips | United States | 12-28 |
 | **$195k–240k** | [Principal Technical Product Manager, Clinical Decision Support](https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4) | Aledade | United States | 12-24 |
 | **$162k–210k** | [Senior Technical Product Manager, Patient Identity Management](https://jobs.lever.co/aledade/03b17792-9b06-4eae-b878-68aa5cb82b17) | Aledade | United States | 12-24 |
@@ -163,7 +164,6 @@
 | **$163k–229k** | [Senior Product Manager](https://job-boards.greenhouse.io/hearst/jobs/4533419009) | Hearst | United States | 12-07 |
 | **$142k–199k** | [Product Manager II](https://job-boards.greenhouse.io/hearst/jobs/4533360009) | Hearst | United States | 12-07 |
 | **$150k–170k** | [Senior Product Manager, 6-12 Core Math](https://jobs.ashbyhq.com/amplify/c2767311-6869-45be-9c8d-fd72dfc6a78c) | Amplify | United States | 12-07 |
-| **$120k–167k** | [Product Manager 1](https://job-boards.greenhouse.io/hearst/jobs/4533344009) | Hearst | United States | 12-07 |
 | **$140k–160k** | [Senior Insurance Product Manager, Property](https://jobs.ashbyhq.com/Lemonade/584df396-3464-4aeb-b163-d201475b9139) | Lemonade | Country not stated | 12-07 |
 | **$125k–142k** | [Product Manager, 6-12 Core Math](https://jobs.ashbyhq.com/amplify/8d82bf99-5226-4d08-adfb-b722f02a06e1) | Amplify | United States | 12-07 |
 | **$190k–265k** | [Principal Product Manager - ClickStack](https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831) | ClickHouse | United States, Canada, France +3 | 12-05 |

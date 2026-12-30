@@ -1,9 +1,11 @@
 # Remote jobs: Design
 
-91 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+93 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$155k–170k** | [UX/UI Designer](https://jobs.ashbyhq.com/advanced-systems-group/481966f5-9871-42f9-8725-d386ff512e3e) | Advanced Systems Group | United States | 12-29 |
+| **$140k–160k** | [Design Director](https://job-boards.greenhouse.io/comfrt/jobs/4571713009) | Comfrt | Country not stated | 12-29 |
 | **$1,000–1,200/month** | [1219 - E-commerce Graphic Designer](https://careers.gofasti.com/job-application/6306856004?gh_jid=6306856004) | GoFasti | Country not stated | 12-28 |
 | **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
 | **$105k–145k** | [Senior Designer – Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568791009) | Comfrt | Country not stated | 12-24 |
@@ -49,7 +51,6 @@
 | **$229k–286k** | [Staff Product Designer - Personal Banking](https://job-boards.greenhouse.io/mercury/jobs/6291979004) | Mercury | United States, Canada | 12-15 |
 | **$165k–219k** | [Director of Product Design](https://www.rightwayhealthcare.com/jobs?gh_jid=8232628003) | Rightway | United States | 12-15 |
 | **BRL 506k–571k** | [Staff Product Designer, AI Agents](https://jobs.ashbyhq.com/oscilar/37ecbaeb-e792-486b-aa47-f67c0a11b936) | Oscilar | Brazil | 12-15 |
-| **$75k–85k** | [Graphic Designer](https://statusphere.breezy.hr/p/f470e9bb48ef-graphic-designer) | Statusphere | United States | 12-15 |
 | **$60k–75k** | [Associate Designer](https://job-boards.greenhouse.io/olipop/jobs/8235056003) | OLIPOP | Country not stated | 12-15 |
 | **C$40k–60k** | [Design Specialist](https://apply.workable.com/j/0388BAD513) | Foundation | Country not stated | 12-15 |
 | **$135k–144k** | [Lead Combat Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4764428005) | Crystal Dynamics | United States | 12-14 |
@@ -91,6 +92,7 @@
 | **$120k–210k** | [Staff Product Designer](https://jobs.ashbyhq.com/Vetcove/2ac236aa-3ffa-4dee-b795-c20225e718ef) | Vetcove | Country not stated | 12-01 |
 | **$140k–170k** | [Sr. Product Designer](https://jobs.ashbyhq.com/hims-and-hers/0e7f0c30-be49-485c-8fd2-6cbb115c5e98) | Hims & Hers | United States | 12-01 |
 | **$140k–170k** | [21GRAMS- New Business Design Director](https://job-boards.greenhouse.io/realchemistry/jobs/5492574008) | Real Chemistry | United States | 12-01 |
+| **$35–75/hour** | [AI Tutor, Design - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8946340002) | SpaceX_Global | United States | 12-01 |
 | **$108k–131k** | [Staff Product Designer (UI/UX)](https://black-airplane.breezy.hr/p/8f03edad2d6a-staff-product-designer-ui-ux) | Black Airplane | United States | 12-01 |
 | **$91.4k–124k** | [Senior Brand Designer](https://job-boards.greenhouse.io/boulevard/jobs/4731995006) | Boulevard | United States | 12-01 |
 | **$75k–110k** | [Instructional Designer](https://apply.workable.com/j/3ABE491C84) | Sand Cherry Associates | United States | 12-01 |

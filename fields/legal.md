@@ -1,9 +1,10 @@
 # Remote jobs: Legal
 
-121 remote jobs with the salary listed, updated 2026-12-29. [Back to the full list](../README.md)
+121 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$200k–225k** | [Senior Associate Attorney - Insurance Defense Litigation](https://bosun-25f9d5ec70da.breezy.hr/p/022c35e0ed1c-senior-associate-attorney-insurance-defense-litigation) | Bosun | United States | 12-29 |
 | **$280k–340k** | [Deputy General Counsel](https://jobs.ashbyhq.com/pearlhealth/736e62fe-cb48-42a9-8939-52d4293446d7) | Pearl Health | United States | 12-28 |
 | **$215k–240k** | [Associate General Counsel](https://job-boards.greenhouse.io/pairteam/jobs/9000812002) | Pair Team | United States | 12-28 |
 | **$90k–150k** | [Humanitarian Immigration and/or Removal Attorney - TVisa, UVisa & VAWA (Remote)](https://apply.workable.com/j/F38FF13765) | Mangone Law Firm | United States | 12-28 |
@@ -56,7 +57,6 @@
 | **$110k–140k** | [Commercial Legal Counsel](https://job-boards.eu.greenhouse.io/mariadbplc/jobs/5059528101) | MariaDB plc | United States | 12-15 |
 | **$67k–90k** | [Contracts Manager (Junior Paralegal)](https://job-boards.greenhouse.io/habitathealth/jobs/5511490008) | Habitat Health | Country not stated | 12-15 |
 | **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Mexico, Peru | 12-15 |
-| **$200k–225k** | [Senior Associate Attorney - Insurance Defense Litigation](https://bosun-25f9d5ec70da.breezy.hr/p/022c35e0ed1c-senior-associate-attorney-insurance-defense-litigation) | Bosun | United States | 12-14 |
 | **$90k–150k** | [Bilingual Removal Defense Attorney (English/Spanish) - Remote with Court Travel](https://apply.workable.com/j/4EDD1873B9) | Mangone Law Firm | United States | 12-14 |
 | **$18–22/hour** | [Legal Transcription Quality & Formatting Specialist](https://jobs.ashbyhq.com/rev/b4d8c29c-a3cb-4418-9a13-a98ca4c25749) | Rev | United States | 12-14 |
 | **C$350k–400k** | [Sr. Counsel, Public Sector Contracting](https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4) | Cohere | Canada | 12-11 |
