@@ -1,10 +1,11 @@
 # Remote jobs: Design
 
-93 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+92 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$155k–170k** | [UX/UI Designer](https://jobs.ashbyhq.com/advanced-systems-group/481966f5-9871-42f9-8725-d386ff512e3e) | Advanced Systems Group | United States | 12-29 |
+| **$155k–170k** | [UX/UI Designer (U.S. Only)](https://jobs.ashbyhq.com/advanced-systems-group/adc7377e-eedb-4486-b471-501bcdaa778e) | Advanced Systems Group | United States | 12-30 |
+| **$75k–85k** | [UI/UX Designer (Remote Opportunity)](https://mind-computing.breezy.hr/p/92ee93361fbb-ui-ux-designer-remote-opportunity) | Mind Computing | United States | 12-30 |
 | **$140k–160k** | [Design Director](https://job-boards.greenhouse.io/comfrt/jobs/4571713009) | Comfrt | Country not stated | 12-29 |
 | **$1,000–1,200/month** | [1219 - E-commerce Graphic Designer](https://careers.gofasti.com/job-application/6306856004?gh_jid=6306856004) | GoFasti | Country not stated | 12-28 |
 | **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
@@ -16,7 +17,7 @@
 | **$170k–220k** | [Product Designer (Growth)](https://jobs.ashbyhq.com/vizcom/e791c4c5-9111-417a-8a98-9e1694470d0e) | Vizcom | United States | 12-23 |
 | **$136k–176k** | [Brand Designer](https://job-boards.greenhouse.io/roo/jobs/5519562008) | Roo | Country not stated | 12-23 |
 | **$90k–140k** | [Senior Rail Signal Designer](https://job-boards.greenhouse.io/olsson/jobs/5519653008) | Olsson | Country not stated | 12-23 |
-| **$14.4k–18k** | [Graphic Designer](https://apply.workable.com/j/35BE9E4282) | Vertu Agent | Country not stated | 12-23 |
+| **$14.4k–18k** | [Graphic Designer](https://apply.workable.com/j/35BE9E4282) | Vertu Agent | Colombia, Argentina, Mexico +3 | 12-23 |
 | **PHP 50k–75k/month** | [Packaging Graphic Designer](https://jobs.ashbyhq.com/multiplymii/c34e6398-8e60-4677-9fdb-b47c8f670d82) | MultiplyMii | Philippines | 12-23 |
 | **$150k–225k** | [VP of Design](https://job-boards.greenhouse.io/databento/jobs/8501070) | Databento | Country not stated | 12-22 |
 | **$106k–146k** | [Design Operations Manager](https://jobs.lever.co/lyrahealth/95a7ff72-0e51-41cb-8601-9b017622c046) | Lyra Health | United States | 12-22 |
@@ -52,7 +53,7 @@
 | **$165k–219k** | [Director of Product Design](https://www.rightwayhealthcare.com/jobs?gh_jid=8232628003) | Rightway | United States | 12-15 |
 | **BRL 506k–571k** | [Staff Product Designer, AI Agents](https://jobs.ashbyhq.com/oscilar/37ecbaeb-e792-486b-aa47-f67c0a11b936) | Oscilar | Brazil | 12-15 |
 | **$60k–75k** | [Associate Designer](https://job-boards.greenhouse.io/olipop/jobs/8235056003) | OLIPOP | Country not stated | 12-15 |
-| **C$40k–60k** | [Design Specialist](https://apply.workable.com/j/0388BAD513) | Foundation | Country not stated | 12-15 |
+| **C$40k–60k** | [Design Specialist](https://apply.workable.com/j/0388BAD513) | Foundation | Canada, Spain, Poland +1 | 12-15 |
 | **$135k–144k** | [Lead Combat Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4764428005) | Crystal Dynamics | United States | 12-14 |
 | **$135k–144k** | [Lead Narrative Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4763350005) | Crystal Dynamics | United States | 12-14 |
 | **PLN 60–80/hour** | [UX/UI Designer (Senior)](https://digitalforms.recruitee.com/o/uxui-designer-senior) | Digital Forms | Country not stated | 12-14 |
@@ -88,12 +89,10 @@
 | **$76.8k–95.9k** | [Project Design Technologist](http://www.cannondesign.com/careers/?gh_jid=8969269002) | CannonDesign | United States | 12-04 |
 | **$130k–150k** | [Visual Designer](https://jobs.ashbyhq.com/advanced-systems-group/c88c8b73-7283-4627-a6c0-6eb62fe2feb4) | Advanced Systems Group | United States | 12-03 |
 | **$92.1k–115k** | [Sr. Project Design Technologist](http://www.cannondesign.com/careers/?gh_jid=8967448002) | CannonDesign | United States | 12-02 |
-| **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Country not stated | 12-02 |
-| **$120k–210k** | [Staff Product Designer](https://jobs.ashbyhq.com/Vetcove/2ac236aa-3ffa-4dee-b795-c20225e718ef) | Vetcove | Country not stated | 12-01 |
+| **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Philippines | 12-02 |
 | **$140k–170k** | [Sr. Product Designer](https://jobs.ashbyhq.com/hims-and-hers/0e7f0c30-be49-485c-8fd2-6cbb115c5e98) | Hims & Hers | United States | 12-01 |
 | **$140k–170k** | [21GRAMS- New Business Design Director](https://job-boards.greenhouse.io/realchemistry/jobs/5492574008) | Real Chemistry | United States | 12-01 |
-| **$35–75/hour** | [AI Tutor, Design - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8946340002) | SpaceX_Global | United States | 12-01 |
+| **$35–75/hour** | [AI Tutor, Design - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8946340002) | SpaceX | United States | 12-01 |
 | **$108k–131k** | [Staff Product Designer (UI/UX)](https://black-airplane.breezy.hr/p/8f03edad2d6a-staff-product-designer-ui-ux) | Black Airplane | United States | 12-01 |
 | **$91.4k–124k** | [Senior Brand Designer](https://job-boards.greenhouse.io/boulevard/jobs/4731995006) | Boulevard | United States | 12-01 |
 | **$75k–110k** | [Instructional Designer](https://apply.workable.com/j/3ABE491C84) | Sand Cherry Associates | United States | 12-01 |
-| **$183k–323k** | [Head of Content Design, Conversion & Growth](https://job-boards.greenhouse.io/ethoslife/jobs/8957561002) | Ethos Life | United States | 11-30 |

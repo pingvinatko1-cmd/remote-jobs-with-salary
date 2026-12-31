@@ -1,13 +1,15 @@
 # Remote jobs open to people in: Germany
 
-106 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+110 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€96k–120k** | [Regional Sales Director - Public Sector](https://jobs.ashbyhq.com/illumio/d5d63037-c279-40c3-9053-9fa84110f07a) | Illumio | Germany | 12-29 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **€65k–85k** | [Senior CRM & Lifecycle Manager](https://jobs.ashbyhq.com/cosuno/d20c292b-ec7e-4f3c-9b1e-5ba70b025472) | Cosuno | Germany | 12-28 |
+| **€75k–80k** | [Senior Product Solution Manager](https://apply.workable.com/j/87D375EBC0) | MotorK | Germany | 12-24 |
 | **€42k–60k** | [Implementierungsspezialist:in - in Berlin](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-berlin) | Momo Medical | Germany | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **€100k–200k** | [Senior Manager / Associate Director - Regulatory Strategy EU](https://jobs.lever.co/veeva/c237dcf2-c39a-41a4-b3fd-c4604a613a8d) | Veeva | Germany | 12-23 |
@@ -57,6 +59,11 @@
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Spanish Language Expertise](https://apply.workable.com/j/8AE39D360F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | Germany, Spain, France +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / French Language Expertise](https://apply.workable.com/j/800AF8FF64) | Volga Partners | Spain, France, Germany +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / German Language Expertise](https://apply.workable.com/j/0888DA8E71) | Volga Partners | Spain, France, Germany +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Italian Language Expertise](https://apply.workable.com/j/5C4F345FDF) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **€6,250–8,250/month** | [Compliance Officer Germany](https://jobs.floryn.com/o/compliance-officer-germany-mwd) | Floryn | Germany | 12-14 |
@@ -83,10 +90,11 @@
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
 | **€55k–69k** | [Sales Representative General Ventilation (m/f/d) - Germany](https://aafdinair.teamtailor.com/jobs/8854067-sales-representative-general-ventilation-m-f-d-germany) | AAF/Dinair | Germany | 12-08 |
+| **$14–17/hour** | [AI Language Specialist / German L2 Expertise](https://apply.workable.com/j/302FCB0640) | Volga Partners | Germany | 12-08 |
 | **€20–40/hour** | [Music Production Tutor / Flexible Schedule](https://nachhilfeunterricht.teamtailor.com/jobs/8851091-music-production-tutor-flexible-schedule) | Nachhilfeunterricht | Germany | 12-07 |
 | **$190k–265k** | [Principal Product Manager - ClickStack](https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831) | ClickHouse | United States, Canada, France +3 | 12-05 |
+| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Finland, Germany, Greenland +1 | 12-05 |
 | **€250k–275k** | [Regional Sales Director, Growth (Germany)](https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004) | Grafana Labs | Germany | 12-04 |
-| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
@@ -104,9 +112,5 @@
 | **€20–40/hour** | [Drawing Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831713-drawing-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
 | **€20–40/hour** | [Interior Architecture Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831708-interior-architecture-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
 | **€170k–300k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/ad9cf4ea-31e0-4cac-82d4-cc84ef8c3993) | Veeva | Germany | 12-01 |
-| **$135k–250k** | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085) | LiveKit | EMEA, North America | 12-01 |
 | **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
 | **€90k–120k** | [Team Lead Talent Acquisition (f/m/d)](https://jobs.ashbyhq.com/cosuno/28d833a9-e68c-4f8e-8f7f-337617eddd8b) | Cosuno | Germany | 12-01 |
-| **€100k–180k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/c58eaf6d-4a64-4d0c-8939-5f00703a526e) | Veeva | Germany | 11-30 |
-| **$130k–160k** | [Forward Deployed Engineer (TS/SCI)](https://accrete-ai.breezy.hr/p/effb0bb2cdc8-forward-deployed-engineer-ts-sci) | Accrete | Germany | 11-30 |
-| **€20–40/hour** | [IT Tutor – Software Engineering & Web Development](https://nachhilfeunterricht.teamtailor.com/jobs/8813574-it-tutor-software-engineering-web-development-20-40-hour) | Nachhilfeunterricht | Germany | 11-30 |

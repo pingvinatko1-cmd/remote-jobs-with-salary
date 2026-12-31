@@ -1,24 +1,23 @@
 # Remote jobs open to people in: Chile
 
-53 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+48 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$225k–265k** | [Staff Software Engineer, Application Security](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) | Juniper Square | Americas, United States, Canada | 12-30 |
+| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
+| **$110k–125k** | [Assistant Manager, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/6efd3dc4-392f-4458-98e9-3f81ae998aa0) | Juniper Square | Americas, United States, Canada | 12-30 |
+| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-30 |
+| **$1,700–2,100/month** | [Senior Bilingual Digital Marketing Specialist (Paid Social & Performance Marketing) / 21450](https://jobs.lever.co/getwingapp/2fda8171-0e7d-402c-846a-b2726860a798) | Wing Assistant | Latin America | 12-30 |
 | **$140k–165k** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://job-boards.greenhouse.io/customerio/jobs/8518376) | Customer.io | Americas | 12-29 |
 | **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
 | **$140k–160k** | [RevOps Solutions Architect](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-28 |
 | **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-28 |
-| **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +8 | 12-28 |
-| **$40–45/hour** | [Specialist Physicians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/2996215F4A) | Volga Partners | Latin America | 12-24 |
-| **$30–35/hour** | [OB/GYNs & Neurologists - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/53ED4A40D1) | Volga Partners | Latin America | 12-24 |
-| **$20–25/hour** | [Internal Medicine & Pediatricians - Clinical AI Evaluation / Global LATAM Remote](https://apply.workable.com/j/3C81782ECB) | Volga Partners | Latin America | 12-24 |
+| **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +15 | 12-28 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$170k** | [Director of Lifecycle Marketing](https://jobs.ashbyhq.com/circle/92b23aa4-6bc2-4340-9c56-90f9b39253f1) | Circle | Latin America, North America, United States | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
-| **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-23 |
-| **$20–35/hour** | [Clinical Specialists - AI Note Evaluation / Global LATAM Remote](https://apply.workable.com/j/4441C15DBC) | Volga Partners | Latin America | 12-23 |
 | **$1,100–1,800/month** | [Bilingual Customer Service & Administrative Coordinator](https://jobs.lever.co/assist-world/d558b0fb-6f37-4963-810b-a0aabf2657ae) | Assist World | Colombia, Uruguay, Mexico +4 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **$3,000–3,800/month** | [Solutions Engineer](https://jobs.ashbyhq.com/Agent/1222e4e4-0441-4906-b6d2-41004cbe9d7f) | Agent | Brazil, Chile, Argentina | 12-22 |
@@ -34,7 +33,6 @@
 | **$5,500–7,000/month** | [Deployment Engineer, Developer Support](https://apply.workable.com/j/B876E4819C) | Sur | Argentina, Mexico, Colombia +3 | 12-17 |
 | **$65k–75k** | [Associate II, Fund Administration (Core IS)](https://jobs.ashbyhq.com/junipersquare/e28771f6-522a-4473-9eeb-b07a2a6a7ea9) | Juniper Square | Americas, United States, Canada | 12-17 |
 | **$16k–27k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/b33b6c51-ea36-479f-bd35-595844f1951f) | Clipboard | Latin America | 12-17 |
-| **$1,200–1,400/month** | [Social Media Manager & Content Lead (English/Spanish) - LATAM](https://apply.workable.com/j/D3A8CC5234) | Valatam | Latin America | 12-17 |
 | **$230k–260k** | [Senior Account Executive - AMER (Remote)](https://job-boards.greenhouse.io/customerio/jobs/8487610) | Customer.io | Americas | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
@@ -49,9 +47,6 @@
 | **$60k–70k** | [Client Support Specialist III](https://jobs.ashbyhq.com/junipersquare/7709b4cf-5732-46a7-982c-06ab475fc9e7) | Juniper Square | Americas, United States, Canada | 12-10 |
 | **BRL 230k–270k** | [Senior Corporate Governance Specialist, Americas](https://jobs.ashbyhq.com/oyster/cba540f6-860c-428d-b52b-e3d3aef7ce8d) | Oyster | Colombia, Costa Rica, Chile +4 | 12-10 |
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
-| **$1,032–1,376/month** | [Bilingual Account Executive (Outbound B2B Sales / US Market) - Remote LATAM](https://apply.workable.com/j/FF258CB7AC) | Valatam | Latin America, United States | 12-07 |
-| **$1,032–1,376/month** | [Inside Sales Specialist (Bilingual English/Spanish - B2B Sales) - LATAM](https://apply.workable.com/j/AFBFE89F94) | Valatam | Latin America | 12-07 |
-| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |

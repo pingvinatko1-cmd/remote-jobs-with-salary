@@ -1,11 +1,13 @@
 # Remote jobs: Product
 
-221 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+210 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$216k–264k** | [Staff Product Manager](https://jobs.ashbyhq.com/Moxie/37b4d347-b124-407e-9c4c-1ab75a4d9eb3) | Moxie | United States | 12-30 |
+| **$160k–210k** | [Senior Product Manager, Core Product (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/3612e175-40d9-4b48-b024-07317a68f169) | Jerry.ai | United States | 12-30 |
+| **C$120k–150k** | [Product Manager, Messaging](https://jobs.ashbyhq.com/creatoriq/8f095446-aedd-4cf4-9788-adb125677fcf) | CreatorIQ | Canada | 12-30 |
 | **$150k–225k** | [Product Lead, Growth](https://jobs.ashbyhq.com/maximustribe/3db9329b-416c-4af4-9293-43685bd0fd41) | Maximus Health | United States | 12-29 |
-| **$164k–205k** | [Director, Product Management, AI Factory](https://job-boards.greenhouse.io/armada/jobs/5518624008) | Armada | United States | 12-29 |
 | **$139k–180k** | [Technical Product Manager, Patient Outreach](https://jobs.lever.co/aledade/16ed8858-fb66-4cfb-a534-ffd03109bbe6) | Aledade | United States | 12-29 |
 | **£120k–168k** | [Senior Product Manager](https://job-boards.greenhouse.io/affirm/jobs/8240896003) | Affirm | United Kingdom | 12-28 |
 | **$144k–205k** | [Staff Product Manager](https://job-boards.greenhouse.io/zscaler/jobs/5336490007) | Zscaler | United States | 12-28 |
@@ -24,7 +26,7 @@
 | **$135k–176k** | [Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)](https://job-boards.greenhouse.io/smartsheet/jobs/8512098) | Smartsheet | United States | 12-23 |
 | **$115k–140k** | [Product Manager, Payments](https://jobs.ashbyhq.com/HighlightTA/6a3d5211-f397-42f4-8adc-3cc9cc432741) | HighlightTA | United States | 12-23 |
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
-| **£50k–70k** | [Senior Product Manager](https://apply.workable.com/j/3EFDF09C93) | Grapple Law | Country not stated | 12-23 |
+| **£50k–70k** | [Senior Product Manager](https://apply.workable.com/j/3EFDF09C93) | Grapple Law | United Kingdom | 12-23 |
 | **$39k–63.6k** | [Sr. AI Product Manager, Retail](https://job-boards.greenhouse.io/robotsandpencils/jobs/5519016008) | Robots and Pencils | Colombia | 12-23 |
 | **$163k–306k** | [Lead Product Manager, Medical Devices](https://jobs.ashbyhq.com/sandboxaq/c2d61ae3-6962-478a-8c31-3882fdac067e) | SandboxAQ | United States | 12-22 |
 | **$155k–299k** | [Staff Product Manager & Software Engineer, Infrastructure Efficiency](http://www.squarespace.com/about/careers?gh_jid=8507626) | Squarespace | United States | 12-22 |
@@ -54,12 +56,11 @@
 | **$265k–331k** | [Staff Product Manager, Prescribers](https://jobs.ashbyhq.com/headway/9128c189-029c-416d-a360-ad2c4fa7e7ee) | Headway | Country not stated | 12-18 |
 | **$239k–299k** | [Staff Product Manager - Benefits](https://job-boards.greenhouse.io/mercury/jobs/6301339004) | Mercury | United States, Canada | 12-18 |
 | **$230k–290k** | [Staff Product Manager, Open Banking](https://job-boards.greenhouse.io/affirm/jobs/8237469003) | Affirm | United States | 12-18 |
-| **$222k–255k** | [Product Manager - New york](https://jobs.ashbyhq.com/conveo/6e0d5190-7a85-4210-8038-f9878d29a40f) | Conveo | United States, United Kingdom | 12-18 |
-| **$160k–230k** | [Product Manager, Developer Tooling](https://jobs.ashbyhq.com/matx/768f74a0-35ed-424e-b30b-51761b735a9e) | MatX | Country not stated | 12-18 |
+| **$222k–255k** | [Product Manager - New York](https://jobs.ashbyhq.com/conveo/6e0d5190-7a85-4210-8038-f9878d29a40f) | Conveo | United States, United Kingdom | 12-18 |
 | **$200k–220k** | [Sr. Product Manager](https://jobs.ashbyhq.com/jump-app/d6d07755-c7cf-4df5-a28f-391e4a5f677d) | Jump | Country not stated | 12-18 |
 | **$75k–165k** | [Product Manager - Veeva QMS - AI](https://jobs.lever.co/veeva/218d7689-396d-4254-acbd-2de4d8ab8ffc) | Veeva | United States | 12-18 |
 | **$140k–165k** | [Senior Product Manager, Custodian Platforms](https://job-boards.greenhouse.io/merceradvisors/jobs/5509392008) | Mercer Advisors | United States | 12-18 |
-| **£75k–90k** | [Senior Product Manager, AI](https://apply.workable.com/j/B3F11B18C5) | Much Better Adventures | Country not stated | 12-18 |
+| **£75k–90k** | [Senior Product Manager, AI](https://apply.workable.com/j/B3F11B18C5) | Much Better Adventures | United Kingdom | 12-18 |
 | **€90k–100k** | [Product Manager](https://job-boards.greenhouse.io/asg/jobs/8970771002) | ASG | EU, United Kingdom | 12-18 |
 | **$30–50/hour** | [Growth Product Manager, Part-Time (Fully Remote)](https://the-dyrt.breezy.hr/p/925df365732a-growth-product-manager-part-time-fully-remote) | The Dyrt | United States | 12-18 |
 | **$1,000–1,300/month** | [Product Manager](https://weassist-io.breezy.hr/p/7144ec15f046-product-manager) | WeAssist.io | Philippines | 12-18 |
@@ -131,12 +132,12 @@
 | **$200k–290k** | [Principal Product Manager - Database](https://job-boards.greenhouse.io/pingcap/jobs/4546054009) | TiDB | United States | 12-10 |
 | **$181k–251k** | [Senior Product Manager, API](https://job-boards.greenhouse.io/engine/jobs/8229810003) | Engine | United States | 12-10 |
 | **$170k–220k** | [Technical Product Manager](https://jobs.ashbyhq.com/swarmaero/1eed50d2-daed-4551-a085-b9a2fe93dc3e) | Swarm Aero | Country not stated | 12-10 |
-| **C$227k–307k** | [Principal Product Manager, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8469734?gh_jid=8469734) | Dropbox | Canada | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Content](https://job-boards.greenhouse.io/engine/jobs/8230027003) | Engine | United States | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Identity & Trust](https://job-boards.greenhouse.io/engine/jobs/8229916003) | Engine | United States | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Omni](https://job-boards.greenhouse.io/engine/jobs/8229778003) | Engine | United States | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Payments](https://job-boards.greenhouse.io/engine/jobs/8230056003) | Engine | United States | 12-10 |
 | **$181k–213k** | [Sr. Product Manager, Travel Programs Data Products](https://job-boards.greenhouse.io/engine/jobs/8222764003) | Engine | United States | 12-10 |
+| **C$227k–307k** | [Principal Product Manager, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8469734?gh_jid=8469734) | Dropbox | Canada | 12-10 |
 | **$149k–201k** | [Product Manager, Connect](https://job-boards.greenhouse.io/thedutchie/jobs/8949721002) | Dutchie | Country not stated | 12-10 |
 | **$170k–190k** | [Technical Product Manager, Governance of AI Agents](https://jobs.ashbyhq.com/credo.ai/aa00d1c3-d4cb-4577-ae3d-983d01664c2d) | Credo.AI | United States | 12-10 |
 | **$220k–280k** | [Principal Product Manager (Active Clearance Required)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735227006) | STR | Country not stated | 12-09 |
@@ -187,7 +188,6 @@
 | **C$154k–193k** | [Senior Product Manager, Clients & Accounts](https://jobs.ashbyhq.com/wealthsimple/b6df1708-ebd6-4699-a31e-c6a1f346b0d1) | Wealthsimple Technologies | Canada | 12-04 |
 | **$110k–130k** | [Product Manager – Fleece](https://job-boards.greenhouse.io/comfrt/jobs/4535024009) | Comfrt | Country not stated | 12-04 |
 | **$245k–280k** | [Product Manager, Developer Experience](https://jobs.ashbyhq.com/openrouter/2cffb694-d21d-4dea-b9fe-8072c3b24b17) | OpenRouter | United States | 12-03 |
-| **$220k–255k** | [Director, Product Management (Instore Selling)](https://jobs.ashbyhq.com/lightspeedhq/2a2020b3-9e8e-41c3-a8c3-cd795e838616) | Lightspeed Commerce | United States | 12-03 |
 | **$200k–250k** | [Director, Product Management (Platform)](https://apply.workable.com/j/1609EFCC3F) | Faro AI | United States | 12-03 |
 | **$200k–250k** | [Director, Product Management (Authoring)](https://apply.workable.com/j/3B2DB95AC6) | Faro AI | United States | 12-03 |
 | **$110k–130k** | [Product Manager - Internal Tools](https://job-boards.greenhouse.io/inmarket/jobs/8443471) | InMarket | United States | 12-03 |
@@ -205,23 +205,12 @@
 | **C$122k–165k** | [Senior Product Manager, Web Experience](https://jobs.dropbox.com/listing/8430063?gh_jid=8430063) | Dropbox | Canada | 12-02 |
 | **$199k–313k** | [Senior Director, Product Management - Data](https://boards.greenhouse.io/6sense/jobs/8403276?gh_jid=8403276) | 6sense | United States | 12-01 |
 | **$160k–263k** | [Staff Product Manager, Model Routing & Inference](https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80) | Temporal Technologies | United States | 12-01 |
-| **$160k–263k** | [Staff Product Manager, Agent Actions & Policy](https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e) | Temporal Technologies | United States | 12-01 |
 | **$110k–221k** | [Sr Product Manager - KYT / Travel Rule](https://jobs.ashbyhq.com/kraken.com/1a3501bf-c541-45ae-907f-c326dd18a7e7) | Kraken | United States | 12-01 |
 | **$170k–210k** | [Senior Product Manager, GPX](https://jobs.ashbyhq.com/junipersquare/001c1727-ca24-4a8e-beaa-2fd9e5df1d21) | Juniper Square | United States | 12-01 |
 | **$177k–205k** | [Senior Product Manager, Authoring](https://job-boards.greenhouse.io/pathstream/jobs/8221094003) | Pathstream | Country not stated | 12-01 |
 | **$160k–205k** | [Senior Product Manager](https://jobs.ashbyhq.com/ascertain/e6be1760-d17e-4270-bd0b-1194926c56f7) | Ascertain | Country not stated | 12-01 |
 | **$160k–200k** | [Staff Product Manager](https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc) | Clarium | United States | 12-01 |
 | **$120k–200k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/32e771ef-646e-44d1-a3d0-0d3498add81c) | Veeva | United States | 12-01 |
-| **$120k–190k** | [Senior Product Manager](https://jobs.ashbyhq.com/Vetcove/ab52e312-c206-4a8f-8fa2-7a2be5bafbe7) | Vetcove | Country not stated | 12-01 |
 | **$140k–160k** | [Senior Product Manager- Clinical Intelligence](https://reveleer.breezy.hr/p/af4b2e0855a8-senior-product-manager-clinical-intelligence) | Reveleer | United States | 12-01 |
 | **C$130k–180k** | [Senior Product Manager - Medical Grants Management](https://jobs.lever.co/veeva/57db602c-5666-4214-a891-5a193eeebb2b) | Veeva | Canada | 12-01 |
-| **$70k–110k** | [Associate Product Manager](https://jobs.ashbyhq.com/Vetcove/326c20b9-b32d-4c2e-b142-52c2f031c903) | Vetcove | Country not stated | 12-01 |
 | **C$100k–150k** | [HCP Access - Product Manager](https://jobs.lever.co/veeva/f209147a-063b-4c0f-a7a3-78f54494848d) | Veeva | Canada | 12-01 |
-| **$203k–248k** | [Senior Technical Product Manager](https://job-boards.greenhouse.io/ngrokinc/jobs/6263705004) | ngrok | United States | 11-30 |
-| **$165k–225k** | [Senior Product Manager (Relief to Hire)](https://job-boards.greenhouse.io/roo/jobs/5491598008) | Roo | Country not stated | 11-30 |
-| **$150k–220k** | [Product Manager](https://job-boards.greenhouse.io/pipetechnologies/jobs/4526932009) | Pipe Technologies | North America | 11-30 |
-| **$115k–195k** | [Sr. Product Manager - Task Automation (FinTech)](https://jobs.ashbyhq.com/meridianlink/c245c95a-9249-4733-ae37-279cd267efb6) | MeridianLink | United States | 11-30 |
-| **$155k–195k** | [Senior Product Manager, AI](https://apply.workable.com/j/B154A1571E) | Funnel Leasing | United States | 11-30 |
-| **€100k–180k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/c58eaf6d-4a64-4d0c-8939-5f00703a526e) | Veeva | Germany | 11-30 |
-| **€80k–150k** | [Senior Product Manager - Entity Resolution (OpenData)](https://jobs.lever.co/veeva/199b1d12-378c-44c8-8ff3-1f01b9105245) | Veeva | Spain | 11-30 |
-| **$6,000–8,000/month** | [AI Product Manager](https://apply.workable.com/j/BD71830EA2) | Sur | Country not stated | 11-30 |

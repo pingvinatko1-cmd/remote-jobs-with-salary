@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Ireland
 
-83 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+85 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **$120k–166k** | [Sales Strategy & Operations Analyst](https://jobs.ashbyhq.com/Ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d) | Ashby | United States, United Kingdom, Canada +1 | 12-28 |
@@ -36,6 +37,7 @@
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
+| **€100k–120k** | [Senior Tax Manager](https://apply.workable.com/j/49831FC021) | Valsoft | Ireland | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
@@ -45,9 +47,10 @@
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
-| **£50k–60k** | [Sales Director - UK and Ireland](https://apply.workable.com/j/48D7243281) | Valsoft | Ireland, United Kingdom | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Europe)](https://jobs.ashbyhq.com/everai/06aa13bd-85dc-4a82-b82f-bc7551c86475) | EverAI | Europe | 12-14 |
 | **€48.9k–66.1k** | [Product Support Representative - DBX Agent Cloud](https://jobs.dropbox.com/listing/8430038?gh_jid=8430038) | Dropbox | Ireland | 12-14 |
+| **$80–120/hour** | [Senior/Staff Software Engineer, AI Training (Remote, Hourly, Ireland)](https://jobs.ashbyhq.com/anyone-ai/80b7f138-c80f-4226-8e85-560eb8caa800) | Anyone AI | Ireland | 12-12 |
+| **$50–80/hour** | [Software Engineer (Mid/Senior), AI Training (Remote, Hourly, Ireland)](https://jobs.ashbyhq.com/anyone-ai/c7022f5e-c178-48e8-ac9f-1a01df648c29) | Anyone AI | Ireland | 12-12 |
 | **£150k–190k** | [Counsel, Commercial Technology](https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5) | Cohere | Europe, United Kingdom, Netherlands +2 | 12-11 |
 | **€94.3k–174k** | [Manager of Implementations, High Touch - EMEA](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) | Ashby | Europe, United Kingdom, Germany +2 | 12-11 |
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
@@ -68,7 +71,8 @@
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **£79k–98k** | [Senior Implementation Consultant, EMEA](https://jobs.ashbyhq.com/fieldguide/3ea458fb-9ddc-4890-b049-00b45d0be8e4) | Fieldguide | United Kingdom, Ireland | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
-| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
+| **€62k–75k** | [Product Analytics Engineer - Health Tech](https://apply.workable.com/j/57675717C7) | Isla | Ireland | 12-07 |
+| **$80–120/hour** | [Senior/Staff Software Engineer, AI Training (Remote, Hourly)](https://jobs.ashbyhq.com/anyone-ai/786cdb0c-aa81-44a3-9f6d-c8923a87df20) | Anyone AI | United States, United Kingdom, Ireland +1 | 12-04 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
@@ -83,7 +87,5 @@
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$135k–250k** | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085) | LiveKit | EMEA, North America | 12-01 |
 | **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
 | **£116k–136k** | [Forward Deployed Engineer - EMEA](https://job-boards.greenhouse.io/honeycomb/jobs/5497620008) | Honeycomb.io | Ireland | 12-01 |
-| **€77k–116k** | [Country Marketing Lead, UK & Ireland](https://jobs.ashbyhq.com/whoop/7e70b063-2094-4be1-a888-01aad911ba6a) | Whoop | Ireland, United Kingdom | 11-30 |

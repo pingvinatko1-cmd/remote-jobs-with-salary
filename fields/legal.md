@@ -1,15 +1,17 @@
 # Remote jobs: Legal
 
-121 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+112 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$263k–318k** | [Associate General Counsel, AI Governance](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5519778008) | Datavant | United States | 12-30 |
+| **$225k–248k** | [Associate General Counsel (United States)](https://job-boards.greenhouse.io/karat/jobs/9004137002) | Karat | United States | 12-30 |
 | **$200k–225k** | [Senior Associate Attorney - Insurance Defense Litigation](https://bosun-25f9d5ec70da.breezy.hr/p/022c35e0ed1c-senior-associate-attorney-insurance-defense-litigation) | Bosun | United States | 12-29 |
 | **$280k–340k** | [Deputy General Counsel](https://jobs.ashbyhq.com/pearlhealth/736e62fe-cb48-42a9-8939-52d4293446d7) | Pearl Health | United States | 12-28 |
 | **$215k–240k** | [Associate General Counsel](https://job-boards.greenhouse.io/pairteam/jobs/9000812002) | Pair Team | United States | 12-28 |
 | **$90k–150k** | [Humanitarian Immigration and/or Removal Attorney - TVisa, UVisa & VAWA (Remote)](https://apply.workable.com/j/F38FF13765) | Mangone Law Firm | United States | 12-28 |
 | **$92.4k–110k** | [Senior Staff Attorney/Senior Counsel](https://uclawsf.breezy.hr/p/d8e721bf6583-senior-staff-attorney-senior-counsel) | UC Law SF | United States | 12-28 |
-| **$14–18/hour** | [Bilingual Immigration Legal Team Coordinator (English-Spanish) - Remote](https://apply.workable.com/j/3090250E09) | Mangone Law Firm | Country not stated | 12-28 |
+| **$14–18/hour** | [Bilingual Immigration Legal Team Coordinator (English-Spanish) - Remote](https://apply.workable.com/j/3090250E09) | Mangone Law Firm | Colombia, Mexico, Argentina +2 | 12-28 |
 | **$160k–190k** | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson & Mendes LLP | United States | 12-25 |
 | **$263k–318k** | [Associate General Counsel, Life Sciences Division](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5518869008) | Datavant | United States | 12-24 |
 | **$105k–150k** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/546536c7-c182-4e6f-9c06-a1215333210a) | Jerry.ai | Canada, United States | 12-24 |
@@ -56,7 +58,7 @@
 | **$170k–205k** | [Counsel, Privacy & AI](https://jobs.ashbyhq.com/hims-and-hers/c14858d4-844b-4cff-9456-9efe6da35e46) | Hims & Hers | United States | 12-15 |
 | **$110k–140k** | [Commercial Legal Counsel](https://job-boards.eu.greenhouse.io/mariadbplc/jobs/5059528101) | MariaDB plc | United States | 12-15 |
 | **$67k–90k** | [Contracts Manager (Junior Paralegal)](https://job-boards.greenhouse.io/habitathealth/jobs/5511490008) | Habitat Health | Country not stated | 12-15 |
-| **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Mexico, Peru | 12-15 |
+| **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Honduras, El Salvador +7 | 12-15 |
 | **$90k–150k** | [Bilingual Removal Defense Attorney (English/Spanish) - Remote with Court Travel](https://apply.workable.com/j/4EDD1873B9) | Mangone Law Firm | United States | 12-14 |
 | **$18–22/hour** | [Legal Transcription Quality & Formatting Specialist](https://jobs.ashbyhq.com/rev/b4d8c29c-a3cb-4418-9a13-a98ca4c25749) | Rev | United States | 12-14 |
 | **C$350k–400k** | [Sr. Counsel, Public Sector Contracting](https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4) | Cohere | Canada | 12-11 |
@@ -72,8 +74,8 @@
 | **$160k–180k** | [Corporate Paralegal](https://thatch.com/jobs/5503559008?gh_jid=5503559008) | Thatch | United States | 12-10 |
 | **C$120k–160k** | [Legal Counsel](https://jobs.ashbyhq.com/spellbook.com/48981d45-7822-42d1-ac2f-f5aed9439f5c) | Spellbook | Canada | 12-10 |
 | **$76.9k–100k** | [Legal Analyst](https://job-boards.greenhouse.io/cloverhealth/jobs/8378855) | Clover Health | United States | 12-10 |
-| **$5–6/hour** | [Legal Case Manager (Bilingual)](https://apply.workable.com/j/A95B06320E) | Bush & Bush Law Group | Country not stated | 12-10 |
-| **$4–5/hour** | [Legal Case Manager](https://apply.workable.com/j/7B534DCFEE) | Bush & Bush Law Group | Country not stated | 12-10 |
+| **$5–6/hour** | [Legal Case Manager (Bilingual)](https://apply.workable.com/j/A95B06320E) | Bush & Bush Law Group | Colombia | 12-10 |
+| **$4–5/hour** | [Legal Case Manager](https://apply.workable.com/j/7B534DCFEE) | Bush & Bush Law Group | Pakistan, India | 12-10 |
 | **$200k–250k** | [Associate General Counsel](https://jobs.ashbyhq.com/atticus/ad4d295b-70ec-42f3-8a7f-e64a68f19189) | Atticus | Country not stated | 12-09 |
 | **$170k–225k** | [Sr. Counsel](https://jobs.ashbyhq.com/atticus/884c7899-3286-4f37-8365-3faf431fe994) | Atticus | Country not stated | 12-09 |
 | **$172k–182k** | [Corporate Legal Manager](https://instacart.careers/job/?gh_jid=8465330) | Instacart | United States | 12-09 |
@@ -81,7 +83,6 @@
 | **$102k–152k** | [Paralegal](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8969411002) | Adaptive Biotechnologies | Country not stated | 12-08 |
 | **$115k–151k** | [Legal Operations Specialist](https://jobs.ashbyhq.com/horizon3ai/0a0b6e01-4267-416d-83be-c4e020a60eee) | Horizon3 | United States | 12-08 |
 | **$96.1k–120k** | [Staff Attorney, Senior Staff Attorney, Senior Counsel, Abortion Criminal Defense Initiative](https://job-boards.greenhouse.io/aclu/jobs/8971260002) | ACLU | Country not stated | 12-08 |
-| **$260k–300k** | [Director, Product Counsel](https://jobs.ashbyhq.com/collective/9dea4a7f-9f94-4f19-b88a-2ce17306e1bf) | Collective | United States | 12-07 |
 | **$190k–220k** | [Counsel, Legislation and Government Relations](https://jobs.ashbyhq.com/clipboard/a0f00278-2c03-4545-bee4-096f570de387) | Clipboard | United States | 12-07 |
 | **$125k–153k** | [Public Sector Contracts Specialist](https://job-boards.greenhouse.io/purestorage/jobs/8446617) | Everpure | United States | 12-07 |
 | **$135k–145k** | [Senior Counsel](https://job-boards.greenhouse.io/branch/jobs/8225869003) | Branch | United States | 12-07 |
@@ -106,7 +107,6 @@
 | **$36.29–55.28/hour** | [Legal Fellow (Summer 2027)](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) | Wikimedia Foundation | Country not stated | 12-02 |
 | **$40–50/hour** | [Paralegal](https://job-boards.greenhouse.io/goop/jobs/6278186004) | Goop | Country not stated | 12-02 |
 | **$188k–230k** | [Principal Counsel, Litigation and Regulatory](https://boards.greenhouse.io/applovin/jobs/4732965006?gh_jid=4732965006) | AppLovin | United States | 12-01 |
-| **$180k–230k** | [Associate General Counsel](https://jobs.ashbyhq.com/Vetcove/da80b26c-1307-4500-9d65-a69552dc4178) | Vetcove | Country not stated | 12-01 |
 | **$138k–221k** | [Contracts Manager](https://job-boards.greenhouse.io/muonspace/jobs/5313711007) | Muon Space | Country not stated | 12-01 |
 | **£107k–164k** | [Solutions Attorney](https://jobs.ashbyhq.com/gc-ai/d570ed8f-f31f-4259-9f82-3289f3e973c8) | GC AI | United Kingdom | 12-01 |
 | **$115k–200k** | [Associate Attorney](https://segal-mccambridge.breezy.hr/p/d4fbf5aa467d-associate-attorney) | Segal McCambridge | United States | 12-01 |
@@ -116,12 +116,3 @@
 | **$115k–175k** | [Associate Attorney - Silica Defense](https://segal-mccambridge.breezy.hr/p/9716d582b2d1-associate-attorney-silica-defense) | Segal McCambridge | United States | 12-01 |
 | **$120k–165k** | [Associate Attorney - NEW ENGLAND AREA](https://segal-mccambridge.breezy.hr/p/e4f38c5b1216-associate-attorney-new-england-area) | Segal McCambridge | United States | 12-01 |
 | **$115k–165k** | [Associate Attorney - San Francisco, CA](https://segal-mccambridge.breezy.hr/p/e08ba52bbc0c-associate-attorney-san-francisco-ca) | Segal McCambridge | United States | 12-01 |
-| **$225k–275k** | [Associate General Counsel (E-Commerce)](https://job-boards.greenhouse.io/comfrt/jobs/4523068009) | Comfrt | Country not stated | 11-30 |
-| **$225k–275k** | [Associate General Counsel (Operations)](https://job-boards.greenhouse.io/comfrt/jobs/4523049009) | Comfrt | Country not stated | 11-30 |
-| **$225k–275k** | [Associate General Counsel (Product)](https://job-boards.greenhouse.io/comfrt/jobs/4523035009) | Comfrt | Country not stated | 11-30 |
-| **$194k–242k** | [Senior Legal Counsel - Commercial](https://job-boards.greenhouse.io/armada/jobs/5495006008) | Armada | United States | 11-30 |
-| **$160k–225k** | [Director of Community, Legal Practice Areas (Attorney)](https://jobs.ashbyhq.com/the-suite/0b3e3e1b-c0b9-4cde-86fe-22dc07a5650e) | The Suite | United States | 11-30 |
-| **$175k–220k** | [Commercial Counsel](https://jobs.ashbyhq.com/crosby/a4c86cb2-9d33-46d9-b277-74f822f2408e) | Crosby | United States | 11-30 |
-| **$175k–190k** | [Associate General Counsel](https://apply.workable.com/j/1C0D286E25) | Convergent Energy and Power | United States | 11-30 |
-| **A$200k–250k** | [Commercial Counsel (AU)](https://jobs.ashbyhq.com/crosby/38eb2bd5-add5-4966-84ab-2c279ca0f0c8) | Crosby | Country not stated | 11-30 |
-| **$85k–115k** | [Corporate & Intellectual Property (IP) Paralegal](https://job-boards.greenhouse.io/comfrt/jobs/4523059009) | Comfrt | Country not stated | 11-30 |

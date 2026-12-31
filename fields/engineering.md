@@ -1,12 +1,23 @@
 # Remote jobs: Engineering
 
-362 remote jobs with the salary listed, updated 2026-12-30. [Back to the full list](../README.md)
+358 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$120k–215k** | [Senior Product Engineer, Discourse Graphs](https://jobs.ashbyhq.com/astera/6fa7a859-2bdd-4d29-aad0-0004c9caee2d) | Astera Institute | Country not stated | 12-31 |
+| **$275k–320k** | [Legal Engineer, Product Specialist - Remote (Bentonville, AR)](https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a) | Harvey | United States | 12-30 |
+| **$210k–240k** | [Advisor Solutions Architect](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) | Savvy | United States | 12-30 |
+| **£120k–175k** | [Ingénieur Solutions Avant-Vente](https://ontarget.recruitee.com/o/ingenieur-solutions-avant-vente) | OnTarget Communications | Country not stated | 12-30 |
+| **$180k–220k** | [Senior Legal Engineer, Product](https://jobs.ashbyhq.com/Blee/f64fb540-9b07-45e2-b72b-7e0065ad1c90) | Blee | United States | 12-30 |
+| **$170k–210k** | [Senior Legal Engineer, Marketing Compliance](https://jobs.ashbyhq.com/Blee/4aa83d06-fb58-46f4-9c1d-44263e95292a) | Blee | United States | 12-30 |
+| **$150k–186k** | [Professional Services Engineer](https://job-boards.greenhouse.io/pingcap/jobs/4566772009) | TiDB | United States | 12-30 |
+| **$166k–185k** | [Marketing Engineer](https://jobs.ashbyhq.com/outmarket/c50d5ea0-d4a3-4f53-a6e9-4073ecec2177) | Outmarket AI | United States | 12-30 |
+| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
+| **$110k–150k** | [Growth Engineer](https://jobs.ashbyhq.com/socure/557d66a4-28db-4e9b-bad0-f70caae7c926) | Socure | United States | 12-30 |
+| **C$150k–175k** | [Lead Geotechnical Engineer / Tailings & Mine Waste](https://apply.workable.com/j/539DA31B55) | Equilibrium | Canada | 12-30 |
+| **C$125k–145k** | [Senior Geotechnical Engineer / Tailings & Mine Waste](https://apply.workable.com/j/D316B14A59) | Equilibrium | Canada | 12-30 |
 | **$100–200/hour** | [Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics](https://apply.workable.com/j/8990C62F2C) | Prointegrate | United States | 12-29 |
 | **$250k–300k** | [VP of Engineering](https://clever-real-estate.breezy.hr/p/d7415a3926f3-vp-of-engineering) | Clever Real Estate | United States | 12-29 |
-| **£120k–175k** | [Ingeniero de Soluciones - Preventa](https://ontarget.recruitee.com/o/ingeniero-de-soluciones-preventa) | OnTarget Communications | Country not stated | 12-29 |
 | **$140k–220k** | [VMware VKS / Tanzu Engineer (Kubernetes)](https://apply.workable.com/j/08736C30F2) | PGTEK | United States | 12-29 |
 | **$130k–190k** | [Senior Structures Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519018009) | Voyager Technologies | United States | 12-29 |
 | **$180k–190k** | [Mechanical Engineer, SME](https://apply.workable.com/j/03D9A2E793) | Saalex | United States | 12-29 |
@@ -14,13 +25,12 @@
 | **$110k–150k** | [Fire Protection Engineer](https://bpr-consulting-group-llc.breezy.hr/p/d150691dbcb6-fire-protection-engineer) | BPR Consulting Group | United States | 12-29 |
 | **$115k–135k** | [Senior Detection Engineer](https://www.deepwatch.com/current-job-openings/?gh_jid=4767275005) | Deepwatch | United States | 12-29 |
 | **$100k–120k** | [Cloud Infrastructure & Telephony Engineer](https://job-boards.greenhouse.io/pointc/jobs/5513129008) | Point C | United States | 12-29 |
-| **$75k–105k** | [CANES SME Curriculum Developer (Job 1572)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5340134007) | DLH | United States | 12-29 |
+| **$75k–105k** | [CANES SME Curriculum Developer](https://job-boards.greenhouse.io/dlhcorporation/jobs/5340134007) | DLH | United States | 12-29 |
 | **£60k–80k** | [Senior Elixir Engineer](https://apply.workable.com/j/EDFDF3B878) | Driftrock | United Kingdom | 12-29 |
 | **$4,000–4,500/month** | [1222 - .Net Solutions Architect](https://careers.gofasti.com/job-application/6307431004?gh_jid=6307431004) | GoFasti | Country not stated | 12-29 |
 | **€4,000/month** | [🇩🇪 System Engineer (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/system-engineer-mwd-100-remote-2) | Powerprozesse | Country not stated | 12-29 |
 | **$3,200–3,700/month** | [1220 - CRM Architect](https://careers.gofasti.com/job-application/6307427004?gh_jid=6307427004) | GoFasti | Country not stated | 12-29 |
 | **$184k–306k** | [Distinguished Architect](https://www.stitchfix.com/careers/jobs?gh_jid=8517998&gh_jid=8517998) | Stitch Fix | United States | 12-28 |
-| **$210k–240k** | [Advisor Solutions Architect](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) | Savvy | United States | 12-28 |
 | **$167k–230k** | [Sr. Supplier NPI & Industrialization Engineer, Electrical (PCB/PCBA)](https://jobs.ashbyhq.com/reliable-robotics/f2b5c25a-71a5-4b24-badc-a2079440ca25) | Reliable Robotics | United States | 12-28 |
 | **$152k–230k** | [Staff Supplier Project Engineer– Fluorochemicals](https://jobs.lever.co/cfsenergy/6e76ba86-8a10-4473-8ce1-41593f6cc59f) | Commonwealth Fusion Systems | United States | 12-28 |
 | **$170k–200k** | [Principal-Water/Wastewater Engineer](https://kimmel-associates.breezy.hr/p/b8394ebb6c2c-principal-water-wastewater-engineer) | Kimmel & Associates | United States | 12-28 |
@@ -38,7 +48,7 @@
 | **$170k–250k** | [Senior Serdes Characterization & Post-Silicon Validation Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520184008) | K2 Space | United States | 12-24 |
 | **$60–120/hour** | [AI Trainer (ML Engineering)](https://apply.workable.com/j/C1CD225366) | Prointegrate | United States | 12-24 |
 | **$120k–225k** | [Senior FPGA Prototyping Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520179008) | K2 Space | United States | 12-24 |
-| **C$200k–300k** | [Principal Geotechnical Engineer / Tailings & Mine Waste / Heap Leach experience](https://apply.workable.com/j/4F42500A60) | Equilibrium | United States, Canada | 12-24 |
+| **C$200k–300k** | [Principal Geotechnical Engineer / Tailings & Mine Waste / Heap Leach experience](https://apply.workable.com/j/4F42500A60) | Equilibrium | Canada, United States | 12-24 |
 | **C$200k–300k** | [Principal Hydrotechnical Engineer / Surface Water & Mine Water Management](https://apply.workable.com/j/994F562EE9) | Equilibrium | Canada | 12-24 |
 | **$137k–192k** | [Senior Solutions Architect (West)](https://job-boards.greenhouse.io/gitlab/jobs/8997893002) | GitLab | United States | 12-24 |
 | **$113k–159k** | [Solutions Architect - Financial Services](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) | GitLab | United States | 12-24 |
@@ -49,16 +59,15 @@
 | **$139k–235k** | [Engineering & Product Enablement Partner](https://job-boards.greenhouse.io/gitlab/jobs/8998998002) | GitLab | Country not stated | 12-23 |
 | **$185k–235k** | [Senior IT Systems Engineer, AI & Automation](https://jobs.ashbyhq.com/voleon/100efb93-0b3e-43fb-991a-3ebe8374b443) | The Voleon Group | United States | 12-23 |
 | **£100k–170k** | [Value Engineer - UK](https://job-boards.greenhouse.io/ujet/jobs/4761325005) | UJET | Canada | 12-23 |
-| **C$200k–300k** | [Global Practice Leader / Experienced Principal Engineer / Rock Mechanics](https://apply.workable.com/j/31F830D26E) | Equilibrium | United States, Canada | 12-23 |
+| **C$200k–300k** | [Global Practice Leader / Experienced Principal Engineer / Rock Mechanics](https://apply.workable.com/j/31F830D26E) | Equilibrium | Canada, United States | 12-23 |
 | **$145k–175k** | [Senior Networking Systems Engineer- Scanning](https://job-boards.greenhouse.io/censys/jobs/8999230002) | Censys | Canada, United States | 12-23 |
 | **$150k–165k** | [Senior Customer Reliability Engineer](https://jobs.ashbyhq.com/Vultr/253326c2-0a70-4c8b-ae28-4f4e57aaadf2) | Vultr | United States | 12-23 |
 | **$115k–155k** | [Senior Power Systems Engineer, Modeling](https://ins-engineering.com/careers?gh_jid=4566363009) | Intelligent NRG Solutions | United States | 12-23 |
 | **$135k–150k** | [Customer Reliability Engineer](https://jobs.ashbyhq.com/Vultr/32789093-2cfc-4a66-a657-3e28bb21c9d3) | Vultr | United States | 12-23 |
 | **$111k–137k** | [Substation Protection & Controls Engineer III](https://revamp-engineering-inc.breezy.hr/p/113f6764a554-substation-protection-controls-engineer-iii) | Revamp Engineering | United States, Canada | 12-23 |
 | **$110k–125k** | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | United States | 12-23 |
-| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Argentina, Brazil, Colombia +1 | 12-23 |
+| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Peru, Argentina, Brazil +1 | 12-23 |
 | **€67.5k–94k** | [Solutions Architect](https://job-boards.greenhouse.io/algolia/jobs/6279733004) | Algolia | France | 12-23 |
-| **$56k–86k** | [Learning Architect I](https://jobs.ashbyhq.com/dailypay/d2897081-1c67-48da-b353-cc62fd3f4d7d) | DailyPay | United States | 12-23 |
 | **$380k–475k** | [VP of Engineering - Platform](https://job-boards.greenhouse.io/mercury/jobs/6304825004) | Mercury | United States, Canada | 12-22 |
 | **$160k–275k** | [Methodology Engineer (Silicon)](https://jobs.ashbyhq.com/matx/b04424eb-af8d-4b06-b125-bca8d6b5ca9e) | MatX | Country not stated | 12-22 |
 | **$180k–260k** | [VP of Engineering](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4766522005) | Re:Build Manufacturing | United States | 12-22 |
@@ -70,15 +79,14 @@
 | **$165k–189k** | [Senior Engineering Manager](https://apply.workable.com/j/DE00C95D83) | Dispel | United States | 12-22 |
 | **$145k–165k** | [Biosignal Engineer](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4560336009) | Beacon Biosignals | United States | 12-22 |
 | **$127k–159k** | [Senior Marketing Engineer](https://lattice.com/job?gh_jid=8984081002) | Lattice | United States | 12-22 |
-| **$114k–141k** | [Engineering Project Manager - EPC Services](https://revamp-engineering-inc.breezy.hr/p/bfb3246287dd-engineering-project-manager-epc-services) | Revamp Engineering | United States, Canada | 12-22 |
 | **$125k–135k** | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | United States | 12-22 |
 | **$100k–125k** | [Head of Engineering](https://apply.workable.com/j/B1C9A96008) | Valsoft | United States | 12-22 |
 | **$85k–115k** | [Quality Assurance Engineer](https://job-boards.greenhouse.io/prevail/jobs/5518922008) | Prevail | United States | 12-22 |
 | **$95k–115k** | [Relevance Engineer](https://apply.workable.com/j/44B2919AF1) | iPullRank | United States | 12-22 |
 | **$99k–110k** | [Senior Content Architect](https://apply.workable.com/j/E7BFAFD71D) | iPullRank | United States | 12-22 |
 | **$90k–100k** | [Engineering Technician](https://novaces-llc.breezy.hr/p/fba047e1c912-engineering-technician) | NOVACES | United States | 12-22 |
-| **C$120k–140k** | [Head of Engineering](https://apply.workable.com/j/84EEF0720C) | Valsoft | Country not stated | 12-22 |
-| **$800–1,600/month** | [Senior Hosting Engineer - Azure](https://apply.workable.com/j/8DBA0E2EBB) | Partner One Software | Country not stated | 12-22 |
+| **C$120k–140k** | [Head of Engineering](https://apply.workable.com/j/84EEF0720C) | Valsoft | Canada | 12-22 |
+| **$800–1,600/month** | [Senior Hosting Engineer - Azure](https://apply.workable.com/j/8DBA0E2EBB) | Partner One Software | Egypt | 12-22 |
 | **$190k–230k** | [Senior Reverse Engineer](https://job-boards.greenhouse.io/shift5/jobs/6303946004) | Shift5 | United States | 12-21 |
 | **$172k–229k** | [Staff Engineer Team Lead, Autonomy Actions Sustaining](https://motional.com/open-positions/?gh_jid=8240655003#/8240655003) | Motional | United States | 12-21 |
 | **$102k–225k** | [Shielding Analysis Engineer II - Fuel Recycling](https://job-boards.greenhouse.io/oklo/jobs/6219142004) | Oklo | United States | 12-21 |
@@ -97,7 +105,7 @@
 | **C$236k–265k** | [Curriculum Developer](https://job-boards.greenhouse.io/tailscale/jobs/4766093005) | Tailscale | Canada | 12-19 |
 | **$95k–125k** | [Commissioning & NERC Test Engineer](https://ins-engineering.com/careers?gh_jid=4561141009) | Intelligent NRG Solutions | United States | 12-19 |
 | **€35–42/hour** | [Senior GenAI Engineer](https://jobs.fromjimmy.com/o/senior-genai-engineer) | Jimmy Technologies | Country not stated | 12-19 |
-| **$4,000–4,500/month** | [Product Engineer](https://apply.workable.com/j/A3745A7D9F) | Sur | Country not stated | 12-19 |
+| **$4,000–4,500/month** | [Product Engineer](https://apply.workable.com/j/A3745A7D9F) | Sur | Mexico, Brazil, Costa Rica +3 | 12-19 |
 | **$174k–291k** | [Partner Strategy Architect](https://jobs.ashbyhq.com/amplitude/b49044b9-dba6-4852-83f5-749bcadbe79d) | Amplitude | Country not stated | 12-18 |
 | **$180k–252k** | [Senior Business Engineer - Ads](https://job-boards.greenhouse.io/reddit/jobs/8501777) | Reddit | United States | 12-18 |
 | **$146k–234k** | [Staff Engineer, Offensive Security](https://careers.toasttab.com/jobs?gh_jid=8485443) | Toast | United States | 12-18 |
@@ -113,8 +121,8 @@
 | **$115k–200k** | [Senior Specialist, Developer Marketing](https://jobs.ashbyhq.com/cohere/a93438a6-e299-4c39-b603-9143f283989f) | Cohere | United States, Canada | 12-18 |
 | **$150k–190k** | [Senior Mechanical Design Engineer - Rapid Concept Engineering](https://job-boards.greenhouse.io/oklo/jobs/6299406004) | Oklo | United States | 12-18 |
 | **$150k–190k** | [Senior Process Engineer - Rapid Concept Engineering](https://job-boards.greenhouse.io/oklo/jobs/6299395004) | Oklo | United States | 12-18 |
-| **$160k–190k** | [Solutions Architect](https://jobs.ashbyhq.com/inngest/eb74a6b6-03fa-44f0-9741-34fbc926a2ec) | Inngest | United States | 12-18 |
 | **$165k–190k** | [Senior Avionics Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518812009) | Voyager Technologies | United States | 12-18 |
+| **$160k–190k** | [Solutions Architect](https://jobs.ashbyhq.com/inngest/eb74a6b6-03fa-44f0-9741-34fbc926a2ec) | Inngest | United States | 12-18 |
 | **$150k–190k** | [Senior Manager NERC Compliance Engineering](https://ins-engineering.com/careers?gh_jid=4541481009) | Intelligent NRG Solutions | United States | 12-18 |
 | **$139k–183k** | [Senior Supplier Industrialization Engineering, Mechanical, Sentry](https://boards.greenhouse.io/andurilindustries/jobs/5331131007?gh_jid=5331131007) | Anduril Industries | United States | 12-18 |
 | **$125k–180k** | [Fuel Fabrication Nuclear Regulatory Engineer II](https://job-boards.greenhouse.io/oklo/jobs/6239671004) | Oklo | United States | 12-18 |
@@ -157,7 +165,6 @@
 | **$170k–220k** | [Sensor Algorithm Engineer](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4556683009) | Beacon Biosignals | United States | 12-16 |
 | **$128k–205k** | [GTM Engineer, Payments](https://careers.toasttab.com/jobs?gh_jid=8429993) | Toast | United States | 12-16 |
 | **$182k–203k** | [Associate Principal Electrical Engineer – Interconnection Studies](https://revamp-engineering-inc.breezy.hr/p/ae75fc38b733-associate-principal-electrical-engineer-interconnection-studies) | Revamp Engineering | United States, Canada | 12-16 |
-| **$185k–200k** | [Manager, Engineering (Football)](https://jobs.ashbyhq.com/teamworks/9102d31c-bdbe-4716-9f4c-e847306db3a6) | Teamworks | United States | 12-16 |
 | **$168k–187k** | [Associate Principal Electrical Engineer – BESS Design](https://revamp-engineering-inc.breezy.hr/p/5fa70c0ccce2-associate-principal-electrical-engineer-bess-design) | Revamp Engineering | United States, Canada | 12-16 |
 | **$147k–187k** | [Senior Electrical Engineer - Power System Studies](https://revamp-engineering-inc.breezy.hr/p/902940647620-senior-electrical-engineer-power-system-studies) | Revamp Engineering | United States, Canada | 12-16 |
 | **$160k–180k** | [Lead Adobe Experience Platform (AEP) Architect](https://job-boards.greenhouse.io/qualifieddigital/jobs/5512644008) | Qualified Digital | Country not stated | 12-16 |
@@ -177,7 +184,7 @@
 | **$84.1k–103k** | [Project Engineer I - EPC Services](https://revamp-engineering-inc.breezy.hr/p/852408ad4aff-project-engineer-i-epc-services) | Revamp Engineering | United States | 12-16 |
 | **$307k–400k** | [Director of Engineering, Excel/Plugins](https://job-boards.greenhouse.io/alphasense/jobs/8829741002) | AlphaSense | United States | 12-15 |
 | **$217k–304k** | [Staff Engineer, Ads Recommendations and Forecasting](https://job-boards.greenhouse.io/reddit/jobs/8486463) | Reddit | United States | 12-15 |
-| **$265k–300k** | [VP, Engineering](https://job-boards.greenhouse.io/mozilla/jobs/8487415) | Mozilla | United States | 12-15 |
+| **$265k–300k** | [VP, Engineering](https://job-boards.greenhouse.io/mozilla/jobs/8473186) | Mozilla | United States | 12-15 |
 | **$239k–299k** | [Senior Engineering Manager - Fraud](https://job-boards.greenhouse.io/mercury/jobs/6293627004) | Mercury | United States, Canada | 12-15 |
 | **$240k–290k** | [VP of Engineering](https://jobs.ashbyhq.com/Coalesce/a0508a2f-ff99-437b-a872-490c78b77e22) | Coalesce | United States | 12-15 |
 | **$94.4k–266k** | [Principal Solutions Architect, CX Advisory](https://job-boards.greenhouse.io/neuraflash/jobs/6285274004) | NeuraFlash, Part of Accenture | United States | 12-15 |
@@ -199,7 +206,7 @@
 | **$120k–140k** | [Solution Architect](https://job-boards.greenhouse.io/stratainformationgroup/jobs/5325099007) | Strata Information Group | Country not stated | 12-15 |
 | **$90k–130k** | [Electrical Engineer](https://job-boards.greenhouse.io/millerremick/jobs/4552829009) | Miller-Remick | United States | 12-15 |
 | **€6,500–8,500/month** | [GERMAN SPEAKING SOLUTION ARCHITECT](https://litit.recruitee.com/o/german-speaking-solution-architect) | LITIT | Country not stated | 12-15 |
-| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Country not stated | 12-15 |
+| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Netherlands +2 | 12-15 |
 | **$66k–100k** | [Metabase - Success Engineer](https://jobs.ashbyhq.com/Silver/994a94ea-0da7-4117-8612-de3548881559) | Silver.dev | Country not stated | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **C$30/hour** | [Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)](https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31) | Cohere | Canada | 12-15 |
@@ -249,8 +256,8 @@
 | **$137k–211k** | [Principal Wireless Systems Architect, Radio Frequency (RF) / Remote-Eligible or Relocation Assistance Provided](https://job-boards.greenhouse.io/axon/jobs/8232191003) | Axon | United States | 12-10 |
 | **$175k–200k** | [Principal Power Systems Studies Engineer](https://ins-engineering.com/careers?gh_jid=4546643009) | Intelligent NRG Solutions | United States | 12-10 |
 | **$130k–190k** | [Customer Value Architect](https://jobs.ashbyhq.com/neara/5113868b-73a1-42c3-9ec7-154bcf330251) | Neara | United States | 12-10 |
-| **$113k–171k** | [Senior Electrical Engineer, RF Schematic and Circuit Board Design / Remote-Eligible or Relocation Assistance Provided](https://job-boards.greenhouse.io/axon/jobs/8232211003) | Axon | United States | 12-10 |
-| **$113k–171k** | [Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) / Remote-Eligible or Relocation Assistance Provided](https://job-boards.greenhouse.io/axon/jobs/8232193003) | Axon | United States | 12-10 |
+| **$113k–171k** | [Senior Electrical Engineer, RF Schematic and Circuit Board Design / Remote-Eligible or Relocation Assistance Provided](https://job-boards.greenhouse.io/axon/jobs/8232214003) | Axon | United States | 12-10 |
+| **$113k–171k** | [Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) / Remote-Eligible or Relocation Assistance Provided](https://job-boards.greenhouse.io/axon/jobs/8232190003) | Axon | United States | 12-10 |
 | **$150k–170k** | [Kubernetes Platform Admin/Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5323385007) | M9 Solutions | Country not stated | 12-10 |
 | **$100k–120k** | [GTM Engineer](https://job-boards.greenhouse.io/enumerate/jobs/4546478009) | Enumerate | United States | 12-10 |
 | **$260k–290k** | [Senior Engineering Manager, Payor](https://job-boards.greenhouse.io/parachutehealth/jobs/5322209007) | Parachute Health | United States | 12-09 |
@@ -258,7 +265,6 @@
 | **$160k–275k** | [Design Verification Engineer - Top Level](https://jobs.ashbyhq.com/matx/8abaab55-daa7-49c6-af53-5856f033cd22) | MatX | Country not stated | 12-09 |
 | **$160k–275k** | [SoC Power Analysis & Optimization Engineer](https://jobs.ashbyhq.com/matx/d20501ae-c114-462f-8392-48a50ce4afc7) | MatX | Country not stated | 12-09 |
 | **$160k–275k** | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/10b3e231-d535-44af-8f43-9447ce5508c2) | MatX | Country not stated | 12-09 |
-| **$220k–260k** | [Engineering Manager, Cyber Range](https://jobs.ashbyhq.com/horizon3ai/ab21d220-e830-4309-9839-4a0aa361a9eb) | Horizon3 | United States | 12-09 |
 | **$180k–225k** | [Senior Network Engineer, Edge & Backbone](https://job-boards.greenhouse.io/lightningai/jobs/8230246003) | Lightning AI | Country not stated | 12-09 |
 | **$156k–210k** | [Manager, AI Ops & Platform Engineering](https://ensono.com/company/careers/jobs-board/?gh_jid=4761224005) | Ensono | India, United Kingdom, United States | 12-09 |
 | **$170k–210k** | [Senior Solutions Architect](https://job-boards.greenhouse.io/robotsandpencils/jobs/5507093008) | Robots and Pencils | United States | 12-09 |
@@ -305,7 +311,7 @@
 | **$105k–146k** | [Senior Quality Engineer](https://jobs.ashbyhq.com/gridunity/f6426d1e-dc65-499b-a03e-c04a6aaaca7d) | GridUnity | Country not stated | 12-07 |
 | **$115k–140k** | [Electrical Project Engineer - Data Centers](https://job-boards.greenhouse.io/olsson/jobs/5504254008) | Olsson | Country not stated | 12-07 |
 | **$81.7k–110k** | [Voice Operations Engineer](https://boards.eu.greenhouse.io/nice/jobs/5059551101?gh_jid=5059551101) | NICE | United States | 12-07 |
-| **$30–50/hour** | [Architect](https://apply.workable.com/j/6D5A333C52) | Prointegrate | United States | 12-07 |
+| **$30–50/hour** | [Architect](https://apply.workable.com/j/6D5A333C52) | Prointegrate | United States, United Kingdom, Canada +2 | 12-07 |
 | **€49.8k–62.2k** | [Senior Solutions Architect I, Pre-Sales](https://job-boards.greenhouse.io/planetlabs/jobs/8412633) | Planet | Italy | 12-07 |
 | **$260k–290k** | [Senior Engineering Manager, Clinical](https://job-boards.greenhouse.io/parachutehealth/jobs/5317811007) | Parachute Health | United States | 12-05 |
 | **$210k–250k** | [Senior Partner Architect, AWS](https://boards.greenhouse.io/neo4j/jobs/4734253006?gh_jid=4734253006) | Neo4j | United States | 12-05 |
@@ -315,7 +321,6 @@
 | **$192k–212k** | [Senior Electrical Design Engineer](https://job-boards.greenhouse.io/muonspace/jobs/5317052007) | Muon Space | Country not stated | 12-04 |
 | **$150k–207k** | [Lead Structures & Mechanisms Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518927009) | Voyager Technologies | United States | 12-04 |
 | **$158k–200k** | [Senior Mechanical Design Engineer – Liquid Cooling Systems](https://job-boards.greenhouse.io/armada/jobs/5501028008) | Armada | United States | 12-04 |
-| **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-04 |
 | **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Country not stated | 12-04 |
 | **C$89.3k–116k** | [IT Systems Engineer](https://jobs.ashbyhq.com/thumbtack/d76c08fc-b3c7-4243-8510-2bdbf15a69fa) | Thumbtack | Canada | 12-04 |
 | **$279k–391k** | [Senior Staff Engineer, Ads Formats, Catalogs and Safety](https://job-boards.greenhouse.io/reddit/jobs/8440092) | Reddit | United States | 12-03 |
@@ -327,7 +332,7 @@
 | **$168k–235k** | [Staff Cross Mission Systems Engineer](https://job-boards.greenhouse.io/muonspace/jobs/5316458007) | Muon Space | Country not stated | 12-03 |
 | **$190k–220k** | [Staff Engineer, Mobile](https://job-boards.greenhouse.io/healthie/jobs/4533088009) | Healthie | Country not stated | 12-03 |
 | **$155k–190k** | [QA Lead, AI Quality Engineering](https://urrly.breezy.hr/p/3a6b31a29673-qa-lead-ai-quality-engineering) | Urrly | United States | 12-03 |
-| **$135k–186k** | [Deployment Engineer](https://jobs.ashbyhq.com/harmonic-security-inc/12fff564-5ec2-458b-b2b5-ccf4f9d7eb80) | Harmonic Security | United States | 12-03 |
+| **$135k–186k** | [Deployment Engineer (Western US)](https://jobs.ashbyhq.com/harmonic-security-inc/12fff564-5ec2-458b-b2b5-ccf4f9d7eb80) | Harmonic Security | United States | 12-03 |
 | **$155k–175k** | [Sr. Solutions Architect](https://www.contentstack.com/company/careers/8222895003?gh_jid=8222895003) | Contentstack | United States | 12-03 |
 | **$130k–165k** | [Senior Agentic Engineer](https://job-boards.greenhouse.io/livefront/jobs/4532493009) | Livefront | United States | 12-03 |
 | **$201k–251k** | [Engineering Manager - Payroll](https://job-boards.greenhouse.io/mercury/jobs/6278482004) | Mercury | United States, Canada | 12-02 |
@@ -344,25 +349,16 @@
 | **C$122k–165k** | [Developer Marketing Manager, Campaigns & Ecosystem](https://jobs.dropbox.com/listing/8427990?gh_jid=8427990) | Dropbox | Canada | 12-02 |
 | **$95k–110k** | [Content Developer](https://job-boards.greenhouse.io/centralreach/jobs/4529473009) | CentralReach | United States | 12-02 |
 | **$71k–92k** | [Field Operations Engineer](https://jobs.ashbyhq.com/pano-ai/6ecea5e5-0630-4aec-81a6-b8edbf2c2b51) | Pano AI | United States | 12-02 |
-| **$60k–80k** | [Senior Quality Engineer](https://apply.workable.com/j/C9CA43609B) | LawnStarter | Brazil, United States, Colombia | 12-02 |
+| **$60k–80k** | [Senior Quality Engineer](https://apply.workable.com/j/C9CA43609B) | LawnStarter | Brazil, Mexico, Peru +2 | 12-02 |
 | **$260k–280k** | [Engineering Manager - Banking](https://jobs.ashbyhq.com/rain-technologies/f7bcb62b-3eb1-4743-9eb0-90a9824b1d43) | Rain Technologies | United States | 12-01 |
 | **$215k–269k** | [Director of Engineering - Platform & Integrations](https://job-boards.greenhouse.io/zenbusiness/jobs/5313344007) | ZenBusiness | Country not stated | 12-01 |
 | **$200k–250k** | [Lead, Security Architecture and Engineering (Remote)](https://boards.greenhouse.io/myriad360/jobs/8933925002?gh_jid=8933925002) | Myriad360 | United States | 12-01 |
 | **$190k–250k** | [Senior Solutions Architect (Infrastructure, Security & Compliance)](https://jobs.ashbyhq.com/tessera-labs/87c609f3-876d-4e01-8d9d-b8470cb0b670) | Tessera Labs | United States | 12-01 |
 | **$215k–230k** | [Engineering Manager - Government Cloud](https://job-boards.greenhouse.io/tines/jobs/6275425004) | Tines | United States | 12-01 |
-| **$170k–230k** | [Senior Engineering Manager](https://jobs.ashbyhq.com/Vetcove/6325f8a5-7d24-4f44-bf8e-e94e2c12af72) | Vetcove | Country not stated | 12-01 |
-| **$154k–215k** | [Systems Engineer – Project Engineer V](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4516549009) | Voyager Technologies | United States | 12-01 |
 | **$72–94/hour** | [Senior Transportation Engineer](https://apply.workable.com/j/8F71FCA6D1) | LaBella Associates | United States | 12-01 |
-| **$160k–190k** | [GRC Engineer](https://jobs.ashbyhq.com/trm-labs/16fba123-ff74-4fd0-b01d-2db1aa451fb7) | TRM Labs | United States | 12-01 |
 | **€130k–170k** | [Legal Engineer](https://jobs.ashbyhq.com/harvey/f24fbeae-1e82-4f3b-9754-a1645c8973b0) | Harvey | Italy | 12-01 |
 | **$40–70/hour** | [Simulation Engineer - 1099 Contract](https://jobs.ashbyhq.com/rocketsciencegg/22bc2181-4340-4cc0-88fc-1c4d42761a4a) | Rocket Science Group | United States | 12-01 |
 | **$120k–140k** | [SCADA and Controls Warranty Engineer](https://apply.workable.com/j/AC038CB75A) | Terabase Energy | United States | 12-01 |
 | **$95k–105k** | [Geospatial Engineer](https://job-boards.greenhouse.io/xpanner/jobs/4508799009) | Xpanner | United States | 12-01 |
 | **C$120k–150k** | [Legal Solutions Architect, Pre Sales](https://jobs.ashbyhq.com/spellbook.com/3ab656f3-6285-4871-8134-b0b40e929a55) | Spellbook | Canada | 12-01 |
 | **C$113k–134k** | [Marketing Automation Architect](https://jobs.lever.co/pointclickcare/06994a56-6fbe-4003-b47e-2669a8c57b2e) | PointClickCare | Country not stated | 12-01 |
-| **$217k–304k** | [Engineering Manager, Brand Safety & Verification](https://job-boards.greenhouse.io/reddit/jobs/8329520) | Reddit | United States | 11-30 |
-| **$203k–248k** | [Product Engineer III/Senior, Gateway](https://job-boards.greenhouse.io/ngrokinc/jobs/6262814004) | ngrok | United States | 11-30 |
-| **$136k–210k** | [Engineering Manager, Digital Payments](https://jobs.ashbyhq.com/overflow/cc7bcc83-3533-442f-8bf1-bf1559191bb6) | Overflow | Country not stated | 11-30 |
-| **$155k–200k** | [Partner Engineer](https://jobs.ashbyhq.com/check-technologies/43732109-29a3-426d-9a9e-376deb9ced2f) | Check | United States | 11-30 |
-| **$77k–109k** | [Field Product Launch Engineer](https://careers.duraline.com/jobs/8815357-field-product-launch-engineer) | Orbia | United States | 11-30 |
-| **€20–40/hour** | [IT Tutor – Software Engineering & Web Development](https://nachhilfeunterricht.teamtailor.com/jobs/8813574-it-tutor-software-engineering-web-development-20-40-hour) | Nachhilfeunterricht | Germany | 11-30 |
