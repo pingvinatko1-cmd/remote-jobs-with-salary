@@ -1,0 +1,26 @@
+name: Wrong or closed job
+description: A job is closed, not remote, or shows the wrong pay or country
+title: 'Wrong job: '
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the job
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - The job is closed
+        - It is not fully remote
+        - The pay is wrong
+        - The country is wrong
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (optional)
