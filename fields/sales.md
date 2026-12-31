@@ -933,7 +933,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$1,032–1,376/month** | [Inside Sales Specialist (Bilingual English/Spanish - B2B Sales) - LATAM](https://apply.workable.com/j/AFBFE89F94) | Valatam | Colombia, Venezuela, Nicaragua +3 | 12-07 |
 | **$110k–220k** | [Account Executive](https://voltify.breezy.hr/p/1c3ff4612e2f-account-executive) | Voltify | United States | 12-06 |
 | **$166k–208k** | [Sales Account Executive - Majors](https://job-boards.greenhouse.io/zscaler/jobs/5316686007) | Zscaler | United States | 12-06 |
-| **$140k–190k** | [Director of Business Development, Defense (DC Area Strongly Preferred)](https://viderity.recruitee.com/o/director-of-business-development-defense-dc-area-strongly-preferred) | Viderity | Country not stated | 12-06 |
+| **$140k–190k** | [Director of Business Development, Defense (DC Area Strongly Preferred)](https://viderity.recruitee.com/o/director-of-business-development-defense-dc-area-strongly-preferred) | Viderity | United States | 12-06 |
 | **$65k–70k** | [Remote Inside Sales Representative](https://apply.workable.com/j/6BB88EECF2) | Agent Integration | United States | 12-06 |
 | **£750–1,300/month** | [Business Development Lead - Commercial Prospecting and Lead Generation](https://apply.workable.com/j/5551EE7997) | D2B | South Africa | 12-06 |
 | **$130k–165k** | [Partner Manager](https://jobs.lever.co/chownow/50a11cf2-ff29-473d-8d1b-1e1a094518a4) | ChowNow | United States | 12-05 |

@@ -275,7 +275,7 @@ Page 1 of 2, newest first: **1** · [2](other-2.md)
 | **$61k–73.5k** | [CLX Car Advocate, Appraiser](https://jobs.ashbyhq.com/Lemonade/8f753973-7472-47b5-bd90-92810f5d7a52) | Lemonade | United States | 12-22 |
 | **$26–31/hour** | [Part-Time Clean Transportation & Sustainability Associate](https://jobs.lever.co/CatalystMobility/a9b54c3b-5a88-4cef-ae39-66d3dc3217d1) | Catalyst Mobility | United States | 12-22 |
 | **€33k–48k** | [Analyst - Sales Support](https://jobs.lever.co/veeva/d2a7e2ce-9626-4e2d-98ba-a23ecd332653) | Veeva | Spain | 12-22 |
-| **£40k** | [Relationship Manager – Indirect Channel](https://apply.tritility.com/o/relationship-manager-indirect-channel) | Tritility | Country not stated | 12-22 |
+| **£40k** | [Relationship Manager – Indirect Channel](https://apply.tritility.com/o/relationship-manager-indirect-channel) | Tritility | United Kingdom | 12-22 |
 | **$359k–395k** | [Computer and Information Systems Manager](https://job-boards.greenhouse.io/tubitv/jobs/8507290) | Tubi | United States | 12-21 |
 | **$350k** | [Specialist Seller, Smart Trailers (Enterprise Select+)](https://www.samsara.com/company/careers/roles/8507532?gh_jid=8507532) | Samsara | United States | 12-21 |
 | **$90–155/hour** | [Mechanical Design Enginee- Aerospace CNC Parts](https://apply.workable.com/j/DFE935E751) | Prointegrate | United States, Mexico, Canada | 12-21 |
@@ -636,7 +636,7 @@ Page 1 of 2, newest first: **1** · [2](other-2.md)
 | **$80k–100k** | [Creator Community Manager, TikTok Shop & Trybe](https://apply.workable.com/j/762C29AFBA) | BugMD | United States | 12-16 |
 | **$25–45/hour** | [Remote Business Analyst, Excel and Forecasting (US) - Remote](https://apply.workable.com/j/9A4F5836B1) | Prointegrate | United States | 12-16 |
 | **C$102k–132k** | [Lead Pro Success Specialist, Pro Tools](https://jobs.ashbyhq.com/thumbtack/7ebd4c7e-45a8-4fd3-92cd-3d91c9e205ae) | Thumbtack | Canada | 12-16 |
-| **€4,711–7,115/month** | [Manager Wonen Gehandicaptenzorg - Wilp](https://werkenbij.zozijn.nl/o/manager-wonen-gehandicaptenzorg-wilp-1) | Zozijn | Country not stated | 12-16 |
+| **€4,711–7,115/month** | [Manager Wonen Gehandicaptenzorg - Wilp](https://werkenbij.zozijn.nl/o/manager-wonen-gehandicaptenzorg-wilp-1) | Zozijn | Netherlands | 12-16 |
 | **£38k–70k** | [Senior Cinematic Artist](https://apply.workable.com/j/2382CD65FC) | Lockwood Publishing | United Kingdom, Portugal | 12-16 |
 | **$75k–88k** | [FOIA Litigation and Appeals Analyst](https://apply.workable.com/j/B3B95E6333) | TechOp Solutions International | United States | 12-16 |
 | **$70k–88k** | [Privacy Analyst](https://apply.workable.com/j/3F7B8CB98C) | TechOp Solutions International | United States | 12-16 |

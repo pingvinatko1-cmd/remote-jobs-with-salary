@@ -1,6 +1,6 @@
 # Remote jobs: Engineering
 
-358 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+357 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -356,7 +356,6 @@
 | **$190k–250k** | [Senior Solutions Architect (Infrastructure, Security & Compliance)](https://jobs.ashbyhq.com/tessera-labs/87c609f3-876d-4e01-8d9d-b8470cb0b670) | Tessera Labs | United States | 12-01 |
 | **$215k–230k** | [Engineering Manager - Government Cloud](https://job-boards.greenhouse.io/tines/jobs/6275425004) | Tines | United States | 12-01 |
 | **$72–94/hour** | [Senior Transportation Engineer](https://apply.workable.com/j/8F71FCA6D1) | LaBella Associates | United States | 12-01 |
-| **€130k–170k** | [Legal Engineer](https://jobs.ashbyhq.com/harvey/f24fbeae-1e82-4f3b-9754-a1645c8973b0) | Harvey | Italy | 12-01 |
 | **$40–70/hour** | [Simulation Engineer - 1099 Contract](https://jobs.ashbyhq.com/rocketsciencegg/22bc2181-4340-4cc0-88fc-1c4d42761a4a) | Rocket Science Group | United States | 12-01 |
 | **$120k–140k** | [SCADA and Controls Warranty Engineer](https://apply.workable.com/j/AC038CB75A) | Terabase Energy | United States | 12-01 |
 | **$95k–105k** | [Geospatial Engineer](https://job-boards.greenhouse.io/xpanner/jobs/4508799009) | Xpanner | United States | 12-01 |

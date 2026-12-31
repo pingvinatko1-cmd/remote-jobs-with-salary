@@ -64,7 +64,7 @@
 | **$40–60/hour** | [Physical Therapist - Clinical AI Evaluation / U.S. Remote](https://apply.workable.com/j/9B45F44F5A) | Volga Partners | United States | 12-22 |
 | **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Spain, Croatia, Poland +26 | 12-22 |
 | **$84.3k–105k** | [Database Analyst, Data Operations (SQL Server)](https://jobs.lever.co/pointclickcare/e4bde500-bef3-4e53-a52e-f4caf5e1b754) | PointClickCare | United States | 12-22 |
-| **£60k–80k** | [Full Stack AI Developer](https://apply.tritility.com/o/full-stack-ai-developer) | Tritility | Country not stated | 12-22 |
+| **£60k–80k** | [Full Stack AI Developer](https://apply.tritility.com/o/full-stack-ai-developer) | Tritility | United Kingdom | 12-22 |
 | **$10–14/hour** | [Slovenian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/6F7FBEF1F7) | Volga Partners | Slovenia, Hungary, Austria +3 | 12-22 |
 | **$9–13/hour** | [Estonian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/BBAF308275) | Volga Partners | Estonia, Latvia, Slovenia +3 | 12-22 |
 | **$9–13/hour** | [Lithuanian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/7EC3C662D9) | Volga Partners | Lithuania, Latvia, Poland +3 | 12-22 |

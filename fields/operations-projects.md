@@ -222,7 +222,7 @@
 | **$164k–205k** | [Senior Manager, Commercial Supply Chain, Artwork](https://www.revmed.com/careers-list/?gh_jid=8234533003) | Revolution Medicines | United States | 12-14 |
 | **$155k–190k** | [Senior Manager, Credit Strategy - RV & Marine](https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8234210003) | Octane | Country not stated | 12-14 |
 | **$160k–178k** | [Senior Manager Commercial Operations](https://job-boards.greenhouse.io/elitetechnology/jobs/5495907008) | Elite Technology | United States | 12-14 |
-| **$150k–175k** | [IT Solutions Operations Director](https://vertage.recruitee.com/o/it-solutions-operations-director) | Vertage | Country not stated | 12-14 |
+| **$150k–175k** | [IT Solutions Operations Director](https://vertage.recruitee.com/o/it-solutions-operations-director) | Vertage | United States | 12-14 |
 | **$128k–173k** | [Operations and AI Enablement Manager, Remote](https://jobs.lever.co/aledade/c9b1675e-7c94-4dcc-bf7d-b639c280bae5) | Aledade | United States | 12-14 |
 | **$119k–155k** | [Enterprise Quality Program Manager (Remote)](https://job-boards.greenhouse.io/atwellgroup/jobs/5324491007) | Atwell | Country not stated | 12-14 |
 | **$130k–150k** | [Project Manager](https://jobs.ashbyhq.com/lumin-digital/54d216d9-c7b4-4ac9-bc70-ce2c04be20e4) | Lumin Digital | United States | 12-14 |

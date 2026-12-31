@@ -468,7 +468,7 @@
 | **$136k–160k** | [Senior Software Engineer](https://job-boards.greenhouse.io/merceradvisors/jobs/5501709008) | Mercer Advisors | United States | 12-07 |
 | **$95k–145k** | [Security Engineer](https://jobs.lever.co/veeva/1716a82a-2aed-4473-8bc1-76fd683cd8b3) | Veeva | United States | 12-07 |
 | **$112k–137k** | [Senior Software Engineer, Platform Core Services](https://apply.workable.com/j/E29DF30664) | Canopy | United States | 12-07 |
-| **$115k–119k** | [IAM Developer](https://viderity.recruitee.com/o/iam-developer-1) | Viderity | Country not stated | 12-07 |
+| **$115k–119k** | [IAM Developer](https://viderity.recruitee.com/o/iam-developer-1) | Viderity | United States | 12-07 |
 | **$105k–115k** | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | United States | 12-07 |
 | **$95k–107k** | [Software Engineering Project Manager II (Remote)](https://jobs.ashbyhq.com/inductive-automation-llc/41f10a78-0098-4dd2-8ba2-aedfa15255fb) | Inductive Automation | United States | 12-07 |
 | **C$101k–151k** | [Software Engineer I, Backend (Edge Traffic)](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | Affirm | Canada | 12-07 |
