@@ -1,12 +1,16 @@
 # Remote jobs open to people in: France
 
-81 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+94 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **£120k–175k** | [Ingénieur Solutions Avant-Vente](https://ontarget.recruitee.com/o/ingenieur-solutions-avant-vente) | OnTarget Communications | France | 12-30 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€210k–230k** | [Strategic Channel Manager / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6308200004) | Grafana Labs | France | 12-29 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
+| **€24.5k–28.3k** | [Auditeur Bio en production agricole et transformation agroalimentaire - DPTS 70-25-90-68 (H/F)](https://ecocert.recruitee.com/o/auditeur-bio-en-production-agricole-et-transformation-agroalimentaire-dpts-70-25-90-68-hf) | Ecocert | France | 12-29 |
+| **€24.5k–27.8k** | [Auditeur Bio en productions agricoles - DPTS 71-21 (H/F) CDD](https://ecocert.recruitee.com/o/auditeur-bio-en-productions-agricoles-dpts-71-21-hf-cdd) | Ecocert | France | 12-29 |
+| **€24.5k–27.8k** | [Auditeur Bio en productions agricoles - DPTS 51-02-08 (H/F) CDD](https://ecocert.recruitee.com/o/auditeur-bio-en-productions-agricoles-dpts-51-02-08-hf-cdd) | Ecocert | France | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **$60–120/hour** | [AI Trainer (Mathematics & Statistics)](https://apply.workable.com/j/270BABCB94) | Prointegrate | United States, Canada, United Kingdom +2 | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
@@ -15,6 +19,8 @@
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
 | **€67.5k–94k** | [Solutions Architect](https://job-boards.greenhouse.io/algolia/jobs/6279733004) | Algolia | France | 12-23 |
+| **€60k–75k** | [Data Privacy Compliance Specialist](https://deephealth.recruitee.com/o/data-privacy-compliance-specialist) | DeepHealth | Netherlands, Spain, France | 12-23 |
+| **€23k–24k** | [Technicien de laboratoire H/F](https://carriere.groupe-scael.com/o/technicien-de-laboratoire-hf) | SCAEL | France | 12-23 |
 | **€80k–160k** | [Software Engineer, Full-Stack](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc) | Joko | France, Spain | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€127k–150k** | [Senior Solutions Engineer / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004) | Grafana Labs | France | 12-21 |
@@ -22,6 +28,7 @@
 | **$58–66/hour** | [MSR Project - French (France) Quality Control](https://jobs.lever.co/weloglobal/aac37c7b-107d-453f-8d1a-e94c2035771b) | Welo Global | France | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€50k–75k** | [Partnerships Manager, France](https://jobs.ashbyhq.com/substack/46137788-a255-4dec-b32a-733a62ad8224) | Substack | France | 12-21 |
+| **$55k–75k** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager) | MailerLite | Armenia, Austria, Spain +26 | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -33,6 +40,7 @@
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
+| **€55k–62k** | [Responsable secteur Négoces AURA H/F](https://recrutement.groupesiat.fr/o/responsable-secteur-negoces-aura-hf) | GROUPE SIAT | France | 12-17 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **€108k–130k** | [Observability Architect / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6295332004) | Grafana Labs | France | 12-16 |
@@ -64,7 +72,9 @@
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **€163k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6288718004) | Algolia | France | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
+| **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
+| **€40k–55k** | [Cloud & Platform Engineer confirmé (H/F)](https://kaliop.recruitee.com/o/cloud-platform-engineer-confirme-hf) | SAS KALIOP FRANCE | France | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€41.2k–79.8k** | [IT Operations Manager](https://jobs.ashbyhq.com/joko/c8972718-da32-4808-8202-95b9c1d80ee9) | Joko | France, Spain | 12-08 |
@@ -73,11 +83,14 @@
 | **$14–15/hour** | [AI Language Specialist / French L2 Expertise](https://apply.workable.com/j/3EABD87935) | Volga Partners | France | 12-08 |
 | **$500–850/month** | [Senior Google Ads Media Buyer (Ecommerce)](https://apply.workable.com/j/31C650A7F8) | Yoru Marketing | Portugal, Australia, France | 12-06 |
 | **$190k–265k** | [Principal Product Manager - ClickStack](https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831) | ClickHouse | United States, Canada, France +3 | 12-05 |
+| **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
+| **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Lithuania, Spain, Serbia +16 | 12-04 |
 | **€63k–95k** | [Business Consultant - Life Sciences Quality](https://jobs.lever.co/veeva/2e597340-e2d9-453a-bab9-fdc6f6ec6632) | Veeva | France | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
+| **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
 | **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |

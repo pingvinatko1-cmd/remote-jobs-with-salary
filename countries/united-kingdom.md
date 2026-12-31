@@ -1,6 +1,6 @@
 # Remote jobs open to people in: United Kingdom
 
-207 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+210 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@
 | **£31.2k–35.8k** | [Community Coordinator - Engagement (Scotland Code Club)](https://apply.workable.com/j/DB15470DCD) | Raspberry Pi Foundation | United Kingdom | 12-23 |
 | **$60–120/hour** | [Corporate Finance & Financial Modeling Expert](https://apply.workable.com/j/377B6F61F6) | Prointegrate | United States, Canada, United Kingdom | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
+| **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Spain, Croatia, Poland +26 | 12-22 |
 | **$195k–255k** | [VP of Communications](https://jobs.ashbyhq.com/trm-labs/990968db-cc8d-4658-b0cd-1c4387953c97) | TRM Labs | United States, United Kingdom | 12-21 |
 | **£158k–198k** | [Commercial New Business Account Executive (EMEA)](https://job-boards.greenhouse.io/tailscale/jobs/4766233005) | Tailscale | United Kingdom | 12-21 |
 | **$60–120/hour** | [Astrophysics Experts - Remote](https://apply.workable.com/j/ADDC74695F) | Prointegrate | United States, United Kingdom, Canada +1 | 12-21 |
@@ -98,7 +99,7 @@
 | **£42k–45k** | [Senior Fraud Handler // UK](https://jobs.ashbyhq.com/claimsorted/cc644bd0-0bc7-4507-a092-4976371c572b) | ClaimSorted | United Kingdom | 12-16 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
 | **£120k–168k** | [Senior Manager, Programs - Global Expansion and New Initiatives](https://job-boards.greenhouse.io/affirm/jobs/8235893003) | Affirm | United Kingdom | 12-15 |
-| **$72–102/hour** | [Licensed Mental Health Therapist](https://jobs.ashbyhq.com/Sondermind/858d556c-ded0-4757-bc13-f935038758cb) | SonderMind | United Kingdom | 12-15 |
+| **$72–102/hour** | [Licensed Mental Health Therapist](https://jobs.ashbyhq.com/Sondermind/858d556c-ded0-4757-bc13-f935038758cb) | SonderMind | United States, United Kingdom | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
 | **£124k–145k** | [Senior Solutions Engineer / UK / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004) | Grafana Labs | United Kingdom | 12-15 |
 | **£60k–95k** | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | August | United Kingdom | 12-15 |
@@ -158,6 +159,7 @@
 | **$9,000–10.5k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/cff3940f-9c8e-4b91-8d90-dc2c3711f2e2) | Wing Assistant | United Kingdom | 12-09 |
 | **$9,000–10.5k/month** | [Strategic Initiatives Lead – Office of the CEO](https://jobs.lever.co/getwingapp/7b114b87-a8d4-4ccd-9301-ea3b3e9d9f97) | Wing Assistant | United Kingdom | 12-09 |
 | **$9,000–10.5k/month** | [Strategy & Operations Lead](https://jobs.lever.co/getwingapp/53d75929-bfa4-4844-8f46-224e1d4c0ce9) | Wing Assistant | United Kingdom | 12-09 |
+| **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
 | **£65k–80k** | [Sales Manager (Motor Dealers)](https://job-boards.greenhouse.io/tandemmoneylimited/jobs/8975794002) | Tandem Bank | United Kingdom | 12-09 |
 | **€60k–90k** | [Senior Product Engineer (GCP)](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a) | LocalStack | Spain, Poland, Portugal +1 | 12-09 |
 | **$75k–83k** | [Publishing Operations Analyst](https://job-boards.eu.greenhouse.io/plos/jobs/5059211101) | Public Library of Science | United Kingdom, United States | 12-09 |
@@ -211,3 +213,4 @@
 | **£107k–164k** | [Solutions Attorney](https://jobs.ashbyhq.com/gc-ai/d570ed8f-f31f-4259-9f82-3289f3e973c8) | GC AI | United Kingdom | 12-01 |
 | **£70k–95k** | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437) | Griffin | United Kingdom | 12-01 |
 | **$55k–60k** | [Content Marketing Specialist](https://jobs.ashbyhq.com/peek/38bb2a2e-b511-4db4-a7c8-1eebe42e2e03) | Peek | United Kingdom | 12-01 |
+| **£26.5k–30k** | [Marketing Coordinator](https://jobs.ashbyhq.com/pmmalliance/16fdf251-9bde-436d-b1af-c7719368d1f2) | Product Marketing Alliance | United Kingdom | 12-01 |

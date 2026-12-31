@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Argentina
 
-72 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+76 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
+| **$66k–100k** | [Metabase - Success Engineer](https://jobs.ashbyhq.com/Silver/994a94ea-0da7-4117-8612-de3548881559) | Silver.dev | Argentina | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Brazilian Portuguese](https://apply.workable.com/j/B91BA44145) | Volga Partners | Brazil, Mexico, Argentina +1 | 12-15 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
@@ -62,6 +63,8 @@
 | **$9–12/hour** | [Remote Project Coordinator (Dispatch & Client Coordination)](https://vert-environmental.breezy.hr/p/92ba13506a68-remote-project-coordinator-dispatch-client-coordination) | Vert Environmental | Colombia, South Africa, Philippines +1 | 12-14 |
 | **$75k–90k** | [DTC Lead Video Editor (LATAM)](https://elavate.teamtailor.com/jobs/8875514-dtc-lead-video-editor-latam) | Elavate | Argentina | 12-12 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
+| **$50k–72k** | [Fuse - Forward Deployed Engineer, Business Optimization](https://jobs.ashbyhq.com/Silver/99a049fe-6640-43ff-a1e8-e0e6bcfab8c0) | Silver.dev | Argentina | 12-11 |
+| **$50k–72k** | [Fuse - AI Engineer, People Operations](https://jobs.ashbyhq.com/Silver/b1a799ad-cc54-465d-9497-9a7f6e5748f5) | Silver.dev | Argentina | 12-11 |
 | **$25–30/hour** | [Applied Products - MBA Internship (Spring)](https://jobs.ashbyhq.com/aleph/d96b656a-8c15-480c-8941-ba53b80b0c32) | Aleph | Americas | 12-11 |
 | **$92k–220k** | [Applied Products Lead](https://jobs.ashbyhq.com/aleph/c133f864-e6af-4b50-bd12-6d151d65b4b0) | Aleph | Americas | 12-10 |
 | **$60k–75k** | [Stardex - Full Stack Engineer](https://jobs.ashbyhq.com/Silver/e2d9bb8d-6581-4ff3-b76a-be6776605b43) | Silver.dev | Argentina | 12-10 |
@@ -69,6 +72,7 @@
 | **BRL 230k–270k** | [Senior Corporate Governance Specialist, Americas](https://jobs.ashbyhq.com/oyster/cba540f6-860c-428d-b52b-e3d3aef7ce8d) | Oyster | Colombia, Costa Rica, Chile +4 | 12-10 |
 | **$7/hour** | [Bellatrix: Korean Spanish (MX) Lyric Translation Reviewer](https://jobs.lever.co/weloglobal/2021660b-6186-4cc5-b7f4-9a2bc9e33ebc) | Welo Global | Argentina, Mexico | 12-09 |
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
+| **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
 | **$30k–54k** | [Demand Planning, Logistics & Compliance Manager - LATAM](https://apply.workable.com/j/874C91759D) | Super Speciosa | Colombia, Argentina | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |

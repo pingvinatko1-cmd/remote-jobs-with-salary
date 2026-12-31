@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Brazil
 
-82 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+84 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
+| **BRL 11.5k/month** | [Pessoa Desenvolvedora Mobile Sr (Flutter)](https://careers.nuuvem.com/o/pessoa-desenvolvedora-mobile-sr-flutter) | Nuuvem | Brazil | 12-16 |
 | **$200k–230k** | [Lead Product Manager, Private Markets Accounting](https://jobs.ashbyhq.com/junipersquare/702f4f65-e444-4d4a-a378-38ed9da4f822) | Juniper Square | Americas, United States, Canada | 12-15 |
 | **$80k–105k** | [Lead Data Scientist, Applied ML](https://apply.workable.com/j/4FD2AC1C50) | LawnStarter | Mexico, Colombia, Peru +2 | 12-15 |
 | **BRL 481k–574k** | [Product Solutions Engineer](https://jobs.ashbyhq.com/oscilar/9e122580-3e16-4e08-b080-2c6f8fab210f) | Oscilar | Brazil | 12-15 |
@@ -75,6 +76,7 @@
 | **$7–9/hour** | [AI Language Specialist / Portuguese L2 Expertise](https://apply.workable.com/j/9CAE18869B) | Volga Partners | Portugal, Spain, Brazil | 12-08 |
 | **BRL 1036k–1400k** | [Strategic Account Director - São Paulo](https://jobs.ashbyhq.com/decagon/3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e) | Decagon | Brazil | 12-07 |
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
+| **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
 | **$49k–64.5k** | [Business Development Representative](https://jobs.ashbyhq.com/oscilar/a65a38cb-e9d0-46d5-8dcd-2d94f8291a5a) | Oscilar | Brazil | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |

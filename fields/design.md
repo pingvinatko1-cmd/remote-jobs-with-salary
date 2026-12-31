@@ -1,21 +1,21 @@
 # Remote jobs: Design
 
-92 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+91 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$155k–170k** | [UX/UI Designer (U.S. Only)](https://jobs.ashbyhq.com/advanced-systems-group/adc7377e-eedb-4486-b471-501bcdaa778e) | Advanced Systems Group | United States | 12-30 |
 | **$75k–85k** | [UI/UX Designer (Remote Opportunity)](https://mind-computing.breezy.hr/p/92ee93361fbb-ui-ux-designer-remote-opportunity) | Mind Computing | United States | 12-30 |
-| **$140k–160k** | [Design Director](https://job-boards.greenhouse.io/comfrt/jobs/4571713009) | Comfrt | Country not stated | 12-29 |
+| **$140k–160k** | [Design Director](https://job-boards.greenhouse.io/comfrt/jobs/4571713009) | Comfrt | United States | 12-29 |
 | **$1,000–1,200/month** | [1219 - E-commerce Graphic Designer](https://careers.gofasti.com/job-application/6306856004?gh_jid=6306856004) | GoFasti | Country not stated | 12-28 |
 | **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
-| **$105k–145k** | [Senior Designer – Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568791009) | Comfrt | Country not stated | 12-24 |
-| **$90k–130k** | [Apparel Technical Designer - Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568787009) | Comfrt | Country not stated | 12-24 |
-| **$212k–265k** | [Staff Product Designer, Design Systems](https://jobs.ashbyhq.com/headway/3e71f549-4318-48ff-9be6-57ffc5f3aece) | Headway | Country not stated | 12-23 |
-| **$212k–265k** | [Staff Product Designer, Care Partnerships](https://jobs.ashbyhq.com/headway/cac935f2-d86c-4d9b-ac62-e16e127dd2fe) | Headway | Country not stated | 12-23 |
-| **$180k–225k** | [Senior Product Designer, Patient Growth](https://jobs.ashbyhq.com/headway/946817b1-b706-4a02-9ead-973435789d70) | Headway | Country not stated | 12-23 |
+| **$105k–145k** | [Senior Designer – Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568791009) | Comfrt | United States | 12-24 |
+| **$90k–130k** | [Apparel Technical Designer - Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568787009) | Comfrt | United States | 12-24 |
+| **$212k–265k** | [Staff Product Designer, Design Systems](https://jobs.ashbyhq.com/headway/3e71f549-4318-48ff-9be6-57ffc5f3aece) | Headway | United States | 12-23 |
+| **$212k–265k** | [Staff Product Designer, Care Partnerships](https://jobs.ashbyhq.com/headway/cac935f2-d86c-4d9b-ac62-e16e127dd2fe) | Headway | United States | 12-23 |
+| **$180k–225k** | [Senior Product Designer, Patient Growth](https://jobs.ashbyhq.com/headway/946817b1-b706-4a02-9ead-973435789d70) | Headway | United States | 12-23 |
 | **$170k–220k** | [Product Designer (Growth)](https://jobs.ashbyhq.com/vizcom/e791c4c5-9111-417a-8a98-9e1694470d0e) | Vizcom | United States | 12-23 |
-| **$136k–176k** | [Brand Designer](https://job-boards.greenhouse.io/roo/jobs/5519562008) | Roo | Country not stated | 12-23 |
+| **$136k–176k** | [Brand Designer](https://job-boards.greenhouse.io/roo/jobs/5519562008) | Roo | United States | 12-23 |
 | **$90k–140k** | [Senior Rail Signal Designer](https://job-boards.greenhouse.io/olsson/jobs/5519653008) | Olsson | Country not stated | 12-23 |
 | **$14.4k–18k** | [Graphic Designer](https://apply.workable.com/j/35BE9E4282) | Vertu Agent | Colombia, Argentina, Mexico +3 | 12-23 |
 | **PHP 50k–75k/month** | [Packaging Graphic Designer](https://jobs.ashbyhq.com/multiplymii/c34e6398-8e60-4677-9fdb-b47c8f670d82) | MultiplyMii | Philippines | 12-23 |
@@ -32,13 +32,13 @@
 | **$138k–160k** | [Director, Visual Design - Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500581) | DEPT® | United States | 12-18 |
 | **$120k–148k** | [Associate Director, Visual Design B2B- Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500635) | DEPT® | United States | 12-18 |
 | **$96k–128k** | [Principal, Visual Design](https://job-boards.greenhouse.io/dept/jobs/8500658) | DEPT® | United States | 12-18 |
-| **$80k–90k** | [Senior Project Manager at Social Impact-Focused Design Agency](https://radishlab.recruitee.com/o/senior-project-manager) | Radish Lab | Country not stated | 12-18 |
-| **$80k–90k** | [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://radishlab.recruitee.com/o/senior-ui-ux-designer) | Radish Lab | Country not stated | 12-18 |
+| **$80k–90k** | [Senior Project Manager at Social Impact-Focused Design Agency](https://radishlab.recruitee.com/o/senior-project-manager) | Radish Lab | United States | 12-18 |
+| **$80k–90k** | [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://radishlab.recruitee.com/o/senior-ui-ux-designer) | Radish Lab | United States | 12-18 |
 | **$180k–220k** | [Staff Product Designer](https://jobs.ashbyhq.com/apollo-graphql/51e65fff-f254-4423-b9b4-bd1da4eade7b) | Apollo GraphQL | United States, Canada | 12-17 |
 | **$95k–185k** | [Senior Brand Designer](https://job-boards.greenhouse.io/databento/jobs/8497207) | Databento | United States | 12-17 |
 | **$120k–155k** | [UX Researcher and Designer Verifiable Credentials](https://apply.workable.com/j/EE9BF4DBD1) | Flexion | United States | 12-17 |
 | **C$73.6k–92k** | [Graphic & Motion Designer, Growth](https://jobs.ashbyhq.com/wealthsimple/d7faccd9-76a6-4b22-85c0-bb5d522fd7f2) | Wealthsimple Technologies | Canada | 12-17 |
-| **$220k–280k** | [Principal Product Designer (TS/SCI required)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4736898006) | STR | Country not stated | 12-16 |
+| **$220k–280k** | [Principal Product Designer (TS/SCI required)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4736898006) | STR | United States | 12-16 |
 | **$189k–236k** | [Product Design Manager: Networking & Console](https://job-boards.greenhouse.io/tailscale/jobs/4765258005) | Tailscale | United States | 12-16 |
 | **$139k–235k** | [Senior UX Designer, Marketing](https://job-boards.greenhouse.io/gitlab/jobs/8987667002) | GitLab | Canada, United States | 12-16 |
 | **C$253k–316k** | [Product Design Manager: Networking & Console](https://job-boards.greenhouse.io/tailscale/jobs/4765249005) | Tailscale | Canada | 12-16 |
@@ -56,8 +56,8 @@
 | **C$40k–60k** | [Design Specialist](https://apply.workable.com/j/0388BAD513) | Foundation | Canada, Spain, Poland +1 | 12-15 |
 | **$135k–144k** | [Lead Combat Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4764428005) | Crystal Dynamics | United States | 12-14 |
 | **$135k–144k** | [Lead Narrative Designer](https://job-boards.greenhouse.io/crystaldynamics/jobs/4763350005) | Crystal Dynamics | United States | 12-14 |
-| **PLN 60–80/hour** | [UX/UI Designer (Senior)](https://digitalforms.recruitee.com/o/uxui-designer-senior) | Digital Forms | Country not stated | 12-14 |
-| **PLN 50–70/hour** | [UX/UI Designer (Mid)](https://digitalforms.recruitee.com/o/uxui-designer-mid) | Digital Forms | Country not stated | 12-14 |
+| **PLN 60–80/hour** | [UX/UI Designer (Senior)](https://digitalforms.recruitee.com/o/uxui-designer-senior) | Digital Forms | Poland | 12-14 |
+| **PLN 50–70/hour** | [UX/UI Designer (Mid)](https://digitalforms.recruitee.com/o/uxui-designer-mid) | Digital Forms | Poland | 12-14 |
 | **$147k–259k** | [Staff Designer, Consumer Channel Growth](https://job-boards.greenhouse.io/ethoslife/jobs/8967923002) | Ethos Life | United States | 12-11 |
 | **$189k–236k** | [Senior Product Designer - Personal Banking](https://job-boards.greenhouse.io/mercury/jobs/6273729004) | Mercury | United States, Canada | 12-11 |
 | **$190k–210k** | [Senior Product Designer](https://job-boards.greenhouse.io/cortex/jobs/5509332008) | Cortex | Country not stated | 12-11 |
@@ -78,7 +78,7 @@
 | **$236k–319k** | [Director of Product Design](https://jobs.dropbox.com/listing/8417461?gh_jid=8417461) | Dropbox | United States | 12-08 |
 | **$189k–236k** | [Senior Product Designer - Invoicing](https://job-boards.greenhouse.io/mercury/jobs/6283895004) | Mercury | United States, Canada | 12-08 |
 | **$170k–210k** | [Senior Product Designer](https://job-boards.greenhouse.io/acuitymd/jobs/6284326004) | AcuityMD | United States | 12-08 |
-| **$50–100/hour** | [Web Designer (Contract)](https://jobs.ashbyhq.com/comfy-org/389afe05-610b-49cf-a1ee-39340bce666b) | Comfy | Country not stated | 12-08 |
+| **$50–100/hour** | [Web Designer (Contract)](https://jobs.ashbyhq.com/comfy-org/389afe05-610b-49cf-a1ee-39340bce666b) | Comfy | United States | 12-08 |
 | **C$217k–293k** | [Director of Product Design](https://jobs.dropbox.com/listing/8417464?gh_jid=8417464) | Dropbox | Canada | 12-08 |
 | **$130k–200k** | [Senior Product Designer](https://boards.greenhouse.io/opensesame/jobs/8465124?gh_jid=8465124) | OpenSesame | Country not stated | 12-08 |
 | **$195k–255k** | [Staff Product Designer, Loyalty Buyer Protection](https://job-boards.greenhouse.io/affirm/jobs/8215882003) | Affirm | United States | 12-07 |
@@ -92,7 +92,6 @@
 | **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Philippines | 12-02 |
 | **$140k–170k** | [Sr. Product Designer](https://jobs.ashbyhq.com/hims-and-hers/0e7f0c30-be49-485c-8fd2-6cbb115c5e98) | Hims & Hers | United States | 12-01 |
 | **$140k–170k** | [21GRAMS- New Business Design Director](https://job-boards.greenhouse.io/realchemistry/jobs/5492574008) | Real Chemistry | United States | 12-01 |
-| **$35–75/hour** | [AI Tutor, Design - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8946340002) | SpaceX | United States | 12-01 |
 | **$108k–131k** | [Staff Product Designer (UI/UX)](https://black-airplane.breezy.hr/p/8f03edad2d6a-staff-product-designer-ui-ux) | Black Airplane | United States | 12-01 |
 | **$91.4k–124k** | [Senior Brand Designer](https://job-boards.greenhouse.io/boulevard/jobs/4731995006) | Boulevard | United States | 12-01 |
 | **$75k–110k** | [Instructional Designer](https://apply.workable.com/j/3ABE491C84) | Sand Cherry Associates | United States | 12-01 |

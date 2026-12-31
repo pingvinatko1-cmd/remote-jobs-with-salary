@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Philippines
 
-89 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+91 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@
 | **$800–900/month** | [Credentialing Coordinator](https://jobs.ashbyhq.com/finni-health/f71027a9-f1d3-466c-a8b4-d56ef5201d25) | Finni Health | Philippines | 12-23 |
 | **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
+| **$55k–75k** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager) | MailerLite | Armenia, Austria, Spain +26 | 12-21 |
 | **PHP 1619k–1981k** | [Instructional Designer, Customer Education & Enablement (Manila)](https://jobs.ashbyhq.com/creatoriq/cfcf57fb-08a0-4c43-9a5c-c180730b5c6d) | CreatorIQ | Philippines | 12-21 |
 | **PHP 80k–90k/month** | [Payroll & Account Payable Specialist](https://jobs.ashbyhq.com/multiplymii/a4910d53-b44c-4bf1-89a5-6db636718fbc) | MultiplyMii | Philippines | 12-21 |
 | **$5–7/hour** | [Digital Ad Quality Analyst (AI-Assisted QC) / Philippines based, Remote](https://job-boards.greenhouse.io/tubescience52/jobs/5333708007) | TubeScience | Philippines | 12-21 |
@@ -86,6 +87,7 @@
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Philippines | 12-02 |
 | **A$3,000–3,300/month** | [Senior Credit and Mortgage Specialist (AU)](https://runremote-1694559579.teamtailor.com/jobs/8823697-senior-credit-and-mortgage-specialist-au) | RunRemote | Philippines | 12-02 |
+| **$6–6.5/hour** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-8) | LVH Global | Philippines | 12-02 |
 | **PHP 55k–65k/month** | [AI Technical Support Specialist](https://jobs.ashbyhq.com/multiplymii/b36ed59f-8fa8-455d-a40c-af720b27c75d) | MultiplyMii | Philippines | 12-02 |
 | **PHP 40k–46k/month** | [Part-Time Video Editor](https://jobs.ashbyhq.com/multiplymii/c7b83875-430c-4e82-a773-de1368460baa) | MultiplyMii | Philippines | 12-02 |
 | **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |

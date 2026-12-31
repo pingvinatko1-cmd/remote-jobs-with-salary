@@ -1,12 +1,19 @@
 # Remote jobs open to people in: Germany
 
-110 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+130 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€96k–120k** | [Regional Sales Director - Public Sector](https://jobs.ashbyhq.com/illumio/d5d63037-c279-40c3-9053-9fa84110f07a) | Illumio | Germany | 12-29 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
+| **€2,500–6,000/month** | [Opener im Vertrieb (m/w/d), 100% Remote](https://powerprozesse.recruitee.com/o/opener-im-vertrieb-mwd-100-remote-3) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Sales Development Representative (m/w/d)](https://powerprozesse.recruitee.com/o/sales-development-representative-mwd-4) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Setter/in im Vertrieb (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/setterin-im-vertrieb-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Vertriebsassistenz (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/vertriebsassistenz-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/vertriebsmitarbeiterin-im-innendienst-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€4,000/month** | [🇩🇪 IT-Systemadministrator (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/it-systemadministrator-mwd-100-remote-2) | Powerprozesse | Germany | 12-29 |
+| **€4,000/month** | [🇩🇪 System Engineer (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/system-engineer-mwd-100-remote-2) | Powerprozesse | Germany | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **€65k–85k** | [Senior CRM & Lifecycle Manager](https://jobs.ashbyhq.com/cosuno/d20c292b-ec7e-4f3c-9b1e-5ba70b025472) | Cosuno | Germany | 12-28 |
 | **€75k–80k** | [Senior Product Solution Manager](https://apply.workable.com/j/87D375EBC0) | MotorK | Germany | 12-24 |
@@ -25,9 +32,12 @@
 | **€3,000–4,500/month** | [Client Success Manager Germany](https://jobs.floryn.com/o/client-success-manager-germany-mwd) | Floryn | Germany | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€70.6k–111k** | [Enterprise Account Executive – Banking (German Speaker)](https://job-boards.greenhouse.io/ncinoinc/jobs/4556034009) | nCino | Germany | 12-22 |
+| **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Spain, Croatia, Poland +26 | 12-22 |
+| **€3,500–3,600/month** | [Regionalleiter/ Manager Operations (m/w/d) Region Nord](https://qparkoperationsgermanygmbhcokg.recruitee.com/o/regionalleiter-manager-operations-mwd-region-nord) | Q-Park Operations Germany GmbH & Co.KG | Germany | 12-22 |
 | **$115k–165k** | [Senior Specialist, Events - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Cohere | Germany, United Kingdom, United States +1 | 12-21 |
 | **C$170k–200k** | [Staff Full Stack Engineer, Infrastructure](https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961) | AeroVect | Canada, Poland, Sweden +4 | 12-21 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
+| **€55k–75k** | [Senior Medizinprodukteberater/in (m/w/d) und zukünftige Teamleitung - Heidelberg und Umgebung](https://akanni.recruitee.com/o/senior-medizinprodukteberaterin-mwd-und-zukunftige-teamleitung-heidelberg-und-umgebung) | Akanni Healthcare | Germany | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
 | **£650–850/day** | [Interim Marketing Director (Maternity Cover) - 6 months](https://bitmovin.com/careers/8992970002?gh_jid=8992970002) | Bitmovin | Europe | 12-18 |
@@ -39,6 +49,7 @@
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/sharegateen/jobs/5326378007) | ShareGate | EMEA | 12-18 |
 | **£55k–65k** | [Account Manager, EMEA Channel - ShareGate](https://job-boards.greenhouse.io/workleap/jobs/5326374007) | Workleap | EMEA | 12-18 |
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
+| **€46k–61k** | [Partner Sales Manager - Nordbayern (m/w/d)](https://jobs.ashbyhq.com/egym/8000cb3b-27d3-451f-86d8-c31c0358a797) | EGYM | Germany | 12-18 |
 | **C$364k–520k** | [Director, Trust & Safety](https://jobs.ashbyhq.com/docker/b9b3a768-5162-4f96-8260-3dc0a8c71842) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **C$338k–483k** | [Principal Security Engineer](https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
@@ -67,6 +78,9 @@
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **€6,250–8,250/month** | [Compliance Officer Germany](https://jobs.floryn.com/o/compliance-officer-germany-mwd) | Floryn | Germany | 12-14 |
+| **€75k–90k** | [Senior Consultant SAP Real Estate (m/w/d)](https://solrecogmbh.recruitee.com/o/senior-consultant-sap-real-estate-mwd-54) | solreco | Germany | 12-14 |
+| **€75k–90k** | [IT Architekt SAP Real Estate (m/w/d)](https://solrecogmbh.recruitee.com/o/it-architekt-sap-real-estate-mwd-56) | solreco | Germany | 12-14 |
+| **€75k–90k** | [SAP Real Estate Expert (m/w/d)](https://solrecogmbh.recruitee.com/o/sap-real-estate-expert-mwd-26) | solreco | Germany | 12-14 |
 | **€20–40/hour** | [Anatomy Tutor · Microbiology Tutor · Genetics Tutor (m/f/d)](https://nachhilfeunterricht.teamtailor.com/jobs/8880596-anatomy-tutor-microbiology-tutor-genetics-tutor-m-f-d) | Nachhilfeunterricht | Germany | 12-14 |
 | **€20–40/hour** | [Christmas Side Job – Become an Online Tutor](https://nachhilfeunterricht.teamtailor.com/jobs/8880525-christmas-side-job-become-an-online-tutor) | Nachhilfeunterricht | Germany | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Europe)](https://jobs.ashbyhq.com/everai/06aa13bd-85dc-4a82-b82f-bc7551c86475) | EverAI | Europe | 12-14 |
@@ -81,8 +95,11 @@
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **€171k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6275590004) | Algolia | Germany | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
+| **€90k–120k** | [Senior Cloud Security Engineer (m/f/d)](https://epilot.recruitee.com/o/senior-cloud-security-engineer-mfd) | epilot | Germany | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€128k–160k** | [AI Staff Application Security Engineer / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004) | Grafana Labs | Germany | 12-09 |
+| **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
+| **€50k–70k** | [Senior Sales Research Specialist (SDR) - DACH](https://n2jsoft.recruitee.com/o/senior-sales-research-specialist-sdr-dach) | N2JSoft | Germany | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative Germany (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/d9525894-155c-4db5-a301-2f7606ecfd92) | RoomPriceGenie | Germany, Portugal, Belgium +3 | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative DACH (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/a58e63a7-06f0-4781-90cf-95d9a644dd5e) | RoomPriceGenie | Germany, Portugal, Austria +2 | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
@@ -92,6 +109,7 @@
 | **€55k–69k** | [Sales Representative General Ventilation (m/f/d) - Germany](https://aafdinair.teamtailor.com/jobs/8854067-sales-representative-general-ventilation-m-f-d-germany) | AAF/Dinair | Germany | 12-08 |
 | **$14–17/hour** | [AI Language Specialist / German L2 Expertise](https://apply.workable.com/j/302FCB0640) | Volga Partners | Germany | 12-08 |
 | **€20–40/hour** | [Music Production Tutor / Flexible Schedule](https://nachhilfeunterricht.teamtailor.com/jobs/8851091-music-production-tutor-flexible-schedule) | Nachhilfeunterricht | Germany | 12-07 |
+| **€46k–61k** | [Partner Sales Manager - Erfurt (m/w/d)](https://jobs.ashbyhq.com/egym/c126457a-54fc-4ac6-bf18-a644d76b7904) | EGYM | Germany | 12-07 |
 | **$190k–265k** | [Principal Product Manager - ClickStack](https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831) | ClickHouse | United States, Canada, France +3 | 12-05 |
 | **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Finland, Germany, Greenland +1 | 12-05 |
 | **€250k–275k** | [Regional Sales Director, Growth (Germany)](https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004) | Grafana Labs | Germany | 12-04 |
@@ -99,6 +117,7 @@
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€100k–120k** | [SDR Team Lead – General Contractors (f/m/d)](https://jobs.ashbyhq.com/cosuno/5095e02c-1a02-4d22-a810-6ea1d2e1c229) | Cosuno | Germany | 12-04 |
+| **€60k–95k** | [Projektmanager (m/w/d)](https://inpernellgmbh.recruitee.com/o/projektmanager-mwd) | Inpernell | Germany | 12-04 |
 | **€61k–74k** | [People Technology Analyst / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280935004) | Grafana Labs | Germany | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
@@ -114,3 +133,4 @@
 | **€170k–300k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/ad9cf4ea-31e0-4cac-82d4-cc84ef8c3993) | Veeva | Germany | 12-01 |
 | **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
 | **€90k–120k** | [Team Lead Talent Acquisition (f/m/d)](https://jobs.ashbyhq.com/cosuno/28d833a9-e68c-4f8e-8f7f-337617eddd8b) | Cosuno | Germany | 12-01 |
+| **€38k–75k** | [Finanzbuchhalter für Neumandate & digitale Onboardings (m/w/d)](https://pmpg.recruitee.com/o/finanzbuchhalter-fur-neumandate-digitale-onboardings-mwd-erftstadt) | PMPG | Germany | 12-01 |

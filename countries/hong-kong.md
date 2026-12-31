@@ -5,7 +5,7 @@
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
-| **$1,450–1,600/month** | [Client Success Partner](https://jobs.lever.co/getwingapp/193bfb02-2a9b-42d5-a2fd-b25926ea653b) | Wing Assistant | Kenya, Nigeria, Colombia +8 | 12-30 |
+| **$1,450–1,600/month** | [Client Success Partner](https://jobs.lever.co/getwingapp/193bfb02-2a9b-42d5-a2fd-b25926ea653b) | Wing Assistant | Kenya, Nigeria, Colombia +10 | 12-30 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$203k–285k** | [Director of Growth, APAC](https://www.neros.tech/role?gh_jid=5334058007) | Neros Technologies | Asia-Pacific | 12-22 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |

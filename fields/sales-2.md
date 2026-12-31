@@ -13,7 +13,7 @@ Page 2 of 2, newest first: [1](sales.md) · **2**
 | **€100k–155k** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/c4d3214c-b766-47ab-ab4f-269187b36786) | Hopper | Ireland | 12-03 |
 | **€110k–155k** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/5ae670d9-cb6b-409c-bd54-f9a7e4d47eda) | Hopper | Spain | 12-03 |
 | **C$200k–230k** | [Senior Account Executive – Utilities & Special Districts](https://envisio.breezy.hr/p/625b5499991b-senior-account-executive-utilities-special-districts) | Envisio | Canada | 12-03 |
-| **$117k–150k** | [Senior Manager, PBM Sales - Midwest/South Central](https://www.rightwayhealthcare.com/jobs?gh_jid=8223288003) | Rightway | Country not stated | 12-03 |
+| **$117k–150k** | [Senior Manager, PBM Sales - Midwest/South Central](https://www.rightwayhealthcare.com/jobs?gh_jid=8223288003) | Rightway | United States | 12-03 |
 | **$150k** | [Regional Sales Manager, Strategic Accounts](https://jobs.ashbyhq.com/ambient.ai/96cdae02-df3c-4a7d-9747-439a7beb20b2) | Ambient.ai | United States | 12-03 |
 | **$100k–150k** | [Enterprise Account Executive (Commodities)](https://jobs.ashbyhq.com/sylvera/28edfa04-9958-42d6-985c-dff092ebcd91) | Sylvera | United States | 12-03 |
 | **$114k–150k** | [Senior Sales Executive](https://jobs.ashbyhq.com/soshallwe/fa0c8ccd-df2f-45a3-86d2-cf98d5f99891) | So Shall We | Canada | 12-03 |
@@ -25,7 +25,7 @@ Page 2 of 2, newest first: [1](sales.md) · **2**
 | **$114k–121k** | [Sales Executive II, Strategic](https://instacart.careers/job/?gh_jid=8443244) | Instacart | United States | 12-03 |
 | **C$120k–170k** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/0a28c6dd-a141-4f83-96f6-bb153087860b) | Hopper | Canada | 12-03 |
 | **C$120k–170k** | [Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/2e8076c1-7d0d-419f-8bfd-a2d0f7442dd2) | Hopper | Canada | 12-03 |
-| **$88k–115k** | [Manager, SMB PBM Sales](https://www.rightwayhealthcare.com/jobs?gh_jid=8223291003) | Rightway | Country not stated | 12-03 |
+| **$88k–115k** | [Manager, SMB PBM Sales](https://www.rightwayhealthcare.com/jobs?gh_jid=8223291003) | Rightway | United States | 12-03 |
 | **$95k–115k** | [Business Development Manager](https://apply.workable.com/j/572E894620) | Valsoft | United States | 12-03 |
 | **$85k–115k** | [Licensing Data Partnerships Manager (Remote - US)](https://jobs.ashbyhq.com/propelus/924bae9d-f24c-435b-a9bd-1c348595854c) | Propelus | United States | 12-03 |
 | **€86k–108k** | [Regional Sales Director](https://jobs.ashbyhq.com/illumio/625cdf13-5b93-4de2-b718-4df308d12bd1) | Illumio | Spain | 12-03 |
@@ -44,14 +44,14 @@ Page 2 of 2, newest first: [1](sales.md) · **2**
 | **$50k–60k** | [Account Manager](https://job-boards.greenhouse.io/mitratech/jobs/8412599) | Mitratech | United States | 12-03 |
 | **C$56.3k–66.3k** | [New Business Account Executive](https://jobs.ashbyhq.com/surveymonkey/5fecc03b-b5d4-4808-bb04-4041f6b78781) | SurveyMonkey | Canada | 12-03 |
 | **$250k–350k** | [Enterprise Account Executive - East Coast](https://jobs.ashbyhq.com/Opal/601680b4-11ac-45ac-a766-e33498af027b) | Opal Security | United States | 12-02 |
-| **$300k–350k** | [Strategic Account Executive (Banking)](https://jobs.ashbyhq.com/oscilar/97bc49f6-8a38-4c41-bea6-bf7f92ad2b42) | Oscilar | Country not stated | 12-02 |
+| **$300k–350k** | [Strategic Account Executive (Banking)](https://jobs.ashbyhq.com/oscilar/97bc49f6-8a38-4c41-bea6-bf7f92ad2b42) | Oscilar | United States | 12-02 |
 | **$300k–325k** | [Regional Sales Executive (Southeast)](https://jobs.ashbyhq.com/pivotal-health/a2717987-612c-4ded-8f99-5f058efcbd01) | Pivotal Health | United States | 12-02 |
 | **$191k–286k** | [Director, Business Development, Warfighter Systems](https://boards.greenhouse.io/andurilindustries/jobs/5313517007?gh_jid=5313517007) | Anduril Industries | United States | 12-02 |
 | **$211k–285k** | [Senior Business Development Manager](https://jobs.dropbox.com/listing/8430013?gh_jid=8430013) | Dropbox | United States | 12-02 |
 | **$211k–285k** | [Senior Venture Capital & Private Equity Partnerships Manager](https://jobs.dropbox.com/listing/8430006?gh_jid=8430006) | Dropbox | United States | 12-02 |
 | **$230k–275k** | [Strategic Solutions Engineer, West](https://job-boards.greenhouse.io/gleanwork/jobs/4759908005) | Glean | United States | 12-02 |
 | **$188k–235k** | [Channel Solutions Engineer](https://jobs.ashbyhq.com/Snyk/8d6ce438-04c4-4628-b049-a4cfbc2e7c96) | Snyk | United States | 12-02 |
-| **$190k–220k** | [Strategic Account Manager](https://jobs.ashbyhq.com/jump-app/1e469fad-4284-4f96-a67c-4e786a52419c) | Jump | Country not stated | 12-02 |
+| **$190k–220k** | [Strategic Account Manager](https://jobs.ashbyhq.com/jump-app/1e469fad-4284-4f96-a67c-4e786a52419c) | Jump | United States | 12-02 |
 | **$173k–216k** | [Enterprise Sales Leader](https://boards.greenhouse.io/supplyhouse/jobs/6262722004?gh_jid=6262722004) | SupplyHouse.com | United States | 12-02 |
 | **$168k–210k** | [Channel Partnerships Lead](https://sproutsocial.com/careers/open-positions/8437980/?gh_jid=8437980) | Sprout Social | United States | 12-02 |
 | **$180k–210k** | [Senior Sales Engineer - Bay Area](https://jobs.lever.co/saviynt/52712d5d-912e-427a-847f-db081779b1a6) | Saviynt | United States | 12-02 |
@@ -62,7 +62,7 @@ Page 2 of 2, newest first: [1](sales.md) · **2**
 | **€150k–180k** | [Sales Director, Central EMEA](https://jobs.ashbyhq.com/temporal/797b2b7c-a7f6-4a9a-a092-232ed6dacc53) | Temporal Technologies | Germany | 12-02 |
 | **$160k–180k** | [Product Partnerships Manager](https://jobs.ashbyhq.com/oneapp/58511adc-dd4d-40be-b2b1-b34f95ec4c2c) | OnePay | United States | 12-02 |
 | **$140k–175k** | [Senior Enterprise AI Account Executive](https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8438948) | Collibra | United States | 12-02 |
-| **$130k–175k** | [Account Manager](https://jobs.ashbyhq.com/pylon/9537f549-db29-4379-aa69-477808109df5) | Pylon | Country not stated | 12-02 |
+| **$130k–175k** | [Account Manager](https://jobs.ashbyhq.com/pylon/9537f549-db29-4379-aa69-477808109df5) | Pylon | United States | 12-02 |
 | **$160k–175k** | [Enterprise Account Executive](https://job-boards.greenhouse.io/arkestroinc/jobs/5314187007) | Arkestro | United States | 12-02 |
 | **$152k–167k** | [Account Executive](https://jobs.lever.co/repurposeglobal/bdf863bb-2037-4d98-bb99-af12807714c4) | rePurpose Global | United States | 12-02 |
 | **$2,200–3,000/week** | [Conversion Rate Optimization & E-Comm Sales Funnel Manager - Job Code: 179614](https://apply.workable.com/j/A5994B552A) | Coconut | Philippines | 12-02 |
@@ -98,7 +98,7 @@ Page 2 of 2, newest first: [1](sales.md) · **2**
 | **$300k–325k** | [Regional Sales Executive (Northeast)](https://jobs.ashbyhq.com/pivotal-health/74e45a36-68e2-4bb9-84dc-e47ca4cc0cc1) | Pivotal Health | United States | 12-01 |
 | **$280k–320k** | [Enterprise Account Executive, LATAM](https://jobs.ashbyhq.com/vClusterLabs/a153363d-1f03-453c-88ce-003647203900) | vCluster Labs | United States | 12-01 |
 | **$250k–300k** | [Account Executive, Emerging Enterprise](https://jobs.ashbyhq.com/scribe/2c949b31-f3db-440e-9aa3-9cfc1d40585d) | Scribe | United States | 12-01 |
-| **$200k–300k** | [Senior Business Development Manager - robotics startup](https://jobs.ashbyhq.com/glacier/0d8170c8-062b-460c-8531-ca2dd434fb06) | Glacier | Country not stated | 12-01 |
+| **$200k–300k** | [Senior Business Development Manager - robotics startup](https://jobs.ashbyhq.com/glacier/0d8170c8-062b-460c-8531-ca2dd434fb06) | Glacier | United States | 12-01 |
 | **$275k–295k** | [Senior Solutions Engineer / East Coast/Central - Remote](https://jobs.ashbyhq.com/n8n/53da0231-00c9-4aae-80e3-16d3a93c3381) | n8n | United States | 12-01 |
 | **$275k–295k** | [Senior Solutions Engineer / West Coast - Remote](https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85) | n8n | United States | 12-01 |
 | **$190k–290k** | [Enterprise Account Executive](https://job-boards.greenhouse.io/aftership/jobs/6275500004) | AfterShip | United States | 12-01 |
@@ -121,10 +121,10 @@ Page 2 of 2, newest first: [1](sales.md) · **2**
 | **$150k–170k** | [Business Development Executive - USMC](https://jobs.ashbyhq.com/onebrief/238bf866-bef4-4398-8aec-6dbdf3bc6c12) | Onebrief | United States | 12-01 |
 | **$145k–160k** | [Business Development and Partnerships Director (Remote)](https://jobs.lever.co/theathletic/7f7065ef-8cfe-413e-896d-6d156daf0899) | The Athletic | United States | 12-01 |
 | **$118k–157k** | [Enterprise Sales Engineer - SLED](https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903) | Datadog | United States | 12-01 |
-| **$100k–150k** | [Senior Account Executive- Northeast](https://jobs.ashbyhq.com/unicourt/cee7853e-50c6-41d0-b6e5-4e5744b73374) | UniCourt | Country not stated | 12-01 |
+| **$100k–150k** | [Senior Account Executive- Northeast](https://jobs.ashbyhq.com/unicourt/cee7853e-50c6-41d0-b6e5-4e5744b73374) | UniCourt | United States | 12-01 |
 | **$120k–130k** | [Large Enterprise Account Executive](https://jobs.ashbyhq.com/dandy/35e063be-97ca-4547-97fa-e3cfe5b4721d) | Dandy | United States | 12-01 |
 | **$80k–105k** | [Manager, Provider Partnerships - Austin, TX](https://jobs.ashbyhq.com/talkiatry/e65c760f-2d27-4b9d-b8b5-33a66e64f8bf) | Talkiatry | United States | 12-01 |
-| **$80k–100k** | [Senior VP of Sales, Retirement](https://jobs.ashbyhq.com/basiccapital/0059af0c-b851-47af-98fa-554238d69686) | Basic Capital | Country not stated | 12-01 |
+| **$80k–100k** | [Senior VP of Sales, Retirement](https://jobs.ashbyhq.com/basiccapital/0059af0c-b851-47af-98fa-554238d69686) | Basic Capital | United States | 12-01 |
 | **$79k–99k** | [VIP Account Manager, Colorado (Sportsbook)](https://www.fanduel.careers/open-positions?gh_jid=8406611) | FanDuel | United States | 12-01 |
 | **$79k–99k** | [VIP Account Manager, Pennsylvania (Sportsbook)](https://www.fanduel.careers/open-positions?gh_jid=8406613) | FanDuel | United States | 12-01 |
 | **$80k–95k** | [Manager, Provider Partnerships - Indianapolis, IN](https://jobs.ashbyhq.com/talkiatry/08f7a00b-4fb4-4c00-9573-c1a63be237ad) | Talkiatry | United States | 12-01 |

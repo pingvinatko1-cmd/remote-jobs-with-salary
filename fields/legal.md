@@ -19,14 +19,14 @@
 | **$65k–90k** | [Legal Analyst, Operations & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/bf4f0f46-dea7-4f2f-ad5a-040ee0b683b4) | Jerry.ai | Canada, United States | 12-24 |
 | **$65k–90k** | [Legal Operations Associate, Compliance & Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/969979b4-bff8-4828-b8b1-822426f7ca93) | Jerry.ai | Canada, United States | 12-24 |
 | **$243k–312k** | [Senior Corporate Counsel](https://jobs.ashbyhq.com/delinea/bfa6e757-5852-4d1b-bfa9-5f3690a70f65) | Delinea | United States | 12-23 |
-| **$230k–311k** | [Director, R & D Counsel](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6305854004) | Definium Therapeutics | Country not stated | 12-23 |
+| **$230k–311k** | [Director, R & D Counsel](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6305854004) | Definium Therapeutics | United States | 12-23 |
 | **$220k–270k** | [Associate General Counsel](https://jobs.ashbyhq.com/acquisition/6cd24206-f3ee-4718-88ce-c6fd2db745bc) | Acquisition.com | United States | 12-23 |
-| **$120k–180k** | [Contracts Manager](https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7) | Harvey | Country not stated | 12-23 |
+| **$120k–180k** | [Contracts Manager](https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7) | Harvey | United States | 12-23 |
 | **$140k–175k** | [Corporate Counsel, Commercial (Technology)](https://job-boards.greenhouse.io/yubico/jobs/4566252009) | Yubico | United States | 12-23 |
 | **$32–33/hour** | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | SentinelOne | United States | 12-23 |
 | **$50k–60k** | [Contracts Manager - Columbus, OH](https://apply.workable.com/j/437BB2209C) | Choice Property Resources | United States | 12-23 |
-| **$130k–170k** | [Operations Manager, Lawyer Network](https://jobs.ashbyhq.com/atticus/2efab9fd-cc16-497a-b50b-b93d01aea6f9) | Atticus | Country not stated | 12-22 |
-| **$240k–280k** | [Associate General Counsel](https://jobs.ashbyhq.com/jump-app/f6793223-5c22-4e00-8830-331857722a02) | Jump | Country not stated | 12-21 |
+| **$130k–170k** | [Operations Manager, Lawyer Network](https://jobs.ashbyhq.com/atticus/2efab9fd-cc16-497a-b50b-b93d01aea6f9) | Atticus | United States | 12-22 |
+| **$240k–280k** | [Associate General Counsel](https://jobs.ashbyhq.com/jump-app/f6793223-5c22-4e00-8830-331857722a02) | Jump | United States | 12-21 |
 | **$149k–224k** | [Managing Counsel, Director of Contracts](https://job-boards.greenhouse.io/precisionaq/jobs/6303889004) | Precision AQ | United States | 12-21 |
 | **$110k–170k** | [Associate Attorney](https://segal-mccambridge.breezy.hr/p/5b3d778331e3-associate-attorney) | Segal McCambridge | United States | 12-21 |
 | **$110k–135k** | [Senior Counsel](https://swyft-filings.breezy.hr/p/a38aebf38af7-senior-counsel) | 360 Legal (A Family of Brands) | Country not stated | 12-21 |
@@ -41,7 +41,7 @@
 | **$188k–282k** | [Senior Counsel](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8986049002) | Adaptive Biotechnologies | Country not stated | 12-17 |
 | **$95k–110k** | [Paralegal, Litigation](https://jobs.ashbyhq.com/hims-and-hers/ddcb5d9a-ee93-459e-96cc-c9ea14d682bc) | Hims & Hers | United States | 12-17 |
 | **$105k** | [Budgets and Contracts Manager](https://job-boards.greenhouse.io/headlandsresearch/jobs/4558396009) | Headlands Research | Country not stated | 12-17 |
-| **$83k–92k** | [Contract Specialist – EMR Modernization](https://mcdglobalhealth.recruitee.com/o/contract-specialist-emr-modernization) | MCD Global Health | Country not stated | 12-17 |
+| **$83k–92k** | [Contract Specialist – EMR Modernization](https://mcdglobalhealth.recruitee.com/o/contract-specialist-emr-modernization) | MCD Global Health | United States | 12-17 |
 | **$205k–328k** | [Product Counsel / Senior Product Counsel](https://careers.toasttab.com/jobs?gh_jid=8494814) | Toast | United States | 12-16 |
 | **$160k–240k** | [Counsel, Capital Markets](https://job-boards.greenhouse.io/generallegalllp/jobs/4555629009) | General Legal | Country not stated | 12-16 |
 | **$160k–240k** | [Counsel, Employment](https://job-boards.greenhouse.io/generallegalllp/jobs/4555603009) | General Legal | Country not stated | 12-16 |
@@ -69,15 +69,15 @@
 | **$214k–315k** | [Senior Product Counsel, Dasher & Logistics](https://job-boards.greenhouse.io/doordashusa/jobs/8472859) | DoorDash USA | United States | 12-10 |
 | **$202k–269k** | [Senior Counsel, Global Trade](https://wing.com/careers/8957274002?gh_jid=8957274002) | Wing | United States | 12-10 |
 | **$222k–246k** | [Senior Commercial Counsel](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5507107008) | Datavant | United States | 12-10 |
-| **$151k–227k** | [Senior Counsel, Product, Privacy & AI](https://job-boards.greenhouse.io/gofundme/jobs/8439581) | GoFundMe | Country not stated | 12-10 |
+| **$151k–227k** | [Senior Counsel, Product, Privacy & AI](https://job-boards.greenhouse.io/gofundme/jobs/8439581) | GoFundMe | United States | 12-10 |
 | **$142k–189k** | [Senior Counsel, Commercial & Infrastructure](https://jobs.ashbyhq.com/runpod/30112ea6-7e2b-4fd1-9ef7-28e09e222964) | Runpod | United States | 12-10 |
 | **$160k–180k** | [Corporate Paralegal](https://thatch.com/jobs/5503559008?gh_jid=5503559008) | Thatch | United States | 12-10 |
 | **C$120k–160k** | [Legal Counsel](https://jobs.ashbyhq.com/spellbook.com/48981d45-7822-42d1-ac2f-f5aed9439f5c) | Spellbook | Canada | 12-10 |
 | **$76.9k–100k** | [Legal Analyst](https://job-boards.greenhouse.io/cloverhealth/jobs/8378855) | Clover Health | United States | 12-10 |
 | **$5–6/hour** | [Legal Case Manager (Bilingual)](https://apply.workable.com/j/A95B06320E) | Bush & Bush Law Group | Colombia | 12-10 |
 | **$4–5/hour** | [Legal Case Manager](https://apply.workable.com/j/7B534DCFEE) | Bush & Bush Law Group | Pakistan, India | 12-10 |
-| **$200k–250k** | [Associate General Counsel](https://jobs.ashbyhq.com/atticus/ad4d295b-70ec-42f3-8a7f-e64a68f19189) | Atticus | Country not stated | 12-09 |
-| **$170k–225k** | [Sr. Counsel](https://jobs.ashbyhq.com/atticus/884c7899-3286-4f37-8365-3faf431fe994) | Atticus | Country not stated | 12-09 |
+| **$200k–250k** | [Associate General Counsel](https://jobs.ashbyhq.com/atticus/ad4d295b-70ec-42f3-8a7f-e64a68f19189) | Atticus | United States | 12-09 |
+| **$170k–225k** | [Sr. Counsel](https://jobs.ashbyhq.com/atticus/884c7899-3286-4f37-8365-3faf431fe994) | Atticus | United States | 12-09 |
 | **$172k–182k** | [Corporate Legal Manager](https://instacart.careers/job/?gh_jid=8465330) | Instacart | United States | 12-09 |
 | **$231k–244k** | [Ads Counsel](https://instacart.careers/job/?gh_jid=8465037) | Instacart | United States | 12-08 |
 | **$102k–152k** | [Paralegal](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8969411002) | Adaptive Biotechnologies | Country not stated | 12-08 |
@@ -92,7 +92,7 @@
 | **$18–20/hour** | [Legal Intern, Contracts - Spring 2027](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) | Golden Hippo | Country not stated | 12-05 |
 | **$230k–270k** | [Senior Commercial Counsel](https://jobs.ashbyhq.com/sentilink/a29f8161-564f-4efd-8aac-4ad74259979c) | SentiLink | United States | 12-04 |
 | **$96k–110k** | [Paralegal, Corporate & Compliance](https://jobs.ashbyhq.com/curri/825f8f6b-3e28-4f36-94bb-0ae97db55741) | Curri | United States | 12-04 |
-| **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Country not stated | 12-04 |
+| **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
 | **$214k–315k** | [Senior Counsel, Employment](https://job-boards.greenhouse.io/doordashusa/jobs/8443194) | DoorDash USA | United States | 12-03 |
 | **$150k–200k** | [Solutions Advisor, Legal Ops](https://jobs.ashbyhq.com/gc-ai/2526e0c0-44b9-47ba-b335-cdc18d948af1) | GC AI | United States, Canada | 12-03 |
 | **$120k–200k** | [Associate Attorney Warranty Litigation](https://segal-mccambridge.breezy.hr/p/4315393cd9ba-associate-attorney-warranty-litigation) | Segal McCambridge | United States | 12-03 |

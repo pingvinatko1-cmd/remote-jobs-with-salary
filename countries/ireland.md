@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Ireland
 
-85 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+87 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
 | **€28k–32k** | [Field Sales Representative - Electric Ireland](https://apply.workable.com/j/736E45DDAE) | CPM Ireland | Ireland | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
+| **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Spain, Croatia, Poland +26 | 12-22 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **€32k–35k** | [Senior Field Sales Representative - Electric Ireland](https://apply.workable.com/j/9C8A668EC4) | CPM Ireland | Ireland | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
@@ -65,6 +66,7 @@
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€137k–172k** | [AI Staff Application Security Engineer / Ireland / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004) | Grafana Labs | Ireland | 12-09 |
 | **£101k–126k** | [Director, Clinical Scientist](https://job-boards.greenhouse.io/summittherapeutics/jobs/4539670009) | Summit Therapeutics | Ireland, United Kingdom | 12-09 |
+| **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
 | **€79.7k–99.6k** | [Manufacturing Operations Manager- Modular Data Centers](https://job-boards.greenhouse.io/armada/jobs/5491595008) | Armada | Ireland | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$190k–275k** | [Senior Machine Learning Engineer, Ads - Quora (Remote)](https://jobs.ashbyhq.com/quora/0cf73c29-e74b-4eaf-8dd4-e864d88bcc35) | Quora | United States, Ireland, Canada | 12-08 |

@@ -9,7 +9,7 @@
 | **$110k–125k** | [Assistant Manager, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/6efd3dc4-392f-4458-98e9-3f81ae998aa0) | Juniper Square | Americas, United States, Canada | 12-30 |
 | **$85k–98k** | [Senior Associate, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/2d90046d-8c6b-4373-892e-0c33555e31d5) | Juniper Square | Americas, United States, Canada | 12-30 |
 | **$1,700–2,100/month** | [Senior Bilingual Digital Marketing Specialist (Paid Social & Performance Marketing) / 21450](https://jobs.lever.co/getwingapp/2fda8171-0e7d-402c-846a-b2726860a798) | Wing Assistant | Latin America | 12-30 |
-| **$1,450–1,600/month** | [Client Success Partner](https://jobs.lever.co/getwingapp/193bfb02-2a9b-42d5-a2fd-b25926ea653b) | Wing Assistant | Kenya, Nigeria, Colombia +8 | 12-30 |
+| **$1,450–1,600/month** | [Client Success Partner](https://jobs.lever.co/getwingapp/193bfb02-2a9b-42d5-a2fd-b25926ea653b) | Wing Assistant | Kenya, Nigeria, Colombia +10 | 12-30 |
 | **$140k–165k** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://job-boards.greenhouse.io/customerio/jobs/8518376) | Customer.io | Americas | 12-29 |
 | **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
 | **$140k–160k** | [RevOps Solutions Architect](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-28 |

@@ -1,6 +1,6 @@
 # Remote jobs open to people in: India
 
-41 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+42 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@
 | **$50k–65k** | [Senior Applied AI Engineer, Clinical Data](https://comprehensive-rehab-consultants.breezy.hr/p/86dc97f9fbcf-senior-applied-ai-engineer-clinical-data) | Comprehensive Rehab Consultants | Pakistan, India | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Hindi Language Expertise](https://apply.workable.com/j/E1AD62C4A1) | Volga Partners | India, Mauritius, Fiji +3 | 12-15 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
+| **INR 3500k–4000k** | [Senior Salesforce Architect](https://deephealth.recruitee.com/o/senior-salesforce-architect) | DeepHealth | India | 12-14 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **$4–5/hour** | [Legal Case Manager](https://apply.workable.com/j/7B534DCFEE) | Bush & Bush Law Group | Pakistan, India | 12-10 |
 | **$156k–210k** | [Manager, AI Ops & Platform Engineering](https://ensono.com/company/careers/jobs-board/?gh_jid=4761224005) | Ensono | India, United Kingdom, United States | 12-09 |

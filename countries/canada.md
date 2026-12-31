@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Canada
 
-561 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+566 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -87,6 +87,7 @@
 | **$162k–219k** | [Senior Data Engineer](https://jobs.ashbyhq.com/livekit/90b59408-db83-41db-8649-367f36366ea6) | LiveKit | United States, Canada | 12-22 |
 | **C$218k–303k** | [Software Engineer, Backend](https://job-boards.greenhouse.io/tailscale/jobs/4766345005) | Tailscale | Canada | 12-22 |
 | **C$218k–303k** | [Software Engineer, Privileged Access Management and Proxies](https://job-boards.greenhouse.io/tailscale/jobs/4766339005) | Tailscale | Canada | 12-22 |
+| **C$200k–260k** | [Senior Director or VP of Strategic Finance](https://jobs.ashbyhq.com/koho/331e4daf-df24-4ed7-9426-77abfdf5633c) | KOHO | Canada | 12-22 |
 | **C$209k–259k** | [Principal Program Manager - Migrations](https://jobs.ashbyhq.com/snowflake/9c7ebc37-2613-428a-91ed-2111174414b5) | Snowflake | Canada | 12-22 |
 | **C$160k–220k** | [AI Strategist](https://job-boards.eu.greenhouse.io/valtech/jobs/5087282101) | Valtech | Canada | 12-22 |
 | **C$162k–213k** | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce) | Snowflake | Canada | 12-22 |
@@ -170,6 +171,7 @@
 | **C$96k–116k** | [Senior Site Merchandiser](https://job-boards.greenhouse.io/quince/jobs/5515220008) | Quince | Canada, United States | 12-18 |
 | **C$92k–115k** | [Sr Product Operations Analyst](https://job-boards.greenhouse.io/addepar1/jobs/8985734002) | Addepar | Canada | 12-18 |
 | **C$88.1k–115k** | [Digital Marketing Manager](https://jobs.ashbyhq.com/loopio/3a17348e-83d9-492b-a9d0-d2c1ec0b6208) | Loopio | Canada | 12-18 |
+| **C$100k–115k** | [Sr. People Experience Business Partner (HRBP)](https://jobs.lever.co/hashtagpaid/071cd417-271e-42eb-953e-0a5701997494) | #Paid | Canada | 12-18 |
 | **C$77.8k–108k** | [Commercial Contracts Specialist](https://www.d2l.com/careers/jobs/?job_id=8500012&gh_jid=8500012) | D2L | Canada | 12-18 |
 | **C$77.8k–108k** | [Commercial Counsel](https://www.d2l.com/careers/jobs/?job_id=8500020&gh_jid=8500020) | D2L | Canada | 12-18 |
 | **C$87.1k–103k** | [Scaled Implementation Consultant, Canada](https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922) | Samsara | Canada | 12-18 |
@@ -430,6 +432,7 @@
 | **C$140k–175k** | [Senior Security & Systems Engineer](https://jobs.ashbyhq.com/tonal/deae23f9-be8b-4a06-afca-39772e5a4a1a) | Tonal | Canada | 12-08 |
 | **C$135k–159k** | [Senior Full Stack Engineer](https://jobs.ashbyhq.com/procurify/c70c74d9-3621-4ba4-9a8a-c84ad5f58b29) | Procurify | Canada | 12-08 |
 | **C$100k–156k** | [Senior Data Analyst](https://jobs.ashbyhq.com/jane/8ce107e9-a109-4978-8e65-10f04ca5cfb8) | Jane | Canada, United States | 12-08 |
+| **C$95k–115k** | [Senior Treasury Analyst](https://jobs.ashbyhq.com/koho/70ed3ece-bd86-424d-8814-07d77636601b) | KOHO | Canada | 12-08 |
 | **$14–18/hour** | [AI Language Specialist / Swedish L2 Expertise - Canada](https://apply.workable.com/j/72B5F30F51) | Volga Partners | Canada | 12-08 |
 | **$240k–300k** | [GSI Alliance Director](https://jobs.lever.co/pigment/f7b62ce0-5b6e-4c88-b535-50da4cc96ff3) | Pigment | United States, Canada | 12-07 |
 | **$230k–265k** | [Director of Engineering, Infrastructure & Reliability](https://job-boards.greenhouse.io/censys/jobs/8966012002) | Censys | Canada, United States | 12-07 |
@@ -514,6 +517,7 @@
 | **C$102k–138k** | [Finance Transformation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386763?gh_jid=8386763) | Dropbox | Canada | 12-03 |
 | **C$95k–115k** | [Senior Search Specialist](https://thirdandgrove.breezy.hr/p/3fabed860da4-senior-search-specialist) | Third and Grove | Canada, United States | 12-03 |
 | **C$88.1k–110k** | [Senior Customer Success Manager, Enterprise](https://jobs.ashbyhq.com/loopio/c2231475-06af-492c-956e-ec3af5f30313) | Loopio | Canada | 12-03 |
+| **C$37.45–52.52/hour** | [(CAD) Customer Success Manager - 8 Month Contract - West](https://jobs.lever.co/pointclickcare/4b421804-280c-4913-9a0b-1be28ee3ff57) | PointClickCare | Canada | 12-03 |
 | **C$73k–91.2k** | [(Canada) Software Implementation Consultant - Clinical & Pharmacy](https://jobs.lever.co/pointclickcare/83ca2463-47c9-4efe-82fe-6e9dd288a48b) | PointClickCare | Canada | 12-03 |
 | **C$56.3k–66.3k** | [New Business Account Executive](https://jobs.ashbyhq.com/surveymonkey/5fecc03b-b5d4-4808-bb04-4041f6b78781) | SurveyMonkey | Canada | 12-03 |
 | **$155k–365k** | [Manager of Technical Writing](https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f) | Cohere | Canada, United States | 12-02 |
@@ -560,6 +564,7 @@
 | **C$100k–150k** | [HCP Access - Product Manager](https://jobs.lever.co/veeva/f209147a-063b-4c0f-a7a3-78f54494848d) | Veeva | Canada | 12-01 |
 | **C$120k–140k** | [Senior Edge Software Engineer](https://apply.workable.com/j/0FA964F138) | Accurant International | Canada | 12-01 |
 | **C$125k–135k** | [Senior Growth Manager, SEO/AEO & CRO](https://job-boards.greenhouse.io/practicebetter/jobs/5495310008) | Practice Better | Canada | 12-01 |
+| **C$113k–134k** | [Marketing Automation Architect](https://jobs.lever.co/pointclickcare/06994a56-6fbe-4003-b47e-2669a8c57b2e) | PointClickCare | Canada | 12-01 |
 | **C$86.2k–102k** | [QA Engineer III (Internal Systems)](https://jobs.ashbyhq.com/solink/53c73aac-304c-4a2e-b714-57741cdcff7e) | Solink | Canada | 12-01 |
 | **$18–30/hour** | [AI Evaluators, T1 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/28C08E26CA) | Volga Partners | United States, South Korea, Australia +3 | 12-01 |
 | **C$35–42/hour** | [Analyst-Business Information Security](https://apply.workable.com/j/C5D106F830) | Spirit Omega | Canada | 12-01 |

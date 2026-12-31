@@ -1,12 +1,25 @@
 # Remote jobs open to people in: Serbia
 
-59 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+80 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
+| **€2,500–6,000/month** | [Opener im Vertrieb (m/w/d), 100% Remote](https://powerprozesse.recruitee.com/o/opener-im-vertrieb-mwd-100-remote-3) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Sales Development Representative (m/w/d)](https://powerprozesse.recruitee.com/o/sales-development-representative-mwd-4) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Setter/in im Vertrieb (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/setterin-im-vertrieb-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Vertriebsassistenz (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/vertriebsassistenz-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **€2,500–6,000/month** | [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/vertriebsmitarbeiterin-im-innendienst-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
+| **$2,500–5,000/month** | [Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)](https://powerprozesse.recruitee.com/o/senior-ai-agent-engineer-multi-agent-systems-100-remote-2) | Powerprozesse | Morocco, Egypt, Bulgaria +15 | 12-29 |
+| **$2,500–5,000/month** | [Senior DevOps Engineer / SRE (100% Remote)](https://powerprozesse.recruitee.com/o/senior-devops-engineer-sre-100-remote-2) | Powerprozesse | Morocco, Egypt, Bulgaria +15 | 12-29 |
 | **$3,000–4,000/month** | [Fashion Business - Growth Marketing Manager (Meta & E-commerce)](https://apply.workable.com/j/5436E3354E) | JobRack | South Africa, Croatia, Romania +3 | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 IT-Projektmanager (m/w/d) – 100% Remote – Deutsch fließend](https://powerprozesse.recruitee.com/o/it-projektmanager-mwd-100-remote-deutsch-flieend-2) | Powerprozesse | Romania, Tunisia, Morocco +15 | 12-29 |
+| **$1,500–3,000/month** | [Fullstack-Developer (100% Remote)](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-8) | Powerprozesse | Romania, Tunisia, Morocco +15 | 12-29 |
+| **$1,500–3,000/month** | [Software-Architect / System-Designer (100% Remote)](https://powerprozesse.recruitee.com/o/software-architect-system-designer-100-remote-7) | Powerprozesse | Morocco, Egypt, Bulgaria +15 | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 Fullstack-Developer (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/fullstack-developer-100-remote-deutsch-flieend-2) | Powerprozesse | Romania, Tunisia, Morocco +15 | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 Softwareentwickler für Datenmigration und Kunden-Onboarding (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/softwareentwickler-fur-datenmigration-und-kunden-onboarding-100-remote-deutsch-flieend-2) | Powerprozesse | Romania, Tunisia, Morocco +15 | 12-29 |
+| **$1,500–3,000/month** | [🇩🇪 Product Engineer / Entwickler (100% Remote) – Deutsch fließend](https://powerprozesse.recruitee.com/o/product-engineer-entwickler-100-remote-deutsch-flieend-2) | Powerprozesse | Romania, Tunisia, Morocco +15 | 12-29 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
@@ -15,6 +28,7 @@
 | **$2,500–3,500/month** | [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://apply.workable.com/j/17380E17C9) | JobRack | Georgia, North Macedonia, Serbia +3 | 12-22 |
 | **$8–12/hour** | [Croatian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/4CCDBD3920) | Volga Partners | Croatia, Slovenia, Serbia +3 | 12-22 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
+| **$55k–75k** | [Senior Product Marketing Manager](https://mailerlite.recruitee.com/o/sr-product-marketing-manager) | MailerLite | Armenia, Austria, Spain +26 | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
 | **$220k–405k** | [Member of Technical Staff (Detection & Response Engineer)](https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938) | Perplexity | United States, United Kingdom, Serbia +1 | 12-18 |
 | **$317k** | [Director of Data Science](https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0) | RevenueCat | EMEA, Americas | 12-18 |
@@ -39,6 +53,7 @@
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Europe)](https://jobs.ashbyhq.com/everai/06aa13bd-85dc-4a82-b82f-bc7551c86475) | EverAI | Europe | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Serbia)](https://jobs.ashbyhq.com/everai/96e893af-5ced-4ce2-8e44-eb51626cfaab) | EverAI | Serbia | 12-14 |
+| **€1,200–1,400/month** | [Guest Experience Planner](https://lvhglobal.recruitee.com/o/guest-experience-planner-1) | LVH Global | Serbia | 12-14 |
 | **£150k–190k** | [Counsel, Commercial Technology](https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5) | Cohere | Europe, United Kingdom, Netherlands +2 | 12-11 |
 | **€94.3k–174k** | [Manager of Implementations, High Touch - EMEA](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) | Ashby | Europe, United Kingdom, Germany +2 | 12-11 |
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
@@ -46,20 +61,26 @@
 | **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Kazakhstan, Serbia, Poland +3 | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
+| **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
 | **$3,500–4,000/month** | [O'rourke Hospitality - Account Manager](https://apply.workable.com/j/218BB77CAB) | JobRack | North Macedonia, Serbia, Montenegro +3 | 12-10 |
+| **€1,500–1,600/month** | [Senior Marketing Production Specialist](https://lvhglobal.recruitee.com/o/senior-marketing-production-specialist) | LVH Global | Serbia | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | North Macedonia, Serbia, Moldova +2 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
+| **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
 | **$7–10/hour** | [Freelance Transcriptionist / Hungarian Language (Task-Based)](https://apply.workable.com/j/5C1A4A9480) | Volga Partners | Slovakia, Serbia, Hungary +1 | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
+| **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Lithuania, Spain, Serbia +16 | 12-04 |
 | **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, Slovakia +3 | 12-04 |
+| **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
 | **$220k–405k** | [Member of Technical Staff (Software Engineer, Privacy)](https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44) | Perplexity | United States, United Kingdom, Serbia +1 | 12-03 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
+| **€1,100–1,300/month** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-7) | LVH Global | Serbia | 12-02 |

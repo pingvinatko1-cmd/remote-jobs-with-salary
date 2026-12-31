@@ -4,7 +4,7 @@
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **$180k–260k** | [Head of Corporate FP&A](https://jobs.ashbyhq.com/owner/26ed46d2-3453-445b-a2f3-ba71654f14e7) | Owner.com | Country not stated | 12-31 |
+| **$180k–260k** | [Head of Corporate FP&A](https://jobs.ashbyhq.com/owner/26ed46d2-3453-445b-a2f3-ba71654f14e7) | Owner.com | United States | 12-31 |
 | **$97k–106k** | [Sr. Financial Analyst, US Sales](https://job-boards.greenhouse.io/nordicnaturals/jobs/4554786009) | Nordic Naturals | United States | 12-31 |
 | **$226k–251k** | [Head of Treasury & Strategic Finance](https://job-boards.greenhouse.io/helloheart/jobs/9003774002) | Hello Heart | United States | 12-30 |
 | **$155k–200k** | [Controller](https://job-boards.greenhouse.io/fortrobotics/jobs/4767594005) | FORT Robotics | Country not stated | 12-30 |
@@ -16,7 +16,7 @@
 | **$28–30/hour** | [Financial Analyst - Gaming and Royalty Specialist](https://job-boards.greenhouse.io/bpcs/jobs/8522451) | Blueprint Technologies | Country not stated | 12-30 |
 | **€30k–39k** | [Senior Treasury Specialist](https://apply.workable.com/j/5E9980E768) | BMAT Music Innovators | Spain, Italy | 12-30 |
 | **$116k–179k** | [Senior Financial Analyst](https://jobs.ashbyhq.com/goteleport/db0a9d15-46d8-4564-a243-4e8c45b3a822) | Teleport | United States | 12-29 |
-| **$103k–167k** | [Revenue Accounting Manager](https://gfiber.com/careers/job/?gh_jid=6304187004) | gFiber | Country not stated | 12-29 |
+| **$103k–167k** | [Revenue Accounting Manager](https://gfiber.com/careers/job/?gh_jid=6304187004) | gFiber | United States | 12-29 |
 | **$130k–150k** | [Senior Tax Manager](https://vitalfarms.com/current-job-openings/?gh_jid=4767487005) | Vital Farms | Country not stated | 12-29 |
 | **$135k–142k** | [Senior Lead, Finance and Operations](https://job-boards.greenhouse.io/aiedu/jobs/5340239007) | The AI Education Project | United States | 12-29 |
 | **$120k–130k** | [Vice President, Healthcare Practice Finance](https://urrly.breezy.hr/p/9b7c0d4ecff2-vice-president-healthcare-practice-finance) | Urrly | United States | 12-29 |
@@ -29,7 +29,7 @@
 | **$23–27/hour** | [Revenue Cycle Billing Specialist](https://jobs.ashbyhq.com/mebe/4a097a3d-c302-4fb2-9bba-4315c41c79d1) | MeBe | United States | 12-28 |
 | **$45k–52.5k** | [Accounts Payable Associate](https://jobs.ashbyhq.com/project-expedition/02a685db-86b2-4eca-9283-d76642dcb5cb) | Project Expedition | United States | 12-28 |
 | **PHP 40k–44k/month** | [US Bookkeeper with IRS -License Enrolled Agent](https://jobs.lever.co/getwingapp/110c89a6-fe4f-4d2d-aa16-fec55d4d3075) | Wing Assistant | Philippines | 12-28 |
-| **$26–33/hour** | [Project Accounting Analyst](https://job-boards.greenhouse.io/apexcompanies/jobs/5520034008) | Apex Companies | Country not stated | 12-24 |
+| **$26–33/hour** | [Project Accounting Analyst](https://job-boards.greenhouse.io/apexcompanies/jobs/5520034008) | Apex Companies | United States | 12-24 |
 | **$230k–280k** | [Revenue Accountant](https://jobs.ashbyhq.com/modal/ac089ee9-8db7-4b42-91cc-f5529feeceba) | Modal | United States | 12-23 |
 | **$128k–210k** | [Senior Manager, Financial Crime Investigations & Intelligence](https://jobs.ashbyhq.com/airwallex/2f7dd735-114e-48a8-9cad-4df35708d71b) | Airwallex | United States | 12-23 |
 | **$150k–175k** | [Commercial Underwriting Lead](https://jobs.ashbyhq.com/mgtinsurance/5f57f8eb-7c7e-4b07-be3a-bf01ca0bed40) | MGT Insurance | United States | 12-23 |
@@ -45,12 +45,12 @@
 | **$90–140/hour** | [Corporate Accounting Manager](https://apply.workable.com/j/ADD82ABA58) | Prointegrate | United States | 12-22 |
 | **$60–120/hour** | [Corporate Finance & Financial Modeling Expert](https://apply.workable.com/j/377B6F61F6) | Prointegrate | United States, Canada, United Kingdom | 12-22 |
 | **$141k–190k** | [Senior Manager, Global Tax](https://jobs.ashbyhq.com/chainalysis-careers/5c8d4f59-662f-4d11-a204-c9f302c5e542) | Chainalysis | United States | 12-22 |
-| **C$200k–260k** | [Senior Director or VP of Strategic Finance](https://jobs.ashbyhq.com/koho/331e4daf-df24-4ed7-9426-77abfdf5633c) | KOHO | Country not stated | 12-22 |
+| **C$200k–260k** | [Senior Director or VP of Strategic Finance](https://jobs.ashbyhq.com/koho/331e4daf-df24-4ed7-9426-77abfdf5633c) | KOHO | Canada | 12-22 |
 | **$158k–167k** | [Manager I, OpEx Accounting](https://instacart.careers/job/?gh_jid=8509712) | Instacart | United States | 12-22 |
 | **$150k–165k** | [Senior Manager, Underwriting & Customer Due Diligence - US Remote](https://jobs.ashbyhq.com/wetravel/b8a87767-c345-4ce2-9a04-10f744a94703) | WeTravel | United States | 12-22 |
 | **$100k–120k** | [FP&A Manager, Clinic Finance & Business Partner](https://jobs.ashbyhq.com/finni-health/70d368a8-c68e-4409-b293-96f01faecfa2) | Finni Health | United States | 12-22 |
 | **$100k–110k** | [Senior Manager, Underwriting & Customer Due Diligence - Canada Remote](https://jobs.ashbyhq.com/wetravel/7fd7a066-e596-4db1-af33-b1b5323abcd0) | WeTravel | Canada | 12-22 |
-| **$90k–105k** | [Large Ticket - Credit Analyst - Equipment Finance](https://altiussearchgroup.recruitee.com/o/large-ticket-credit-analyst-equipment-finance-1) | Altius Search Group | Country not stated | 12-22 |
+| **$90k–105k** | [Large Ticket - Credit Analyst - Equipment Finance](https://altiussearchgroup.recruitee.com/o/large-ticket-credit-analyst-equipment-finance-1) | Altius Search Group | United States | 12-22 |
 | **$66.7k–101k** | [Associate, Client Accounting & Advisory Services - Aerospace, Defense & Government Services](https://jobs.lever.co/Aprio/ee5643d7-70e0-405e-aaa1-15870bd8a776) | Aprio | United States | 12-22 |
 | **C$120k–140k** | [FP&A Manager, Clinic Finance & Business Partner](https://jobs.ashbyhq.com/finni-health/2acab444-c1fe-470f-b249-839602ea998d) | Finni Health | Canada | 12-22 |
 | **$20–24/hour** | [Remote Tax Preparer Associate (Texas Residents Only)](https://job-boards.greenhouse.io/taxrise/jobs/4563113009) | TaxRise | United States | 12-22 |
@@ -65,8 +65,8 @@
 | **C$125k–145k** | [Controller](https://anovia.breezy.hr/p/71ca480b542b-controller) | Anovia | Canada | 12-19 |
 | **£46k–52k** | [Finance Manager](https://apply.workable.com/j/2AAD6809AC) | Isla | United Kingdom | 12-19 |
 | **$270k–300k** | [Tax Director](https://job-boards.greenhouse.io/redcellpartners/jobs/5258868007) | Red Cell Partners | United States | 12-18 |
-| **$152k–225k** | [Manager/Senior Manager, Corporate Finance & Strategy](https://jobs.ashbyhq.com/headway/a6071a97-4a7d-4094-93ea-7b2f86a6a067) | Headway | Country not stated | 12-18 |
-| **$152k–225k** | [Manager/Senior Manager, Product Finance](https://jobs.ashbyhq.com/headway/ac192a12-8362-4a0b-bdc0-d4001476b7b0) | Headway | Country not stated | 12-18 |
+| **$152k–225k** | [Manager/Senior Manager, Corporate Finance & Strategy](https://jobs.ashbyhq.com/headway/a6071a97-4a7d-4094-93ea-7b2f86a6a067) | Headway | United States | 12-18 |
+| **$152k–225k** | [Manager/Senior Manager, Product Finance](https://jobs.ashbyhq.com/headway/ac192a12-8362-4a0b-bdc0-d4001476b7b0) | Headway | United States | 12-18 |
 | **$190k–210k** | [Regional Underwriting Manager](https://converge-cybersecurity-insurance.breezy.hr/p/56d42cbbb0b3-regional-underwriting-manager) | Converge Insurance | United States | 12-18 |
 | **$150k–175k** | [VP of Finance](https://apply.workable.com/j/1515FF4D1B) | Movement Labs | United States | 12-18 |
 | **C$200k–230k** | [Financial Reporting Manager](https://jobs.ashbyhq.com/cohere/b35ec8ab-e397-464a-871d-5229c1d0e107) | Cohere | Canada | 12-18 |
@@ -77,7 +77,7 @@
 | **$120k–135k** | [Manager, Senior Underwriter - Agency Affordable Multifamily](https://jobs.ashbyhq.com/community-preservation-corporation/fa790f47-7e26-417b-918f-b1e47d842ba7) | The Community Preservation | United States | 12-18 |
 | **€93k–116k** | [International Accounting Manager](https://www.fivetran.com/careers/job?gh_jid=8236649003) | Fivetran | EMEA, Ireland | 12-18 |
 | **$85k–122k** | [Corporate Finance Specialist](https://jobs.ashbyhq.com/super.com/133dadb6-440e-4854-9659-67696f0377a5) | Super.com | Canada, United States | 12-18 |
-| **$25–50/hour** | [Payroll Implementation/Support (Associate Practitioner, Practitioner)](https://jobs.ashbyhq.com/livingHR/e7a39487-6a80-46e0-94eb-ffe108a2a4fc) | livingHR | Country not stated | 12-18 |
+| **$25–50/hour** | [Payroll Implementation/Support (Associate Practitioner, Practitioner)](https://jobs.ashbyhq.com/livingHR/e7a39487-6a80-46e0-94eb-ffe108a2a4fc) | livingHR | United States | 12-18 |
 | **$90k–100k** | [Cloud Financial Analyst (FinOps)](https://job-boards.greenhouse.io/acquia/jobs/8488139) | Acquia | United States | 12-18 |
 | **$90k–100k** | [Senior Financial Analyst - US Remote](https://job-boards.greenhouse.io/perfectserve/jobs/6298685004) | PerfectServe | United States | 12-18 |
 | **$50k–84k** | [Financial Crimes Quality Assurance (QA) Analyst II](https://job-boards.greenhouse.io/pathward/jobs/6296858004) | Pathward, N.A. | Country not stated | 12-18 |
@@ -124,7 +124,7 @@
 | **$75k–85k** | [Customer Support Specialist (Payroll Support)](https://jobs.ashbyhq.com/miter/41adca70-6e9a-4276-86f4-9b00c15166da) | Miter | United States | 12-15 |
 | **$28–36/hour** | [Senior Associate - Client Accounting & Advisory Services](https://jobs.ashbyhq.com/current-advisors/ea55f695-b0ac-48ed-8a28-2d150ce6f556) | Current | United States | 12-15 |
 | **$55k–65k** | [Senior Payroll Specialist](https://job-boards.greenhouse.io/charterup/jobs/5511672008) | CharterUP | United States | 12-15 |
-| **€1,000–1,300/month** | [Junior Accounting Specialist (REMOTE)](https://theimpactbrands.com/o/junior-accounting-specialist-remote-4) | Impact Brands | Country not stated | 12-15 |
+| **€1,000–1,300/month** | [Junior Accounting Specialist (REMOTE)](https://theimpactbrands.com/o/junior-accounting-specialist-remote-4) | Impact Brands | Lithuania | 12-15 |
 | **$210k–230k** | [Controller](https://jobs.ashbyhq.com/stable/bb8d8da5-bc01-4611-8a87-9a8e9ce645c0) | Stable | United States | 12-14 |
 | **$140k–175k** | [Director of Finance](https://jobs.ashbyhq.com/hudu/c614afcb-14da-4d33-9a59-a0689523dffd) | Hudu | United States | 12-14 |
 | **$103k–126k** | [Payroll Operations Specialist](https://job-boards.greenhouse.io/earnin/jobs/8458872) | EarnIn | United States | 12-14 |
@@ -133,14 +133,14 @@
 | **$90k–110k** | [Real Estate Finance & Investment Specialist (Multifamily Underwriting & Transaction Management)](https://jobs.ashbyhq.com/community-preservation-corporation/6797ec36-7184-4d41-a932-56bf2c87fcc6) | The Community Preservation | United States | 12-14 |
 | **$60k–90k** | [Staff Accountant](https://job-boards.greenhouse.io/ethoslife/jobs/8981170002) | Ethos Life | United States | 12-14 |
 | **$64k–80k** | [Senior Associate, BOR & Tax Operations](https://jobs.ashbyhq.com/wealthsimple/8f149a4c-f31f-4cee-b00f-3808523264e5) | Wealthsimple Technologies | Canada | 12-14 |
-| **$85k–115k** | [Expat Tax Accountant](https://jobs.ashbyhq.com/current-advisors/4d79b54a-3bd5-4b06-8a43-8a001d2964da) | Current | Country not stated | 12-13 |
+| **$85k–115k** | [Expat Tax Accountant](https://jobs.ashbyhq.com/current-advisors/4d79b54a-3bd5-4b06-8a43-8a001d2964da) | Current | United States | 12-13 |
 | **$175k–225k** | [Vice President, Finance & Operations](https://apply.workable.com/j/08EE685F72) | BME Strategies | United States | 12-11 |
-| **$130k–210k** | [Director - State and Local Tax](https://jobs.ashbyhq.com/current-advisors/f91cc974-5a77-4875-a64a-c52bbf423cf1) | Current | Country not stated | 12-11 |
+| **$130k–210k** | [Director - State and Local Tax](https://jobs.ashbyhq.com/current-advisors/f91cc974-5a77-4875-a64a-c52bbf423cf1) | Current | United States | 12-11 |
 | **$145k–150k** | [Senior Manager, AR Accounting](https://job-boards.greenhouse.io/chompscareers/jobs/5324837007) | Chomps | United States | 12-11 |
-| **$95k–130k** | [Tax Manager, State and Local Tax (Direct Tax)](https://jobs.ashbyhq.com/current-advisors/69b8cd8a-d715-47a5-9abf-bc1b6bd44a27) | Current | Country not stated | 12-11 |
+| **$95k–130k** | [Tax Manager, State and Local Tax (Direct Tax)](https://jobs.ashbyhq.com/current-advisors/69b8cd8a-d715-47a5-9abf-bc1b6bd44a27) | Current | United States | 12-11 |
 | **$95k–115k** | [Deal Desk Manager](https://jobs.ashbyhq.com/junipersquare/03058e13-76be-4864-8f11-59e5e40b563e) | Juniper Square | United States | 12-11 |
 | **C$124k–155k** | [Senior Tax Planner, Wealth Management](https://jobs.ashbyhq.com/wealthsimple/479fd73c-99cb-4c4b-9854-5f84c0a3e753) | Wealthsimple Technologies | Canada | 12-11 |
-| **$65k–105k** | [Senior Tax Associate, State and Local Tax (Direct Tax)](https://jobs.ashbyhq.com/current-advisors/aad4519a-28b2-4b54-ba4a-87513387b1e0) | Current | Country not stated | 12-11 |
+| **$65k–105k** | [Senior Tax Associate, State and Local Tax (Direct Tax)](https://jobs.ashbyhq.com/current-advisors/aad4519a-28b2-4b54-ba4a-87513387b1e0) | Current | United States | 12-11 |
 | **$85k–95k** | [Payroll Specialist](https://apply.workable.com/j/86D3529072) | Valsoft | Australia | 12-11 |
 | **$63.6k–79.5k** | [Junior Accountant](https://boards.greenhouse.io/supplyhouse/jobs/6273632004?gh_jid=6273632004) | SupplyHouse.com | United States | 12-11 |
 | **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Kazakhstan, Serbia, Poland +3 | 12-11 |
@@ -149,14 +149,14 @@
 | **A$8–12/hour** | [Bookkeeper (Part-time)](https://apply.workable.com/j/09D4F4AD01) | D2B | Philippines | 12-11 |
 | **$134k–202k** | [Senior Manager, Finance](https://jobs.ashbyhq.com/Payscale/ce76e6d6-043f-4238-ae66-8853dc969ba3) | Payscale | United States | 12-10 |
 | **$110k–185k** | [Income Tax Manager](https://jobs.ashbyhq.com/plaid/5fcafbf0-5dff-4227-b9aa-452c506c757d) | Plaid | United States | 12-10 |
-| **$155k–175k** | [SVP, Portfolio & Asset Management – Equipment Finance](https://altiussearchgroup.recruitee.com/o/svp-portfolio-asset-management-equipment-finance) | Altius Search Group | Country not stated | 12-10 |
+| **$155k–175k** | [SVP, Portfolio & Asset Management – Equipment Finance](https://altiussearchgroup.recruitee.com/o/svp-portfolio-asset-management-equipment-finance) | Altius Search Group | United States | 12-10 |
 | **$125k–160k** | [Financial Controller](https://jobs.ashbyhq.com/coverdash/266b12a9-a548-4d07-8432-ed0366e12f1b) | Coverdash | United States | 12-10 |
 | **$130k–152k** | [Fund Accounting Manager](https://jobs.ashbyhq.com/kranz-consulting/4ccbfd04-f07d-4b24-a535-854e207720eb) | Kranz Consulting | United States | 12-10 |
 | **$95k–110k** | [Senior Accountant (Bilingual English/Mandarin)](https://job-boards.greenhouse.io/angitiaincorporatedlimited/jobs/5323208007) | Angitia Incorporated | Country not stated | 12-10 |
-| **$70k–96k** | [Analyst, Underwriting](https://www.rightwayhealthcare.com/jobs?gh_jid=8228758003) | Rightway | Country not stated | 12-10 |
-| **$68k–75k** | [Staff Accountant](https://job-boards.greenhouse.io/privatehealthmanagement/jobs/5507287008) | Private Health Management | Country not stated | 12-10 |
-| **$240k–360k** | [Partner, Tax](https://jobs.ashbyhq.com/current-advisors/7ac1329c-58c3-47f7-8a84-5f67b9ca3bb6) | Current | Country not stated | 12-09 |
-| **$120–150/hour** | [Part-time Financial Advisor (Contract)](https://jobs.ashbyhq.com/Acorns/e0ee93d4-16eb-4237-94e9-099b30b77d0c) | Acorns | Country not stated | 12-09 |
+| **$70k–96k** | [Analyst, Underwriting](https://www.rightwayhealthcare.com/jobs?gh_jid=8228758003) | Rightway | United States | 12-10 |
+| **$68k–75k** | [Staff Accountant](https://job-boards.greenhouse.io/privatehealthmanagement/jobs/5507287008) | Private Health Management | United States | 12-10 |
+| **$240k–360k** | [Partner, Tax](https://jobs.ashbyhq.com/current-advisors/7ac1329c-58c3-47f7-8a84-5f67b9ca3bb6) | Current | United States | 12-09 |
+| **$120–150/hour** | [Part-time Financial Advisor (Contract)](https://jobs.ashbyhq.com/Acorns/e0ee93d4-16eb-4237-94e9-099b30b77d0c) | Acorns | United States | 12-09 |
 | **$185k–210k** | [Controller](https://job-boards.greenhouse.io/updater/jobs/8429872) | Updater | United States | 12-09 |
 | **$170k–209k** | [Senior Manager, Finance & Strategy - Expansion](https://jobs.ashbyhq.com/brightwheel/79bccd93-198b-45d9-af0d-3e61156d372a) | Brightwheel | United States | 12-09 |
 | **$150k–190k** | [US Tax Manager](https://apply.workable.com/j/0530578ECF) | Convoy Finance | United States | 12-09 |
@@ -172,28 +172,28 @@
 | **$190k–225k** | [Director FP&A](https://www.gladly.ai/careers/?utm_source=greenhouse-recruiting&utm_medium=referral&utm_campaign=careers&gh_jid=8444625) | Gladly | United States | 12-08 |
 | **$160k–221k** | [Senior Manager, Bank Accounting and Regulatory Reporting](https://careers.upstart.com/jobs?gh_jid=8460717) | Upstart | United States | 12-08 |
 | **$172k–220k** | [Deal Desk](https://jobs.ashbyhq.com/linear/1aa6f672-5917-49aa-b015-70ebff901923) | Linear | North America | 12-08 |
-| **$180k–220k** | [Director of Finance](https://jobs.ashbyhq.com/Phil/8ce33880-5557-4cdb-8773-fce653421bfd) | PHIL | Country not stated | 12-08 |
+| **$180k–220k** | [Director of Finance](https://jobs.ashbyhq.com/Phil/8ce33880-5557-4cdb-8773-fce653421bfd) | PHIL | United States | 12-08 |
 | **$170k–190k** | [Director of Finance](https://jobs.ashbyhq.com/go-nimbly/64177fb4-b146-4228-8b0b-bccbbd72e8f2) | Go Nimbly | United States | 12-08 |
 | **$140k–160k** | [Senior Accountant](https://jobs.ashbyhq.com/collective/562945fc-d439-4ebb-ab7f-f706eeb76580) | Collective | United States | 12-08 |
 | **$104k–145k** | [Senior Accountant](https://jobs.ashbyhq.com/ambiencehealthcare/55700725-69b7-404c-9e93-4f9395b92349) | Ambience Healthcare | United States | 12-08 |
-| **$92.8k–139k** | [Workday Administrator / Payroll, Benefits & Talent](https://job-boards.greenhouse.io/navapbc/jobs/4540611009) | Nava | Country not stated | 12-08 |
+| **$92.8k–139k** | [Workday Administrator / Payroll, Benefits & Talent](https://job-boards.greenhouse.io/navapbc/jobs/4540611009) | Nava | United States | 12-08 |
 | **$100k–115k** | [Senior Accountant, Revenue](https://job-boards.greenhouse.io/securityscorecard/jobs/8463196) | SecurityScorecard | United States | 12-08 |
 | **$100k–115k** | [Senior Consultant - Colleague Finance](https://job-boards.greenhouse.io/stratainformationgroup/jobs/5320364007) | Strata Information Group | Country not stated | 12-08 |
 | **$88k–115k** | [Tax Senior, Professional & Financial Services - Fully Remote or Hybrid](https://apply.workable.com/j/5E9F07668E) | WilkinGuttenplan, P.C. | United States | 12-08 |
-| **$80k–90k** | [Payroll & Benefits Administrator](https://job-boards.greenhouse.io/link/jobs/5504779008) | LINK | Country not stated | 12-08 |
-| **C$95k–115k** | [Senior Treasury Analyst](https://jobs.ashbyhq.com/koho/70ed3ece-bd86-424d-8814-07d77636601b) | KOHO | Country not stated | 12-08 |
-| **€2,500–3,500/month** | [GERMAN SPEAKING PAYROLL SPECIALIST (SAP HCM)](https://litit.recruitee.com/o/german-speaking-payroll-specialist-sap-hcm) | LITIT | Country not stated | 12-08 |
+| **$80k–90k** | [Payroll & Benefits Administrator](https://job-boards.greenhouse.io/link/jobs/5504779008) | LINK | United States | 12-08 |
+| **C$95k–115k** | [Senior Treasury Analyst](https://jobs.ashbyhq.com/koho/70ed3ece-bd86-424d-8814-07d77636601b) | KOHO | Canada | 12-08 |
+| **€2,500–3,500/month** | [GERMAN SPEAKING PAYROLL SPECIALIST (SAP HCM)](https://litit.recruitee.com/o/german-speaking-payroll-specialist-sap-hcm) | LITIT | Lithuania | 12-08 |
 | **$1,250–1,600/month** | [Bookkeeper - Job Code: 1795112606021](https://apply.workable.com/j/89DF1D1F20) | Coconut | Philippines | 12-08 |
 | **$127k–211k** | [Senior Manager, Deal Desk](https://job-boards.greenhouse.io/shipbobinc/jobs/4745256005) | ShipBob | United States | 12-07 |
 | **$160k–185k** | [Senior Manager, FP&A](https://jobs.ashbyhq.com/manychat/fa066191-29ac-4063-93dd-43769ae43622) | Manychat | United States | 12-07 |
-| **$115k–150k** | [Middle Market Underwriter, Commercial Insurance](https://jobs.ashbyhq.com/mgtinsurance/4c76d28a-5d57-4aaa-9654-455118ec08d2) | MGT Insurance | Country not stated | 12-07 |
+| **$115k–150k** | [Middle Market Underwriter, Commercial Insurance](https://jobs.ashbyhq.com/mgtinsurance/4c76d28a-5d57-4aaa-9654-455118ec08d2) | MGT Insurance | United States | 12-07 |
 | **$106k–146k** | [Senior Financial Analyst, FP&A](https://careers.upstart.com/jobs?gh_jid=8460572) | Upstart | United States | 12-07 |
 | **$104k–122k** | [Senior Accountant, Clinical Trials](https://jobs.ashbyhq.com/TyraBiosciences/becc21f3-2f84-406d-8c6d-fe9a4253f60b) | Tyra Biosciences | United States | 12-07 |
-| **$90k–120k** | [Senior Billing Operations Manager](https://job-boards.greenhouse.io/solutions/jobs/4734555006) | Cadence Solutions | Country not stated | 12-07 |
+| **$90k–120k** | [Senior Billing Operations Manager](https://job-boards.greenhouse.io/solutions/jobs/4734555006) | Cadence Solutions | United States | 12-07 |
 | **$90k–115k** | [Accounting Consultant Team Lead](https://e2e.breezy.hr/p/269cb521a33e-accounting-consultant-team-lead) | e2E | United States | 12-07 |
 | **$60k–80k** | [Internal Auditor](https://freedomcare.com/jobs/8222629003?gh_jid=8222629003) | FreedomCare | Country not stated | 12-07 |
 | **$50k–60k** | [Client Finance Analyst](https://job-boards.greenhouse.io/realchemistry/jobs/5501574008) | Real Chemistry | United States | 12-07 |
-| **$204k–276k** | [Director, Patient Services Financial Assistance and Reimbursement](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6279498004) | Definium Therapeutics | Country not stated | 12-04 |
+| **$204k–276k** | [Director, Patient Services Financial Assistance and Reimbursement](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6279498004) | Definium Therapeutics | United States | 12-04 |
 | **$135k–217k** | [Director, Deal Desk Strategy & Transformation](https://www.samsara.com/company/careers/roles/8175608?gh_jid=8175608) | Samsara | United States | 12-04 |
 | **$91.5k–152k** | [Controller](https://apply.workable.com/j/D38B67DE96) | BME Strategies | United States | 12-04 |
 | **$88.3k–141k** | [Internal Auditor](https://job-boards.greenhouse.io/doximity/jobs/8439586) | Doximity | United States | 12-04 |
@@ -208,7 +208,7 @@
 | **$217k–220k** | [Technical Consultant, Workday Financial Planning / Enterprise](https://jobs.ashbyhq.com/ramp/690ad816-df67-4d87-9267-894d85d15285) | Ramp | United States, Canada | 12-03 |
 | **$144k–195k** | [Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit](https://jobs.dropbox.com/listing/8381092?gh_jid=8381092) | Dropbox | United States | 12-03 |
 | **$144k–194k** | [Deal Desk Manager](https://jobs.ashbyhq.com/Abridge/3bcf99c2-2196-43e4-a596-15305b34ef0b) | Abridge | United States | 12-03 |
-| **$110k–173k** | [Accounting Manager](https://jobs.ashbyhq.com/headway/edff975c-9ede-4db6-afe6-5213aeafee8e) | Headway | Country not stated | 12-03 |
+| **$110k–173k** | [Accounting Manager](https://jobs.ashbyhq.com/headway/edff975c-9ede-4db6-afe6-5213aeafee8e) | Headway | United States | 12-03 |
 | **$132k–165k** | [Tax Manager](https://lattice.com/job?gh_jid=8967392002) | Lattice | United States | 12-03 |
 | **$117k–158k** | [Finance Transformation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386762?gh_jid=8386762) | Dropbox | United States | 12-03 |
 | **$100k–142k** | [Manager, Global Payroll](https://job-boards.greenhouse.io/rithumliboard/jobs/8443261) | Rithum | United States | 12-03 |
@@ -217,23 +217,23 @@
 | **$90k–110k** | [Tax Supervisor, Syr, Roch, Ithaca or US Remote](https://jobs.ashbyhq.com/current-advisors/50e41b96-c44c-4eb3-9a37-fef107182c15) | Current | United States | 12-03 |
 | **$38.46–49.52/hour** | [Senior Staff Accountant - Contract](https://job-boards.greenhouse.io/emoneyadvisor/jobs/4522172009) | eMoney Advisor | Country not stated | 12-03 |
 | **C$102k–138k** | [Finance Transformation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386763?gh_jid=8386763) | Dropbox | Canada | 12-03 |
-| **$85k–95k** | [Senior Accountant - Remote Client Accountant](https://jobs.ashbyhq.com/bookkeeper360/472a93fb-e954-4981-9629-38f4e8c5bf3b) | Bookkeeper360 | Country not stated | 12-03 |
+| **$85k–95k** | [Senior Accountant - Remote Client Accountant](https://jobs.ashbyhq.com/bookkeeper360/472a93fb-e954-4981-9629-38f4e8c5bf3b) | Bookkeeper360 | United States | 12-03 |
 | **$40–42/hour** | [Tax Preparer - Seasonal, Part-Time](https://jobs.ashbyhq.com/april/03ad4a59-1204-473a-a222-26b627fea401) | April | United States | 12-03 |
 | **$268k–290k** | [Vice President, Corporate Controller](https://job-boards.greenhouse.io/2u/jobs/8962996002) | 2U | United States | 12-02 |
-| **$175k–200k** | [Senior Accounting Manager](https://jobs.ashbyhq.com/polymarket/53a422c3-4d89-4ca2-94a1-02f6488adb2f) | Polymarket | Country not stated | 12-02 |
+| **$175k–200k** | [Senior Accounting Manager](https://jobs.ashbyhq.com/polymarket/53a422c3-4d89-4ca2-94a1-02f6488adb2f) | Polymarket | United States | 12-02 |
 | **$150k–175k** | [Financial Controller](https://job-boards.greenhouse.io/shiphawk/jobs/8435765) | ShipHawk | Country not stated | 12-02 |
 | **$126k–150k** | [FP&A Business Partner, R&D](https://jobs.ashbyhq.com/onebrief/215f04de-4fb0-4d5d-8401-b8d3c363633d) | Onebrief | United States | 12-02 |
 | **$85k–110k** | [Underwriting Analyst, Credit & Fraud](https://jobs.ashbyhq.com/mudflap/de11695d-e869-429d-b6cd-593155798ca5) | Mudflap | United States | 12-02 |
 | **$97k** | [VA Mortgage Underwriter](https://jobs.ashbyhq.com/tomo/3fe62186-1132-4e7d-afac-66288e36e603) | Tomo Mortgage | United States | 12-02 |
-| **$71.1k–88k** | [Sr. Accountant](https://jobs.lever.co/includedhealth/8f609ddf-cdf1-4674-9447-23fedbbd83e5) | Included Health | Country not stated | 12-02 |
+| **$71.1k–88k** | [Sr. Accountant](https://jobs.lever.co/includedhealth/8f609ddf-cdf1-4674-9447-23fedbbd83e5) | Included Health | United States | 12-02 |
 | **$25–30/hour** | [Summer 2027 Technology Intern - Voya Financial](https://creative-spirit.breezy.hr/p/440ba3290e20-summer-2027-technology-intern-voya-financial) | Creative Spirit | United States | 12-02 |
 | **$23–27/hour** | [Summer 2027 Accounting Intern - Voya Financial](https://creative-spirit.breezy.hr/p/dace8fd25374-summer-2027-accounting-intern-voya-financial) | Creative Spirit | United States | 12-02 |
 | **$23–27/hour** | [Summer 2027 Finance Intern - Voya Financial](https://creative-spirit.breezy.hr/p/98461e47e7e6-summer-2027-finance-intern-voya-financial) | Creative Spirit | United States | 12-02 |
 | **$21–27/hour** | [QuickBooks Online Bookkeeper](https://apply.workable.com/j/EF36BCF729) | Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity | United States | 12-02 |
-| **$160k–180k** | [Senior Tax Manager](https://jobs.ashbyhq.com/current-advisors/db58a961-c5d2-47de-a8da-ec10dcb69c45) | Current | Country not stated | 12-01 |
+| **$160k–180k** | [Senior Tax Manager](https://jobs.ashbyhq.com/current-advisors/db58a961-c5d2-47de-a8da-ec10dcb69c45) | Current | United States | 12-01 |
 | **$121k–163k** | [Controller](https://apply.workable.com/j/3CD818DE72) | ZipLiens | United States | 12-01 |
 | **$120k–150k** | [Finance Associate](https://jobs.ashbyhq.com/Tremendous/319288e3-51f3-4432-a727-3ce4ff57b233) | Tremendous | United States | 12-01 |
 | **$120k–130k** | [Consulting Controller - Client Advisory Services (Full-time, W-2)](https://apply.workable.com/j/5C40C89EB7) | Vessel Advisors | United States | 12-01 |
 | **$120k–130k** | [Full-Time Remote Controller (Multi-Industry Client Portfolio)](https://apply.workable.com/j/4E7CA107E6) | Vessel Advisors | United States | 12-01 |
 | **$45–60/hour** | [Senior Controller (technical accounting)](https://job-boards.greenhouse.io/sprchrgr/jobs/4733209006) | SPRCHRGR | Country not stated | 12-01 |
-| **€38k–75k** | [Finanzbuchhalter für Neumandate & digitale Onboardings (m/w/d)](https://pmpg.recruitee.com/o/finanzbuchhalter-fur-neumandate-digitale-onboardings-mwd-erftstadt) | PMPG | Country not stated | 12-01 |
+| **€38k–75k** | [Finanzbuchhalter für Neumandate & digitale Onboardings (m/w/d)](https://pmpg.recruitee.com/o/finanzbuchhalter-fur-neumandate-digitale-onboardings-mwd-erftstadt) | PMPG | Germany | 12-01 |
