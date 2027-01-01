@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Slovakia
 
-75 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+74 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -61,16 +61,15 @@
 | **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
-| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Czechia, Slovakia, Austria +2 | 12-05 |
-| **$7–10/hour** | [Freelance Transcriptionist / Hungarian Language (Task-Based)](https://apply.workable.com/j/5C1A4A9480) | Volga Partners | Slovakia, Serbia, Hungary +1 | 12-05 |
+| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Austria, Czechia, Slovakia +2 | 12-05 |
+| **$7–10/hour** | [Freelance Transcriptionist / Hungarian Language (Task-Based)](https://apply.workable.com/j/5C1A4A9480) | Volga Partners | Serbia, Hungary, Romania +1 | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Lithuania, Spain, Serbia +16 | 12-04 |
-| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, Slovakia +3 | 12-04 |
+| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, North Macedonia +3 | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |

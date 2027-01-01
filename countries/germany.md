@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Germany
 
-130 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+127 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€155k–205k** | [Founding Account Executive, Germany (m/f/d)](https://jobs.ashbyhq.com/chatbase/104afadb-2778-40aa-b1f2-a072dfc42c42) | Chatbase | Germany | 12-31 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€96k–120k** | [Regional Sales Director - Public Sector](https://jobs.ashbyhq.com/illumio/d5d63037-c279-40c3-9053-9fa84110f07a) | Illumio | Germany | 12-29 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
@@ -71,7 +72,7 @@
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Spanish Language Expertise](https://apply.workable.com/j/8AE39D360F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
-| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | Germany, Spain, France +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | France, Germany, Spain +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / French Language Expertise](https://apply.workable.com/j/800AF8FF64) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / German Language Expertise](https://apply.workable.com/j/0888DA8E71) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Italian Language Expertise](https://apply.workable.com/j/5C4F345FDF) | Volga Partners | Spain, France, Germany +2 | 12-15 |
@@ -102,7 +103,6 @@
 | **€50k–70k** | [Senior Sales Research Specialist (SDR) - DACH](https://n2jsoft.recruitee.com/o/senior-sales-research-specialist-sdr-dach) | N2JSoft | Germany | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative Germany (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/d9525894-155c-4db5-a301-2f7606ecfd92) | RoomPriceGenie | Germany, Portugal, Belgium +3 | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative DACH (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/a58e63a7-06f0-4781-90cf-95d9a644dd5e) | RoomPriceGenie | Germany, Portugal, Austria +2 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$170k–190k** | [Director of Delivery, Applied AI](https://jobs.ashbyhq.com/lilt-corporate/6b604904-a44a-4ff1-8670-212cac109f65) | LILT | United Kingdom, United States, Germany | 12-08 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
@@ -110,8 +110,9 @@
 | **$14–17/hour** | [AI Language Specialist / German L2 Expertise](https://apply.workable.com/j/302FCB0640) | Volga Partners | Germany | 12-08 |
 | **€20–40/hour** | [Music Production Tutor / Flexible Schedule](https://nachhilfeunterricht.teamtailor.com/jobs/8851091-music-production-tutor-flexible-schedule) | Nachhilfeunterricht | Germany | 12-07 |
 | **€46k–61k** | [Partner Sales Manager - Erfurt (m/w/d)](https://jobs.ashbyhq.com/egym/c126457a-54fc-4ac6-bf18-a644d76b7904) | EGYM | Germany | 12-07 |
+| **€110k–150k** | [Senior Steuerberaterin:in (bis zu 100% Remote)](https://jobs.ashbyhq.com/integral-de/e450f146-4dee-4983-a71f-91c76a6f4539) | Integral Group | Germany | 12-06 |
 | **$190k–265k** | [Principal Product Manager - ClickStack](https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831) | ClickHouse | United States, Canada, France +3 | 12-05 |
-| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Finland, Germany, Greenland +1 | 12-05 |
+| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Faroe Islands, Germany, Finland +1 | 12-05 |
 | **€250k–275k** | [Regional Sales Director, Growth (Germany)](https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004) | Grafana Labs | Germany | 12-04 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
@@ -130,7 +131,3 @@
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **€20–40/hour** | [Drawing Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831713-drawing-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
 | **€20–40/hour** | [Interior Architecture Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831708-interior-architecture-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
-| **€170k–300k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/ad9cf4ea-31e0-4cac-82d4-cc84ef8c3993) | Veeva | Germany | 12-01 |
-| **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
-| **€90k–120k** | [Team Lead Talent Acquisition (f/m/d)](https://jobs.ashbyhq.com/cosuno/28d833a9-e68c-4f8e-8f7f-337617eddd8b) | Cosuno | Germany | 12-01 |
-| **€38k–75k** | [Finanzbuchhalter für Neumandate & digitale Onboardings (m/w/d)](https://pmpg.recruitee.com/o/finanzbuchhalter-fur-neumandate-digitale-onboardings-mwd-erftstadt) | PMPG | Germany | 12-01 |

@@ -1,13 +1,13 @@
 # Remote jobs open to people in: Philippines
 
-91 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+83 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **PHP 95k–105k/month** | [Client Success Partner](https://jobs.lever.co/getwingapp/8a3719a4-1c43-4492-8be1-709623d39c6a) | Wing Assistant | Philippines | 12-30 |
 | **PHP 48k/month** | [IT Helpdesk Support (Full-Time) / 21661](https://jobs.lever.co/getwingapp/b8a1c448-23a3-482f-b859-95084bccfc91) | Wing Assistant | Philippines | 12-30 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Canada, Philippines, United States +3 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Philippines, Canada, United States +3 | 12-29 |
 | **$20–25/hour** | [Clinical Specialists (Physicians/Doctors) - AI Note Evaluation / Global Remote](https://apply.workable.com/j/E2B302B67A) | Volga Partners | Philippines, Pakistan, India | 12-29 |
 | **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines | 12-29 |
 | **$1,000–1,200/month** | [Technical and Customer Support Specialist](https://apply.workable.com/j/967C67EDD8) | QuickTeam | Philippines | 12-29 |
@@ -35,8 +35,8 @@
 | **$1,000–1,300/month** | [Product Manager](https://weassist-io.breezy.hr/p/7144ec15f046-product-manager) | WeAssist.io | Philippines | 12-18 |
 | **$1,100–1,300/month** | [Customer Service Representative](https://jobs.lever.co/assist-world/7dd9eed4-a3f0-420f-82a1-90656d45dd71) | Assist World | Colombia, Argentina, Uruguay +5 | 12-18 |
 | **PHP 800k–850k** | [Team Lead, Accounts Payable](https://jobs.ashbyhq.com/instructure/8a587fd0-c03f-491c-9acd-e867a25dcf94) | Instructure | Philippines | 12-18 |
-| **$400–700/month** | [Collections, Invoicing & Admin Specialist (Part-Time)](https://jobs.lever.co/assist-world/5cc1ea0b-0197-4fa1-ae4c-ebf8e3869b14) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **PHP 40k–45k/month** | [Medication Prior Authorization Specialist](https://jobs.ashbyhq.com/multiplymii/a3d46ca8-456d-4c51-b369-7816cd2fdf03) | MultiplyMii | Philippines | 12-18 |
+| **$400–700/month** | [Collections, Invoicing & Admin Specialist (Part-Time)](https://jobs.lever.co/assist-world/5cc1ea0b-0197-4fa1-ae4c-ebf8e3869b14) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
 | **$1,200–1,500/month** | [Accounts Receivable & Administrative Coordinator](https://apply.workable.com/j/631F880673) | Elevate and Delegate | Philippines | 12-17 |
@@ -65,11 +65,11 @@
 | **$12.5k–16.6k** | [Scheduling Specialist](https://jobs.ashbyhq.com/annaautismcare/e72ddb93-3963-4800-b55e-bcb1364b632e) | Anna Autism Care | Philippines | 12-10 |
 | **$9,600–14.4k** | [Executive Operations Assistant - H.K.](https://weassist-io.breezy.hr/p/72c92f7a8996-executive-operations-assistant-h-k) | WeAssist.io | Philippines | 12-10 |
 | **$9,600–14.4k** | [Sales & Operations Manager](https://weassist-io.breezy.hr/p/e36ebb3b22e8-sales-operations-manager) | WeAssist.io | Philippines | 12-10 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Pakistan, Philippines +3 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Pakistan, India +3 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, Pakistan, Philippines +3 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, India, Pakistan +3 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Pakistan, India +3 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | Pakistan, India, Philippines +3 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Pakistan +3 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Pakistan +3 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +3 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Pakistan, Ukraine +3 | 12-09 |
 | **$1,800–2,150/month** | [Affiliate Manager/Sales Manager - Job Code: 1795821608688574](https://apply.workable.com/j/B3EE36FE41) | Coconut | Philippines | 12-09 |
 | **PHP 90k–110k/month** | [Paid Ads Manager (Lowes & Home Depot)](https://jobs.ashbyhq.com/multiplymii/f1f38da5-3529-43e0-9e23-6b74b9b083fe) | MultiplyMii | Philippines | 12-09 |
 | **PHP 45k–50k/month** | [Customer Service & Dispatcher](https://jobs.ashbyhq.com/multiplymii/7c9eb794-136d-4898-b461-67bdb7ef35de) | MultiplyMii | Philippines | 12-09 |
@@ -86,12 +86,4 @@
 | **$2,200–3,000/week** | [Conversion Rate Optimization & E-Comm Sales Funnel Manager - Job Code: 179614](https://apply.workable.com/j/A5994B552A) | Coconut | Philippines | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Philippines | 12-02 |
-| **A$3,000–3,300/month** | [Senior Credit and Mortgage Specialist (AU)](https://runremote-1694559579.teamtailor.com/jobs/8823697-senior-credit-and-mortgage-specialist-au) | RunRemote | Philippines | 12-02 |
 | **$6–6.5/hour** | [Client Relations Coordinator](https://lvhglobal.recruitee.com/o/client-relations-coordinator-8) | LVH Global | Philippines | 12-02 |
-| **PHP 55k–65k/month** | [AI Technical Support Specialist](https://jobs.ashbyhq.com/multiplymii/b36ed59f-8fa8-455d-a40c-af720b27c75d) | MultiplyMii | Philippines | 12-02 |
-| **PHP 40k–46k/month** | [Part-Time Video Editor](https://jobs.ashbyhq.com/multiplymii/c7b83875-430c-4e82-a773-de1368460baa) | MultiplyMii | Philippines | 12-02 |
-| **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
-| **PHP 120k–150k/month** | [Talent Acquisition Manager](https://jobs.lever.co/getwingapp/ae30b4dc-dbbe-43d0-97a2-b0e175ffddee) | Wing Assistant | Philippines | 12-01 |
-| **$1,500–2,100/month** | [Monday.com & Domo Developer/Workflow Automation Specialist - Remote, USA Support](https://apply.workable.com/j/B25EA49089) | Bit by Bit | Indonesia, Philippines | 12-01 |
-| **$6–9/hour** | [AI Evaluators, T2 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/D0C033B7B5) | Volga Partners | Pakistan, Malaysia, Philippines +2 | 12-01 |
-| **PHP 85k–95k/month** | [WordPress Developer](https://jobs.ashbyhq.com/multiplymii/cce76453-1ef5-4dd6-b095-43f21c114cda) | MultiplyMii | Philippines | 12-01 |

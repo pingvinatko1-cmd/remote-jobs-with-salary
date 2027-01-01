@@ -1,10 +1,12 @@
 # Remote jobs: Finance
 
-233 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+224 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$180k–260k** | [Head of Corporate FP&A](https://jobs.ashbyhq.com/owner/26ed46d2-3453-445b-a2f3-ba71654f14e7) | Owner.com | United States | 12-31 |
+| **$215k** | [Controller, Techncial Accounting](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7) | DuckDuckGo | United States | 12-31 |
+| **$128k–210k** | [Senior Manager, Financial Crime Investigations & Intelligence](https://jobs.ashbyhq.com/airwallex/2f7dd735-114e-48a8-9cad-4df35708d71b) | Airwallex | United States | 12-31 |
 | **$97k–106k** | [Sr. Financial Analyst, US Sales](https://job-boards.greenhouse.io/nordicnaturals/jobs/4554786009) | Nordic Naturals | United States | 12-31 |
 | **$226k–251k** | [Head of Treasury & Strategic Finance](https://job-boards.greenhouse.io/helloheart/jobs/9003774002) | Hello Heart | United States | 12-30 |
 | **$155k–200k** | [Controller](https://job-boards.greenhouse.io/fortrobotics/jobs/4767594005) | FORT Robotics | Country not stated | 12-30 |
@@ -31,7 +33,6 @@
 | **PHP 40k–44k/month** | [US Bookkeeper with IRS -License Enrolled Agent](https://jobs.lever.co/getwingapp/110c89a6-fe4f-4d2d-aa16-fec55d4d3075) | Wing Assistant | Philippines | 12-28 |
 | **$26–33/hour** | [Project Accounting Analyst](https://job-boards.greenhouse.io/apexcompanies/jobs/5520034008) | Apex Companies | United States | 12-24 |
 | **$230k–280k** | [Revenue Accountant](https://jobs.ashbyhq.com/modal/ac089ee9-8db7-4b42-91cc-f5529feeceba) | Modal | United States | 12-23 |
-| **$128k–210k** | [Senior Manager, Financial Crime Investigations & Intelligence](https://jobs.ashbyhq.com/airwallex/2f7dd735-114e-48a8-9cad-4df35708d71b) | Airwallex | United States | 12-23 |
 | **$150k–175k** | [Commercial Underwriting Lead](https://jobs.ashbyhq.com/mgtinsurance/5f57f8eb-7c7e-4b07-be3a-bf01ca0bed40) | MGT Insurance | United States | 12-23 |
 | **$125k–175k** | [Tax Manager - Real Estate](https://jobs.ashbyhq.com/hall-cpa/7bc9fd02-aee8-4f49-be63-beab65efd3bc) | Hall CPA PLLC | United States | 12-23 |
 | **$125k–175k** | [Tax Manager - Partnerships and Syndications](https://jobs.ashbyhq.com/hall-cpa/1d491206-69f5-433f-acfc-26a978b4811e) | Hall CPA PLLC | United States | 12-23 |
@@ -143,7 +144,7 @@
 | **$65k–105k** | [Senior Tax Associate, State and Local Tax (Direct Tax)](https://jobs.ashbyhq.com/current-advisors/aad4519a-28b2-4b54-ba4a-87513387b1e0) | Current | United States | 12-11 |
 | **$85k–95k** | [Payroll Specialist](https://apply.workable.com/j/86D3529072) | Valsoft | Australia | 12-11 |
 | **$63.6k–79.5k** | [Junior Accountant](https://boards.greenhouse.io/supplyhouse/jobs/6273632004?gh_jid=6273632004) | SupplyHouse.com | United States | 12-11 |
-| **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Kazakhstan, Serbia, Poland +3 | 12-11 |
+| **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Georgia, Poland, Kazakhstan +3 | 12-11 |
 | **$31.5/hour** | [Customer Care Tax Expert](https://careers.toasttab.com/jobs?gh_jid=8465084) | Toast | United States | 12-11 |
 | **$21–25/hour** | [Remote Tax Preparer Associate (Arizona Residents Only)](https://job-boards.greenhouse.io/taxrise/jobs/4548698009) | TaxRise | United States | 12-11 |
 | **A$8–12/hour** | [Bookkeeper (Part-time)](https://apply.workable.com/j/09D4F4AD01) | D2B | Philippines | 12-11 |
@@ -184,7 +185,6 @@
 | **C$95k–115k** | [Senior Treasury Analyst](https://jobs.ashbyhq.com/koho/70ed3ece-bd86-424d-8814-07d77636601b) | KOHO | Canada | 12-08 |
 | **€2,500–3,500/month** | [GERMAN SPEAKING PAYROLL SPECIALIST (SAP HCM)](https://litit.recruitee.com/o/german-speaking-payroll-specialist-sap-hcm) | LITIT | Lithuania | 12-08 |
 | **$1,250–1,600/month** | [Bookkeeper - Job Code: 1795112606021](https://apply.workable.com/j/89DF1D1F20) | Coconut | Philippines | 12-08 |
-| **$127k–211k** | [Senior Manager, Deal Desk](https://job-boards.greenhouse.io/shipbobinc/jobs/4745256005) | ShipBob | United States | 12-07 |
 | **$160k–185k** | [Senior Manager, FP&A](https://jobs.ashbyhq.com/manychat/fa066191-29ac-4063-93dd-43769ae43622) | Manychat | United States | 12-07 |
 | **$115k–150k** | [Middle Market Underwriter, Commercial Insurance](https://jobs.ashbyhq.com/mgtinsurance/4c76d28a-5d57-4aaa-9654-455118ec08d2) | MGT Insurance | United States | 12-07 |
 | **$106k–146k** | [Senior Financial Analyst, FP&A](https://careers.upstart.com/jobs?gh_jid=8460572) | Upstart | United States | 12-07 |
@@ -221,19 +221,10 @@
 | **$40–42/hour** | [Tax Preparer - Seasonal, Part-Time](https://jobs.ashbyhq.com/april/03ad4a59-1204-473a-a222-26b627fea401) | April | United States | 12-03 |
 | **$268k–290k** | [Vice President, Corporate Controller](https://job-boards.greenhouse.io/2u/jobs/8962996002) | 2U | United States | 12-02 |
 | **$175k–200k** | [Senior Accounting Manager](https://jobs.ashbyhq.com/polymarket/53a422c3-4d89-4ca2-94a1-02f6488adb2f) | Polymarket | United States | 12-02 |
-| **$150k–175k** | [Financial Controller](https://job-boards.greenhouse.io/shiphawk/jobs/8435765) | ShipHawk | Country not stated | 12-02 |
 | **$126k–150k** | [FP&A Business Partner, R&D](https://jobs.ashbyhq.com/onebrief/215f04de-4fb0-4d5d-8401-b8d3c363633d) | Onebrief | United States | 12-02 |
-| **$85k–110k** | [Underwriting Analyst, Credit & Fraud](https://jobs.ashbyhq.com/mudflap/de11695d-e869-429d-b6cd-593155798ca5) | Mudflap | United States | 12-02 |
 | **$97k** | [VA Mortgage Underwriter](https://jobs.ashbyhq.com/tomo/3fe62186-1132-4e7d-afac-66288e36e603) | Tomo Mortgage | United States | 12-02 |
 | **$71.1k–88k** | [Sr. Accountant](https://jobs.lever.co/includedhealth/8f609ddf-cdf1-4674-9447-23fedbbd83e5) | Included Health | United States | 12-02 |
 | **$25–30/hour** | [Summer 2027 Technology Intern - Voya Financial](https://creative-spirit.breezy.hr/p/440ba3290e20-summer-2027-technology-intern-voya-financial) | Creative Spirit | United States | 12-02 |
 | **$23–27/hour** | [Summer 2027 Accounting Intern - Voya Financial](https://creative-spirit.breezy.hr/p/dace8fd25374-summer-2027-accounting-intern-voya-financial) | Creative Spirit | United States | 12-02 |
 | **$23–27/hour** | [Summer 2027 Finance Intern - Voya Financial](https://creative-spirit.breezy.hr/p/98461e47e7e6-summer-2027-finance-intern-voya-financial) | Creative Spirit | United States | 12-02 |
 | **$21–27/hour** | [QuickBooks Online Bookkeeper](https://apply.workable.com/j/EF36BCF729) | Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity | United States | 12-02 |
-| **$160k–180k** | [Senior Tax Manager](https://jobs.ashbyhq.com/current-advisors/db58a961-c5d2-47de-a8da-ec10dcb69c45) | Current | United States | 12-01 |
-| **$121k–163k** | [Controller](https://apply.workable.com/j/3CD818DE72) | ZipLiens | United States | 12-01 |
-| **$120k–150k** | [Finance Associate](https://jobs.ashbyhq.com/Tremendous/319288e3-51f3-4432-a727-3ce4ff57b233) | Tremendous | United States | 12-01 |
-| **$120k–130k** | [Consulting Controller - Client Advisory Services (Full-time, W-2)](https://apply.workable.com/j/5C40C89EB7) | Vessel Advisors | United States | 12-01 |
-| **$120k–130k** | [Full-Time Remote Controller (Multi-Industry Client Portfolio)](https://apply.workable.com/j/4E7CA107E6) | Vessel Advisors | United States | 12-01 |
-| **$45–60/hour** | [Senior Controller (technical accounting)](https://job-boards.greenhouse.io/sprchrgr/jobs/4733209006) | SPRCHRGR | Country not stated | 12-01 |
-| **€38k–75k** | [Finanzbuchhalter für Neumandate & digitale Onboardings (m/w/d)](https://pmpg.recruitee.com/o/finanzbuchhalter-fur-neumandate-digitale-onboardings-mwd-erftstadt) | PMPG | Germany | 12-01 |

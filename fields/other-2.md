@@ -1,11 +1,21 @@
 # Remote jobs: Other
 
-1,459 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+1,413 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 Page 2 of 2, newest first: [1](other.md) · **2**
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$100k–115k** | [Associate, Project Development](https://job-boards.greenhouse.io/hanwhadatacenters/jobs/4546984009) | Hanwha Data Centers | Country not stated | 12-10 |
+| **$40–54/hour** | [Case Manager - HUB, Patient Access, Specialty Healthcare](https://job-boards.greenhouse.io/prospectus/jobs/4541403009) | PRO-spectus | United States | 12-10 |
+| **$95k–110k** | [Associate Manager, Research](https://job-boards.greenhouse.io/buildingdecarbonizationcoalition/jobs/5321999007) | Building Decarbonization Coalition | Country not stated | 12-10 |
+| **$80k–105k** | [Senior Transportation Analyst](https://job-boards.greenhouse.io/hungryroot/jobs/6288699004) | Hungryroot | Country not stated | 12-10 |
+| **$90k–105k** | [Supervisor, Search](https://job-boards.greenhouse.io/realchemistry/jobs/5490669008) | Real Chemistry | United States | 12-10 |
+| **$90k–100k** | [Associate, Site Selection](https://job-boards.greenhouse.io/hanwhadatacenters/jobs/4546918009) | Hanwha Data Centers | Country not stated | 12-10 |
+| **$75k–90k** | [SOX IT Analyst](https://jobs.ashbyhq.com/hims-and-hers/d0cf0b20-bfcd-48a4-8138-4053f91820a4) | Hims & Hers | United States | 12-10 |
+| **$75k–90k** | [SOX Analyst](https://jobs.ashbyhq.com/hims-and-hers/c9f9ad60-50e4-46ac-ab58-f4a32090c355) | Hims & Hers | United States | 12-10 |
+| **$80k–90k** | [Programmatic Strategist](https://jobs.ashbyhq.com/829studios/698f861e-c4ce-4d92-bf49-c8de9c953678) | 829 Studios | United States | 12-10 |
+| **$33.65–43.25/hour** | [Castilian Spanish Translation & Localization Specialist](https://job-boards.greenhouse.io/bpcs/jobs/8473372) | Blueprint Technologies | Country not stated | 12-10 |
 | **$26.98–40.48/hour** | [Triage Associate I - Contract](https://job-boards.greenhouse.io/latitude/jobs/8469869) | Latitude AI | United States | 12-10 |
 | **$25–40/hour** | [Contract 3D Environment Artist](https://apply.workable.com/j/676798F0D1) | Pacific Defense | United States | 12-10 |
 | **£55k–65k** | [Senior Creative Strategist](https://apply.workable.com/j/86E33B57E2) | Soar With Us | United Kingdom | 12-10 |
@@ -204,6 +214,7 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$20k–30k** | [Insurance & Claims Lead](https://apply.workable.com/j/2DFB459BA9) | MovementX | United States | 12-07 |
 | **$700–900/month** | [Nonprofit Executive & Development Assistant](https://jobs.lever.co/assist-world/b97a73ee-f310-4ae1-a7e4-26c17f904d22) | Assist World | Philippines, South Africa | 12-07 |
 | **$210k–260k** | [Director, Global Patient Advocacy](https://job-boards.greenhouse.io/bridgebio/jobs/5317758007) | BridgeBio Pharma | United States | 12-06 |
+| **€110k–150k** | [Senior Steuerberaterin:in (bis zu 100% Remote)](https://jobs.ashbyhq.com/integral-de/e450f146-4dee-4983-a71f-91c76a6f4539) | Integral Group | Germany | 12-06 |
 | **£50.7k–56.1k** | [Associate Event Specialist](https://jobs.ashbyhq.com/gorgias/8d40eb5d-aff1-43e2-afe3-dab6118b6bdd) | Gorgias | United Kingdom | 12-06 |
 | **$500–850/month** | [Senior Google Ads Media Buyer (Ecommerce)](https://apply.workable.com/j/31C650A7F8) | Yoru Marketing | Portugal, Australia, France | 12-06 |
 | **$130k–180k** | [BSA Compliance Manager - Affirm Bank](https://job-boards.greenhouse.io/affirm/jobs/8219408003) | Affirm | United States | 12-05 |
@@ -212,14 +223,14 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$125k–150k** | [Senior Consultant, Oracle SCM Cloud](https://jobs.ashbyhq.com/arclight-consulting/7da4ee4e-5814-44c2-93d9-0fe4cd2f151e) | ArcLight Consulting | United States, Canada | 12-05 |
 | **$93.5k–137k** | [Senior Change Management Consultant](https://www.excella.com/careers/apply/?gh_jid=4761152005) | Excella | United States | 12-05 |
 | **$100k–110k** | [CX Escalations Manager](https://job-boards.greenhouse.io/gruns/jobs/5503205008) | Grüns | Country not stated | 12-05 |
-| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Finland, Germany, Greenland +1 | 12-05 |
-| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Sweden, Spain +2 | 12-05 |
-| **$10–13/hour** | [Freelance Transcriptionist / Finnish Language (Task-Based)](https://apply.workable.com/j/3AB61B1FB8) | Volga Partners | Finland, Sweden, Norway +2 | 12-05 |
+| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Faroe Islands, Germany, Finland +1 | 12-05 |
+| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Finland, Spain +2 | 12-05 |
+| **$10–13/hour** | [Freelance Transcriptionist / Finnish Language (Task-Based)](https://apply.workable.com/j/3AB61B1FB8) | Volga Partners | Finland, Estonia, Norway +2 | 12-05 |
 | **$11–12.5/hour** | [Freelance Transcriptionist / Catalan Language (Task-Based)](https://apply.workable.com/j/06F8668905) | Volga Partners | Andorra, Spain, Portugal | 12-05 |
-| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Czechia, Slovakia, Austria +2 | 12-05 |
-| **$7–10/hour** | [Freelance Transcriptionist / Hungarian Language (Task-Based)](https://apply.workable.com/j/5C1A4A9480) | Volga Partners | Slovakia, Serbia, Hungary +1 | 12-05 |
-| **$6.5–8/hour** | [Freelance Transcriptionist / Greek Language (Task-Based)](https://apply.workable.com/j/30C8248ABC) | Volga Partners | Greece, Finland, Albania +1 | 12-05 |
-| **$4–7/hour** | [Freelance Transcriptionist / Dutch Language (Task-Based)](https://apply.workable.com/j/3AADB4CBE0) | Volga Partners | Caribbean Netherlands, Netherlands, Finland +1 | 12-05 |
+| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Austria, Czechia, Slovakia +2 | 12-05 |
+| **$7–10/hour** | [Freelance Transcriptionist / Hungarian Language (Task-Based)](https://apply.workable.com/j/5C1A4A9480) | Volga Partners | Serbia, Hungary, Romania +1 | 12-05 |
+| **$6.5–8/hour** | [Freelance Transcriptionist / Greek Language (Task-Based)](https://apply.workable.com/j/30C8248ABC) | Volga Partners | Cyprus, Finland, Albania +1 | 12-05 |
+| **$4–7/hour** | [Freelance Transcriptionist / Dutch Language (Task-Based)](https://apply.workable.com/j/3AADB4CBE0) | Volga Partners | Netherlands, Caribbean Netherlands, Finland +1 | 12-05 |
 | **$211k–391k** | [Sr Manager, Global MSP (Remote: US or Canada)](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5054963101) | Veeam Software | United States | 12-04 |
 | **$294k–367k** | [Vice President, Global Policy](https://www.revmed.com/careers-list/?gh_jid=8208322003) | Revolution Medicines | United States | 12-04 |
 | **$292k–365k** | [Vice President, CMC Development and Drug Delivery Innovation](https://job-boards.greenhouse.io/kailera/jobs/5503038008) | Kailera Therapeutics | United States | 12-04 |
@@ -235,7 +246,6 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$200k–240k** | [Director, AI Enablement](https://job-boards.greenhouse.io/energyhub/jobs/8947969002) | EnergyHub | United States | 12-04 |
 | **$184k–230k** | [Customer Advocacy Manager - North America](https://jobs.ashbyhq.com/xero/a994f767-7cbc-4f8f-b302-b3fc446a328d) | Xero | United States | 12-04 |
 | **$183k–220k** | [Associate Director, Statistical Programming](https://job-boards.greenhouse.io/kailera/jobs/5502959008) | Kailera Therapeutics | United States | 12-04 |
-| **$162k–219k** | [Associate Director, Development Program Management](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6280919004) | Definium Therapeutics | United States | 12-04 |
 | **$50–100/hour** | [Home Health Subject Matter Expert](https://jobs.ashbyhq.com/rogerhealthcare/4eab3246-bdf9-4905-99fe-4997321807e0) | Roger Healthcare | United States | 12-04 |
 | **$150k–200k** | [Regional Manager, Sales Engineering - Major Accounts (Central)](https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249) | Datadog | United States | 12-04 |
 | **$155k–200k** | [State Government Affairs Lead](https://thatch.com/jobs/5501618008?gh_jid=5501618008) | Thatch | United States | 12-04 |
@@ -269,22 +279,22 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$110k–120k** | [Regional Vice President](https://job-boards.greenhouse.io/merceradvisors/jobs/5497962008) | Mercer Advisors | United States | 12-04 |
 | **$100k–115k** | [Senior Marketplace PPC Specialist](https://job-boards.greenhouse.io/gruns/jobs/5502453008) | Grüns | Country not stated | 12-04 |
 | **C$120k–160k** | [Manager, Product Education and Customer Learning](https://job-boards.greenhouse.io/versaterm/jobs/5480718008) | Versaterm | Canada | 12-04 |
-| **$95k–110k** | [Manager, Rater Services](https://job-boards.greenhouse.io/cogstateinc/jobs/5492908008) | Cogstate | United States | 12-04 |
 | **$100k–110k** | [Manager, Outreach Clinical, Greater Boston](https://job-boards.greenhouse.io/guidelighthealth/jobs/5502465008) | Guidelight Health | United States | 12-04 |
+| **$95k–110k** | [Manager, Rater Services](https://job-boards.greenhouse.io/cogstateinc/jobs/5492908008) | Cogstate | United States | 12-04 |
 | **$90k–108k** | [Renewals Manager](https://www.avetta.com/careers/job?gh_jid=8225645003) | Avetta | United States | 12-04 |
 | **C$101k–151k** | [GTM Enablement Lead](https://job-boards.greenhouse.io/affirm/jobs/8222343003) | Affirm | Canada | 12-04 |
 | **C$142k–150k** | [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448622) | Instacart | Canada | 12-04 |
 | **€63k–95k** | [Business Consultant - Life Sciences Quality](https://jobs.lever.co/veeva/2e597340-e2d9-453a-bab9-fdc6f6ec6632) | Veeva | France | 12-04 |
 | **€60k–95k** | [Projektmanager (m/w/d)](https://inpernellgmbh.recruitee.com/o/projektmanager-mwd) | Inpernell | Germany | 12-04 |
 | **$50k–100k** | [Manager, Philanthropy](https://job-boards.greenhouse.io/givedirectly/jobs/4759960005) | GiveDirectly | Country not stated | 12-04 |
-| **$75k–100k** | [Field Surveyor, SoCal](https://careers.traceair.net/o/field-surveyor-socal) | TraceAir | United States | 12-04 |
+| **$75k–100k** | [Field Surveyor, SoCal](https://careers.traceair.net/o/field-surveyor-socal) | TraceAir | Country not stated | 12-04 |
 | **C$135k–143k** | [Retail Partner Lead](https://instacart.careers/job/?gh_jid=8448090) | Instacart | Canada | 12-04 |
 | **£58k–70k** | [People Technology Analyst / United Kingdom / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280752004) | Grafana Labs | United Kingdom | 12-04 |
 | **€70.4k–80.9k** | [Global Care Navigator - Netherlands](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/c3729799-d0e2-482b-b633-bfec10576af4) | Spring Health | Netherlands | 12-04 |
 | **$72.7k–85.5k** | [Commissioning II](http://www.cannondesign.com/careers/?gh_jid=8919052002) | CannonDesign | United States | 12-04 |
 | **$75k–85k** | [Training Specialist/Healthcare Education Trainer (Remote Opportunity)](https://mind-computing.breezy.hr/p/5f719f71f05d-training-specialist-healthcare-education-trainer-remote-opportunity) | Mind Computing | United States | 12-04 |
 | **$75k–85k** | [KYC/AML Analyst](https://job-boards.greenhouse.io/srsacquiom/jobs/5316218007) | SRS Acquiom | United States | 12-04 |
-| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, Slovakia +3 | 12-04 |
+| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, North Macedonia +3 | 12-04 |
 | **€66k–79k** | [People Technology Analyst / Ireland/ Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280754004) | Grafana Labs | Ireland | 12-04 |
 | **C$80k–120k** | [Investment Associate](https://apply.workable.com/j/9798F797A0) | Partner One Software | Canada | 12-04 |
 | **$78.5k–82.5k** | [IT Manager](https://apply.workable.com/j/1AC0FAF6CF) | Pacific Health Group | United States | 12-04 |
@@ -301,7 +311,7 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$24–26/hour** | [In-Store Representative (ISR) (Houston, TX)](https://job-boards.greenhouse.io/ecoatmgazelle/jobs/5497551008) | ecoATM / Gazelle | United States | 12-04 |
 | **$24–26/hour** | [In-Store Representative (ISR) (Orlando, FL)](https://job-boards.greenhouse.io/ecoatmgazelle/jobs/5497562008) | ecoATM / Gazelle | United States | 12-04 |
 | **$20–22/hour** | [Intern, Advisory](https://apply.workable.com/j/413CE225F9) | Corcentric | United States | 12-04 |
-| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Finland, Sweden +1 | 12-04 |
+| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Sweden, Poland +1 | 12-04 |
 | **$294k–367k** | [Vice President, Global Public Affairs](https://www.revmed.com/careers-list/?gh_jid=8208318003) | Revolution Medicines | United States | 12-03 |
 | **$310k–350k** | [Movement Disorders Therapeutic Area Lead, Medical Affairs](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5487159008) | Praxis Precision Medicines | United States | 12-03 |
 | **$220k–336k** | [Technical Consultant, NetSuite / Strategic](https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779) | Ramp | United States, Canada | 12-03 |
@@ -314,8 +324,8 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$151k–231k** | [Technical Consultant, Business Central / Mid-Market](https://jobs.ashbyhq.com/ramp/e7db32ca-8c42-4919-9217-8795e13d7ffc) | Ramp | United States, Canada | 12-03 |
 | **$190k–230k** | [Director of Product, Ramps & Identity](https://jobs.ashbyhq.com/latamcent/ed4cfa9b-4b93-4bab-81ef-b07baf318720) | LatamCent | United States | 12-03 |
 | **$217k–220k** | [Technical Consultant, S/4HANA / Enterprise](https://jobs.ashbyhq.com/ramp/443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6) | Ramp | United States, Canada | 12-03 |
-| **$145k–200k** | [Director, Value Realization (US)](https://www.codeandtheory.com/careers/8971399002?gh_jid=8971399002) | Code and Theory | United States | 12-03 |
 | **$160k–200k** | [Senior Corporate Development Associate](https://jobs.ashbyhq.com/onebrief/0945c3c3-613a-4c20-9007-9acde8a245fe) | Onebrief | United States | 12-03 |
+| **$145k–200k** | [Director, Value Realization (US)](https://www.codeandtheory.com/careers/8971399002?gh_jid=8971399002) | Code and Theory | United States | 12-03 |
 | **$150k–200k** | [Director, Energy Supply](https://job-boards.greenhouse.io/fleet/jobs/4531216009) | Fleet Data Centers | United States | 12-03 |
 | **$162k–194k** | [CTL/Senior Clinical Trial Leader](https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004) | Kura Oncology | United States | 12-03 |
 | **$125k–190k** | [Technical Consultant, NetSuite / Commercial](https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218) | Ramp | United States | 12-03 |
@@ -381,22 +391,18 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **$100k–150k** | [Compliance Analyst II, Fair Lending](https://job-boards.greenhouse.io/affirm/jobs/8207850003) | Affirm | United States | 12-02 |
 | **$110k–150k** | [Migration and Usage Analyst](https://jobs.ashbyhq.com/gridunity/1541e708-a87b-4dc7-8470-58be03067f87) | GridUnity | United States | 12-02 |
 | **$120k–150k** | [Senior Researcher, Military and Veteran Services](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5498547008) | American Institutes for Research | United States | 12-02 |
-| **$70/hour** | [Hydrus - Session Director - Dutch (Netherlands) - V2](https://jobs.lever.co/weloglobal/17f519b0-58ac-4573-b1eb-c989325ab8b2) | Welo Global | Netherlands | 12-02 |
 | **$123k–146k** | [Mid Market Platform Partner](https://job-boards.greenhouse.io/life360/jobs/8969284002) | Life360 | United States | 12-02 |
 | **$130k–145k** | [Creator and Community Manager](https://job-boards.greenhouse.io/grovecollaborative/jobs/5499462008) | Grove Collaborative | Country not stated | 12-02 |
 | **$125k–135k** | [Revenue Integrity Analyst II](https://job-boards.greenhouse.io/machinifyinc/jobs/4528779009) | Machinify | United States | 12-02 |
 | **$115k–130k** | [Enrollment Manager, When Choice](https://jobs.ashbyhq.com/when/f661d271-ab7e-4974-91f4-6746912006f2) | When | United States | 12-02 |
 | **$105k–128k** | [Employee Experience (EX) Advisor - Healthcare](https://www.qualtrics.com/careers/us/en/job/8405979?gh_jid=8405979) | Qualtrics | United States | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$60/hour** | [Hydrus - Voice Contributor - Dutch (Netherlands)](https://jobs.lever.co/weloglobal/1968a55f-c048-4cab-9bb4-112cb3340fd2) | Welo Global | Netherlands | 12-02 |
 | **$92k–120k** | [Senior Partner Success Manager](https://job-boards.greenhouse.io/spycloud/jobs/8221788003) | SpyCloud | Country not stated | 12-02 |
 | **$90k–115k** | [Ellucian Colleague Student Consultant](https://job-boards.greenhouse.io/stratainformationgroup/jobs/5314413007) | Strata Information Group | Country not stated | 12-02 |
 | **$90k–110k** | [Licensing Specialist I](https://job-boards.greenhouse.io/affirm/jobs/8215380003) | Affirm | United States | 12-02 |
 | **$75k–110k** | [Sr Contract Negotiator, Req #1510](https://job-boards.greenhouse.io/eplusinc/jobs/4518837009) | ePlus Technology | United States | 12-02 |
 | **$72k–108k** | [Senior Pricing Analyst](https://jobs.lever.co/omnidian/03939d13-2ae2-4231-9a9f-7e4ecb1cb193) | Omnidian | United States | 12-02 |
 | **$30–46/hour** | [Planner](https://bpr-consulting-group-llc.breezy.hr/p/8ede49794fde-planner) | BPR Consulting Group | United States | 12-02 |
-| **$35–45/hour** | [AI Tutor, Irish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946177002?gh_jid=8946177002) | SpaceX | United States | 12-02 |
-| **$35–45/hour** | [AI Tutor, Maltese - Temporary](https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002) | SpaceX | United States | 12-02 |
 | **$70k–90k** | [SBA Relationship Liaison](https://job-boards.greenhouse.io/capitalbank/jobs/4531293009) | Capital Bank | United States | 12-02 |
 | **$40.87–43.03/hour** | [Senior Credit and Collections Associate](https://instacart.careers/job/?gh_jid=8439295) | Instacart | United States | 12-02 |
 | **€20–40/hour** | [Drawing Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831713-drawing-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
@@ -404,66 +410,14 @@ Page 2 of 2, newest first: [1](other.md) · **2**
 | **€20–40/hour** | [Extracurricular Italian Teacher – Academic Year 2026–2027](https://nachhilfeunterricht.teamtailor.com/jobs/8831683-extracurricular-italian-teacher-academic-year-2026-2027) | Nachhilfeunterricht | Austria | 12-02 |
 | **$70k–85k** | [Care Manager, Remote in Maryland](https://jobs.lever.co/aledade/89f54de8-c80a-412e-b37d-123ab7b372d1) | Aledade | United States | 12-02 |
 | **$75k–85k** | [Media Analyst](https://job-boards.greenhouse.io/nutrafol/jobs/4759138005) | Nutrafol | United States | 12-02 |
-| **$35–40/hour** | [Credentialing Specialist (Contract)](https://jobs.ashbyhq.com/marblehealth/473120f9-4135-47df-b20d-0bae36d04154) | Marble Health | United States | 12-02 |
-| **$33.33–38.93/hour** | [Clinical Care Navigator (Friday - Tuesday 10:30am - 7:00pm ET)](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/f5b61a16-a42e-410d-b019-88642eb285dd) | Spring Health | United States | 12-02 |
 | **$70k–80k** | [Strategist, Paid Media (Paid Social) - DMS](https://frontrowgroup.teamtailor.com/jobs/8833901-strategist-paid-media-paid-social-dms) | Front Row Group | United States | 12-02 |
 | **$27.04–38.01/hour** | [Cross-Curricular Science and Math Teacher for MiaPrep Online High School (MOHS)](https://miaplaza.recruitee.com/o/cross-curricular-science-and-math-teacher-for-miaprep-online-high-school-mohs) | Miaplaza | United States | 12-02 |
 | **$25.38–35.67/hour** | [Cross-Curricular Humanities Teacher for MiaPrep Online High School (MOHS)](https://miaplaza.recruitee.com/o/cross-curricular-humanities-teacher-for-miaprep-online-high-school-mohs) | Miaplaza | United States | 12-02 |
 | **$56k–70k** | [Lead Admissions Inquiry Representative](https://jobs.ashbyhq.com/equip/1a67aa44-ecad-461d-84b6-2778ac183d60) | Equip Health | United States | 12-02 |
-| **$49.7k–58.4k** | [Provider Experience Associate](https://job-boards.greenhouse.io/modernhealth/jobs/8952363002) | Modern Health | United States | 12-02 |
 | **€3,366–4,386/month** | [Junior Compliance Officer](https://hetnotarieelsharedservices.recruitee.com/o/junior-compliance-officer) | Het Notarieel | Netherlands | 12-02 |
 | **$40k–50k** | [Patient Navigator – Chronic Care](https://jobs.ashbyhq.com/sailorhealth/cfad62f1-2cc3-4fcf-94a4-c0157767bf59) | Sailor Health | Canada | 12-02 |
 | **$40k–50k** | [Care Navigator (Advocacy)](https://jobs.ashbyhq.com/sailorhealth/460374d5-12c7-4db4-8447-7d7a3ee1554b) | Sailor Health | Canada | 12-02 |
 | **$2,500–3,000/month** | [Senior Estimator - Mechanical & Plumbing](https://jobs.ashbyhq.com/Agent/da431b0d-f9d7-4209-a6e3-2d865aca3b3a) | Agent | Mexico | 12-02 |
-| **A$3,000–3,300/month** | [Senior Credit and Mortgage Specialist (AU)](https://runremote-1694559579.teamtailor.com/jobs/8823697-senior-credit-and-mortgage-specialist-au) | RunRemote | Philippines | 12-02 |
-| **$1,200–1,500/month** | [Dental Front Office Assistant](https://apply.workable.com/j/C762481BD0) | Vertu Agent | Colombia, Peru, El Salvador +3 | 12-02 |
-| **PHP 40k–46k/month** | [Part-Time Video Editor](https://jobs.ashbyhq.com/multiplymii/c7b83875-430c-4e82-a773-de1368460baa) | MultiplyMii | Philippines | 12-02 |
-| **$250/hour** | [Fractional Business Information Security Officer (BISO), Trust and Client Security](https://jobs.ashbyhq.com/odewithanthropic/a223565b-51c9-4e93-a04e-26baf44966c3) | Ode with Anthropic | United States | 12-01 |
-| **$350k–375k** | [Executive Director, Clinical Science](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5497909008) | Iovance Biotherapeutics | United States | 12-01 |
-| **$200k–300k** | [Staff GRC Manager](https://job-boards.greenhouse.io/solutions/jobs/4733187006) | Cadence Solutions | United States | 12-01 |
-| **$200k–300k** | [Chief Information Security Officer](https://job-boards.greenhouse.io/pingcap/jobs/4523963009) | TiDB | United States | 12-01 |
-| **$265k–295k** | [Community Engagement Manager, Data Centers (Ohio)](https://job-boards.greenhouse.io/anthropic/jobs/5498412008) | Anthropic | United States | 12-01 |
-| **$215k–283k** | [Director, Solutions Architecture](https://jobs.ashbyhq.com/temporal/fe3c3ac8-fa60-421c-a58f-97337480605b) | Temporal Technologies | United States | 12-01 |
-| **$207k–272k** | [RVP, Solution Engineering - Southwest](https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c) | Snowflake | United States | 12-01 |
-| **$200k–250k** | [Delivery Excellence Capability Lead](https://jobs.ashbyhq.com/tessera-labs/9fe3c99e-2ec3-468d-84f2-6d5e973bc32d) | Tessera Labs | United States | 12-01 |
-| **$210k–250k** | [Executive Business Scaling Strategist](https://apply.workable.com/j/379E8B7659) | Scaling.com | United States | 12-01 |
-| **$220k–244k** | [Director, Quantitative Lead](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5483693008) | Praxis Precision Medicines | United States | 12-01 |
-| **$215k–240k** | [Sr. Medical Science Liaisons (MSL) -Cardiovascular, North Plains](https://job-boards.greenhouse.io/mineralystherapeutics/jobs/5497477008) | Mineralys Therapeutics | United States | 12-01 |
-| **$175k–240k** | [VP, Commercial Development, Consumer Brands](https://apply.workable.com/j/024DF5C12C) | Bethenny Media | United States | 12-01 |
-| **$168k–220k** | [Manager, Solutions Architecture](https://jobs.ashbyhq.com/temporal/6b4e4186-d480-4e8d-8897-c068b7240d82) | Temporal Technologies | United States | 12-01 |
-| **$200k–220k** | [21GRAMS- Creative Director, Art](https://job-boards.greenhouse.io/realchemistry/jobs/5470048008) | Real Chemistry | United States | 12-01 |
-| **$139k–213k** | [Director of Strategic Accounts - Texas (State of TX/Local Gov/EDU)](https://job-boards.greenhouse.io/tanium/jobs/8415292) | Tanium | United States | 12-01 |
-| **$180k–210k** | [Managing Director, Business Transformation](https://job-boards.greenhouse.io/syllo/jobs/4519548009) | Syllo | United States | 12-01 |
-| **$165k–185k** | [Director of SEC Reporting](https://jobs.ashbyhq.com/talkiatry/14873e96-4fba-461c-b418-000ccf6e275b) | Talkiatry | United States | 12-01 |
-| **$125k–175k** | [Senior Vice President of Compliance](https://apply.workable.com/j/6F77537E8A) | World Business Lenders | Brazil, Colombia, United States +1 | 12-01 |
-| **$139k–174k** | [Director, Cruise Market & Feasibility](https://job-boards.greenhouse.io/woolpert/jobs/4525855009) | Woolpert | United States | 12-01 |
-| **$150k–170k** | [Head of Events](https://jobs.ashbyhq.com/Span.app/205acf77-c2af-46fb-b59c-5e1b1bb5d054) | Span | United States | 12-01 |
-| **C$200k–245k** | [Senior Technical Engagement Manager](https://jobs.ashbyhq.com/redpanda-data/7fa05bc1-b3b6-4a9c-95e9-3aded4773ad2) | Redpanda Data | Canada, United States | 12-01 |
-| **$82.9k–153k** | [Manager, Client Analyst](https://job-boards.greenhouse.io/pathward/jobs/6261563004) | Pathward, N.A. | Country not stated | 12-01 |
-| **$120k–150k** | [Manager, FCC Monitoring & Testing, Americas](https://jobs.ashbyhq.com/airwallex/b29a724e-3c44-4c4b-a4d5-e9869fd315a7) | Airwallex | United States | 12-01 |
-| **$120k–150k** | [Partner Development Manager](https://job-boards.greenhouse.io/ooma/jobs/5313636007) | Ooma | United States | 12-01 |
-| **$100k–140k** | [Detroit, MI based Clinical Specialist - Remote, USA](https://job-boards.greenhouse.io/calyxo/jobs/5312242007?gh_jid=5312242007) | Calyxo | United States | 12-01 |
-| **$110k–137k** | [Service Excellence Lead](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4529312009) | Industrial Electric Manufacturing | United States | 12-01 |
-| **$120k–135k** | [Group Account Supervisor](https://jobs.lever.co/avalerehealth/0f051ea5-1b71-469b-aa02-8a693c220a45) | Avalere Health | United States | 12-01 |
-| **$100k–128k** | [Digital Shelf Manager (Jade Leaf Matcha)](https://apply.workable.com/j/1CD874DFAE) | with WM Partners' Portfolio Companies | United States | 12-01 |
-| **$90k–120k** | [Senior Associate, Quality Assurance](https://job-boards.greenhouse.io/careaccess/jobs/4529221009) | Care Access | United States | 12-01 |
-| **$100k–120k** | [Product Analyst, Digital Health](https://job-boards.greenhouse.io/evio/jobs/4759580005) | Evio | United States | 12-01 |
-| **$100k–120k** | [Creative Producer](https://job-boards.greenhouse.io/comfrt/jobs/4515694009) | Comfrt | United States | 12-01 |
-| **$90k–115k** | [Associate Director, Programmatic](https://job-boards.greenhouse.io/realchemistry/jobs/5489513008) | Real Chemistry | United States | 12-01 |
-| **$57.6k–106k** | [Platform Analyst II (Req 1325)](https://job-boards.greenhouse.io/pathward/jobs/6267929004) | Pathward, N.A. | Country not stated | 12-01 |
-| **$80k–95k** | [AVL Foreman](https://summit-integrated-systems.breezy.hr/p/0051a693116e-avl-foreman) | Summit Integrated Systems | United States | 12-01 |
-| **$70k–95k** | [Senior Risk Intelligence Analyst](https://job-boards.greenhouse.io/signifyd95/jobs/8417127) | Signifyd | United States | 12-01 |
-| **$67k–93k** | [Art Director, Healthcare Advertising](https://job-boards.greenhouse.io/precisionaq/jobs/6275379004) | Precision AQ | United States | 12-01 |
-| **$60k–80k** | [Manager, Programmatic](https://job-boards.greenhouse.io/realchemistry/jobs/5489517008) | Real Chemistry | United States | 12-01 |
-| **$60k–75k** | [Associate Art Director](https://jobs.lever.co/avalerehealth/eba1b0c6-8a13-4a51-b307-6ec96c00a6ed) | Avalere Health | United States | 12-01 |
-| **$62.2k–73.8k** | [Northwest Community Manager (Seattle, Portland, Los Angeles, or Bay Area)](https://memglobal.org/careers/?gh_jid=6275401004) | Mem Global | United States | 12-01 |
-| **$30–35/hour** | [Early Childhood Math Teacher](https://job-boards.greenhouse.io/thinkacademyus/jobs/8221849003) | Think Academy US | Country not stated | 12-01 |
-| **$28–30/hour** | [6th-12th Grade ELA Tutor](https://apply.workable.com/j/C0C9619DC4) | Tutored by Teachers | United States | 12-01 |
-| **C$35–42/hour** | [Analyst-Business Information Security](https://apply.workable.com/j/C5D106F830) | Spirit Omega | Canada | 12-01 |
-| **$23.56–27.64/hour** | [RCM Associate, Denials](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/059b8383-c993-4376-9061-a45973a4df02) | Spring Health | United States | 12-01 |
-| **$19.71–26.44/hour** | [Patient Connection Specialist](https://job-boards.greenhouse.io/concerthealth/jobs/4528453009) | Concert Health | United States | 12-01 |
-| **$16–22/hour** | [Remote Early Childhood Math Teacher (PT)](https://job-boards.greenhouse.io/thinkacademyus/jobs/8221852003) | Think Academy US | Country not stated | 12-01 |
-| **$19–21/hour** | [Bilingual Client Retention Specialist](https://job-boards.greenhouse.io/beyondfinance/jobs/8434419) | Beyond Finance | Country not stated | 12-01 |
-| **$19–20/hour** | [Client Retention Specialist](https://job-boards.greenhouse.io/beyondfinance/jobs/8434423) | Beyond Finance | Country not stated | 12-01 |
+| **$1,200–1,500/month** | [Dental Front Office Assistant](https://apply.workable.com/j/C762481BD0) | Vertu Agent | Mexico, Peru, Colombia +3 | 12-02 |
 
 Page 2 of 2, newest first: [1](other.md) · **2**

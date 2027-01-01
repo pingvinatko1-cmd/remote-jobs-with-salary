@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Chile
 
-48 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+49 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$52.2k–63.8k** | [Business Automation Engineer](https://job-boards.greenhouse.io/donorbox/jobs/4765563005) | Donorbox | Latin America | 12-31 |
 | **$225k–265k** | [Staff Software Engineer, Application Security](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) | Juniper Square | Americas, United States, Canada | 12-30 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **$110k–125k** | [Assistant Manager, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/6efd3dc4-392f-4458-98e9-3f81ae998aa0) | Juniper Square | Americas, United States, Canada | 12-30 |

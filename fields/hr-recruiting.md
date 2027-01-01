@@ -1,9 +1,13 @@
 # Remote jobs: HR & recruiting
 
-153 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+143 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$136k–170k** | [Staff Technical Recruiter](https://jobs.ashbyhq.com/marqeta-inc/c6cf59f9-f138-4b2a-ba38-f0edf095da5d) | Marqeta | United States | 12-31 |
+| **$80k–100k** | [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/ade0505c-202e-492b-b25a-300413cf9784) | Jerry.ai | United States, Canada | 12-31 |
+| **$80k–100k** | [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/db92f025-b707-42ce-bbe3-9884bf49521f) | Jerry.ai | United States, Canada | 12-31 |
+| **$80k–100k** | [People Operations & Compliance Specialist](https://jobs.ashbyhq.com/Jerry.ai/bff3d97c-8d2f-4846-b2ca-d863849400f2) | Jerry.ai | United States, Canada | 12-31 |
 | **$175k–200k** | [Director, People Systems and Processes](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) | Talkiatry | United States | 12-30 |
 | **$110k–145k** | [Senior Clinical Talent Partner](https://jobs.ashbyhq.com/abby-care/ae2766f8-a98a-4815-b015-8a683399bb71) | Abby Care | United States | 12-30 |
 | **$105k–110k** | [Sr. People Partner](https://job-boards.eu.greenhouse.io/cision/jobs/5090196101) | Cision | United States | 12-30 |
@@ -25,9 +29,6 @@
 | **$37.5–50/hour** | [Recruiter](https://job-boards.greenhouse.io/mossconsulting/jobs/4569608009) | Moss Consulting | United States | 12-27 |
 | **C$215k–250k** | [Talent Attraction & Experience Lead (Contract)](https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a) | Cohere | Canada | 12-24 |
 | **$125k–155k** | [Director, Human Resources & Multi-Site Clinic Operations](https://apply.workable.com/j/63FE22D4B3) | SerenityAG | United States | 12-24 |
-| **$80k–100k** | [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/52e80e97-9831-4a8f-bf49-eb59c5fc52c6) | Jerry.ai | United States, Canada | 12-24 |
-| **$80k–100k** | [People Operations & Compliance Specialist](https://jobs.ashbyhq.com/Jerry.ai/1910aac9-aa5e-473e-9024-08bf99a6bfe4) | Jerry.ai | United States, Canada | 12-24 |
-| **$80k–100k** | [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/954a4fb4-49d9-4c1d-aafd-5aed255e879b) | Jerry.ai | United States, Canada | 12-24 |
 | **$152k–205k** | [GTM Recruiter](https://jobs.ashbyhq.com/render/44c43364-3f66-48b1-a906-35356ff70a53) | Render | United States | 12-23 |
 | **$130k–170k** | [Business Recruiter](https://jobs.ashbyhq.com/aleph/454e111f-f58f-4b2b-a134-001c19e86ddc) | Aleph | Americas | 12-23 |
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
@@ -63,7 +64,7 @@
 | **$120k–140k** | [Global People Ops Manager](https://jobs.ashbyhq.com/beam-up/dbab5eb3-75b2-489f-b47f-35393230cf10) | Beam | United States | 12-17 |
 | **$109k–137k** | [Recruiter](https://lattice.com/job?gh_jid=8987615002) | Lattice | United States | 12-17 |
 | **$86.3k–131k** | [Technical Recruiter](https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458) | Samsara | United States | 12-17 |
-| **$90k–120k** | [Manager, People Operations and HR Technology](https://apply.workable.com/j/D4F8DA6BC0) | World Central Kitchen | United States | 12-17 |
+| **$90k–120k** | [People Operations and HR Technology Manager (HRIS)](https://apply.workable.com/j/D4F8DA6BC0) | World Central Kitchen | United States | 12-17 |
 | **$85k–100k** | [HR Manager - Consultant](https://apply.workable.com/j/67AA323AC4) | A La C.A.R.T.E. Solutions | United States | 12-17 |
 | **$110k–160k** | [Sr. Talent Acquisition Partner (Customer Engineering)](https://jobs.ashbyhq.com/vClusterLabs/138f8b04-c703-4482-b138-39df6d00516a) | vCluster Labs | United States | 12-16 |
 | **$50–75/hour** | [Senior Healthcare Recruiter](https://job-boards.greenhouse.io/redcellpartners/jobs/5323523007) | Red Cell Partners | Country not stated | 12-16 |
@@ -71,7 +72,6 @@
 | **$50–65/hour** | [Contract GTM Recruiter](https://jobs.ashbyhq.com/owner/8319a971-7eef-4a50-84d0-1c5f8ede8878) | Owner.com | United States, Canada | 12-16 |
 | **$100k–130k** | [People Operations & Systems Manager](https://jobs.ashbyhq.com/sensor-tower/949acff0-a416-4807-a19e-f03084965dbb) | Sensor Tower | United States | 12-16 |
 | **€90k–110k** | [Sr. Talent Acquisition Partner (Customer Engineering)](https://jobs.ashbyhq.com/vClusterLabs/226eaa25-7524-4ff6-ad7d-cc08149fbae9) | vCluster Labs | Germany, United Kingdom | 12-16 |
-| **$90k–113k** | [People Operations Manager](https://jobs.ashbyhq.com/junipersquare/984cac24-0ae9-418d-b99c-dba88bc50cf4) | Juniper Square | United States | 12-16 |
 | **$80k–90k** | [Senior Dental Recruiter](https://apply.workable.com/j/DC5610816A) | Mosaic Dental Collective | United States | 12-16 |
 | **$65k–75k** | [Recruiter](https://t3-services-group.breezy.hr/p/bab706cd74eb-recruiter) | T3 Services Group | United States | 12-16 |
 | **$140k–175k** | [Senior People Business Partner](https://job-boards.greenhouse.io/merceradvisors/jobs/5464798008) | Mercer Advisors | United States | 12-15 |
@@ -141,19 +141,9 @@
 | **$155k–205k** | [Technical Recruiter](https://jobs.ashbyhq.com/render/59234af4-4139-443d-9924-f39a7e39210d) | Render | United States | 12-02 |
 | **$115k–160k** | [Senior Human Resources Business Partner - Technology & Product](https://job-boards.greenhouse.io/rithumliboard/jobs/8439704) | Rithum | United States | 12-02 |
 | **C$166k–225k** | [Senior Program Manager, Talent Acquisition Strategy](https://jobs.dropbox.com/listing/8405840?gh_jid=8405840) | Dropbox | Canada | 12-02 |
-| **$110k–150k** | [Technical Recruiter - Specialized Eng](https://jobs.ashbyhq.com/plaid/aede5b88-a25a-4d43-b867-4e7d50f5a7e2) | Plaid | United States | 12-02 |
 | **S$144k–189k** | [Senior Recruiter, APJ](https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611) | Temporal Technologies | Singapore | 12-02 |
 | **$120k–140k** | [Technical Recruiter](https://jobs.ashbyhq.com/aureliussystems/74733c10-918f-45a8-99f3-19d39a8ffeb0) | Aurelius Systems | United States | 12-02 |
 | **$89.1k–134k** | [Senior Talent Acquisition Partner](https://jobs.ashbyhq.com/Payscale/ba433f5f-2218-4caa-a6a8-4406c0ad881b) | Payscale | United States | 12-02 |
-| **C$148k–185k** | [Associate Director, Human Resources Business Partner, Canada](https://www.revmed.com/careers-list/?gh_jid=8221658003) | Revolution Medicines | Canada | 12-02 |
 | **€70k–90k** | [HR Operations Manager & Austria Trade Law Representative](https://boards.greenhouse.io/justworks/jobs/8417208?gh_jid=8417208) | Justworks | Austria | 12-02 |
 | **$80.5k–92.5k** | [Global Provider Recruiter](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/83fc9957-1b75-43f6-b350-38e085fb8230) | Spring Health | United States | 12-02 |
 | **$80.2k–92.2k** | [Technical Recruiter](https://job-boards.greenhouse.io/praxent/jobs/8222351003) | Praxent | United States | 12-02 |
-| **$175k–225k** | [Director of Recruiting and Development](https://segal-mccambridge.breezy.hr/p/84fd10676610-director-of-recruiting-and-development) | Segal McCambridge | United States | 12-01 |
-| **$105k–176k** | [Senior Recruiter, Product](https://job-boards.greenhouse.io/gitlab/jobs/8957653002) | GitLab | United States | 12-01 |
-| **$105k–176k** | [Senior Recruiter, Security](https://job-boards.greenhouse.io/gitlab/jobs/8957660002) | GitLab | United States | 12-01 |
-| **$115k–155k** | [Manager of Recruiting](https://segal-mccambridge.breezy.hr/p/cd474dc54622-manager-of-recruiting) | Segal McCambridge | United States | 12-01 |
-| **€90k–120k** | [Team Lead Talent Acquisition (f/m/d)](https://jobs.ashbyhq.com/cosuno/28d833a9-e68c-4f8e-8f7f-337617eddd8b) | Cosuno | Germany | 12-01 |
-| **$95k–125k** | [Talent Partner, G&A](https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14) | Cohere | United States, Canada | 12-01 |
-| **$55k–80k** | [Legal Recruiter](https://segal-mccambridge.breezy.hr/p/6287833c8061-legal-recruiter) | Segal McCambridge | United States | 12-01 |
-| **PHP 120k–150k/month** | [Talent Acquisition Manager](https://jobs.lever.co/getwingapp/ae30b4dc-dbbe-43d0-97a2-b0e175ffddee) | Wing Assistant | Philippines | 12-01 |

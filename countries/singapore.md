@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Singapore
 
-33 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+32 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -36,4 +36,3 @@
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **S$144k–189k** | [Senior Recruiter, APJ](https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611) | Temporal Technologies | Singapore | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |

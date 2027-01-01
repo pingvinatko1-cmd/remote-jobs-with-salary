@@ -1,11 +1,12 @@
 # Remote jobs: Design
 
-91 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+86 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$120k–150k** | [Conceptual Creative Director, Web Design](https://apply.workable.com/j/6501D84027) | Interactive Strategies | United States | 12-31 |
+| **$75k–85k** | [UI/UX Designer (Remote Opportunity)](https://mind-computing.breezy.hr/p/92ee93361fbb-ui-ux-designer-remote-opportunity) | Mind Computing | United States | 12-31 |
 | **$155k–170k** | [UX/UI Designer (U.S. Only)](https://jobs.ashbyhq.com/advanced-systems-group/adc7377e-eedb-4486-b471-501bcdaa778e) | Advanced Systems Group | United States | 12-30 |
-| **$75k–85k** | [UI/UX Designer (Remote Opportunity)](https://mind-computing.breezy.hr/p/92ee93361fbb-ui-ux-designer-remote-opportunity) | Mind Computing | United States | 12-30 |
 | **$140k–160k** | [Design Director](https://job-boards.greenhouse.io/comfrt/jobs/4571713009) | Comfrt | United States | 12-29 |
 | **$1,000–1,200/month** | [1219 - E-commerce Graphic Designer](https://careers.gofasti.com/job-application/6306856004?gh_jid=6306856004) | GoFasti | Country not stated | 12-28 |
 | **$150k–190k** | [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | United States | 12-24 |
@@ -88,10 +89,4 @@
 | **$143k–164k** | [Brand designer](https://jobs.ashbyhq.com/Watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3) | Watershed | United States | 12-04 |
 | **$76.8k–95.9k** | [Project Design Technologist](http://www.cannondesign.com/careers/?gh_jid=8969269002) | CannonDesign | United States | 12-04 |
 | **$130k–150k** | [Visual Designer](https://jobs.ashbyhq.com/advanced-systems-group/c88c8b73-7283-4627-a6c0-6eb62fe2feb4) | Advanced Systems Group | United States | 12-03 |
-| **$92.1k–115k** | [Sr. Project Design Technologist](http://www.cannondesign.com/careers/?gh_jid=8967448002) | CannonDesign | United States | 12-02 |
 | **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Philippines | 12-02 |
-| **$140k–170k** | [Sr. Product Designer](https://jobs.ashbyhq.com/hims-and-hers/0e7f0c30-be49-485c-8fd2-6cbb115c5e98) | Hims & Hers | United States | 12-01 |
-| **$140k–170k** | [21GRAMS- New Business Design Director](https://job-boards.greenhouse.io/realchemistry/jobs/5492574008) | Real Chemistry | United States | 12-01 |
-| **$108k–131k** | [Staff Product Designer (UI/UX)](https://black-airplane.breezy.hr/p/8f03edad2d6a-staff-product-designer-ui-ux) | Black Airplane | United States | 12-01 |
-| **$91.4k–124k** | [Senior Brand Designer](https://job-boards.greenhouse.io/boulevard/jobs/4731995006) | Boulevard | United States | 12-01 |
-| **$75k–110k** | [Instructional Designer](https://apply.workable.com/j/3ABE491C84) | Sand Cherry Associates | United States | 12-01 |

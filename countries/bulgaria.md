@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Bulgaria
 
-76 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+75 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@
 | **$8–11/hour** | [Lead Qualifier (US Market, B2C)](https://apply.workable.com/j/2B768B0123) | Crystalia Glass | Brazil, Romania, Jordan +3 | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Spain, Croatia, Poland +26 | 12-22 |
-| **$2,500–3,500/month** | [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://apply.workable.com/j/17380E17C9) | JobRack | Georgia, North Macedonia, Serbia +3 | 12-22 |
+| **$2,500–3,500/month** | [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://apply.workable.com/j/17380E17C9) | JobRack | Serbia, North Macedonia, Georgia +3 | 12-22 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
 | **$100k–130k** | [Continuous Testing Security Consultant](https://jobs.ashbyhq.com/Inspectiv/2333386e-0183-4d95-a847-1933d8725499) | Inspectiv | Bulgaria | 12-21 |
 | **$155k–175k** | [Instructional Designer, OSINT Training – TRM Academy](https://jobs.ashbyhq.com/trm-labs/7299a0d3-527f-4119-8d6a-7b64a020b169) | TRM Labs | EMEA, United States, Canada +9 | 12-19 |
@@ -63,8 +63,7 @@
 | **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
-| **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | North Macedonia, Serbia, Moldova +2 | 12-09 |
+| **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | North Macedonia, Bulgaria, Croatia +2 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
 | **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |

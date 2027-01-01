@@ -1,15 +1,16 @@
 # Remote jobs open to people in: United Kingdom
 
-211 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+207 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **€70k–107k** | [Account Director, Channel Sales (France & Germany)](https://technologyadvice.com/careers/opportunities/6296621004?gh_jid=6296621004) | TechnologyAdvice | United Kingdom | 12-31 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **£55k–70k** | [Client Partner](https://apply.workable.com/j/5E74AB77B8) | Driftrock | United Kingdom | 12-30 |
 | **€61k–72k** | [Senior Data Engineer (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **€60k–70.5k** | [Fraud Analyst](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
-| **€56k–66k** | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **£40k–55k** | [Account Manager](https://apply.workable.com/j/C43BAB8EDF) | Driftrock | United Kingdom | 12-30 |
+| **€56k–66k** | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **£35k–40k** | [Electrical Equipment Tester](https://careers.guardianelectrical.co.uk/jobs/8911447-electrical-equipment-tester) | PTSG Electrical Safety Division | United Kingdom | 12-30 |
 | **$145k–180k** | [Business Development Manager](https://apply.workable.com/j/DBECD141D9) | Trivium | United Kingdom, United States, Canada | 12-29 |
 | **£132k** | [Deputy Platform Architect](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75) | Tem | United Kingdom | 12-29 |
@@ -17,8 +18,8 @@
 | **£81.7k** | [Senior Security Analyst](https://jobs.ashbyhq.com/tem/4c643625-7ec6-4c22-ac37-c0a8ab27a854) | Tem | United Kingdom | 12-29 |
 | **£60k–80k** | [Senior Elixir Engineer](https://apply.workable.com/j/EDFDF3B878) | Driftrock | United Kingdom | 12-29 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/2E2DD69BED) | AI Acquisition | United States, South Africa, Canada +2 | 12-29 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Canada, Philippines, United States +3 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/2E2DD69BED) | AI Acquisition | United States, Canada, South Africa +2 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Philippines, Canada, United States +3 | 12-29 |
 | **£35k–55k** | [Customer Success Manager – FleetScout](https://activate-group-limited.breezy.hr/p/5581077429e101-customer-success-manager-fleetscout) | Activate Group | United Kingdom | 12-29 |
 | **$60–120/hour** | [Cryptanalysis Expert](https://apply.workable.com/j/4E2ED1D37A) | Prointegrate | United Kingdom, United States | 12-28 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
@@ -65,10 +66,10 @@
 | **$222k–255k** | [Product Manager - New York](https://jobs.ashbyhq.com/conveo/6e0d5190-7a85-4210-8038-f9878d29a40f) | Conveo | United States, United Kingdom | 12-18 |
 | **$153k–214k** | [Senior Developer, Machine Identity](https://jobs.ashbyhq.com/1password/1bf5a045-3f1a-44b7-a7d3-e7dae6bc3a16) | 1Password | United States, United Kingdom, Canada | 12-18 |
 | **$140k–188k** | [Content Marketing Lead, Insights](https://jobs.ashbyhq.com/trm-labs/f2300b8e-f935-447c-94f1-eb578e077f17) | TRM Labs | United States, United Kingdom | 12-18 |
-| **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **£98k–132k** | [Sales Development Representative](https://jobs.ashbyhq.com/livekit/7387a987-24f3-424c-8dd3-bb7ed16f95e0) | LiveKit | United Kingdom | 12-18 |
 | **£98k–132k** | [Sales Development Representative (German Speaking)](https://jobs.ashbyhq.com/livekit/72d9c31e-2243-4526-bf3e-5f40e021a015) | LiveKit | United Kingdom | 12-18 |
 | **£98k–132k** | [Sales Development Representative (French Speaking)](https://jobs.ashbyhq.com/livekit/7cec26d7-186a-4af8-8f2d-9e1eceff5ec5) | LiveKit | United Kingdom | 12-18 |
+| **$114k–168k** | [Grantmaking roles with the Animal Welfare Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/11eea717-8ed5-4583-9099-9c186a44ee17) | Centre for Effective Altruism | Anywhere | 12-18 |
 | **£85k–110k** | [Country Manager, UK](https://jobs.ashbyhq.com/tin-can/86ff598a-486a-4314-b9d7-12459270dd85) | Tin Can | United Kingdom | 12-18 |
 | **€93k–116k** | [International Accounting Manager](https://www.fivetran.com/careers/job?gh_jid=8236649003) | Fivetran | EMEA, Ireland | 12-18 |
 | **£75k–90k** | [Senior Product Manager, AI](https://apply.workable.com/j/B3F11B18C5) | Much Better Adventures | United Kingdom | 12-18 |
@@ -106,12 +107,12 @@
 | **£124k–145k** | [Senior Solutions Engineer / UK / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004) | Grafana Labs | United Kingdom | 12-15 |
 | **£60k–95k** | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | August | United Kingdom | 12-15 |
 | **£51.6k–84k** | [Regional Channel Sales Manager / B2B Suite](https://jobs.ashbyhq.com/nord-security/4d120685-5b1d-401e-adf3-063660bf7f7e) | Nord Security | United Kingdom | 12-15 |
-| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Netherlands +2 | 12-15 |
+| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Spain +2 | 12-15 |
 | **£82k** | [Senior Content & Customer Marketing Specialist in Cybersecurity (Remote in EU or UK) - UK](https://jobs.ashbyhq.com/abusix/252b9cad-5c34-4a5b-9f88-967cf676c513) | Abusix | United Kingdom | 12-15 |
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
-| **$60k–70k** | [Client Relationship & Retention Specialist](https://apply.workable.com/j/4607D341A0) | AI Acquisition | United States, United Kingdom, Canada +1 | 12-15 |
+| **$60k–70k** | [Client Relationship & Retention Specialist](https://apply.workable.com/j/4607D341A0) | AI Acquisition | United States, Canada, United Kingdom +1 | 12-15 |
 | **£35k–39k** | [PLOS Medicine Associate Editor-12 month FTC](https://job-boards.eu.greenhouse.io/plos/jobs/5078537101) | Public Library of Science | United Kingdom | 12-15 |
 | **£140k–200k** | [Senior Staff Software Engineer, Inference](https://jobs.ashbyhq.com/inworld-ai/becde398-c5f5-4808-94df-4fb7d274f4a1) | Inworld | United Kingdom | 12-14 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
@@ -168,7 +169,6 @@
 | **£35k–40k** | [Project Manager, Wind Operations (United Kingdom)](https://skyspecs.breezy.hr/p/00c99c58e5f0-project-manager-wind-operations-united-kingdom) | SkySpecs | United Kingdom | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative Germany (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/d9525894-155c-4db5-a301-2f7606ecfd92) | RoomPriceGenie | Germany, Portugal, Belgium +3 | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative DACH (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/a58e63a7-06f0-4781-90cf-95d9a644dd5e) | RoomPriceGenie | Germany, Portugal, Austria +2 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$170k–190k** | [Director of Delivery, Applied AI](https://jobs.ashbyhq.com/lilt-corporate/6b604904-a44a-4ff1-8670-212cac109f65) | LILT | United Kingdom, United States, Germany | 12-08 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **£88.2k–111k** | [Medical Science Liaison (Europe)](https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8464244) | Recursion | United Kingdom | 12-08 |
@@ -211,7 +211,3 @@
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **£60k–70k** | [Social Content Creator & Producer](https://apply.workable.com/j/09954BCC38) | Monaco Solicitors | United Kingdom | 12-02 |
-| **£45k–50k** | [Senior Venue Partnerships Executive](https://poseidon.breezy.hr/p/c05787f7b4e201-senior-venue-partnerships-executive) | Poseidon Digital | United Kingdom | 12-02 |
-| **£107k–164k** | [Solutions Attorney](https://jobs.ashbyhq.com/gc-ai/d570ed8f-f31f-4259-9f82-3289f3e973c8) | GC AI | United Kingdom | 12-01 |
-| **£70k–95k** | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437) | Griffin | United Kingdom | 12-01 |
-| **$55k–60k** | [Content Marketing Specialist](https://jobs.ashbyhq.com/peek/38bb2a2e-b511-4db4-a7c8-1eebe42e2e03) | Peek | United Kingdom | 12-01 |

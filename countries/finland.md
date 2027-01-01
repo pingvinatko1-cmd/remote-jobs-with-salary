@@ -1,11 +1,10 @@
 # Remote jobs open to people in: Finland
 
-62 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+60 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
-| **$28–35/hour** | [Alpheratz - Finnish (Finland) Translation Quality Rater](https://jobs.lever.co/weloglobal/8de9cf5c-806c-483f-93c0-af61313a761a) | Welo Global | Finland | 12-30 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
@@ -46,20 +45,19 @@
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
-| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Finland, Germany, Greenland +1 | 12-05 |
-| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Sweden, Spain +2 | 12-05 |
-| **$10–13/hour** | [Freelance Transcriptionist / Finnish Language (Task-Based)](https://apply.workable.com/j/3AB61B1FB8) | Volga Partners | Finland, Sweden, Norway +2 | 12-05 |
-| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Czechia, Slovakia, Austria +2 | 12-05 |
-| **$6.5–8/hour** | [Freelance Transcriptionist / Greek Language (Task-Based)](https://apply.workable.com/j/30C8248ABC) | Volga Partners | Greece, Finland, Albania +1 | 12-05 |
-| **$4–7/hour** | [Freelance Transcriptionist / Dutch Language (Task-Based)](https://apply.workable.com/j/3AADB4CBE0) | Volga Partners | Caribbean Netherlands, Netherlands, Finland +1 | 12-05 |
+| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Faroe Islands, Germany, Finland +1 | 12-05 |
+| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Finland, Spain +2 | 12-05 |
+| **$10–13/hour** | [Freelance Transcriptionist / Finnish Language (Task-Based)](https://apply.workable.com/j/3AB61B1FB8) | Volga Partners | Finland, Estonia, Norway +2 | 12-05 |
+| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Austria, Czechia, Slovakia +2 | 12-05 |
+| **$6.5–8/hour** | [Freelance Transcriptionist / Greek Language (Task-Based)](https://apply.workable.com/j/30C8248ABC) | Volga Partners | Cyprus, Finland, Albania +1 | 12-05 |
+| **$4–7/hour** | [Freelance Transcriptionist / Dutch Language (Task-Based)](https://apply.workable.com/j/3AADB4CBE0) | Volga Partners | Netherlands, Caribbean Netherlands, Finland +1 | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
-| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Finland, Sweden +1 | 12-04 |
+| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Sweden, Poland +1 | 12-04 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
 | **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |

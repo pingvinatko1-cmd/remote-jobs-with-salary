@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Latvia
 
-76 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+75 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -58,13 +58,12 @@
 | **€94.3k–174k** | [Manager of Implementations, High Touch - EMEA](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) | Ashby | Europe, United Kingdom, Germany +2 | 12-11 |
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
-| **€5,000–6,000/month** | [Senior Software Engineer - PHP](https://apply.workable.com/j/9C81DDEBD2) | Creditstar | Czechia, Poland, Latvia +2 | 12-11 |
+| **€5,000–6,000/month** | [Senior Software Engineer - PHP](https://apply.workable.com/j/9C81DDEBD2) | Creditstar | Poland, Czechia, Lithuania +2 | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
 | **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |

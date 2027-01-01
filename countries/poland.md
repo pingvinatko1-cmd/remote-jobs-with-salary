@@ -1,13 +1,13 @@
 # Remote jobs open to people in: Poland
 
-129 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+127 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/2E2DD69BED) | AI Acquisition | United States, South Africa, Canada +2 | 12-29 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Canada, Philippines, United States +3 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/2E2DD69BED) | AI Acquisition | United States, Canada, South Africa +2 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Philippines, Canada, United States +3 | 12-29 |
 | **$3,000–4,000/month** | [Fashion Business - Growth Marketing Manager (Meta & E-commerce)](https://apply.workable.com/j/5436E3354E) | JobRack | South Africa, Croatia, Romania +3 | 12-29 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
@@ -56,7 +56,7 @@
 | **PLN 90–110/hour** | [Mid Front-end Software Engineer (React)](https://thecodest.recruitee.com/o/mid-front-end-software-engineer-react) | Codest | Poland | 12-16 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
-| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Netherlands +2 | 12-15 |
+| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Spain +2 | 12-15 |
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
@@ -92,8 +92,8 @@
 | **€94.3k–174k** | [Manager of Implementations, High Touch - EMEA](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) | Ashby | Europe, United Kingdom, Germany +2 | 12-11 |
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
-| **€5,000–6,000/month** | [Senior Software Engineer - PHP](https://apply.workable.com/j/9C81DDEBD2) | Creditstar | Czechia, Poland, Latvia +2 | 12-11 |
-| **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Kazakhstan, Serbia, Poland +3 | 12-11 |
+| **€5,000–6,000/month** | [Senior Software Engineer - PHP](https://apply.workable.com/j/9C81DDEBD2) | Creditstar | Poland, Czechia, Lithuania +2 | 12-11 |
+| **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Georgia, Poland, Kazakhstan +3 | 12-11 |
 | **$192k–268k** | [Staff UX Researcher](https://jobs.ashbyhq.com/coder/90172691-3dea-41f4-9427-e44b0994cbc6) | Coder | United States, United Kingdom, Ireland +1 | 12-10 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **$171k–247k** | [Senior Design Engineer](https://jobs.ashbyhq.com/coder/2830686f-8f1e-480e-9f14-d58b083e211c) | Coder | United States, United Kingdom, Ireland +1 | 12-10 |
@@ -104,12 +104,11 @@
 | **$107k–152k** | [Platform Engineer, AI Ops](https://ensono.com/company/careers/jobs-board/?gh_jid=4761230005) | Ensono | United Kingdom, United States, Poland | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
 | **€60k–90k** | [Senior Product Engineer (GCP)](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a) | LocalStack | Spain, Poland, Portugal +1 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Pakistan, Philippines +3 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Pakistan, India +3 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, Pakistan, Philippines +3 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, India, Pakistan +3 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Pakistan, India +3 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | Pakistan, India, Philippines +3 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Pakistan +3 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Pakistan +3 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +3 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Pakistan, Ukraine +3 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
 | **$10–11/hour** | [AI Language Specialist / Polish L2 Expertise](https://apply.workable.com/j/81543AFC08) | Volga Partners | Poland | 12-08 |
@@ -118,11 +117,11 @@
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Lithuania, Spain, Serbia +16 | 12-04 |
-| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, Slovakia +3 | 12-04 |
+| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, North Macedonia +3 | 12-04 |
 | **PLN 60–120/hour** | [Project Manager (Mid)](https://digitalforms.recruitee.com/o/project-manager-mid) | Digital Forms | Poland | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
-| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Finland, Sweden +1 | 12-04 |
+| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Sweden, Poland +1 | 12-04 |
 | **€37k–47k** | [Junior Performance Marketer (Remote - Poland)](https://jobs.ashbyhq.com/everai/fbb318aa-7be1-47e5-bea3-34e49887221b) | EverAI | Poland | 12-03 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
@@ -132,4 +131,3 @@
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
 | **PLN 120–145/hour** | [Senior Software Engineer – Knowledge Graphs & Information Retrieval](https://thecodest.recruitee.com/o/senior-software-engineer-knowledge-graphs-information-retrieval) | Codest | Poland | 12-02 |
 | **PLN 120–140/hour** | [Data Engineer](https://thecodest.recruitee.com/o/data-engineer-8) | Codest | Poland | 12-02 |
-| **PLN 19.8k–33.4k/month** | [Software Engineer / Mid / Python / General Engineering Team](https://jobs.ashbyhq.com/nord-security/51b0f61e-fa07-4d38-8221-7b63b3a90fad) | Nord Security | Poland | 12-01 |

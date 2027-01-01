@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Australia
 
-34 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+31 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -32,9 +32,6 @@
 | **A$130k–150k** | [Business Development Manager](https://apply.workable.com/j/D5A21DD01A) | Risr/ | Australia | 12-07 |
 | **$500–850/month** | [Senior Google Ads Media Buyer (Ecommerce)](https://apply.workable.com/j/31C650A7F8) | Yoru Marketing | Portugal, Australia, France | 12-06 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **A$216k–294k** | [Staff Site Reliability Engineer - AUS](https://jobs.ashbyhq.com/goteleport/ff95c6b2-7b00-46ac-bf6e-f6b903d83daf) | Teleport | Australia | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **A$156k–205k** | [Senior Account Executive, Growth - Australia](https://jobs.ashbyhq.com/temporal/9f141e4a-ff92-4b3a-8cce-93520d2c4114) | Temporal Technologies | Australia | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
-| **$18–30/hour** | [AI Evaluators, T1 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/28C08E26CA) | Volga Partners | United States, South Korea, Australia +3 | 12-01 |

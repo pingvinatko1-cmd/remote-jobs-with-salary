@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Ireland
 
-87 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+84 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -68,7 +68,6 @@
 | **£101k–126k** | [Director, Clinical Scientist](https://job-boards.greenhouse.io/summittherapeutics/jobs/4539670009) | Summit Therapeutics | Ireland, United Kingdom | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
 | **€79.7k–99.6k** | [Manufacturing Operations Manager- Modular Data Centers](https://job-boards.greenhouse.io/armada/jobs/5491595008) | Armada | Ireland | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$190k–275k** | [Senior Machine Learning Engineer, Ads - Quora (Remote)](https://jobs.ashbyhq.com/quora/0cf73c29-e74b-4eaf-8dd4-e864d88bcc35) | Quora | United States, Ireland, Canada | 12-08 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **£79k–98k** | [Senior Implementation Consultant, EMEA](https://jobs.ashbyhq.com/fieldguide/3ea458fb-9ddc-4890-b049-00b45d0be8e4) | Fieldguide | United Kingdom, Ireland | 12-08 |
@@ -89,5 +88,3 @@
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
-| **£116k–136k** | [Forward Deployed Engineer - EMEA](https://job-boards.greenhouse.io/honeycomb/jobs/5497620008) | Honeycomb.io | Ireland | 12-01 |

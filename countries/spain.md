@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Spain
 
-122 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+119 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **£120k–175k** | [Ingeniero de Soluciones - Preventa](https://ontarget.recruitee.com/o/ingeniero-de-soluciones-preventa) | OnTarget Communications | Spain | 12-31 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **€80k–100k** | [Revenue Strategy & Operations Senior Manager, Planning & Analytics](https://jobs.ashbyhq.com/dandy/653adbf4-8605-4e6d-9c5b-08f08620c531) | Dandy | Spain | 12-30 |
 | **€61k–72k** | [Senior Data Engineer (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
@@ -56,7 +57,7 @@
 | **€150k–300k** | [SMB Sales Director Commercial - Southern EU](https://jobs.lever.co/veeva/6ca3c453-73c4-479a-ae5b-ecd101c77c58) | Veeva | France, Spain, Italy | 12-15 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
-| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Netherlands +2 | 12-15 |
+| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Spain +2 | 12-15 |
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€82k** | [Senior Content & Customer Marketing Specialist in Cybersecurity(Remote in EU or UK) - Spain](https://jobs.ashbyhq.com/abusix/f721fd8d-5078-485a-b744-d454aaa214bf) | Abusix | Spain | 12-15 |
@@ -64,7 +65,7 @@
 | **C$70k–80k** | [GEO Strategist](https://apply.workable.com/j/A437E5FF05) | Foundation | Poland, United States, Portugal +3 | 12-15 |
 | **€36k–42.5k** | [Business Application Specialist (Customer Success & Support)](https://jobs.ashbyhq.com/pleo/cb00186d-e9cd-478c-b316-8f2e130209f1) | Pleo | Portugal, Spain | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Spanish Language Expertise](https://apply.workable.com/j/8AE39D360F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
-| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | Germany, Spain, France +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | France, Germany, Spain +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / French Language Expertise](https://apply.workable.com/j/800AF8FF64) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / German Language Expertise](https://apply.workable.com/j/0888DA8E71) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Italian Language Expertise](https://apply.workable.com/j/5C4F345FDF) | Volga Partners | Spain, France, Germany +2 | 12-15 |
@@ -82,7 +83,7 @@
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **€48.8k–61k** | [Operations Enablement Lead](https://job-boards.greenhouse.io/globalizationpartners/jobs/8231595003) | Globalizationpartners | Spain | 12-11 |
-| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain, Italy, France +1 | 12-11 |
+| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain, Portugal, Italy +1 | 12-11 |
 | **€32k** | [Field Sales Madrid](https://jobs.ashbyhq.com/epackpro/7ae5b2ed-c5c5-45e6-89cc-618722e67753) | ePackPro | Spain | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **€103k–139k** | [Staff Machine Learning Engineer (Credit International ML)](https://job-boards.greenhouse.io/affirm/jobs/8231488003) | Affirm | Spain | 12-10 |
@@ -94,16 +95,15 @@
 | **€60k–90k** | [Senior Product Engineer (GCP)](https://jobs.ashbyhq.com/localstack/51214338-b19f-420c-b6bf-bb58142ccc9a) | LocalStack | Spain, Poland, Portugal +1 | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative Germany (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/d9525894-155c-4db5-a301-2f7606ecfd92) | RoomPriceGenie | Germany, Portugal, Belgium +3 | 12-09 |
 | **€35k–45k** | [Remote Sales Development Representative DACH (m/f/d)](https://jobs.ashbyhq.com/roompricegenie/a58e63a7-06f0-4781-90cf-95d9a644dd5e) | RoomPriceGenie | Germany, Portugal, Austria +2 | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€41.2k–79.8k** | [IT Operations Manager](https://jobs.ashbyhq.com/joko/c8972718-da32-4808-8202-95b9c1d80ee9) | Joko | France, Spain | 12-08 |
 | **€41.2k–79.8k** | [Security Operations Manager](https://jobs.ashbyhq.com/joko/7c346567-27b5-4f95-8a68-107480aba632) | Joko | France, Spain | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
-| **$7–9/hour** | [AI Language Specialist / Portuguese L2 Expertise](https://apply.workable.com/j/9CAE18869B) | Volga Partners | Portugal, Spain, Brazil | 12-08 |
-| **$4,000–5,000/month** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF) | Trivium | Lebanon, Portugal, United Arab Emirates +3 | 12-07 |
+| **$7–9/hour** | [AI Language Specialist / Portuguese L2 Expertise](https://apply.workable.com/j/9CAE18869B) | Volga Partners | Spain, Portugal, Brazil | 12-08 |
+| **$4,000–5,000/month** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF) | Trivium | Portugal, Lebanon, United Arab Emirates +3 | 12-07 |
 | **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
 | **$15–18/hour** | [Project Manager Life Sciences EMEA, Production](https://jobs.ashbyhq.com/lilt-production/3eb959a3-d0e0-4e4b-ac37-7a0e89a34f0f) | LILT | Romania, Portugal, Spain +1 | 12-05 |
-| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Sweden, Spain +2 | 12-05 |
+| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Finland, Spain +2 | 12-05 |
 | **$11–12.5/hour** | [Freelance Transcriptionist / Catalan Language (Task-Based)](https://apply.workable.com/j/06F8668905) | Volga Partners | Andorra, Spain, Portugal | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
@@ -123,6 +123,3 @@
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **€130k–250k** | [Vice President/Director - Quality Strategy - CPG](https://jobs.lever.co/veeva/64068e50-c041-4df0-af43-b1cab4835665) | Veeva | Spain | 12-01 |
-| **$170k–200k** | [Precon Program Manager - USA](https://jobs.ashbyhq.com/volta/87e134dd-10aa-43ed-bf22-173533bd71ce) | Volta | United States, Ireland, Germany +1 | 12-01 |
-| **€45k–60k** | [Sales Development Representative (fluent in German)](https://machinio.breezy.hr/p/fba0161285a6-sales-development-representative-fluent-in-german) | Machinio | Spain, Portugal | 12-01 |

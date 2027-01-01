@@ -1,9 +1,10 @@
 # Remote jobs open to people in: Colombia
 
-90 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+90 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$52.2k–63.8k** | [Business Automation Engineer](https://job-boards.greenhouse.io/donorbox/jobs/4765563005) | Donorbox | Latin America | 12-31 |
 | **$225k–265k** | [Staff Software Engineer, Application Security](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) | Juniper Square | Americas, United States, Canada | 12-30 |
 | **$108k–152k** | [Power Systems Engineer II/III](https://revamp-engineering-inc.breezy.hr/p/4c1e19ac7351-power-systems-engineer-ii-iii) | Revamp Engineering | Anywhere | 12-30 |
 | **$110k–125k** | [Assistant Manager, Fund Administration (Accounting)](https://jobs.ashbyhq.com/junipersquare/6efd3dc4-392f-4458-98e9-3f81ae998aa0) | Juniper Square | Americas, United States, Canada | 12-30 |
@@ -13,7 +14,7 @@
 | **$140k–165k** | [Senior Demand Generation Manager, Post Sales - Q42026 - 730](https://job-boards.greenhouse.io/customerio/jobs/8518376) | Customer.io | Americas | 12-29 |
 | **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
 | **$140k–160k** | [RevOps Solutions Architect](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-28 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Peru, Mexico, Colombia +2 | 12-28 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Uruguay, Colombia, Peru +2 | 12-28 |
 | **$25–30/hour** | [Intermediate Full Stack .NET Engineer](https://ontrac-solutions-llc.breezy.hr/p/c28d46b45297-intermediate-full-stack-net-engineer) | Ontrac Solutions | Colombia, Peru | 12-28 |
 | **$14–18/hour** | [Bilingual Immigration Legal Team Coordinator (English-Spanish) - Remote](https://apply.workable.com/j/3090250E09) | Mangone Law Firm | Colombia, Mexico, Argentina +2 | 12-28 |
 | **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-28 |
@@ -27,7 +28,7 @@
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$7,000–8,500/month** | [Tech Lead](https://apply.workable.com/j/C01BD3A931) | BugMD | Mexico, Colombia, Argentina +1 | 12-23 |
-| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Peru, Argentina, Brazil +1 | 12-23 |
+| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Brazil, Peru, Colombia +1 | 12-23 |
 | **$20–35/hour** | [Clinical Specialists - AI Note Evaluation / Global LATAM Remote](https://apply.workable.com/j/4441C15DBC) | Volga Partners | Mexico, Peru, Colombia +2 | 12-23 |
 | **$4,000–5,500/month** | [Sr. CRO Specialist](https://apply.workable.com/j/0E413D2EA9) | Shameless Foods | Mexico, Colombia, Argentina +1 | 12-23 |
 | **$39k–63.6k** | [Sr. AI Product Manager, Retail](https://job-boards.greenhouse.io/robotsandpencils/jobs/5519016008) | Robots and Pencils | Colombia | 12-23 |
@@ -44,7 +45,7 @@
 | **$100k–150k** | [Country Manager - LATAM](https://jobs.ashbyhq.com/mecka.ai/34ac9972-974c-48fa-a38e-9a6ff4b78887) | Mecka | Mexico, Brazil, Colombia | 12-18 |
 | **$1,500–3,000/month** | [Network Sales Engineer](https://apply.workable.com/j/68F620EFBD) | Vivant | Colombia, Mexico, Costa Rica +3 | 12-18 |
 | **$1,100–1,700/month** | [Chief of Staff](https://jobs.lever.co/assist-world/5dedbb1e-0c69-4553-a498-c3d5d813294b) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
-| **$800–1,400/month** | [Medical Front Desk Specialist](https://apply.workable.com/j/EF329C4FF7) | The Coordinators | Honduras, Nicaragua, El Salvador +3 | 12-18 |
+| **$800–1,400/month** | [Medical Front Desk Specialist](https://apply.workable.com/j/EF329C4FF7) | The Coordinators | El Salvador, Nicaragua, Honduras +3 | 12-18 |
 | **$1,100–1,300/month** | [Customer Service Representative](https://jobs.lever.co/assist-world/7dd9eed4-a3f0-420f-82a1-90656d45dd71) | Assist World | Colombia, Argentina, Uruguay +5 | 12-18 |
 | **$400–700/month** | [Collections, Invoicing & Admin Specialist (Part-Time)](https://jobs.lever.co/assist-world/5cc1ea0b-0197-4fa1-ae4c-ebf8e3869b14) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
@@ -80,7 +81,7 @@
 | **$5–6/hour** | [Legal Case Manager (Bilingual)](https://apply.workable.com/j/A95B06320E) | Bush & Bush Law Group | Colombia | 12-10 |
 | **$800–1,200/month** | [Customer Service Agent (Remote, Colombia)](https://sola-wood-flowers.breezy.hr/p/bcab221f6556-customer-service-agent-remote-colombia) | Sola Wood Flowers | Colombia | 12-09 |
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
-| **$4,000–5,000/month** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF) | Trivium | Lebanon, Portugal, United Arab Emirates +3 | 12-07 |
+| **$4,000–5,000/month** | [Head of Client Operations](https://apply.workable.com/j/FD751C39EF) | Trivium | Portugal, Lebanon, United Arab Emirates +3 | 12-07 |
 | **$1,032–1,376/month** | [Bilingual Account Executive (Outbound B2B Sales / US Market) - Remote LATAM](https://apply.workable.com/j/FF258CB7AC) | Valatam | Venezuela, Colombia, Guatemala +3 | 12-07 |
 | **$1,032–1,376/month** | [Inside Sales Specialist (Bilingual English/Spanish - B2B Sales) - LATAM](https://apply.workable.com/j/AFBFE89F94) | Valatam | Colombia, Venezuela, Nicaragua +3 | 12-07 |
 | **$30k–54k** | [Demand Planning, Logistics & Compliance Manager - LATAM](https://apply.workable.com/j/874C91759D) | Super Speciosa | Colombia, Argentina | 12-04 |
@@ -91,6 +92,5 @@
 | **$45–60/hour** | [SAP Record to Report Architect](https://jobs.ashbyhq.com/tessera-labs/fe3ae1cb-92f3-4451-a02e-a96e24413114) | Tessera Labs | Brazil, Argentina, Chile +2 | 12-02 |
 | **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |
 | **$60k–80k** | [Senior Quality Engineer](https://apply.workable.com/j/C9CA43609B) | LawnStarter | Brazil, Mexico, Peru +2 | 12-02 |
-| **$1,200–1,500/month** | [Dental Front Office Assistant](https://apply.workable.com/j/C762481BD0) | Vertu Agent | Colombia, Peru, El Salvador +3 | 12-02 |
+| **$1,200–1,500/month** | [Dental Front Office Assistant](https://apply.workable.com/j/C762481BD0) | Vertu Agent | Mexico, Peru, Colombia +3 | 12-02 |
 | **$800–1,100/month** | [Executive Assistant - EOS Implementer Support (Part-time)](https://apply.workable.com/j/7368F9BFFD) | FreedUp | Mexico, Brazil, Colombia | 12-02 |
-| **$125k–175k** | [Senior Vice President of Compliance](https://apply.workable.com/j/6F77537E8A) | World Business Lenders | Brazil, Colombia, United States +1 | 12-01 |

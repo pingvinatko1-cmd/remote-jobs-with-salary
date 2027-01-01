@@ -1,6 +1,6 @@
 # Remote jobs open to people anywhere
 
-13 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+13 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|

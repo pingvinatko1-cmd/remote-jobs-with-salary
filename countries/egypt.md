@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Egypt
 
-46 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+45 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -40,8 +40,7 @@
 | **$4–6/hour** | [AI Language Specialist / Arabic L2 Expertise](https://apply.workable.com/j/DD971F99A6) | Volga Partners | Morocco, Algeria, Tunisia +1 | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
-| **PLN 128k–160k** | [Vendor Operations Specialist](https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb) | Oyster | EMEA, Spain, Romania +4 | 12-09 |
-| **$4–6/hour** | [AI Language Specialist / French L2 Expertise](https://apply.workable.com/j/6830D6DB18) | Volga Partners | Egypt, Tunisia, Algeria +1 | 12-08 |
+| **$4–6/hour** | [AI Language Specialist / French L2 Expertise](https://apply.workable.com/j/6830D6DB18) | Volga Partners | Algeria, Morocco, Egypt +1 | 12-08 |
 | **$15–18/hour** | [Project Manager Life Sciences EMEA, Production](https://jobs.ashbyhq.com/lilt-production/3eb959a3-d0e0-4e4b-ac37-7a0e89a34f0f) | LILT | Romania, Portugal, Spain +1 | 12-05 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |

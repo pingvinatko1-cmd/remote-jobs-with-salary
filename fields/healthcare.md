@@ -1,10 +1,70 @@
 # Remote jobs: Healthcare
 
-317 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+361 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Colorado](https://jobs.ashbyhq.com/talkiatry/85378f9a-dc92-41ba-a127-6be54cd444e8) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Iowa](https://jobs.ashbyhq.com/talkiatry/5575f912-0b43-43de-ad07-57d60500336d) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Mississippi](https://jobs.ashbyhq.com/talkiatry/f74aa601-ffa9-4bb1-a2da-59737d22968c) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Nebraska](https://jobs.ashbyhq.com/talkiatry/49f1a268-7ae0-4c42-93ef-7caf7f89f507) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - North Carolina](https://jobs.ashbyhq.com/talkiatry/94df70c4-ef6b-48f1-8ae8-18b75adfb271) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - South Carolina](https://jobs.ashbyhq.com/talkiatry/2cf7a025-c3db-4410-b33c-51293ef296c4) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Missouri](https://jobs.ashbyhq.com/talkiatry/a4a83459-cbc3-448f-889b-6aed07a0f215) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Tennessee](https://jobs.ashbyhq.com/talkiatry/e7fc3ecf-43e3-4c75-a674-3450d533fd74) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Washington, D.C.](https://jobs.ashbyhq.com/talkiatry/d402f928-7aad-48b4-9587-cec5d9337c3b) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Washington](https://jobs.ashbyhq.com/talkiatry/e07cbc48-d753-41de-847a-3cdbfd91aa98) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - California](https://jobs.ashbyhq.com/talkiatry/07699056-5b12-4600-9061-fc08c16735b1) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Vermont](https://jobs.ashbyhq.com/talkiatry/941986fa-c85a-4695-bf70-6bda5422c107) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Deleware](https://jobs.ashbyhq.com/talkiatry/6b32415b-ffc5-4073-94b6-be4626b096b3) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Hawaii](https://jobs.ashbyhq.com/talkiatry/066c2e97-4e81-4bdc-ab90-afd6a7dd639f) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Idaho](https://jobs.ashbyhq.com/talkiatry/df553907-05cc-4690-8f90-74004f226cb2) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Oklahoma](https://jobs.ashbyhq.com/talkiatry/a102711b-4261-4aec-b68c-ab7ee21c33c2) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Georgia](https://jobs.ashbyhq.com/talkiatry/1c7ea7ef-1e38-4955-863f-fa666b2f9602) | Talkiatry | United States, Greece | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Connecticut](https://jobs.ashbyhq.com/talkiatry/6bda0ead-b63c-4e18-bb47-11691d897baf) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Alaska](https://jobs.ashbyhq.com/talkiatry/2e5070dd-9bbc-45e9-98b4-e91bc27e4d5c) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Wyoming](https://jobs.ashbyhq.com/talkiatry/7a0e0e49-3eef-4630-afb3-18aea688061e) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Montana](https://jobs.ashbyhq.com/talkiatry/03fbdc79-66c9-413c-96e7-d5d6c5673663) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - North Dakota](https://jobs.ashbyhq.com/talkiatry/7feb02bf-3d03-4d6d-8a9b-1df660116d3a) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Arkansas](https://jobs.ashbyhq.com/talkiatry/e280ad9c-6a0b-437d-aefe-0d0dde85a196) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nebraska](https://jobs.ashbyhq.com/talkiatry/c173cdc1-0479-416d-a3d1-aa5b4f1f5785) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Utah](https://jobs.ashbyhq.com/talkiatry/7722d62e-15ec-48b5-bc16-43d95d193b7f) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin](https://jobs.ashbyhq.com/talkiatry/5f7c03b1-0390-42ae-b392-89b5a54d4d6e) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Montana](https://jobs.ashbyhq.com/talkiatry/fdb39d96-9c22-4a13-9b68-5a4980298a23) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - California](https://jobs.ashbyhq.com/talkiatry/d16066fe-20d6-47d0-9378-ee561c517b35) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut](https://jobs.ashbyhq.com/talkiatry/4ce3b902-9cca-49a5-ab8a-d3aa8650c2a8) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire](https://jobs.ashbyhq.com/talkiatry/589000cb-a364-4788-8b9b-0c8d7f7ff063) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://jobs.ashbyhq.com/talkiatry/51c89cd9-8f24-4987-abfa-046b82616c89) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Idaho](https://jobs.ashbyhq.com/talkiatry/45c7ebba-da31-4bea-a4df-0a398776a4de) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada](https://jobs.ashbyhq.com/talkiatry/4c868d59-a5fc-4da3-8a12-c05aa060e80d) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota](https://jobs.ashbyhq.com/talkiatry/5837ff55-1804-4399-8f22-65a818c0226d) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://jobs.ashbyhq.com/talkiatry/294c57b0-e985-413e-8a6c-43129eda139b) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - South Dakota](https://jobs.ashbyhq.com/talkiatry/6906e6ec-d928-44a7-82ab-39b7bd7d01c7) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon](https://jobs.ashbyhq.com/talkiatry/f6b0caed-d8d2-40f9-93ce-2987deede8d4) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont](https://jobs.ashbyhq.com/talkiatry/694fe8c1-da41-456c-823e-03b98ad729c9) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusettes](https://jobs.ashbyhq.com/talkiatry/fe2d0737-b271-42fe-9f7d-87f5d6505210) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island](https://jobs.ashbyhq.com/talkiatry/98dc5136-e405-4ca9-ad92-4c378c2ea6ba) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa](https://jobs.ashbyhq.com/talkiatry/b881ea08-e6e8-4040-89ae-70fc6eae898e) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Virginia](https://jobs.ashbyhq.com/talkiatry/a499a1f0-0394-4487-83fb-d0420f9c16b3) | Talkiatry | United States | 12-31 |
+| **$180k–215k** | [Remote Psychiatric Nurse Practitioner (PMHNP) - Maine](https://jobs.ashbyhq.com/talkiatry/953216a2-cc41-4c5b-ab86-fa408f067e69) | Talkiatry | United States | 12-31 |
+| **$120k–145k** | [POD Pharmacist](https://apply.workable.com/j/410400D96C) | Monogram Health | United States | 12-31 |
 | **$45–65/hour** | [Part-Time Registered Dietitian](https://jobs.ashbyhq.com/nabihealth/e240fcaf-7972-4b24-aaf3-aea95807e4fa) | Nabi | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Vermont](https://jobs.ashbyhq.com/talkiatry/ea872561-969d-4bbd-b734-56f1585cd840) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Pennsylvania](https://jobs.ashbyhq.com/talkiatry/b628d173-f927-4809-8072-a61f5a262b8f) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Rhode Island](https://jobs.ashbyhq.com/talkiatry/6031409e-ee91-43be-b6b2-a786730ecfe7) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Maine](https://jobs.ashbyhq.com/talkiatry/97f449ae-2ae7-4400-9a6b-eb974179db94) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - New Hampshire](https://jobs.ashbyhq.com/talkiatry/55fae995-8bbf-47a1-93cb-c68f3abfccde) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Massachusetts](https://jobs.ashbyhq.com/talkiatry/e1a03cdf-d95f-43e5-9a8c-1b0e4f1dd89a) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Montana](https://jobs.ashbyhq.com/talkiatry/d3ddf242-4d4a-48ad-b26e-c3f640d95d15) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Colorado](https://jobs.ashbyhq.com/talkiatry/0e45dd32-5152-4c69-93a7-c6adf1f9c4b9) | Talkiatry | United States | 12-31 |
+| **$70k–90k** | [Remote Therapist - Connecticut](https://jobs.ashbyhq.com/talkiatry/aca39e63-1a3f-43da-8648-6bd5492e0e88) | Talkiatry | United States | 12-31 |
+| **$26–31/hour** | [Licensed Practical Nurse (CA license required)](https://job-boards.greenhouse.io/cadencehealth/jobs/4735063006) | Cadence Health | United States | 12-31 |
+| **$26–31/hour** | [Part Time + Weekends Licensed Practical Nurse (CA license required)](https://job-boards.greenhouse.io/cadencehealth/jobs/4735064006) | Cadence Health | United States | 12-31 |
+| **$26–30/hour** | [Bilingual/Spanish Speaking Licensed Practical Nurse](https://job-boards.greenhouse.io/cadencehealth/jobs/4739499006) | Cadence Health | United States | 12-31 |
+| **$26–30/hour** | [Licensed Practical Nurse](https://job-boards.greenhouse.io/cadencehealth/jobs/4739500006) | Cadence Health | United States | 12-31 |
+| **$22–26/hour** | [Bilingual/Spanish Speaking Medical Assistant](https://job-boards.greenhouse.io/cadencehealth/jobs/4739527006) | Cadence Health | United States | 12-31 |
+| **$22–26/hour** | [Medical Assistant](https://job-boards.greenhouse.io/cadencehealth/jobs/4739507006) | Cadence Health | United States | 12-31 |
+| **$22–26/hour** | [Medical Assistant - Hawaii](https://job-boards.greenhouse.io/cadencehealth/jobs/4739529006) | Cadence Health | United States | 12-31 |
 | **$260k–340k** | [Market Physician Executive (MPE) - Float](https://apply.workable.com/j/6E8CE4C817) | Monogram Health | United States | 12-30 |
 | **$260k–340k** | [Lead Palliative Care Physician](https://apply.workable.com/j/9CB5F94FCB) | Monogram Health | United States | 12-30 |
 | **$117k–165k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / Rancho Cordova, CA](https://apply.workable.com/j/B9CCC88FB4) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
@@ -13,7 +73,6 @@
 | **$65k–155k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / Vacaville, CA](https://apply.workable.com/j/1ABC664520) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
 | **$65k–155k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / Hempstead, NY](https://apply.workable.com/j/EBDA98C17F) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
 | **$65k–155k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / Delhi, OH](https://apply.workable.com/j/D7B8A03FBB) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
-| **$65k–155k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / West Chester, OH](https://apply.workable.com/j/CE25AC2587) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
 | **$70k–145k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / Trenton, NJ](https://apply.workable.com/j/820EE349AF) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
 | **$70k–145k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / Toms River, NJ](https://apply.workable.com/j/C04714035E) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
 | **$65k–145k** | [Hospice Veterinarian / You Set The Hours / No Non-Compete / New Haven, CT](https://apply.workable.com/j/4C00D2D698) | Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | United States | 12-30 |
@@ -186,8 +245,8 @@
 | **$150k–165k** | [Medical Director/Senior Medical Director](https://job-boards.greenhouse.io/realchemistry/jobs/5511764008) | Real Chemistry | United States | 12-15 |
 | **$100k–135k** | [Physician Liaison - Fort Worth, Texas](https://job-boards.greenhouse.io/metroveincenters/jobs/4552459009) | Metro Vein Centers | United States | 12-15 |
 | **$100k–135k** | [Physician Liaison - Illinois](https://job-boards.greenhouse.io/metroveincenters/jobs/4552443009) | Metro Vein Centers | United States | 12-15 |
-| **$80k–130k** | [Medical Assistant Manager](http://divergehealth.org/jobs/5324515007?gh_jid=5324515007) | Diverge Health | Country not stated | 12-15 |
 | **$100k–120k** | [Alert RN Supervisor - Evenings](https://job-boards.greenhouse.io/cadencehealth/jobs/4736508006) | Cadence Health | United States | 12-15 |
+| **$105k–119k** | [Medical Assistant Manager](http://divergehealth.org/jobs/5324515007?gh_jid=5324515007) | Diverge Health | Country not stated | 12-15 |
 | **$35–50/hour** | [Georgia Licensed Therapist (Part-Time), Maternal Behavioral Health](https://april-health.breezy.hr/p/f5979775eb2e-georgia-licensed-therapist-part-time-maternal-behavioral-health) | April Health | United States | 12-15 |
 | **$65k–68k** | [Licensed Master Social Worker (LMSW) - Remote](https://jobs.ashbyhq.com/bravehealth/cc9d9dfe-0783-4545-a355-c139701304d5) | Brave Health | United States | 12-15 |
 | **$111–157/hour** | [Licensed Mental Health Therapist](https://jobs.ashbyhq.com/Sondermind/502fea27-835c-47ac-80a3-7178294fce0f) | SonderMind | United States | 12-14 |
@@ -304,20 +363,5 @@
 | **$155k–175k** | [Medical Science Liaison (LOS ANGELES, CA)](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5499306008) | Praxis Precision Medicines | United States | 12-02 |
 | **$155k–175k** | [Medical Science Liaison (NEW ORLEANS, LA /LITTLE ROCK, AR)](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5499287008) | Praxis Precision Medicines | United States | 12-02 |
 | **$155k–175k** | [Medical Science Liaison (NORTHERN CALIFORNIA)](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5499378008) | Praxis Precision Medicines | United States | 12-02 |
-| **$75–80/hour** | [Telehealth Nurse Practitioner or Physician Assistant](https://apply.workable.com/j/AEE77AD791) | Solomon Medical | United States | 12-02 |
 | **$74k–81k** | [Licensed Independent Social Worker (LISW) - Remote](https://jobs.ashbyhq.com/bravehealth/59b901ad-ccab-4d56-8e9e-0325f1d2e0a0) | Brave Health | United States | 12-02 |
 | **$74k–81k** | [Licensed Professional Clinical Counselor (LPCC) - Remote](https://jobs.ashbyhq.com/bravehealth/4d1e2a86-145d-4964-b0eb-8a51ac14803f) | Brave Health | United States | 12-02 |
-| **$22–26/hour** | [Medical Assistant - Hawaii](https://job-boards.greenhouse.io/cadencehealth/jobs/4733475006) | Cadence Health | United States | 12-02 |
-| **$150–195/hour** | [Remote Acute Care Psychiatrist - East Coast](https://jobs.ashbyhq.com/array-behavioral-care/7ab87778-7592-4a2f-a47b-b844fada4d53) | Array Behavioral Care | United States | 12-01 |
-| **$150–195/hour** | [Remote Acute Care Psychiatrist - West Coast](https://jobs.ashbyhq.com/array-behavioral-care/00c5a088-2783-4f81-bd8a-af6ba92b2779) | Array Behavioral Care | United States | 12-01 |
-| **$150–195/hour** | [Remote Acute Care Psychiatrist](https://jobs.ashbyhq.com/array-behavioral-care/49cf3a4e-0026-48c1-a1ec-183c7a9063de) | Array Behavioral Care | United States | 12-01 |
-| **$150–195/hour** | [Child & Adolescent Remote Acute Psychiatrist - East Coast](https://jobs.ashbyhq.com/array-behavioral-care/8b9f9b09-4554-43db-83aa-ec0c4fa2e0ad) | Array Behavioral Care | United States | 12-01 |
-| **$150–195/hour** | [Child & Adolescent Remote Acute Psychiatrist - West Coast](https://jobs.ashbyhq.com/array-behavioral-care/66c5cebe-6eba-4d26-9e72-ba3c571a6eb0) | Array Behavioral Care | United States | 12-01 |
-| **$150–195/hour** | [Overnight Remote Acute Care Psychiatrist - East Coast](https://jobs.ashbyhq.com/array-behavioral-care/6e3bac1a-a7af-4efc-9ecd-2a19d2cc9c86) | Array Behavioral Care | United States | 12-01 |
-| **$150–195/hour** | [Overnight Remote Acute Care Psychiatrist - West Coast](https://jobs.ashbyhq.com/array-behavioral-care/c63fcc53-3b55-4447-82c6-a027420ce65e) | Array Behavioral Care | United States | 12-01 |
-| **$250k–265k** | [Associate Medical Director, Clinical Development - Job ID: 1914](https://apply.workable.com/j/DF09434CF7) | Ascendis Pharma | United States | 12-01 |
-| **$127k–133k** | [Remote Ambulatory Clinical Pharmacist Specialist](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8221403003) | Shields Health Solutions | Country not stated | 12-01 |
-| **$44–54/hour** | [Bilingual Spanish Speaking Virtual School Psychologist](https://job-boards.greenhouse.io/huddleup/jobs/6276826004) | Huddle Up | Country not stated | 12-01 |
-| **$85k–95k** | [Instructional Coach, Math (Montgomery, MD) (Fixed-Term)](https://jobs.ashbyhq.com/amplify/003f2b08-8f30-4d2d-a49a-ab796143c4e8) | Amplify | United States | 12-01 |
-| **$65k–75k** | [Remote Pharmacy Supervisor, Care Team (2nd Shift)](https://www.rightwayhealthcare.com/jobs?gh_jid=8220986003) | Rightway | United States | 12-01 |
-| **$21.63/hour** | [Certified Medical Assistant - Temp](https://job-boards.greenhouse.io/twinhealth/jobs/6275146004) | Twin Health | United States | 12-01 |

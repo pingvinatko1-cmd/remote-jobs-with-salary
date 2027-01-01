@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Indonesia
 
-29 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+26 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -30,6 +30,3 @@
 | **$7,000–10.5k/month** | [Business Operations Lead – Customer Lifecycle](https://jobs.lever.co/getwingapp/6069ca89-9994-4ba7-a8be-5c92c5e1680e) | Wing Assistant | Indonesia | 12-02 |
 | **$7,000–10.5k/month** | [Customer Operations Lead – Onboarding & Activation](https://jobs.lever.co/getwingapp/9d2c1b66-72e2-4783-aa01-a25e3eb3f3ce) | Wing Assistant | Indonesia | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
-| **$1,500–2,100/month** | [Monday.com & Domo Developer/Workflow Automation Specialist - Remote, USA Support](https://apply.workable.com/j/B25EA49089) | Bit by Bit | Indonesia, Philippines | 12-01 |
-| **$6–9/hour** | [AI Evaluators, T2 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/D0C033B7B5) | Volga Partners | Pakistan, Malaysia, Philippines +2 | 12-01 |

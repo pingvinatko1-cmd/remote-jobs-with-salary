@@ -1,6 +1,6 @@
 # Remote jobs with the salary listed
 
-**6,156 remote jobs from 1,868 companies. Every one states its pay.** Posted within 30 days before the last update, 2026-12-31.
+**5,969 remote jobs from 1,814 companies. Every one states its pay.** Posted within 30 days before the last update, 2027-01-01.
 
 - The jobs come from the companies' own hiring pages, and every link goes to the company.
 - Fully remote only. Hybrid jobs are left out.
@@ -9,21 +9,32 @@
 
 ## By field
 
-[Software](fields/software.md) (583) · [Data & AI](fields/data-ai.md) (386) · [Product](fields/product.md) (210) · [Design](fields/design.md) (91) · [Engineering](fields/engineering.md) (357) · [Marketing](fields/marketing.md) (430) · [Sales](fields/sales.md) (1,131) · [Customer success](fields/customer-success.md) (275) · [Finance](fields/finance.md) (233) · [HR & recruiting](fields/hr-recruiting.md) (153) · [Legal](fields/legal.md) (112) · [Healthcare](fields/healthcare.md) (317) · [Operations & projects](fields/operations-projects.md) (419) · [Other](fields/other.md) (1,459)
+[Software](fields/software.md) (563) · [Data & AI](fields/data-ai.md) (374) · [Product](fields/product.md) (199) · [Design](fields/design.md) (86) · [Engineering](fields/engineering.md) (351) · [Marketing](fields/marketing.md) (412) · [Sales](fields/sales.md) (1,084) · [Customer success](fields/customer-success.md) (259) · [Finance](fields/finance.md) (224) · [HR & recruiting](fields/hr-recruiting.md) (143) · [Legal](fields/legal.md) (100) · [Healthcare](fields/healthcare.md) (361) · [Operations & projects](fields/operations-projects.md) (400) · [Other](fields/other.md) (1,413)
 
 ## By country
 
 Most of these jobs are open to people in the United States. Jobs open to people in other countries:
 
-[Anywhere](countries/anywhere.md) (13) · [Canada](countries/canada.md) (566) · [United Kingdom](countries/united-kingdom.md) (211) · [Germany](countries/germany.md) (130) · [Poland](countries/poland.md) (129) · [Spain](countries/spain.md) (122) · [Mexico](countries/mexico.md) (108) · [France](countries/france.md) (94) · [Philippines](countries/philippines.md) (91) · [Colombia](countries/colombia.md) (90) · [Lithuania](countries/lithuania.md) (88) · [Romania](countries/romania.md) (87) · [Ireland](countries/ireland.md) (87) · [Portugal](countries/portugal.md) (85) · [Italy](countries/italy.md) (85) · [Brazil](countries/brazil.md) (84) · [Czechia](countries/czechia.md) (80) · [Serbia](countries/serbia.md) (80) · [Croatia](countries/croatia.md) (80) · [Netherlands](countries/netherlands.md) (80) · [Estonia](countries/estonia.md) (77) · [Hungary](countries/hungary.md) (76) · [Bulgaria](countries/bulgaria.md) (76) · [Latvia](countries/latvia.md) (76) · [Argentina](countries/argentina.md) (76) · [Slovakia](countries/slovakia.md) (75) · [North Macedonia](countries/north-macedonia.md) (74) · [Austria](countries/austria.md) (73) · [Slovenia](countries/slovenia.md) (70) · [Greece](countries/greece.md) (64) · [Finland](countries/finland.md) (62) · [Türkiye](countries/turkiye.md) (61) · [Sweden](countries/sweden.md) (61) · [Albania](countries/albania.md) (60) · [Bosnia and Herzegovina](countries/bosnia-and-herzegovina.md) (59) · [Peru](countries/peru.md) (59) · [Ukraine](countries/ukraine.md) (58) · [South Africa](countries/south-africa.md) (48) · [Uruguay](countries/uruguay.md) (48) · [Chile](countries/chile.md) (48) · [Costa Rica](countries/costa-rica.md) (47) · [Egypt](countries/egypt.md) (46) · [Morocco](countries/morocco.md) (43) · [India](countries/india.md) (42) · [Tunisia](countries/tunisia.md) (41) · [Australia](countries/australia.md) (34) · [Singapore](countries/singapore.md) (33) · [Pakistan](countries/pakistan.md) (31) · [Indonesia](countries/indonesia.md) (29) · [Hong Kong](countries/hong-kong.md) (26)
+[Anywhere](countries/anywhere.md) (13) · [Canada](countries/canada.md) (545) · [United Kingdom](countries/united-kingdom.md) (207) · [Germany](countries/germany.md) (127) · [Poland](countries/poland.md) (127) · [Spain](countries/spain.md) (119) · [Mexico](countries/mexico.md) (108) · [France](countries/france.md) (91) · [Colombia](countries/colombia.md) (90) · [Lithuania](countries/lithuania.md) (87) · [Romania](countries/romania.md) (86) · [Italy](countries/italy.md) (85) · [Ireland](countries/ireland.md) (84) · [Portugal](countries/portugal.md) (83) · [Philippines](countries/philippines.md) (83) · [Brazil](countries/brazil.md) (83) · [Czechia](countries/czechia.md) (79) · [Serbia](countries/serbia.md) (79) · [Croatia](countries/croatia.md) (79) · [Netherlands](countries/netherlands.md) (76) · [Estonia](countries/estonia.md) (76) · [Hungary](countries/hungary.md) (75) · [Bulgaria](countries/bulgaria.md) (75) · [Latvia](countries/latvia.md) (75) · [Argentina](countries/argentina.md) (75) · [Slovakia](countries/slovakia.md) (74) · [North Macedonia](countries/north-macedonia.md) (73) · [Austria](countries/austria.md) (72) · [Slovenia](countries/slovenia.md) (69) · [Greece](countries/greece.md) (64) · [Türkiye](countries/turkiye.md) (60) · [Sweden](countries/sweden.md) (60) · [Peru](countries/peru.md) (60) · [Finland](countries/finland.md) (60) · [Albania](countries/albania.md) (59) · [Bosnia and Herzegovina](countries/bosnia-and-herzegovina.md) (58) · [Ukraine](countries/ukraine.md) (57) · [Uruguay](countries/uruguay.md) (49) · [Chile](countries/chile.md) (49) · [South Africa](countries/south-africa.md) (47) · [Egypt](countries/egypt.md) (45) · [Morocco](countries/morocco.md) (42) · [Tunisia](countries/tunisia.md) (40) · [India](countries/india.md) (38) · [Singapore](countries/singapore.md) (32) · [Australia](countries/australia.md) (31) · [Pakistan](countries/pakistan.md) (28) · [Indonesia](countries/indonesia.md) (26) · [Hong Kong](countries/hong-kong.md) (25)
 
 ## Newest jobs open outside the US
 
-1,088 jobs in all. The newest 50, at most three per company:
+1,048 jobs in all. The newest 50, at most three per company:
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
-| **£120k–175k** | [Ingénieur Solutions Avant-Vente](https://ontarget.recruitee.com/o/ingenieur-solutions-avant-vente) | OnTarget Communications | France | 12-30 |
+| **£120k–175k** | [Ingeniero de Soluciones - Preventa](https://ontarget.recruitee.com/o/ingeniero-de-soluciones-preventa) | OnTarget Communications | Spain | 12-31 |
+| **€155k–205k** | [Founding Account Executive, Germany (m/f/d)](https://jobs.ashbyhq.com/chatbase/104afadb-2778-40aa-b1f2-a072dfc42c42) | Chatbase | Germany | 12-31 |
+| **€144k–180k** | [Commercial Account Executive, Acquisition / Remote / Netherlands](https://job-boards.greenhouse.io/grafanalabs/jobs/6116456004) | Grafana Labs | Netherlands | 12-31 |
+| **C$160k–242k** | [Software Engineering Manager, Insurance (Hands-On) - Canada](https://jobs.ashbyhq.com/nerdwallet/32a27d0a-2297-4ffc-97b7-48cd71912ef0) | NerdWallet | Canada | 12-31 |
+| **€87k–109k** | [Regional Sales Director](https://jobs.ashbyhq.com/illumio/6246ae51-a54c-4ca5-aead-812e10956346) | Illumio | Italy | 12-31 |
+| **€70k–107k** | [Account Director, Channel Sales (France & Germany)](https://technologyadvice.com/careers/opportunities/6296621004?gh_jid=6296621004) | TechnologyAdvice | United Kingdom | 12-31 |
+| **C$85k–105k** | [Senior Meta Media Buyer and Creative Strategist](https://apply.workable.com/j/72F4B92071) | Sweat Pants Agency | Canada | 12-31 |
+| **C$85k–105k** | [Meta Media Buyer and Creative Strategist](https://apply.workable.com/j/C5FD1AAAD4) | Sweat Pants Agency | Canada | 12-31 |
+| **C$85k–105k** | [Media Buyer / Creative Strategist](https://apply.workable.com/j/6E0CFA792D) | Sweat Pants Agency | Canada | 12-31 |
+| **$52.2k–63.8k** | [Business Automation Engineer](https://job-boards.greenhouse.io/donorbox/jobs/4765563005) | Donorbox | Latin America | 12-31 |
+| **€24.5k–27.8k** | [Auditeur AB en transformation agroalimentaire - Dpts 78 - 92 (H/F) CDD](https://ecocert.recruitee.com/o/auditeur-ab-en-transformation-agroalimentaire-dpts-78-92-hf-cdd) | Ecocert | France | 12-31 |
+| **C$160k–180k** | [Senior Manager, Client Experience Operations (Risk and Fraud Operations)](https://jobs.ashbyhq.com/wealthsimple/09009028-1f83-4e0a-9976-d1f7a5864db8) | Wealthsimple Technologies | Canada | 12-30 |
 | **C$150k–175k** | [Lead Geotechnical Engineer / Tailings & Mine Waste](https://apply.workable.com/j/539DA31B55) | Equilibrium | Canada | 12-30 |
 | **€80k–100k** | [Revenue Strategy & Operations Senior Manager, Planning & Analytics](https://jobs.ashbyhq.com/dandy/653adbf4-8605-4e6d-9c5b-08f08620c531) | Dandy | Spain | 12-30 |
 | **C$130k–150k** | [Fullstack Software Engineer](https://job-boards.greenhouse.io/cardata/jobs/4572985009) | Cardata | Canada | 12-30 |
@@ -37,9 +48,8 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **€61k–72k** | [Senior Data Engineer (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **C$85k–108k** | [Compliance Analyst](https://jobs.ashbyhq.com/HighlightTA/4faa4208-c0ec-454d-8932-a22d1dae9909) | HighlightTA | Canada | 12-30 |
 | **€60k–70.5k** | [Fraud Analyst](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
-| **$28–35/hour** | [Alpheratz - Finnish (Finland) Translation Quality Rater](https://jobs.lever.co/weloglobal/8de9cf5c-806c-483f-93c0-af61313a761a) | Welo Global | Finland | 12-30 |
-| **€56k–66k** | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **£40k–55k** | [Account Manager](https://apply.workable.com/j/C43BAB8EDF) | Driftrock | United Kingdom | 12-30 |
+| **€56k–66k** | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **£35k–40k** | [Electrical Equipment Tester](https://careers.guardianelectrical.co.uk/jobs/8911447-electrical-equipment-tester) | PTSG Electrical Safety Division | United Kingdom | 12-30 |
 | **C$58k–72k** | [Onboarding Experience Manager](https://intiveo.breezy.hr/p/5eae6409306e-onboarding-experience-manager) | Intiveo | Canada | 12-30 |
 | **€30k–39k** | [Senior Treasury Specialist](https://apply.workable.com/j/5E9980E768) | BMAT Music Innovators | Spain, Italy | 12-30 |
@@ -63,71 +73,61 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **€2,500–6,000/month** | [Opener im Vertrieb (m/w/d), 100% Remote](https://powerprozesse.recruitee.com/o/opener-im-vertrieb-mwd-100-remote-3) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
 | **€2,500–6,000/month** | [Sales Development Representative (m/w/d)](https://powerprozesse.recruitee.com/o/sales-development-representative-mwd-4) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
 | **€2,500–6,000/month** | [Setter/in im Vertrieb (m/w/d) – 100% Remote](https://powerprozesse.recruitee.com/o/setterin-im-vertrieb-mwd-100-remote-2) | Powerprozesse | Germany, Czechia, Slovakia +12 | 12-29 |
-| **£35k–55k** | [Customer Success Manager – FleetScout](https://activate-group-limited.breezy.hr/p/5581077429e101-customer-success-manager-fleetscout) | Activate Group | United Kingdom | 12-29 |
-| **€15–30/hour** | [Secondary Education Teacher – Winter Tutoring Classes](https://nachhilfeunterricht.teamtailor.com/jobs/8950943-secondary-education-teacher-winter-tutoring-classes) | Nachhilfeunterricht | Austria | 12-29 |
-| **$20–25/hour** | [Clinical Specialists (Physicians/Doctors) - AI Note Evaluation / Global Remote](https://apply.workable.com/j/E2B302B67A) | Volga Partners | Philippines, Pakistan, India | 12-29 |
-| **$3,000–4,000/month** | [Fashion Business - Growth Marketing Manager (Meta & E-commerce)](https://apply.workable.com/j/5436E3354E) | JobRack | South Africa, Croatia, Romania +3 | 12-29 |
-| **C$45k–55k** | [People Ops (HR) Coordinator](https://jobs.ashbyhq.com/datatonic/6869934f-b701-44d8-afef-eae16d38724d) | Datatonic | Canada | 12-29 |
-| **€24.5k–28.3k** | [Auditeur Bio en production agricole et transformation agroalimentaire - DPTS 70-25-90-68 (H/F)](https://ecocert.recruitee.com/o/auditeur-bio-en-production-agricole-et-transformation-agroalimentaire-dpts-70-25-90-68-hf) | Ecocert | France | 12-29 |
-| **€24.5k–27.8k** | [Auditeur Bio en productions agricoles - DPTS 71-21 (H/F) CDD](https://ecocert.recruitee.com/o/auditeur-bio-en-productions-agricoles-dpts-71-21-hf-cdd) | Ecocert | France | 12-29 |
-| **€24.5k–27.8k** | [Auditeur Bio en productions agricoles - DPTS 51-02-08 (H/F) CDD](https://ecocert.recruitee.com/o/auditeur-bio-en-productions-agricoles-dpts-51-02-08-hf-cdd) | Ecocert | France | 12-29 |
-| **$1,920–2,400/month** | [Senior Project Manager](https://plan-left-llc.breezy.hr/p/bd1098981c02-senior-project-manager) | Plan Left | Philippines | 12-29 |
-| **$6–8/hour** | [Support Coordinator](https://doorstead.breezy.hr/p/4c6e69ddcfed-support-coordinator) | Doorstead | Argentina | 12-29 |
 
 ## Newest jobs in the US
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$150k–175k** | [Director of Customer Service](https://clever-real-estate.breezy.hr/p/0b92f519f0a7-director-of-customer-service) | Clever Real Estate | United States | 01-01 |
+| **$65k–75k** | [Business Development Representative](https://jobs.ashbyhq.com/stellar-health/3278ace6-e432-41e6-a8fa-1c0a36ca9502) | Stellar Health | United States | 01-01 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Colorado](https://jobs.ashbyhq.com/talkiatry/85378f9a-dc92-41ba-a127-6be54cd444e8) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Iowa](https://jobs.ashbyhq.com/talkiatry/5575f912-0b43-43de-ad07-57d60500336d) | Talkiatry | United States | 12-31 |
+| **$325k–375k** | [Remote Psychiatrist (MD/DO) - Mississippi](https://jobs.ashbyhq.com/talkiatry/f74aa601-ffa9-4bb1-a2da-59737d22968c) | Talkiatry | United States | 12-31 |
+| **$208k–347k** | [Account Executive, SLED Accounts](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5090167101) | Veeam Software | United States | 12-31 |
+| **$230k–330k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/sift/96c23a70-83d6-4f72-ae67-7ef8437bec6f) | Sift | United States | 12-31 |
+| **$231k–300k** | [VP Data Science](https://apply.workable.com/j/A044BBAE2D) | Monogram Health | United States | 12-31 |
+| **$160k–294k** | [Software Engineering Manager, Insurance (Hands-On)](https://jobs.ashbyhq.com/nerdwallet/25b72274-b092-4e12-ac33-835330ed9028) | NerdWallet | United States | 12-31 |
+| **$183k–288k** | [Director of Customer Success, Employer](https://job-boards.greenhouse.io/swordhealth/jobs/4562304009) | Sword | United States | 12-31 |
+| **$240k–280k** | [Market President, California](https://job-boards.greenhouse.io/habitathealth/jobs/5522442008) | Habitat Health | United States | 12-31 |
+| **$156k–270k** | [Sr. Sales Manager - Infrastructure](https://www.esri.com/careers/5330102007?gh_jid=5330102007) | Esri | United States | 12-31 |
+| **$230k–265k** | [General Manager, Studio & Story of America](https://job-boards.greenhouse.io/amiralearning/jobs/4573823009) | Amira Learning | United States | 12-31 |
 | **$180k–260k** | [Head of Corporate FP&A](https://jobs.ashbyhq.com/owner/26ed46d2-3453-445b-a2f3-ba71654f14e7) | Owner.com | United States | 12-31 |
+| **$184k–248k** | [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | United States | 12-31 |
 | **$180k–240k** | [Enterprise Solutions Engineer - US, Remote](https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3) | Dash0 | United States | 12-31 |
+| **$230k–240k** | [Senior Software Engineer, Data Governance (US)](https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90) | TRM Labs | United States | 12-31 |
+| **$230k–240k** | [Staff Software Engineer, Data Governance (US)](https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae) | TRM Labs | United States | 12-31 |
+| **$200k–240k** | [AI Enablement Engineer](https://job-boards.greenhouse.io/amiralearning/jobs/4570847009) | Amira Learning | United States | 12-31 |
+| **$156k–233k** | [Principal Product Manager, Search](https://jobs.lever.co/gettyimages/084d93bd-0bfb-421f-ab4c-d4d5ef02280c) | Getty Images | United States | 12-31 |
+| **$200k–230k** | [Senior Manager, Business Operations (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/0c1f7ead-bab1-4df4-982f-7e43e9151507) | Jerry.ai | United States | 12-31 |
+| **$200k–230k** | [Senior Manager, Business Operations (Org Transformation)](https://jobs.ashbyhq.com/Jerry.ai/d0e617f3-dda2-4f90-b47c-66aa5d364515) | Jerry.ai | United States | 12-31 |
+| **$200k–230k** | [Staff Data Scientist (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/3578d06e-edb9-4817-8aa2-6ad9f26958d0) | Jerry.ai | United States | 12-31 |
+| **$140k–228k** | [Senior Cyber Security Consultant, Cyber Resilience](https://jobs.ashbyhq.com/trm-labs/0f3d3e30-5264-4732-bcdb-11e69946f216) | TRM Labs | United States | 12-31 |
+| **$191k–225k** | [Security Engineering Manager](https://job-boards.greenhouse.io/engine/jobs/8246915003) | Engine | United States | 12-31 |
+| **$150k–225k** | [Backend Engineer, Agentic AI (Staff+ Level)](https://jobs.ashbyhq.com/granted/8b792376-42d1-4f6d-99cc-2bbac0ce63a3) | Granted | United States | 12-31 |
+| **$170k–220k** | [Agent Engineer](https://jobs.ashbyhq.com/granted/6eae41a4-f3a5-4649-bd4e-8052ee7506ea) | Granted | United States | 12-31 |
+| **$170k–220k** | [Automation Engineer](https://jobs.ashbyhq.com/granted/808749cf-998f-4afc-9d08-3bbb449b50f3) | Granted | United States | 12-31 |
+| **$114k–218k** | [Sr. Account Manager - AEC (Key Accounts)](https://www.esri.com/careers/5328763007?gh_jid=5328763007) | Esri | United States | 12-31 |
 | **$120k–215k** | [Senior Product Engineer, Discourse Graphs](https://jobs.ashbyhq.com/astera/6fa7a859-2bdd-4d29-aad0-0004c9caee2d) | Astera Institute | United States | 12-31 |
+| **$215k** | [Controller, Techncial Accounting](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7) | DuckDuckGo | United States | 12-31 |
+| **$150k–210k** | [SAP Integration Architect](https://jobs.ashbyhq.com/tessera-labs/32d2e296-7c5f-49db-b0e0-8bd01965ee18) | Tessera Labs | United States | 12-31 |
+| **$128k–210k** | [Senior Manager, Financial Crime Investigations & Intelligence](https://jobs.ashbyhq.com/airwallex/2f7dd735-114e-48a8-9cad-4df35708d71b) | Airwallex | United States | 12-31 |
+| **$96k–192k** | [Performance Marketing Lead - Krak](https://jobs.ashbyhq.com/kraken.com/3ed63fa9-faf0-4d5b-955b-f89e53e25aa3) | Kraken | United States | 12-31 |
+| **$160k–190k** | [Senior Lifecycle Marketing Manager](https://jobs.ashbyhq.com/propel/77a51e2d-8a68-40e9-b8bb-fb3fa2996d5e) | Propel | United States | 12-31 |
+| **$96k–180k** | [Staff Marketing Manager (Customer Engagement)](https://jobs.ashbyhq.com/nerdwallet/6752fa92-a845-4315-ba43-7848bf35fb29) | NerdWallet | United States | 12-31 |
+| **$157k–177k** | [Product Manager, Developer Tools](https://jobs.ashbyhq.com/lumin-digital/bb8fac5c-3b3f-4cb8-b0fe-3c889090e9d7) | Lumin Digital | United States | 12-31 |
+| **$135k–175k** | [Field Engineering Manager](https://jobs.lever.co/networkconnex/00c703e5-ef94-44ce-b5fb-3fe8872eb21e) | Network Connex | United States | 12-31 |
+| **$135k–175k** | [Field Scheduling Manager](https://jobs.lever.co/networkconnex/fff1f3bf-9f13-46d9-8489-07db3254b66f) | Network Connex | United States | 12-31 |
+| **$136k–170k** | [Staff Technical Recruiter](https://jobs.ashbyhq.com/marqeta-inc/c6cf59f9-f138-4b2a-ba38-f0edf095da5d) | Marqeta | United States | 12-31 |
+| **$160k–168k** | [Senior Design Engineer](https://jobs.ashbyhq.com/givebutter/f652c79d-82c8-4b0b-a87e-710fd243a4d6) | Givebutter | United States | 12-31 |
+| **$120k–165k** | [Engagement Manager, Professional Services' US (East)](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) | Neo4j | United States | 12-31 |
+| **$135k–165k** | [Solutions Architect (Post-Sales)](https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115) | Remarcable | United States | 12-31 |
+| **$120k–150k** | [Field Engineering Supervisor](https://jobs.lever.co/networkconnex/2684e7ed-918a-4c1c-9892-16142e40b65c) | Network Connex | United States | 12-31 |
 | **$140k–150k** | [Director of Account Management](https://jobs.ashbyhq.com/vynca/9d47aaa4-b2cb-4602-b985-66849fa3116b) | Vynca | United States | 12-31 |
+| **$120k–150k** | [Conceptual Creative Director, Web Design](https://apply.workable.com/j/6501D84027) | Interactive Strategies | United States | 12-31 |
+| **$120k–145k** | [POD Pharmacist](https://apply.workable.com/j/410400D96C) | Monogram Health | United States | 12-31 |
 | **$110k–143k** | [Senior Actuarial Analyst](https://apply.workable.com/j/A6AD01D561) | Monogram Health | United States | 12-31 |
+| **$120k–140k** | [Director of Customer Experience](https://jobs.ashbyhq.com/hudu/ede0239e-ff5f-4ddc-8a54-7246fd77ac28) | Hudu | United States | 12-31 |
 | **$120k–140k** | [Senior Project Manager](https://jobs.ashbyhq.com/vynca/5ef05e46-c731-46e6-9681-b6e35e0c8260) | Vynca | United States | 12-31 |
-| **$105k–136k** | [Senior Analyst of Medical Economics, Stars & Risk Adjustment](https://apply.workable.com/j/D535B557C9) | Monogram Health | United States | 12-31 |
-| **$45–65/hour** | [Part-Time Registered Dietitian](https://jobs.ashbyhq.com/nabihealth/e240fcaf-7972-4b24-aaf3-aea95807e4fa) | Nabi | United States | 12-31 |
-| **$97k–106k** | [Sr. Financial Analyst, US Sales](https://job-boards.greenhouse.io/nordicnaturals/jobs/4554786009) | Nordic Naturals | United States | 12-31 |
-| **$70k–80k** | [Strategic Sales Associate](https://jobs.ashbyhq.com/vynca/bdbae136-7ad8-49cd-ab48-46a2fa459a50) | Vynca | United States | 12-31 |
-| **$475k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/simple-ai/072adb1d-8ab1-4cfb-90a9-c2952635be07) | Simple AI | United States | 12-30 |
-| **$300k–400k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/stuut-ai/8e9c5e22-5b34-4863-aa01-83079becd1b3) | Stuut | United States | 12-30 |
-| **$291k–381k** | [Remote Cardiologist](https://apply.workable.com/j/60F67290FE) | Monogram Health | United States | 12-30 |
-| **$310k–375k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/stuut-ai/e7f0c9b7-f145-4860-ad18-089b066e526d) | Stuut | United States | 12-30 |
-| **$300k–350k** | [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | United States | 12-30 |
-| **$188k–350k** | [Senior Monetization Strategy Manager](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5090298101) | Veeam Software | United States | 12-30 |
-| **$290k–330k** | [Enterprise Account Executive, Federal](https://www.asana.com/jobs/apply/8489532?gh_jid=8489532) | Asana | United States | 12-30 |
-| **$275k–320k** | [Legal Engineer, Product Specialist - Remote (Bentonville, AR)](https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a) | Harvey | United States | 12-30 |
-| **$263k–318k** | [Associate General Counsel, AI Governance](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5519778008) | Datavant | United States | 12-30 |
-| **$250k–310k** | [Head of Growth](https://jobs.ashbyhq.com/stuut-ai/f921c17f-200c-44b2-ba61-c1b7c88f6fb6) | Stuut | United States | 12-30 |
-| **$250k–300k** | [Enterprise Account Director, West](https://job-boards.greenhouse.io/cobaltio/jobs/8999709002) | Cobalt | United States | 12-30 |
-| **$240k–300k** | [Account Executive, Enterprise](https://jobs.ashbyhq.com/sitecore/fdacbd08-3b76-4b91-a566-fe7761e91b8c) | Sitecore | United States | 12-30 |
-| **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 12-30 |
-| **$225k–265k** | [Staff Software Engineer, Application Security](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) | Juniper Square | Americas, United States, Canada | 12-30 |
-| **$216k–264k** | [Staff Product Manager](https://jobs.ashbyhq.com/Moxie/37b4d347-b124-407e-9c4c-1ab75a4d9eb3) | Moxie | United States | 12-30 |
-| **$226k–251k** | [Head of Treasury & Strategic Finance](https://job-boards.greenhouse.io/helloheart/jobs/9003774002) | Hello Heart | United States | 12-30 |
-| **$180k–250k** | [Director, Product](https://job-boards.greenhouse.io/submittable/jobs/6309718004) | Submittable | United States | 12-30 |
-| **$200k–250k** | [Mid-Enterprise Account Executive, Las Vegas](https://jobs.ashbyhq.com/horizon3ai/41690bdd-c8c8-4fa2-b08e-f2b10f0c6301) | Horizon3 | United States | 12-30 |
-| **$200k–250k** | [SI-Native Ad Manager](https://jobs.ashbyhq.com/stickermule/efadc8ce-7c4d-48a2-9504-bd344c61a785) | Sticker Mule | United States | 12-30 |
-| **$225k–248k** | [Associate General Counsel (United States)](https://job-boards.greenhouse.io/karat/jobs/9004137002) | Karat | United States | 12-30 |
-| **$210k–240k** | [Advisor Solutions Architect](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) | Savvy | United States | 12-30 |
-| **$200k–237k** | [Principal Full-Stack Data Scientist - Foundational Models](https://www.stitchfix.com/careers/jobs?gh_jid=8521715&gh_jid=8521715) | Stitch Fix | United States | 12-30 |
-| **$145k–236k** | [Manager, Strategic Implementations - Americas](https://jobs.ashbyhq.com/Ashby/1c086324-64fa-4714-83d3-b6a0bfded6f4) | Ashby | United States, Canada | 12-30 |
-| **$180k–220k** | [Senior Legal Engineer, Product](https://jobs.ashbyhq.com/Blee/f64fb540-9b07-45e2-b72b-7e0065ad1c90) | Blee | United States | 12-30 |
-| **$175k–220k** | [Global Employee Relations Partner Lead](https://jobs.ashbyhq.com/clickhouse/870ebbcf-dcba-460d-b7e0-77aaaf1ddcc5) | ClickHouse | United States | 12-30 |
-| **$126k–215k** | [Staff Software Engineer - TazWorks](https://jobs.ashbyhq.com/meridianlink/bf4e6637-94ce-4302-924c-501d1d9f4a58) | MeridianLink | United States | 12-30 |
-| **$170k–210k** | [Senior Legal Engineer, Marketing Compliance](https://jobs.ashbyhq.com/Blee/4aa83d06-fb58-46f4-9c1d-44263e95292a) | Blee | United States | 12-30 |
-| **$160k–210k** | [Senior Product Manager, Core Product (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/3612e175-40d9-4b48-b024-07317a68f169) | Jerry.ai | United States | 12-30 |
-| **$189k–209k** | [Program Manager](https://jobs.ashbyhq.com/fieldguide/deadf4a3-0a6d-413e-b975-19699f964669) | Fieldguide | United States | 12-30 |
-| **$180k–209k** | [Principal Technical Enablement Manager](https://jobs.ashbyhq.com/Redis/ededc449-9c8b-4822-9165-16e816e62ba1) | Redis | United States | 12-30 |
-| **$50–100/hour** | [AI Tutor, Corporate Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/9004120002) | SpaceX | United States | 12-30 |
-| **$175k–200k** | [Director, People Systems and Processes](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) | Talkiatry | United States | 12-30 |
-| **$142k–200k** | [Product Marketing Manager](https://jobs.ashbyhq.com/check-technologies/d7f2e3a6-1238-423b-ad3e-91053b1b1626) | Check | United States | 12-30 |
-| **$149k–190k** | [Software Engineer, Partner Integrations](https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060) | Horizon3 | United States | 12-30 |
-| **$139k–188k** | [Director, Customer Onboarding & Professional Services](https://job-boards.greenhouse.io/boulevard/jobs/4737562006) | Boulevard | United States | 12-30 |
-| **$150k–186k** | [Professional Services Engineer](https://job-boards.greenhouse.io/pingcap/jobs/4566772009) | TiDB | United States | 12-30 |
-| **$166k–185k** | [Marketing Engineer](https://jobs.ashbyhq.com/outmarket/c50d5ea0-d4a3-4f53-a6e9-4073ecec2177) | Outmarket AI | United States | 12-30 |
-| **$165k–185k** | [Developer Relations Manager - West](https://jobs.ashbyhq.com/StandardBots/c4a37503-676f-4b4f-93bc-5ef09abaa768) | Standard Bots | United States | 12-30 |
-| **$132k–180k** | [North America Cloud & Partner Alliances Manager](https://job-boards.greenhouse.io/pingcap/jobs/4566775009) | TiDB | United States | 12-30 |
-| **$114k–180k** | [Manager - Technical Engagement](https://jobs.ashbyhq.com/dailypay/b1508b65-7f34-47f5-bf97-06ccba65be44) | DailyPay | United States | 12-30 |
 
 ## How it is made
 

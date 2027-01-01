@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Hong Kong
 
-26 remote jobs with the salary listed, updated 2026-12-31. [Back to the full list](../README.md)
+25 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -25,8 +25,7 @@
 | **CNY 60k–70k/month** | [Founder's Associate – Strategy & Operations](https://jobs.lever.co/getwingapp/ac1428cf-bce1-4ab6-b28b-716018929e13) | Wing Assistant | Hong Kong | 12-09 |
 | **CNY 60k–70k/month** | [Senior Manager, Strategy & Operations](https://jobs.lever.co/getwingapp/62f56a66-2ab3-4cea-91fe-c6107be1c4bd) | Wing Assistant | Hong Kong | 12-09 |
 | **CNY 60k–70k/month** | [Strategy & Operations Lead – Office of the CEO](https://jobs.lever.co/getwingapp/5b7deaa3-df13-487a-80c4-18e1793ed221) | Wing Assistant | Hong Kong | 12-09 |
-| **$7–9/hour** | [AI Language Specialist / Mandarin L2 Expertise](https://apply.workable.com/j/E17471447A) | Volga Partners | Hong Kong, Malaysia, Taiwan | 12-08 |
+| **$7–9/hour** | [AI Language Specialist / Mandarin L2 Expertise](https://apply.workable.com/j/E17471447A) | Volga Partners | Hong Kong, Taiwan, Malaysia | 12-08 |
 | **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
 | **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
 | **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$118k** | [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) | RevenueCat | Asia-Pacific | 12-01 |
