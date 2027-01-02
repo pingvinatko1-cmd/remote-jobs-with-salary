@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Ukraine
 
-57 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+53 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -42,11 +43,11 @@
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
-| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | Pakistan, India, Philippines +3 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, Poland, Pakistan +3 | 12-09 |
-| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, India, Pakistan +3 | 12-09 |
-| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Poland, India +3 | 12-09 |
-| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Pakistan, Ukraine +3 | 12-09 |
+| **$1,500–3,000/month** | [Generative AI Video Ad Editor](https://apply.workable.com/j/EDB90971D1) | KittySpout | India, Pakistan, Philippines +3 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor](https://apply.workable.com/j/358B65A483) | KittySpout | Philippines, India, Ukraine +3 | 12-09 |
+| **$1,500–3,000/month** | [AI UGC Ad Editor - DTC](https://apply.workable.com/j/08894020B9) | KittySpout | Poland, Philippines, Pakistan +3 | 12-09 |
+| **$1,500–3,000/month** | [AI Video Editor (Claude Code / Generative AI)](https://apply.workable.com/j/DF88B26103) | KittySpout | Philippines, Pakistan, India +3 | 12-09 |
+| **$1,500–3,000/month** | [AI-First Direct Response Video Editor](https://apply.workable.com/j/9123117A8C) | KittySpout | Philippines, Pakistan, Poland +3 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
 | **$5–7/hour** | [AI Language Specialist / Ukrainian L2 Expertise](https://apply.workable.com/j/75C5D5CCB7) | Volga Partners | Ukraine, Azerbaijan | 12-08 |
@@ -56,8 +57,3 @@
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
 | **€37k–47k** | [Junior Performance Marketer (Remote - Ukraine)](https://jobs.ashbyhq.com/everai/97f9015f-3304-4ccb-b18e-4ceb73368ed0) | EverAI | Ukraine | 12-03 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |

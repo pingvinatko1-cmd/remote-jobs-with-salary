@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Argentina
 
-75 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+71 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@
 | **$130k–160k** | [People & Talent Operations Manager](https://jobs.ashbyhq.com/aleph/4384b254-2224-4093-849f-80903e3bb6b7) | Aleph | Americas | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
 | **$7,000–8,500/month** | [Tech Lead](https://apply.workable.com/j/C01BD3A931) | BugMD | Mexico, Colombia, Argentina +1 | 12-23 |
-| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Brazil, Peru, Colombia +1 | 12-23 |
+| **$7,000–8,500/month** | [Engineering Manager - Brazil/Peru/Argentina/Colombia](https://apply.workable.com/j/23C17A4FE0) | Space Inch | Colombia, Brazil, Argentina +1 | 12-23 |
 | **$20–35/hour** | [Clinical Specialists - AI Note Evaluation / Global LATAM Remote](https://apply.workable.com/j/4441C15DBC) | Volga Partners | Mexico, Peru, Colombia +2 | 12-23 |
 | **$4,000–5,500/month** | [Sr. CRO Specialist](https://apply.workable.com/j/0E413D2EA9) | Shameless Foods | Mexico, Colombia, Argentina +1 | 12-23 |
 | **$1,100–1,800/month** | [Bilingual Customer Service & Administrative Coordinator](https://jobs.lever.co/assist-world/d558b0fb-6f37-4963-810b-a0aabf2657ae) | Assist World | Colombia, Uruguay, Mexico +4 | 12-23 |
@@ -51,6 +51,7 @@
 | **$16k–27k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/b33b6c51-ea36-479f-bd35-595844f1951f) | Clipboard | Latin America | 12-17 |
 | **$1,200–1,400/month** | [Social Media Manager & Content Lead (English/Spanish) - LATAM](https://apply.workable.com/j/D3A8CC5234) | Valatam | Argentina, Colombia, Venezuela +3 | 12-17 |
 | **$230k–260k** | [Senior Account Executive - AMER (Remote)](https://job-boards.greenhouse.io/customerio/jobs/8487610) | Customer.io | Americas | 12-16 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -74,8 +75,3 @@
 | **$115k–215k** | [Senior Product Marketing Manager, Real Assets](https://jobs.ashbyhq.com/junipersquare/36bda175-1064-4aeb-9536-500ad206d68b) | Juniper Square | Americas, United States, Canada | 12-07 |
 | **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
 | **$30k–54k** | [Demand Planning, Logistics & Compliance Manager - LATAM](https://apply.workable.com/j/874C91759D) | Super Speciosa | Colombia, Argentina | 12-04 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$45–60/hour** | [SAP Record to Report Architect](https://jobs.ashbyhq.com/tessera-labs/fe3ae1cb-92f3-4451-a02e-a96e24413114) | Tessera Labs | Brazil, Argentina, Chile +2 | 12-02 |
-| **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |

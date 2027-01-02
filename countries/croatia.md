@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Croatia
 
-79 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+74 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@
 | **$80k–100k** | [Product Manager (EU)](https://job-boards.greenhouse.io/protonai/jobs/6305601004) | Proton.ai | EU | 12-23 |
 | **$138k** | [Senior Events Manager](https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc) | Circle | Anywhere | 12-22 |
 | **€92k–105k** | [Data Reliability Engineer (TrustFlow)](https://allyourbi.recruitee.com/o/data-reliability-engineer-trustflow-1) | All Your BI | Spain, Croatia, Poland +26 | 12-22 |
-| **$2,500–3,500/month** | [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://apply.workable.com/j/17380E17C9) | JobRack | Serbia, North Macedonia, Georgia +3 | 12-22 |
+| **$2,500–3,500/month** | [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://apply.workable.com/j/17380E17C9) | JobRack | Romania, North Macedonia, Bulgaria +3 | 12-22 |
 | **$10–14/hour** | [Slovenian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/6F7FBEF1F7) | Volga Partners | Slovenia, Hungary, Austria +3 | 12-22 |
 | **$8–12/hour** | [Croatian L2 Expertise / AI Language Specialist](https://apply.workable.com/j/4CCDBD3920) | Volga Partners | Croatia, Slovenia, Serbia +3 | 12-22 |
 | **€95k–125k** | [Customer Support Engineer](https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f) | vCluster Labs | EMEA, United States | 12-21 |
@@ -43,6 +43,7 @@
 | **£55k–65k** | [Gestionnaire de comptes, canal EMEA - ShareGate](https://job-boards.greenhouse.io/workleapfr/jobs/5326376007) | Workleap | EMEA | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -62,24 +63,18 @@
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
-| **$3,500–4,000/month** | [O'rourke Hospitality - Account Manager](https://apply.workable.com/j/218BB77CAB) | JobRack | Croatia, Serbia, Georgia +3 | 12-10 |
+| **$3,500–4,000/month** | [O'rourke Hospitality - Account Manager](https://apply.workable.com/j/218BB77CAB) | JobRack | Georgia, Romania, Croatia +3 | 12-10 |
 | **€130k–180k** | [Account Executive, EMEA](https://jobs.ashbyhq.com/goodie-ai/48ec0f40-681a-4bfa-9015-0a160e9c6b5e) | Goodie AI | EMEA | 12-09 |
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
-| **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | North Macedonia, Bulgaria, Croatia +2 | 12-09 |
+| **$7–9/hour** | [AI Language Specialist / Bulgarian L2 Expertise](https://apply.workable.com/j/43DCD1CEF2) | Volga Partners | Moldova, Serbia, Bulgaria +2 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
 | **€45k–60k** | [Senior Technical Recruiter](https://mailerlite.recruitee.com/o/senior-technical-recruiter) | MailerLite | Armenia, Spain, Serbia +20 | 12-05 |
-| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Austria, Czechia, Slovakia +2 | 12-05 |
+| **$9–11/hour** | [Freelance Transcriptionist / Czech Language (Task-Based)](https://apply.workable.com/j/92F4E6E81E) | Volga Partners | Czechia, Slovakia, Austria +2 | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Lithuania, Spain, Serbia +16 | 12-04 |
-| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, North Macedonia +3 | 12-04 |
+| **$5,000–7,000/month** | [Manta Sleep - Paid Acquisition Lead](https://apply.workable.com/j/9042FF49E8) | JobRack | Croatia, Serbia, Poland +3 | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |

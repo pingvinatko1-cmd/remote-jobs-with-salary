@@ -1,9 +1,10 @@
 # Remote jobs: Product
 
-199 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+191 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$200k–290k** | [Staff Product Manager, Connectors](https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56) | ClickHouse | United States | 01-01 |
 | **$156k–233k** | [Principal Product Manager, Search](https://jobs.lever.co/gettyimages/084d93bd-0bfb-421f-ab4c-d4d5ef02280c) | Getty Images | United States | 12-31 |
 | **$160k–210k** | [Senior Product Manager, Retention (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/791eb4db-8cbb-4dc7-8f89-ccf47afa6768) | Jerry.ai | United States | 12-31 |
 | **$160k–210k** | [Senior Product Manager, Core Product (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/bea5d5e5-bfac-4331-a1f8-d50bb7fea980) | Jerry.ai | United States | 12-31 |
@@ -133,8 +134,8 @@
 | **$270k–350k** | [Head of Product, Travel](https://job-boards.greenhouse.io/engine/jobs/8198911003) | Engine | United States | 12-10 |
 | **$163k–306k** | [Principal Technical Product Manager, Agentic Science](https://jobs.ashbyhq.com/sandboxaq/faec8ed4-e26f-44ed-987b-0cf76bd49814) | SandboxAQ | United States | 12-10 |
 | **$200k–290k** | [Principal Product Manager - Database](https://job-boards.greenhouse.io/pingcap/jobs/4546054009) | TiDB | United States | 12-10 |
-| **$181k–251k** | [Senior Product Manager, API](https://job-boards.greenhouse.io/engine/jobs/8229810003) | Engine | United States | 12-10 |
 | **$170k–220k** | [Technical Product Manager](https://jobs.ashbyhq.com/swarmaero/1eed50d2-daed-4551-a085-b9a2fe93dc3e) | Swarm Aero | Country not stated | 12-10 |
+| **$153k–213k** | [Senior Product Manager, API](https://job-boards.greenhouse.io/engine/jobs/8229810003) | Engine | United States | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Identity & Trust](https://job-boards.greenhouse.io/engine/jobs/8229916003) | Engine | United States | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Omni](https://job-boards.greenhouse.io/engine/jobs/8229778003) | Engine | United States | 12-10 |
 | **$154k–213k** | [Senior Product Manager, Payments](https://job-boards.greenhouse.io/engine/jobs/8230056003) | Engine | United States | 12-10 |
@@ -194,12 +195,3 @@
 | **$200k–250k** | [Director, Product Management (Authoring)](https://apply.workable.com/j/3B2DB95AC6) | Faro AI | United States | 12-03 |
 | **$110k–130k** | [Product Manager - Internal Tools](https://job-boards.greenhouse.io/inmarket/jobs/8443471) | InMarket | United States | 12-03 |
 | **$75k–100k** | [Product Owner](https://jobs.ashbyhq.com/Interrahealth/cad5cf49-1629-4bb7-9e1b-b9123aee8452) | Interra Health | United States | 12-03 |
-| **$265k–331k** | [Staff Product Manager, AI Platform](https://jobs.ashbyhq.com/headway/c5f68842-aa42-40be-b99c-0f6936a66f3a) | Headway | United States | 12-02 |
-| **$159k–254k** | [Senior Product Manager, International Payments](https://careers.toasttab.com/jobs?gh_jid=8397045) | Toast | United States | 12-02 |
-| **$210k–250k** | [Principal Product Manager, Network Economics](https://job-boards.greenhouse.io/betterhelpcom/jobs/5499844008) | BetterHelp | United States | 12-02 |
-| **$205k–230k** | [Staff Product Manager](https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad) | Onebrief | United States | 12-02 |
-| **$180k–205k** | [Senior Product Manager II, Enterprise Platform](https://jobs.lever.co/redoxengine/92e2cccc-f06f-4b47-80ed-02baea7bab7d) | Redox | United States | 12-02 |
-| **$180k–195k** | [Sr. Product Manager, Gated Communities](https://jobs.ashbyhq.com/butterflymx/c8501de8-1729-4e79-ae0c-b2e2e14c57dc) | ButterflyMX | United States | 12-02 |
-| **$139k–187k** | [Senior Product Manager, Web Experience](https://jobs.dropbox.com/listing/8430062?gh_jid=8430062) | Dropbox | United States | 12-02 |
-| **$135k–175k** | [Senior Technical Product Manager (Cloud)](https://jobs.ashbyhq.com/focus/869b46da-087d-465f-b6e6-b943c86990ed) | Focus | United States | 12-02 |
-| **C$122k–165k** | [Senior Product Manager, Web Experience](https://jobs.dropbox.com/listing/8430063?gh_jid=8430063) | Dropbox | Canada | 12-02 |

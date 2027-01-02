@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Italy
 
-85 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+79 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -10,7 +10,6 @@
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
 | **$60–120/hour** | [AI Trainer (Mathematics & Statistics)](https://apply.workable.com/j/270BABCB94) | Prointegrate | United States, Canada, United Kingdom +2 | 12-24 |
-| **$42.5k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a) | WeTravel | Italy | 12-24 |
 | **$15–18/hour** | [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | LILT | EMEA | 12-24 |
 | **$125k–150k** | [Security Researcher - Rapid Response](https://job-boards.greenhouse.io/censys/jobs/8999326002) | Censys | EMEA | 12-23 |
 | **$114k–138k** | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Centre for Effective Altruism | Anywhere | 12-23 |
@@ -36,6 +35,7 @@
 | **C$338k–483k** | [Principal Security Engineer](https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c) | Docker | Canada, United Kingdom, Portugal +4 | 12-17 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -47,7 +47,7 @@
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Spanish Language Expertise](https://apply.workable.com/j/8AE39D360F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
-| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | France, Germany, Spain +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / French Language Expertise](https://apply.workable.com/j/800AF8FF64) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / German Language Expertise](https://apply.workable.com/j/0888DA8E71) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Italian Language Expertise](https://apply.workable.com/j/5C4F345FDF) | Volga Partners | Spain, France, Germany +2 | 12-15 |
@@ -55,13 +55,13 @@
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Europe)](https://jobs.ashbyhq.com/everai/06aa13bd-85dc-4a82-b82f-bc7551c86475) | EverAI | Europe | 12-14 |
 | **€30k–70k** | [Affiliate Manager (Remote - Italy)](https://jobs.ashbyhq.com/everai/a0d09969-556e-4c3b-97ab-e272f78ad41f) | EverAI | Italy | 12-14 |
-| **€35k–45k** | [Solutions Consultant (Sales-Focused) - France (Remote)](https://apply.workable.com/j/59EB5402B9) | PriceLabs | France, Spain, Italy +1 | 12-14 |
+| **€35k–45k** | [Solutions Consultant (Sales-Focused) - France (Remote)](https://apply.workable.com/j/59EB5402B9) | PriceLabs | France, Italy, Spain +1 | 12-14 |
 | **£150k–190k** | [Counsel, Commercial Technology](https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5) | Cohere | Europe, United Kingdom, Netherlands +2 | 12-11 |
 | **€94.3k–174k** | [Manager of Implementations, High Touch - EMEA](https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00) | Ashby | Europe, United Kingdom, Germany +2 | 12-11 |
 | **€100k–140k** | [Forward Deployed Engineer - Europe](https://jobs.ashbyhq.com/datafold/32bf7832-3c77-436a-96df-fe75bee2369f) | Datafold | Europe | 12-11 |
 | **$81.8k–98.1k** | [Expression of Interest: Associate and Senior Associate roles with the Events Team](https://jobs.ashbyhq.com/centreforeffectivealtruism/53a08e3b-b8d6-478c-a03a-ed17a3b4c4a4) | Centre for Effective Altruism | Anywhere | 12-11 |
 | **€35k–45k** | [Implementation Specialist - Italy](https://apply.workable.com/j/E4FFAEBDC2) | Base.com | Italy | 12-11 |
-| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain, Portugal, Italy +1 | 12-11 |
+| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain, France, Portugal +1 | 12-11 |
 | **$135k–250k** | [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760) | LiveKit | EMEA, North America | 12-10 |
 | **$103k–141k** | [Talent Management Manager - USA, Europe (m/w/d)](https://www.storyblok.com/job?gh_jid=5058005101) | Storyblok | Europe, United States | 12-10 |
 | **€60k–80k** | [Senior Database Reliability Engineer](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer) | MailerLite | Armenia, Austria, Spain +19 | 12-10 |
@@ -83,9 +83,3 @@
 | **€80k–100k** | [Engineering Manager](https://mailerlite.recruitee.com/o/engineering-manager) | MailerLite | Lithuania, Spain, Serbia +16 | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
 | **€43k–53k** | [Legal Counsel](https://mailerlite.recruitee.com/o/legal-counsel-5) | MailerLite | Portugal, Spain, Serbia +14 | 12-04 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |

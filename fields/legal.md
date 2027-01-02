@@ -1,6 +1,6 @@
 # Remote jobs: Legal
 
-100 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+92 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -96,11 +96,3 @@
 | **$120k–200k** | [Associate Attorney Warranty Litigation](https://segal-mccambridge.breezy.hr/p/4315393cd9ba-associate-attorney-warranty-litigation) | Segal McCambridge | United States | 12-03 |
 | **$150k–190k** | [Senior Corporate Counsel](https://job-boards.greenhouse.io/smartsheet/jobs/8442274) | Smartsheet | United States | 12-03 |
 | **$115k–175k** | [Associate Attorney - Silica Defense - CA](https://segal-mccambridge.breezy.hr/p/c9f2144ee685-associate-attorney-silica-defense-ca) | Segal McCambridge | United States | 12-03 |
-| **$140–160/hour** | [Senior Commercial Contracts Attorney, Solar and Energy, Contract through March 2027](https://job-boards.greenhouse.io/smaamerica/jobs/5314429007) | SMA America | United States | 12-02 |
-| **$196k–255k** | [Associate General Counsel, SEC & Corporate Governance](https://job-boards.greenhouse.io/cloverhealth/jobs/8406330) | Clover Health | United States | 12-02 |
-| **$191k** | [Senior Legal Counsel, Privacy](https://jobs.ashbyhq.com/duck-duck-go/e55784bf-25e8-46fc-9d71-22bf9608d5ad) | DuckDuckGo | United States | 12-02 |
-| **$140k–185k** | [Associate Attorney - Commercial Litigation (3-5+)](https://apply.workable.com/j/E225DD82D3) | O'Hagan Meyer | United States | 12-02 |
-| **$95k–155k** | [Regulatory Counsel, Americas](https://jobs.ashbyhq.com/airwallex/c3d213c5-60f2-457e-83c2-10257ddbd81c) | Airwallex | United States | 12-02 |
-| **$110k–125k** | [Senior Paralegal](https://jobs.ashbyhq.com/Homebound/0194c0aa-2fb2-408d-8b43-032b8ef1ba3d) | Homebound | United States | 12-02 |
-| **$36.29–55.28/hour** | [Legal Fellow (Summer 2027)](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) | Wikimedia Foundation | Country not stated | 12-02 |
-| **$40–50/hour** | [Paralegal](https://job-boards.greenhouse.io/goop/jobs/6278186004) | Goop | Country not stated | 12-02 |

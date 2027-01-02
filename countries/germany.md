@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Germany
 
-127 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+118 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -60,6 +60,7 @@
 | **€42k–60k** | [Implementierungsspezialist:in - in München (Pionierrolle)](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-munchen-pionierrolle) | Momo Medical | Germany | 12-17 |
 | **$270k–370k** | [Regional Director, Project Controls, AMER](https://jobs.ashbyhq.com/volta/0374262f-6d1a-4b24-a6d9-09068df95e76) | Volta | United States, Ireland, Germany +1 | 12-16 |
 | **€200k–253k** | [Account Executive (Enterprise), DACH](https://jobs.ashbyhq.com/Redis/b45d7df2-556c-4ac0-b4c3-1a4901baf659) | Redis | Germany | 12-16 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -72,7 +73,7 @@
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Spanish Language Expertise](https://apply.workable.com/j/8AE39D360F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
-| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | France, Germany, Spain +2 | 12-15 |
+| **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Castilian Spanish Language](https://apply.workable.com/j/18D9BFD00F) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / French Language Expertise](https://apply.workable.com/j/800AF8FF64) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / German Language Expertise](https://apply.workable.com/j/0888DA8E71) | Volga Partners | Spain, France, Germany +2 | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Italian Language Expertise](https://apply.workable.com/j/5C4F345FDF) | Volga Partners | Spain, France, Germany +2 | 12-15 |
@@ -112,7 +113,7 @@
 | **€46k–61k** | [Partner Sales Manager - Erfurt (m/w/d)](https://jobs.ashbyhq.com/egym/c126457a-54fc-4ac6-bf18-a644d76b7904) | EGYM | Germany | 12-07 |
 | **€110k–150k** | [Senior Steuerberaterin:in (bis zu 100% Remote)](https://jobs.ashbyhq.com/integral-de/e450f146-4dee-4983-a71f-91c76a6f4539) | Integral Group | Germany | 12-06 |
 | **$190k–265k** | [Principal Product Manager - ClickStack](https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831) | ClickHouse | United States, Canada, France +3 | 12-05 |
-| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Faroe Islands, Germany, Finland +1 | 12-05 |
+| **$16–18/hour** | [Freelance Transcriptionist / Danish Language (Task-Based)](https://apply.workable.com/j/F4C9DB97B7) | Volga Partners | Finland, Germany, Faroe Islands +1 | 12-05 |
 | **€250k–275k** | [Regional Sales Director, Growth (Germany)](https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004) | Grafana Labs | Germany | 12-04 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
@@ -121,13 +122,3 @@
 | **€60k–95k** | [Projektmanager (m/w/d)](https://inpernellgmbh.recruitee.com/o/projektmanager-mwd) | Inpernell | Germany | 12-04 |
 | **€61k–74k** | [People Technology Analyst / Germany / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280935004) | Grafana Labs | Germany | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
-| **€150k–180k** | [Sales Director, Central EMEA](https://jobs.ashbyhq.com/temporal/797b2b7c-a7f6-4a9a-a092-232ed6dacc53) | Temporal Technologies | Germany | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **€117k–146k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8412691) | Planet | Germany | 12-02 |
-| **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **€20–40/hour** | [Drawing Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831713-drawing-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |
-| **€20–40/hour** | [Interior Architecture Tutor / Flexible Job (Germany)](https://nachhilfeunterricht.teamtailor.com/jobs/8831708-interior-architecture-tutor-flexible-job-germany-20-40-hr) | Nachhilfeunterricht | Germany | 12-02 |

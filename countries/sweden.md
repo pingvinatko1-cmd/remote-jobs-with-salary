@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Sweden
 
-60 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+55 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -27,13 +27,14 @@
 | **SEK 45k–60k/month** | [Account Manager Sweden - southern region](https://werkenbijgazelle.nl/o/account-manager-sweden-southern-region) | Gazelle | Sweden | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
 | **€65k–75k** | [Senior/Staff Software Engineer - Heterogeneous Computing](https://jobs.ashbyhq.com/axelera/30ac7ecf-c645-445c-8706-8242f704f806) | Axelera AI | Europe, United Kingdom, Italy | 12-16 |
 | **€200k–260k** | [Senior Account Executive (UK & Nordics - Remote)](https://jobs.ashbyhq.com/duvo/b9bc57c1-ce2c-4adb-8665-bc826f8c83f4) | Duvo | EU, United Kingdom | 12-15 |
 | **$170k–190k** | [Sr. Product Manager](https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003) | Contentstack | Europe, United States, United Kingdom | 12-15 |
-| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Spain +2 | 12-15 |
+| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | United Kingdom, Poland, Spain +2 | 12-15 |
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
@@ -50,17 +51,11 @@
 | **€92k–105k** | [Data Engineering Manager](https://allyourbi.recruitee.com/o/data-engineering-manager) | All Your BI | Germany, Netherlands, United Kingdom +26 | 12-09 |
 | **$83.4k–167k** | [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) | Kraken | Europe, United States, Ireland +3 | 12-08 |
 | **€55k–72k** | [Data Engineer](https://jobs.ashbyhq.com/eneba/160747dc-1e65-46e9-adf6-f3e2ebd933d7) | Eneba | Europe | 12-08 |
-| **$12–14/hour** | [AI Language Specialist / Swedish L2 Expertise](https://apply.workable.com/j/B1AE71C6F3) | Volga Partners | Sweden | 12-08 |
-| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Finland, Spain +2 | 12-05 |
-| **$10–13/hour** | [Freelance Transcriptionist / Finnish Language (Task-Based)](https://apply.workable.com/j/3AB61B1FB8) | Volga Partners | Finland, Estonia, Norway +2 | 12-05 |
+| **$14–16/hour** | [AI Language Specialist / Swedish L2 Expertise](https://apply.workable.com/j/B1AE71C6F3) | Volga Partners | Sweden | 12-08 |
+| **$12–14/hour** | [Freelance Transcriptionist / Norwegian Language (Task-Based)](https://apply.workable.com/j/AC6F51BA59) | Volga Partners | Norway, Sweden, Spain +2 | 12-05 |
+| **$10–13/hour** | [Freelance Transcriptionist / Finnish Language (Task-Based)](https://apply.workable.com/j/3AB61B1FB8) | Volga Partners | Estonia, Norway, Sweden +2 | 12-05 |
 | **€100k–130k** | [Community Lead & Talent Acquisition Advisor - DACH](https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3) | Ashby | Europe | 12-04 |
 | **€60k–125k** | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e) | vCluster Labs | EMEA | 12-04 |
 | **€60k–125k** | [Senior Platform Security Engineer](https://jobs.ashbyhq.com/vClusterLabs/be471925-9f87-493a-8cc9-855b514dc15b) | vCluster Labs | EMEA, United States | 12-04 |
 | **€50k–55k** | [Database Support Engineer - Portugal](https://jobs.ashbyhq.com/TigerData/49d30236-c354-4cd9-9114-e225e277994c) | Tiger Data | EU | 12-04 |
-| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Sweden, Poland +1 | 12-04 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$130k–220k** | [Security Engineer](https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac) | E2B | EU | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
+| **$12–16/hour** | [Freelance Transcriptionist / Swedish Language (Task-Based)](https://apply.workable.com/j/2BAEF59610) | Volga Partners | Malta, Finland, Sweden +1 | 12-04 |

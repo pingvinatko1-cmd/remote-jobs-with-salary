@@ -1,6 +1,6 @@
 # Remote jobs open to people in: Mexico
 
-108 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+96 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@
 | **$90k–125k** | [Account Manager](https://planful.com/jobs/careers-list/?gh_jid=9002044002) | Planful | North America | 12-29 |
 | **$75–90/hour** | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas | 12-28 |
 | **$140k–160k** | [RevOps Solutions Architect](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) | Go Nimbly | Latin America, United States, Uruguay +4 | 12-28 |
-| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Uruguay, Colombia, Peru +2 | 12-28 |
+| **$75k–100k** | [Lead Product Data Analyst](https://apply.workable.com/j/E93C09F48C) | LawnStarter | Mexico, Colombia, Peru +2 | 12-28 |
 | **$14–18/hour** | [Bilingual Immigration Legal Team Coordinator (English-Spanish) - Remote](https://apply.workable.com/j/3090250E09) | Mangone Law Firm | Colombia, Mexico, Argentina +2 | 12-28 |
 | **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-28 |
 | **$1,000–1,500/month** | [Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder](https://apply.workable.com/j/C4D21A8A70) | Community Sports Partners | Argentina, Colombia, Mexico +15 | 12-28 |
@@ -44,7 +44,7 @@
 | **$100k–150k** | [Country Manager - LATAM](https://jobs.ashbyhq.com/mecka.ai/34ac9972-974c-48fa-a38e-9a6ff4b78887) | Mecka | Mexico, Brazil, Colombia | 12-18 |
 | **$1,500–3,000/month** | [Network Sales Engineer](https://apply.workable.com/j/68F620EFBD) | Vivant | Colombia, Mexico, Costa Rica +3 | 12-18 |
 | **$1,100–1,700/month** | [Chief of Staff](https://jobs.lever.co/assist-world/5dedbb1e-0c69-4553-a498-c3d5d813294b) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
-| **$800–1,400/month** | [Medical Front Desk Specialist](https://apply.workable.com/j/EF329C4FF7) | The Coordinators | El Salvador, Nicaragua, Honduras +3 | 12-18 |
+| **$800–1,400/month** | [Medical Front Desk Specialist](https://apply.workable.com/j/EF329C4FF7) | The Coordinators | El Salvador, Colombia, Honduras +3 | 12-18 |
 | **$1,100–1,300/month** | [Customer Service Representative](https://jobs.lever.co/assist-world/7dd9eed4-a3f0-420f-82a1-90656d45dd71) | Assist World | Colombia, Argentina, Uruguay +5 | 12-18 |
 | **$400–700/month** | [Collections, Invoicing & Admin Specialist (Part-Time)](https://jobs.lever.co/assist-world/5cc1ea0b-0197-4fa1-ae4c-ebf8e3869b14) | Assist World | Colombia, Argentina, Bolivia +4 | 12-18 |
 | **$156k–195k** | [Senior Product Manager, Institutional](https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199) | Ava Labs | Anywhere | 12-17 |
@@ -53,6 +53,7 @@
 | **$65k–75k** | [Associate II, Fund Administration (Core IS)](https://jobs.ashbyhq.com/junipersquare/e28771f6-522a-4473-9eeb-b07a2a6a7ea9) | Juniper Square | Americas, United States, Canada | 12-17 |
 | **$16k–27k** | [Workforce Management - Real Time Analyst](https://jobs.ashbyhq.com/clipboard/b33b6c51-ea36-479f-bd35-595844f1951f) | Clipboard | Latin America | 12-17 |
 | **$230k–260k** | [Senior Account Executive - AMER (Remote)](https://job-boards.greenhouse.io/customerio/jobs/8487610) | Customer.io | Americas | 12-16 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$80k–150k** | [Performance Ad Designer, Paid Social](https://jobs.ashbyhq.com/hercules/2c37d950-a273-4d4e-a837-f0dd7aee1d32) | Hercules | North America | 12-16 |
@@ -63,7 +64,6 @@
 | **MXN 900k–1100k** | [Senior DevOps Engineer](https://jobs.ashbyhq.com/peek/cbe203be-0915-46ab-8685-5b697a13a3b3) | Peek | Mexico, Chile, Colombia | 12-15 |
 | **$18–20/hour** | [AI Performance Evaluator, Film, Theatre & Animation / Brazilian Portuguese](https://apply.workable.com/j/B91BA44145) | Volga Partners | Brazil, Mexico, Argentina +1 | 12-15 |
 | **$1,733.33–2,080/month** | [Legal Assistant - Personal Injury / Remote](https://apply.workable.com/j/1B59B50C54) | Briefcase Legal Support | Colombia, Honduras, El Salvador +7 | 12-15 |
-| **$160k–210k** | [Senior Platform Engineer](https://jobs.ashbyhq.com/aptible/a45c2875-3c76-4bc9-942e-15724111caf8) | Aptible | North America | 12-14 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
 | **$162k** | [Lead Engineer, Growth](https://jobs.ashbyhq.com/circle/c5813a45-dc1d-452c-9961-a303d902b69c) | Circle | Anywhere | 12-14 |
 | **$90k–130k** | [AI Solutions Director - Mexico](https://jobs.ashbyhq.com/axion/703300fe-a32f-4b2f-87f3-8d6e111cb80d) | Axion | Mexico | 12-14 |
@@ -71,7 +71,7 @@
 | **$60k–90k** | [AI Deployment Strategist - Mexico](https://jobs.ashbyhq.com/axion/84c31d65-6a6f-4c77-9fb6-1d3ff900e749) | Axion | Mexico | 12-14 |
 | **MXN 600k–815k** | [Customer Service Operations Analyst](https://jobs.ashbyhq.com/instructure/b4701248-1d4b-41fb-8392-53f2da69909a) | Instructure | Mexico | 12-14 |
 | **$2,000–3,000/month** | [Demand Generation Marketer](https://apply.workable.com/j/F74A022108) | From Day One | Argentina, Mexico | 12-14 |
-| **$20k–30k** | [Account Manager](https://apply.workable.com/j/A27C240033) | Teamswell | El Salvador, Guatemala, Honduras +2 | 12-14 |
+| **$20k–30k** | [Account Manager](https://apply.workable.com/j/A27C240033) | Teamswell | Guatemala, El Salvador, Nicaragua +2 | 12-14 |
 | **$230k–260k** | [Engineering Manager, Data Platform](https://jobs.ashbyhq.com/trm-labs/4f7ee71b-afad-4a5f-9848-f91be833675c) | TRM Labs | North America | 12-11 |
 | **$80k–150k** | [Performance Creative Designer, Paid Social](https://jobs.ashbyhq.com/hercules/6d8b1ca2-3bec-44c1-9c0f-72c2f29094b6) | Hercules | North America | 12-11 |
 | **$80k–150k** | [AI Creative Strategist, Paid Social](https://jobs.ashbyhq.com/hercules/861e36b6-d324-4084-8427-0123510f64b7) | Hercules | North America | 12-11 |
@@ -100,15 +100,3 @@
 | **$8–10/hour** | [Account Manager, Mexico](https://jobs.ashbyhq.com/palmstreet/07d34a7f-98f8-4f42-8cdb-62a24c4e60ba) | Palmstreet | Mexico | 12-04 |
 | **$7–9/hour** | [Bilingual Sales Call Center (English-Spanish) Remote](https://apply.workable.com/j/40C91AAD1C) | Mangone Law Firm | Colombia, Mexico | 12-04 |
 | **MXN 2035k–3052k** | [Lead Strategic Engagement Manager, Mexico](https://careers.duolingo.com/jobs/8969846002?gh_jid=8969846002) | Duolingo | Mexico | 12-03 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **$135k–200k** | [Software Engineer, Money Team](https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6) | Rescale | North America | 12-02 |
-| **$150k–180k** | [Data Engineer](https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009) | Pipe Technologies | North America | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **$45–60/hour** | [SAP Record to Report Architect](https://jobs.ashbyhq.com/tessera-labs/fe3ae1cb-92f3-4451-a02e-a96e24413114) | Tessera Labs | Brazil, Argentina, Chile +2 | 12-02 |
-| **$42.5k–85k** | [Engagement Associate, Partnerships](https://jobs.ashbyhq.com/aleph/47e90cf7-a84a-464d-9f1f-11ddbacebf68) | Aleph | Americas | 12-02 |
-| **$60k–80k** | [Senior Quality Engineer](https://apply.workable.com/j/C9CA43609B) | LawnStarter | Brazil, Mexico, Peru +2 | 12-02 |
-| **MXN 70k–75k/month** | [Organic Growth Manager](https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4) | Peek | Mexico | 12-02 |
-| **$2,500–3,000/month** | [Senior Estimator - Mechanical & Plumbing](https://jobs.ashbyhq.com/Agent/da431b0d-f9d7-4209-a6e3-2d865aca3b3a) | Agent | Mexico | 12-02 |
-| **$1,200–1,500/month** | [Dental Front Office Assistant](https://apply.workable.com/j/C762481BD0) | Vertu Agent | Mexico, Peru, Colombia +3 | 12-02 |
-| **$800–1,100/month** | [Executive Assistant - EOS Implementer Support (Part-time)](https://apply.workable.com/j/7368F9BFFD) | FreedUp | Mexico, Brazil, Colombia | 12-02 |

@@ -1,6 +1,6 @@
 # Remote jobs with the salary listed
 
-**5,969 remote jobs from 1,814 companies. Every one states its pay.** Posted within 30 days before the last update, 2027-01-01.
+**5,701 remote jobs from 1,761 companies. Every one states its pay.** Posted within 30 days before the last update, 2027-01-02.
 
 - The jobs come from the companies' own hiring pages, and every link goes to the company.
 - Fully remote only. Hybrid jobs are left out.
@@ -9,17 +9,17 @@
 
 ## By field
 
-[Software](fields/software.md) (563) · [Data & AI](fields/data-ai.md) (374) · [Product](fields/product.md) (199) · [Design](fields/design.md) (86) · [Engineering](fields/engineering.md) (351) · [Marketing](fields/marketing.md) (412) · [Sales](fields/sales.md) (1,084) · [Customer success](fields/customer-success.md) (259) · [Finance](fields/finance.md) (224) · [HR & recruiting](fields/hr-recruiting.md) (143) · [Legal](fields/legal.md) (100) · [Healthcare](fields/healthcare.md) (361) · [Operations & projects](fields/operations-projects.md) (400) · [Other](fields/other.md) (1,413)
+[Software](fields/software.md) (534) · [Data & AI](fields/data-ai.md) (361) · [Product](fields/product.md) (191) · [Design](fields/design.md) (85) · [Engineering](fields/engineering.md) (336) · [Marketing](fields/marketing.md) (386) · [Sales](fields/sales.md) (1,030) · [Customer success](fields/customer-success.md) (247) · [Finance](fields/finance.md) (215) · [HR & recruiting](fields/hr-recruiting.md) (132) · [Legal](fields/legal.md) (92) · [Healthcare](fields/healthcare.md) (355) · [Operations & projects](fields/operations-projects.md) (386) · [Other](fields/other.md) (1,351)
 
 ## By country
 
 Most of these jobs are open to people in the United States. Jobs open to people in other countries:
 
-[Anywhere](countries/anywhere.md) (13) · [Canada](countries/canada.md) (545) · [United Kingdom](countries/united-kingdom.md) (207) · [Germany](countries/germany.md) (127) · [Poland](countries/poland.md) (127) · [Spain](countries/spain.md) (119) · [Mexico](countries/mexico.md) (108) · [France](countries/france.md) (91) · [Colombia](countries/colombia.md) (90) · [Lithuania](countries/lithuania.md) (87) · [Romania](countries/romania.md) (86) · [Italy](countries/italy.md) (85) · [Ireland](countries/ireland.md) (84) · [Portugal](countries/portugal.md) (83) · [Philippines](countries/philippines.md) (83) · [Brazil](countries/brazil.md) (83) · [Czechia](countries/czechia.md) (79) · [Serbia](countries/serbia.md) (79) · [Croatia](countries/croatia.md) (79) · [Netherlands](countries/netherlands.md) (76) · [Estonia](countries/estonia.md) (76) · [Hungary](countries/hungary.md) (75) · [Bulgaria](countries/bulgaria.md) (75) · [Latvia](countries/latvia.md) (75) · [Argentina](countries/argentina.md) (75) · [Slovakia](countries/slovakia.md) (74) · [North Macedonia](countries/north-macedonia.md) (73) · [Austria](countries/austria.md) (72) · [Slovenia](countries/slovenia.md) (69) · [Greece](countries/greece.md) (64) · [Türkiye](countries/turkiye.md) (60) · [Sweden](countries/sweden.md) (60) · [Peru](countries/peru.md) (60) · [Finland](countries/finland.md) (60) · [Albania](countries/albania.md) (59) · [Bosnia and Herzegovina](countries/bosnia-and-herzegovina.md) (58) · [Ukraine](countries/ukraine.md) (57) · [Uruguay](countries/uruguay.md) (49) · [Chile](countries/chile.md) (49) · [South Africa](countries/south-africa.md) (47) · [Egypt](countries/egypt.md) (45) · [Morocco](countries/morocco.md) (42) · [Tunisia](countries/tunisia.md) (40) · [India](countries/india.md) (38) · [Singapore](countries/singapore.md) (32) · [Australia](countries/australia.md) (31) · [Pakistan](countries/pakistan.md) (28) · [Indonesia](countries/indonesia.md) (26) · [Hong Kong](countries/hong-kong.md) (25)
+[Anywhere](countries/anywhere.md) (12) · [Canada](countries/canada.md) (520) · [United Kingdom](countries/united-kingdom.md) (199) · [Poland](countries/poland.md) (120) · [Germany](countries/germany.md) (118) · [Spain](countries/spain.md) (113) · [Mexico](countries/mexico.md) (96) · [France](countries/france.md) (87) · [Colombia](countries/colombia.md) (83) · [Lithuania](countries/lithuania.md) (82) · [Romania](countries/romania.md) (81) · [Italy](countries/italy.md) (79) · [Ireland](countries/ireland.md) (79) · [Philippines](countries/philippines.md) (78) · [Portugal](countries/portugal.md) (77) · [Brazil](countries/brazil.md) (76) · [Czechia](countries/czechia.md) (74) · [Serbia](countries/serbia.md) (74) · [Croatia](countries/croatia.md) (74) · [Estonia](countries/estonia.md) (71) · [Argentina](countries/argentina.md) (71) · [Hungary](countries/hungary.md) (70) · [Bulgaria](countries/bulgaria.md) (70) · [Latvia](countries/latvia.md) (70) · [Netherlands](countries/netherlands.md) (69) · [Slovakia](countries/slovakia.md) (69) · [North Macedonia](countries/north-macedonia.md) (69) · [Austria](countries/austria.md) (64) · [Slovenia](countries/slovenia.md) (64) · [Greece](countries/greece.md) (59) · [Türkiye](countries/turkiye.md) (56) · [Albania](countries/albania.md) (55) · [Sweden](countries/sweden.md) (55) · [Peru](countries/peru.md) (55) · [Finland](countries/finland.md) (55) · [Bosnia and Herzegovina](countries/bosnia-and-herzegovina.md) (54) · [Ukraine](countries/ukraine.md) (53) · [Uruguay](countries/uruguay.md) (45) · [Chile](countries/chile.md) (45) · [South Africa](countries/south-africa.md) (43) · [Egypt](countries/egypt.md) (41) · [Morocco](countries/morocco.md) (38) · [Tunisia](countries/tunisia.md) (36) · [India](countries/india.md) (34) · [Singapore](countries/singapore.md) (29) · [Australia](countries/australia.md) (28) · [Pakistan](countries/pakistan.md) (26) · [Hong Kong](countries/hong-kong.md) (23)
 
 ## Newest jobs open outside the US
 
-1,048 jobs in all. The newest 50, at most three per company:
+993 jobs in all. The newest 50, at most three per company:
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -78,7 +78,16 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 01-02 |
+| **$117k–131k** | [Strategy & Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | United States | 01-02 |
+| **$90k–120k** | [Senior Business Development Representative](https://jobs.ashbyhq.com/savvy/f6d47ba3-040e-45b2-9996-e98791dd0426) | Savvy | United States | 01-02 |
+| **$80k–95k** | [AVL Foreman](https://summit-integrated-systems.breezy.hr/p/0051a693116e-avl-foreman) | Summit Integrated Systems | United States | 01-02 |
+| **$200k–290k** | [Staff Product Manager, Connectors](https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56) | ClickHouse | United States | 01-01 |
 | **$150k–175k** | [Director of Customer Service](https://clever-real-estate.breezy.hr/p/0b92f519f0a7-director-of-customer-service) | Clever Real Estate | United States | 01-01 |
+| **$70k–110k** | [Field Enablement Specialist / Housing](https://jobs.ashbyhq.com/EliseAI/0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d) | EliseAI | United States | 01-01 |
+| **$90k–110k** | [Board Certified Behavior Analyst (BCBA)](https://apply.workable.com/j/2FDBEF2F94) | ABT ABA | United States | 01-01 |
+| **$90k–110k** | [Board Certified Behavior Analyst (BCBA) - Relocation](https://apply.workable.com/j/6E96B636B7) | ABT ABA | United States | 01-01 |
+| **$90k–110k** | [Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered](https://apply.workable.com/j/C2DA9A7212) | ABT ABA | United States | 01-01 |
 | **$65k–75k** | [Business Development Representative](https://jobs.ashbyhq.com/stellar-health/3278ace6-e432-41e6-a8fa-1c0a36ca9502) | Stellar Health | United States | 01-01 |
 | **$325k–375k** | [Remote Psychiatrist (MD/DO) - Colorado](https://jobs.ashbyhq.com/talkiatry/85378f9a-dc92-41ba-a127-6be54cd444e8) | Talkiatry | United States | 12-31 |
 | **$325k–375k** | [Remote Psychiatrist (MD/DO) - Iowa](https://jobs.ashbyhq.com/talkiatry/5575f912-0b43-43de-ad07-57d60500336d) | Talkiatry | United States | 12-31 |
@@ -92,7 +101,7 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$156k–270k** | [Sr. Sales Manager - Infrastructure](https://www.esri.com/careers/5330102007?gh_jid=5330102007) | Esri | United States | 12-31 |
 | **$230k–265k** | [General Manager, Studio & Story of America](https://job-boards.greenhouse.io/amiralearning/jobs/4573823009) | Amira Learning | United States | 12-31 |
 | **$180k–260k** | [Head of Corporate FP&A](https://jobs.ashbyhq.com/owner/26ed46d2-3453-445b-a2f3-ba71654f14e7) | Owner.com | United States | 12-31 |
-| **$184k–248k** | [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | United States | 12-31 |
+| **$189k–256k** | [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | United States | 12-31 |
 | **$180k–240k** | [Enterprise Solutions Engineer - US, Remote](https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3) | Dash0 | United States | 12-31 |
 | **$230k–240k** | [Senior Software Engineer, Data Governance (US)](https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90) | TRM Labs | United States | 12-31 |
 | **$230k–240k** | [Staff Software Engineer, Data Governance (US)](https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae) | TRM Labs | United States | 12-31 |
@@ -119,15 +128,6 @@ Most of these jobs are open to people in the United States. Jobs open to people 
 | **$135k–175k** | [Field Scheduling Manager](https://jobs.lever.co/networkconnex/fff1f3bf-9f13-46d9-8489-07db3254b66f) | Network Connex | United States | 12-31 |
 | **$136k–170k** | [Staff Technical Recruiter](https://jobs.ashbyhq.com/marqeta-inc/c6cf59f9-f138-4b2a-ba38-f0edf095da5d) | Marqeta | United States | 12-31 |
 | **$160k–168k** | [Senior Design Engineer](https://jobs.ashbyhq.com/givebutter/f652c79d-82c8-4b0b-a87e-710fd243a4d6) | Givebutter | United States | 12-31 |
-| **$120k–165k** | [Engagement Manager, Professional Services' US (East)](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) | Neo4j | United States | 12-31 |
-| **$135k–165k** | [Solutions Architect (Post-Sales)](https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115) | Remarcable | United States | 12-31 |
-| **$120k–150k** | [Field Engineering Supervisor](https://jobs.lever.co/networkconnex/2684e7ed-918a-4c1c-9892-16142e40b65c) | Network Connex | United States | 12-31 |
-| **$140k–150k** | [Director of Account Management](https://jobs.ashbyhq.com/vynca/9d47aaa4-b2cb-4602-b985-66849fa3116b) | Vynca | United States | 12-31 |
-| **$120k–150k** | [Conceptual Creative Director, Web Design](https://apply.workable.com/j/6501D84027) | Interactive Strategies | United States | 12-31 |
-| **$120k–145k** | [POD Pharmacist](https://apply.workable.com/j/410400D96C) | Monogram Health | United States | 12-31 |
-| **$110k–143k** | [Senior Actuarial Analyst](https://apply.workable.com/j/A6AD01D561) | Monogram Health | United States | 12-31 |
-| **$120k–140k** | [Director of Customer Experience](https://jobs.ashbyhq.com/hudu/ede0239e-ff5f-4ddc-8a54-7246fd77ac28) | Hudu | United States | 12-31 |
-| **$120k–140k** | [Senior Project Manager](https://jobs.ashbyhq.com/vynca/5ef05e46-c731-46e6-9681-b6e35e0c8260) | Vynca | United States | 12-31 |
 
 ## How it is made
 

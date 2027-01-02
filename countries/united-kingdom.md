@@ -1,6 +1,6 @@
 # Remote jobs open to people in: United Kingdom
 
-207 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+199 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -12,14 +12,14 @@
 | **£40k–55k** | [Account Manager](https://apply.workable.com/j/C43BAB8EDF) | Driftrock | United Kingdom | 12-30 |
 | **€56k–66k** | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | United Kingdom, Denmark, Portugal +1 | 12-30 |
 | **£35k–40k** | [Electrical Equipment Tester](https://careers.guardianelectrical.co.uk/jobs/8911447-electrical-equipment-tester) | PTSG Electrical Safety Division | United Kingdom | 12-30 |
-| **$145k–180k** | [Business Development Manager](https://apply.workable.com/j/DBECD141D9) | Trivium | United Kingdom, United States, Canada | 12-29 |
+| **$145k–180k** | [Business Development Manager](https://apply.workable.com/j/DBECD141D9) | Trivium | United States, United Kingdom, Canada | 12-29 |
 | **£132k** | [Deputy Platform Architect](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75) | Tem | United Kingdom | 12-29 |
 | **£70k–88k** | [Technical Account Manager](https://jobs.ashbyhq.com/hackerone/50455343-fa6a-4ccb-bafa-4560ccc45148) | HackerOne | United Kingdom | 12-29 |
 | **£81.7k** | [Senior Security Analyst](https://jobs.ashbyhq.com/tem/4c643625-7ec6-4c22-ac37-c0a8ab27a854) | Tem | United Kingdom | 12-29 |
 | **£60k–80k** | [Senior Elixir Engineer](https://apply.workable.com/j/EDFDF3B878) | Driftrock | United Kingdom | 12-29 |
 | **€81k–94k** | [Senior Security Engineer - Detection & Response (m/f/x)](https://jobs.lever.co/finn/e538c9f7-2045-402f-9309-ece9547c3a3c) | FINN | Europe | 12-29 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/2E2DD69BED) | AI Acquisition | United States, Canada, South Africa +2 | 12-29 |
-| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | Philippines, Canada, United States +3 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/2E2DD69BED) | AI Acquisition | United States, Canada, Poland +2 | 12-29 |
+| **$6,000–8,000/month** | [Telesales Specialist (Inbound & Outbound)](https://apply.workable.com/j/FE742617DC) | App Publishing Academy | United States, Philippines, Canada +3 | 12-29 |
 | **£35k–55k** | [Customer Success Manager – FleetScout](https://activate-group-limited.breezy.hr/p/5581077429e101-customer-success-manager-fleetscout) | Activate Group | United Kingdom | 12-29 |
 | **$60–120/hour** | [Cryptanalysis Expert](https://apply.workable.com/j/4E2ED1D37A) | Prointegrate | United Kingdom, United States | 12-28 |
 | **$175k–230k** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | ClickHouse | United States, Portugal, France +6 | 12-28 |
@@ -90,6 +90,7 @@
 | **$135k–155k** | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | Enveritas | Anywhere | 12-17 |
 | **£71.6k–95.6k** | [Technical Partner Manager, Platform & Technology Partners - London](https://jobs.ashbyhq.com/gorgias/4d9cf155-6eec-4441-92a5-defece723554) | Gorgias | United Kingdom | 12-17 |
 | **£158k–218k** | [Director, Strategy & Development](https://job-boards.greenhouse.io/affirm/jobs/8221683003) | Affirm | United Kingdom | 12-16 |
+| **$155k–190k** | [Senior Security Engineer, Application Security](https://job-boards.greenhouse.io/flex/jobs/4765175005) | Flex | Anywhere | 12-16 |
 | **$150k–190k** | [Senior Security Engineer, IT Security](https://job-boards.greenhouse.io/flex/jobs/4765207005) | Flex | Anywhere | 12-16 |
 | **$140k–175k** | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Anywhere | 12-16 |
 | **$85k–130k** | [Print Production Manager](https://jobs.ashbyhq.com/kiddom/02aba9a6-6161-4855-b763-989094ebd728) | Kiddom | Anywhere | 12-16 |
@@ -107,12 +108,12 @@
 | **£124k–145k** | [Senior Solutions Engineer / UK / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004) | Grafana Labs | United Kingdom | 12-15 |
 | **£60k–95k** | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | August | United Kingdom | 12-15 |
 | **£51.6k–84k** | [Regional Channel Sales Manager / B2B Suite](https://jobs.ashbyhq.com/nord-security/4d120685-5b1d-401e-adf3-063660bf7f7e) | Nord Security | United Kingdom | 12-15 |
-| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | Poland, United Kingdom, Spain +2 | 12-15 |
+| **€80k–100k** | [GTM Engineer](https://apply.workable.com/j/875170E9F0) | Runware | United Kingdom, Poland, Spain +2 | 12-15 |
 | **£82k** | [Senior Content & Customer Marketing Specialist in Cybersecurity (Remote in EU or UK) - UK](https://jobs.ashbyhq.com/abusix/252b9cad-5c34-4a5b-9f88-967cf676c513) | Abusix | United Kingdom | 12-15 |
 | **€70k–90k** | [Product Marketing Manager (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/d0053a38-7ab0-4f8b-af28-39ba98957d77) | Nebuly | Europe | 12-15 |
 | **€75k–85k** | [Senior CPU Design Engineer](https://jobs.ashbyhq.com/axelera/14e5eef8-375c-49dc-b46a-33d60b1ce2ae) | Axelera AI | Europe, United Kingdom, Italy | 12-15 |
 | **€60k–80k** | [Demand Generation Manager, ABM (Remote, Europe)](https://jobs.ashbyhq.com/nebuly/a3a1432b-4a60-4d47-8965-c27aaccb40da) | Nebuly | Europe | 12-15 |
-| **$60k–70k** | [Client Relationship & Retention Specialist](https://apply.workable.com/j/4607D341A0) | AI Acquisition | United States, Canada, United Kingdom +1 | 12-15 |
+| **$60k–70k** | [Client Relationship & Retention Specialist](https://apply.workable.com/j/4607D341A0) | AI Acquisition | United Kingdom, Canada, United States +1 | 12-15 |
 | **£35k–39k** | [PLOS Medicine Associate Editor-12 month FTC](https://job-boards.eu.greenhouse.io/plos/jobs/5078537101) | Public Library of Science | United Kingdom | 12-15 |
 | **£140k–200k** | [Senior Staff Software Engineer, Inference](https://jobs.ashbyhq.com/inworld-ai/becde398-c5f5-4808-94df-4fb7d274f4a1) | Inworld | United Kingdom | 12-14 |
 | **$205k** | [Customer Growth Advisory Lead](https://jobs.ashbyhq.com/revenuecat/e5cb8aa1-abc8-49c1-804c-563bbdb49964) | RevenueCat | EMEA, Americas | 12-14 |
@@ -201,13 +202,4 @@
 | **$220k–405k** | [Member of Technical Staff (Software Engineer, Privacy)](https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44) | Perplexity | United States, United Kingdom, Serbia +1 | 12-03 |
 | **$99.1k–168k** | [Threat Intelligence Analyst, Money Laundering Networks](https://jobs.ashbyhq.com/trm-labs/7d323d8a-c53e-449c-ad0d-b727854e84ac) | TRM Labs | United States, United Kingdom | 12-03 |
 | **£95k–130k** | [Senior Technical Account Manager - Travel Supply](https://jobs.ashbyhq.com/hopper/10806f01-8d4b-4d36-8824-362a87caf1ab) | Hopper | United Kingdom | 12-03 |
-| **£70k–90k** | [Senior Backend Engineer (Node.js / GCP)](https://apply.workable.com/j/80631B7B4C) | Isla | United Kingdom | 12-03 |
 | **£60k–70k** | [Program Manager – Global Clients](https://securitas.teamtailor.com/jobs/8838918-program-manager-global-clients) | Securitas | United Kingdom, Ireland | 12-03 |
-| **£31k–35k** | [Positive Behaviour Support Practitioner](https://glenholme-specialist-healthcare.breezy.hr/p/119543368b5001-positive-behaviour-support-practitioner) | Glenholme Specialist Healthcare | United Kingdom | 12-03 |
-| **£208k** | [Technical Lead](https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea) | Tem | United Kingdom | 12-02 |
-| **$230k** | [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) | RevenueCat | EMEA, Americas, Asia-Pacific | 12-02 |
-| **€150k–190k** | [VP of Engineering](https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840) | WunderGraph | EMEA | 12-02 |
-| **$125k–175k** | [Securities Trader I – Overnight Trading](http://rqdclearing.com/job-detail/5499260008?gh_jid=5499260008) | RQD * Clearing | Anywhere | 12-02 |
-| **£93.4k–117k** | [Director of Business Development, EMEA Defense & Intelligence](https://job-boards.greenhouse.io/planetlabs/jobs/8429012) | Planet | EMEA | 12-02 |
-| **$40–60/hour** | [Redteam Attack Researcher](https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7) | FAR.AI | Anywhere | 12-02 |
-| **£60k–70k** | [Social Content Creator & Producer](https://apply.workable.com/j/09954BCC38) | Monaco Solicitors | United Kingdom | 12-02 |

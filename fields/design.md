@@ -1,6 +1,6 @@
 # Remote jobs: Design
 
-86 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+85 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -89,4 +89,3 @@
 | **$143k–164k** | [Brand designer](https://jobs.ashbyhq.com/Watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3) | Watershed | United States | 12-04 |
 | **$76.8k–95.9k** | [Project Design Technologist](http://www.cannondesign.com/careers/?gh_jid=8969269002) | CannonDesign | United States | 12-04 |
 | **$130k–150k** | [Visual Designer](https://jobs.ashbyhq.com/advanced-systems-group/c88c8b73-7283-4627-a6c0-6eb62fe2feb4) | Advanced Systems Group | United States | 12-03 |
-| **$1,250–1,600/week** | [Digital Marketing / Web Design Manager - Job Code: 1796150599414](https://apply.workable.com/j/0F743D9FAE) | Coconut | Philippines | 12-02 |

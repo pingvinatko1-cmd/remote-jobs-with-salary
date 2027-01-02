@@ -1,11 +1,13 @@
 # Remote jobs: Sales
 
-1,084 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+1,030 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 Page 1 of 2, newest first: **1** · [2](sales-2.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
+| **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 01-02 |
+| **$90k–120k** | [Senior Business Development Representative](https://jobs.ashbyhq.com/savvy/f6d47ba3-040e-45b2-9996-e98791dd0426) | Savvy | United States | 01-02 |
 | **$65k–75k** | [Business Development Representative](https://jobs.ashbyhq.com/stellar-health/3278ace6-e432-41e6-a8fa-1c0a36ca9502) | Stellar Health | United States | 01-01 |
 | **$208k–347k** | [Account Executive, SLED Accounts](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5090167101) | Veeam Software | United States | 12-31 |
 | **$230k–330k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/sift/96c23a70-83d6-4f72-ae67-7ef8437bec6f) | Sift | United States | 12-31 |
@@ -32,7 +34,6 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$310k–375k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/stuut-ai/e7f0c9b7-f145-4860-ad18-089b066e526d) | Stuut | United States | 12-30 |
 | **$290k–330k** | [Enterprise Account Executive, Federal](https://www.asana.com/jobs/apply/8489532?gh_jid=8489532) | Asana | United States | 12-30 |
 | **$250k–300k** | [Enterprise Account Director, West](https://job-boards.greenhouse.io/cobaltio/jobs/8999709002) | Cobalt | United States | 12-30 |
-| **$200k–285k** | [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | United States | 12-30 |
 | **$200k–250k** | [Mid-Enterprise Account Executive, Las Vegas](https://jobs.ashbyhq.com/horizon3ai/41690bdd-c8c8-4fa2-b08e-f2b10f0c6301) | Horizon3 | United States | 12-30 |
 | **$168k–210k** | [Group Account Director, Client Services](https://job-boards.greenhouse.io/impiricus/jobs/5510354008) | Impiricus | Country not stated | 12-30 |
 | **$120k–176k** | [Senior Advertising Account Executive](https://boards.greenhouse.io/6sense/jobs/8512948?gh_jid=8512948) | 6sense | United States | 12-30 |
@@ -45,8 +46,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$115k–144k** | [Technical Sales Representative – Chemical Process Equipment](https://german-american-chambers-of-commerce.breezy.hr/p/a554d465afeb-technical-sales-representative-chemical-process-equipment) | German American Chambers of Commerce | United States | 12-30 |
 | **$97k–139k** | [Account Executive, Commercial - Private Equity](https://job-boards.greenhouse.io/zscaler/jobs/5339174007) | Zscaler | United States | 12-30 |
 | **$115k–135k** | [Director, Health System Partnerships](https://jobs.ashbyhq.com/meetmarvin/68fae960-c1b0-4edd-a336-ceee891de7d7) | Marvin Behavioral Health | United States | 12-30 |
-| **$90k–120k** | [Senior Business Development Representative](https://jobs.ashbyhq.com/savvy/f6d47ba3-040e-45b2-9996-e98791dd0426) | Savvy | United States | 12-30 |
-| **$100k–120k** | [Emerging Products Sales Executive](https://careers.traceair.net/o/emerging-products-sales-executive-1) | TraceAir | Country not stated | 12-30 |
+| **$100k–120k** | [Emerging Products Sales Executive](https://careers.traceair.net/o/emerging-products-sales-executive-1) | TraceAir | United States | 12-30 |
 | **$71k–119k** | [Mid-Market Account Executive (San Diego)](https://apply.workable.com/j/BF2463DD04) | Evolv Technologies | United States | 12-30 |
 | **$90.4k–115k** | [Account Executive II](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5516419008) | Renaissance Learning North America | United States | 12-30 |
 | **$90k–105k** | [Account Manager - SaaS](https://apply.workable.com/j/0E63EAF5A6) | IntelliShift | United States | 12-30 |
@@ -62,7 +62,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$150k–250k** | [Regional Account Executive, Minnesota & Wisconsin](https://jobs.ashbyhq.com/flai/e6652a09-94ba-464d-ad36-c3ef1a7d907e) | Flai | United States | 12-29 |
 | **€210k–230k** | [Strategic Channel Manager / France / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6308200004) | Grafana Labs | France | 12-29 |
 | **$120k–200k** | [High Ticket Closer](https://apply.workable.com/j/54B6B30CF2) | Wealth Without Wallstreet | United States | 12-29 |
-| **$145k–180k** | [Business Development Manager](https://apply.workable.com/j/DBECD141D9) | Trivium | United Kingdom, United States, Canada | 12-29 |
+| **$145k–180k** | [Business Development Manager](https://apply.workable.com/j/DBECD141D9) | Trivium | United States, United Kingdom, Canada | 12-29 |
 | **$138k–173k** | [Sales Account Executive - Enterprise](https://job-boards.greenhouse.io/zscaler/jobs/5339172007) | Zscaler | United States | 12-29 |
 | **$145k–170k** | [Senior GSI Partner Manager - AMER](https://job-boards.greenhouse.io/chainguard/jobs/4738970006) | Chainguard | United States | 12-29 |
 | **$145k–170k** | [Senior India GSI Partner Manager - West](https://job-boards.greenhouse.io/chainguard/jobs/4738967006) | Chainguard | United States | 12-29 |
@@ -136,7 +136,6 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$41–51/hour** | [Account Executive, North Vermont (VT)](https://maleda-tech.breezy.hr/p/0357030d52d0-account-executive-north-vermont-vt) | Maleda Tech | United States | 12-24 |
 | **$41–51/hour** | [Account Executive, Salt Lake City (UT)](https://maleda-tech.breezy.hr/p/e290c4253b0e-account-executive-salt-lake-city-ut) | Maleda Tech | United States | 12-24 |
 | **$85k–95k** | [Senior Sales Development Representative - Southeast](https://job-boards.greenhouse.io/dropzoneai/jobs/4563478009) | Dropzone AI | United States | 12-24 |
-| **$42.5k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a) | WeTravel | Italy | 12-24 |
 | **$229k–343k** | [Senior Solutions Engineer, Okta](https://www.okta.com/company/careers/job-listing/?gh_jid=8511390) | Okta | United States | 12-23 |
 | **$278k–327k** | [Account Executive, Federal](https://jobs.ashbyhq.com/vanta/cecaa30a-37a2-42aa-980e-ca44db8fdb34) | Vanta | United States | 12-23 |
 | **£198k–237k** | [Senior Solutions Engineer, Enterprise](https://job-boards.greenhouse.io/tailscale/jobs/4766955005) | Tailscale | United Kingdom | 12-23 |
@@ -185,8 +184,6 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **£40k–55k** | [Account Manager (Large & Strategic Accounts)](https://job-boards.eu.greenhouse.io/autotrader/jobs/5037045101) | Autotrader | Country not stated | 12-23 |
 | **$51k–60k** | [Sales Development Representative](https://jobs.ashbyhq.com/grow-therapy/ec8e0678-195b-49b4-af5b-37a2aaa56cb3) | Grow Therapy | United States | 12-23 |
 | **$50k–60k** | [Account Executive, Columbus, OH](https://apply.workable.com/j/9AC97ACCBE) | Choice Property Resources | United States | 12-23 |
-| **$42k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/7a1bc1a1-61e2-4675-bafa-990a0a55e82f) | WeTravel | Spain | 12-23 |
-| **$37.6k** | [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/46a1de33-f98e-4241-9704-7f011ba2d620) | WeTravel | Portugal | 12-23 |
 | **€28k–32k** | [Field Sales Representative - Electric Ireland](https://apply.workable.com/j/736E45DDAE) | CPM Ireland | Ireland | 12-23 |
 | **$320k–390k** | [Strategic Account Executive, FCC & AML](https://jobs.ashbyhq.com/sentilink/1df88c89-6a5f-4414-97cf-c9d21d2a3371) | SentiLink | United States | 12-22 |
 | **$300k–380k** | [Regional Sales Manager, Enterprise Install Base (Remote, East & Central)](https://job-boards.greenhouse.io/gleanwork/jobs/4764837005) | Glean | United States | 12-22 |
@@ -349,9 +346,9 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **£98k–132k** | [Sales Development Representative (German Speaking)](https://jobs.ashbyhq.com/livekit/72d9c31e-2243-4526-bf3e-5f40e021a015) | LiveKit | United Kingdom | 12-18 |
 | **£98k–132k** | [Sales Development Representative (French Speaking)](https://jobs.ashbyhq.com/livekit/7cec26d7-186a-4af8-8f2d-9e1eceff5ec5) | LiveKit | United Kingdom | 12-18 |
 | **$140k–165k** | [Diligence Senior Business Development Manager](https://place.com/corporate-careers/4765788005?gh_jid=4765788005) | PLACE | United States | 12-18 |
-| **$116k–160k** | [Enterprise Account Executive](https://syndigo.com/open-positions/?gh_jid=6295889004) | Syndigo | United States | 12-18 |
 | **$120k–160k** | [Channel Account Manager- Central](https://jobs.ashbyhq.com/netboxlabs/b3d79d18-ffb6-445e-b4cf-546c49bda764) | NetBox Labs | United States | 12-18 |
 | **$120k–160k** | [Channel Account Manager- West](https://jobs.ashbyhq.com/netboxlabs/112156ee-a008-4566-85de-ad78311bb1a5) | NetBox Labs | United States | 12-18 |
+| **$116k–160k** | [Enterprise Account Executive](https://syndigo.com/open-positions/?gh_jid=6295889004) | Syndigo | United States | 12-18 |
 | **$90k–160k** | [Technical Business Development/Account Manager](https://ins-engineering.com/careers?gh_jid=4559807009) | Intelligent NRG Solutions | United States | 12-18 |
 | **$115k–155k** | [Senior Partner Manager, Business Development](https://tulip.co/careers/job-posting/?gh_jid=8238770003) | Tulip Interfaces | United States | 12-18 |
 | **C$160k–210k** | [Business Development Manager, Field Service](https://job-boards.greenhouse.io/geotab/jobs/5444017008) | Geotab | Canada | 12-18 |
@@ -553,7 +550,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$115k–185k** | [Customer Growth Account Executive - Sioux Falls, SD](https://careers.toasttab.com/jobs?gh_jid=8487536) | Toast | United States | 12-15 |
 | **£124k–145k** | [Senior Solutions Engineer / UK / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004) | Grafana Labs | United Kingdom | 12-15 |
 | **$175k** | [Strategic Account Executive, AI](https://jobs.ashbyhq.com/withclutch/fc7316ca-320d-4848-8cfa-de09d7a94e9f) | Clutch | United States | 12-15 |
-| **$108k–162k** | [Technical Account Manager (Public Sector)](https://job-boards.greenhouse.io/recordedfuture/jobs/8986847002) | Recorded Future | United States | 12-15 |
+| **$108k–162k** | [Technical Account Manager (Public Sector)](https://job-boards.greenhouse.io/recordedfuture/jobs/8986864002) | Recorded Future | United States | 12-15 |
 | **$120k–160k** | [Solutions Sales Executive](https://boards.eu.greenhouse.io/nice/jobs/5078351101?gh_jid=5078351101) | NICE | United States | 12-15 |
 | **$100k–160k** | [Account Executive - Ohio Valley](https://jobs.ashbyhq.com/concoursetech/82992ffa-ddd1-4a70-a1b1-fb40875e4f04) | Concourse | United States | 12-15 |
 | **$100k–160k** | [Account Executive - Capital Region](https://jobs.ashbyhq.com/concoursetech/6f802006-9e2a-473c-a1a2-6b3b265f8a24) | Concourse | United States | 12-15 |
@@ -591,7 +588,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$359k–449k** | [Senior Director, Sales](https://jobs.ashbyhq.com/marqeta-inc/16e2985f-7832-4660-9587-2e813be63abe) | Marqeta | United States | 12-14 |
 | **$320k–360k** | [Enterprise Account Executive, Public Sector](https://jobs.ashbyhq.com/omni/e018bd08-8b7c-459a-b701-55b41fffc9cb) | Omni | United States | 12-14 |
 | **$300k–350k** | [Enterprise Account Executive - Georgia](https://jobs.ashbyhq.com/sevenai/1c565976-e32b-49da-94d6-c75578bf4b87) | Seven AI | United States | 12-14 |
-| **$219k–296k** | [Partner Sales Manager - LATAM](https://jobs.dropbox.com/listing/8433775?gh_jid=8433775) | Dropbox | United States | 12-14 |
+| **$226k–305k** | [Partner Sales Manager - LATAM](https://jobs.dropbox.com/listing/8433775?gh_jid=8433775) | Dropbox | United States | 12-14 |
 | **C$332k–415k** | [RVP, Enterprise Sales, Canada](https://job-boards.greenhouse.io/gomotive/jobs/8879743002) | Motive | Canada | 12-14 |
 | **C$350k–400k** | [Senior Account Executive - Public Sector (Higher Education)](https://jobs.ashbyhq.com/cohere/34b9814a-4f06-4d30-91de-c16f8b8a01f7) | Cohere | Canada | 12-14 |
 | **C$350k–400k** | [Senior Account Executive - Public Sector (Ontario)](https://jobs.ashbyhq.com/cohere/e9645806-e66f-467e-b6a7-0192e39e33f5) | Cohere | Canada | 12-14 |
@@ -640,10 +637,10 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$50k–69.5k** | [Sales Associate](https://jobs.ashbyhq.com/angi/ac103665-58b2-4cbd-b41e-374fe43315fa) | Angi | United States | 12-14 |
 | **$50k–63k** | [Senior Business Development Representative (BDR) - USA](https://jobs.ashbyhq.com/Rasa/37a06471-7636-4cdb-b952-80924b43b1ea) | Rasa | United States | 12-14 |
 | **$40k–55k** | [Sporting Goods Resale - Account Executive - Towson (DMV)](https://sidelineswap.recruitee.com/o/sporting-goods-resale-account-executive-towson-dmv) | SidelineSwap | United States | 12-14 |
-| **€35k–45k** | [Solutions Consultant (Sales-Focused) - France (Remote)](https://apply.workable.com/j/59EB5402B9) | PriceLabs | France, Spain, Italy +1 | 12-14 |
+| **€35k–45k** | [Solutions Consultant (Sales-Focused) - France (Remote)](https://apply.workable.com/j/59EB5402B9) | PriceLabs | France, Italy, Spain +1 | 12-14 |
 | **$19–21/hour** | [Remote Insurance Agent, Sales or Service (Tech Startup)](https://jobs.ashbyhq.com/Jerry.ai/755a3fca-0c49-4663-8b27-0ea90d5ebc77) | Jerry.ai | United States | 12-14 |
 | **$19–21/hour** | [Insurtech Sales Advocate - Remote](https://jobs.ashbyhq.com/Jerry.ai/88dfaf2c-c5db-492c-be52-a7233616ce8f) | Jerry.ai | United States | 12-14 |
-| **$20k–30k** | [Account Manager](https://apply.workable.com/j/A27C240033) | Teamswell | El Salvador, Guatemala, Honduras +2 | 12-14 |
+| **$20k–30k** | [Account Manager](https://apply.workable.com/j/A27C240033) | Teamswell | Guatemala, El Salvador, Nicaragua +2 | 12-14 |
 | **$240k–260k** | [Vice President, Sales & Business Development - VPP Business](https://jobs.ashbyhq.com/transgrid-energy/1a88ba04-bf34-4a01-9736-d7681f17c560) | TransGrid Energy | United States | 12-13 |
 | **$190k–210k** | [Director, Business Development – Energy Flexibility & Grid Services](https://jobs.ashbyhq.com/transgrid-energy/249b385c-1097-4b32-99b7-ac79e25ed73f) | TransGrid Energy | United States | 12-13 |
 | **$180k–200k** | [Director, Business Development - EnergyFluo Operate](https://jobs.ashbyhq.com/transgrid-energy/1c210dfd-33bc-41cf-b5e5-554e4a65ded5) | TransGrid Energy | United States | 12-13 |
@@ -701,7 +698,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$82k–100k** | [Regional Sales Manager - West](https://job-boards.greenhouse.io/kasa/jobs/8232252003) | Kasa | United States | 12-11 |
 | **C$104k–130k** | [Infrastructure Solutions Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8438943) | Planet | Canada | 12-11 |
 | **C$77k–127k** | [Technical Account Manager I](https://job-boards.greenhouse.io/affirm/jobs/8227155003) | Affirm | Canada | 12-11 |
-| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain, Portugal, Italy +1 | 12-11 |
+| **€35k–45k** | [Solutions Consultant (Sales-Focused) - Spain (Remote)](https://apply.workable.com/j/EC7CF9772A) | PriceLabs | Spain, France, Portugal +1 | 12-11 |
 | **€32k** | [Field Sales Madrid](https://jobs.ashbyhq.com/epackpro/7ae5b2ed-c5c5-45e6-89cc-618722e67753) | ePackPro | Spain | 12-11 |
 | **BRL 109k–180k** | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/sardine/a13f4462-382b-45d7-964d-40f50f09cbc9) | Sardine | Brazil | 12-11 |
 | **£750–1,400/month** | [B2B Appointment Setter / Territory Sales Coordinator](https://apply.workable.com/j/58A28AED5A) | D2B | South Africa | 12-11 |
@@ -730,8 +727,8 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **£165k–175k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6288719004) | Algolia | United Kingdom | 12-10 |
 | **£136k–172k** | [Principal Strategic Account Executive](https://job-boards.greenhouse.io/nextroll/jobs/8930360002) | NextRoll | United Kingdom | 12-10 |
 | **$171k–214k** | [(Sr.)National Account Director - Mid Atlantic](https://acadia.com/en-us/careers/job-board/8980079002?gh_jid=8980079002) | Acadia Pharmaceuticals | United States | 12-10 |
-| **€163k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6288718004) | Algolia | France | 12-10 |
 | **€171k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6275590004) | Algolia | Germany | 12-10 |
+| **€163k–200k** | [Enterprise Account Executive, DACH](https://job-boards.greenhouse.io/algolia/jobs/6288718004) | Algolia | France | 12-10 |
 | **$160k–200k** | [Sr Sales Engineer I (West)](https://job-boards.greenhouse.io/dataiku/jobs/6275319004) | Dataiku | United States | 12-10 |
 | **$189k–200k** | [Account Director, Large Enterprise (AMER - Central)](https://jobs.ashbyhq.com/openai/f6a06a20-116e-436c-b2e1-f479bad729c6) | OpenAI | United States | 12-10 |
 | **$150k–200k** | [Senior Solutions Engineer](https://jobs.ashbyhq.com/spruceid/8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a) | SpruceID | United States | 12-10 |
@@ -761,7 +758,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **C$105k–115k** | [Account Executive](https://apply.workable.com/j/8AA92989BB) | Valsoft | Canada | 12-10 |
 | **$70k–75k** | [Growth Sales Manager - E-commerce Marketing Agency (Remote)](https://apply.workable.com/j/5833DE192E) | BlueTuskr | United States | 12-10 |
 | **£43k–52k** | [Sales Manager - Thames Valley (m/f/d)](https://jobs.ashbyhq.com/egym/c1c8f78c-99ff-4356-8a2e-810ce02f4326) | EGYM | United Kingdom | 12-10 |
-| **$3,500–4,000/month** | [O'rourke Hospitality - Account Manager](https://apply.workable.com/j/218BB77CAB) | JobRack | Croatia, Serbia, Georgia +3 | 12-10 |
+| **$3,500–4,000/month** | [O'rourke Hospitality - Account Manager](https://apply.workable.com/j/218BB77CAB) | JobRack | Georgia, Romania, Croatia +3 | 12-10 |
 | **$1,200–1,500/month** | [B2B Sales Representative - IT Services (MSP)](https://apply.workable.com/j/78F0215796) | Vertu Agent | Colombia, Mexico, Honduras +3 | 12-10 |
 | **$397k–737k** | [Director, Sales, US West & Canada](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5072770101) | Veeam Software | United States | 12-09 |
 | **$400k–420k** | [Vice President Sales, North America](https://www.avetta.com/careers/job?gh_jid=8229164003) | Avetta | United States | 12-09 |
@@ -996,9 +993,7 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **$268k–369k** | [Enterprise Account Executive](https://www.okta.com/company/careers/job-listing/?gh_jid=8439439) | Okta | United States | 12-03 |
 | **$230k–324k** | [Strategic Account Executive - Public Sector](https://job-boards.greenhouse.io/checkr/jobs/8246084) | Checkr | United States | 12-03 |
 | **$300k** | [Enterprise Account Executive](https://jobs.ashbyhq.com/socket/62b025f9-bd03-4637-8690-9a71d4d7acf5) | Socket | United States | 12-03 |
-| **$216k–292k** | [Senior Solutions Engineer, DBX Agent Cloud](https://jobs.dropbox.com/listing/8411560?gh_jid=8411560) | Dropbox | United States | 12-03 |
 | **$250k–280k** | [Federal Business Development & Capture Director](https://jobs.ashbyhq.com/horizon3ai/9d5320b9-05f4-4c40-b41e-1620ed98de53) | Horizon3 | United States | 12-03 |
-| **$194k–275k** | [Manager, Emerging Account Executive Team](https://jobs.ashbyhq.com/maintainx/fb54fc3e-31a3-487c-8bf9-75d158692688) | MaintainX (An Autodesk Company) | United States | 12-03 |
 | **$202k–273k** | [Technical Account Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8411607?gh_jid=8411607) | Dropbox | United States | 12-03 |
 | **$209k–261k** | [Account Executive, Upmarket](https://lattice.com/job?gh_jid=8969373002) | Lattice | United States | 12-03 |
 | **$260k** | [PE Partnerships, Northeast](https://jobs.ashbyhq.com/aleph/a5c8394d-b888-458b-b0b1-f96f1c84a850) | Aleph | United States | 12-03 |
@@ -1006,5 +1001,10 @@ Page 1 of 2, newest first: **1** · [2](sales-2.md)
 | **CHF 185k–215k** | [Senior Sales Engineer, DACH](https://jobs.ashbyhq.com/horizon3ai/48ccb394-4ec1-41fd-aa44-b81e6fab5347) | Horizon3 | Switzerland | 12-03 |
 | **$200k–225k** | [Client Partner](https://apply.workable.com/j/12B1B39272) | Anvilogic | United States | 12-03 |
 | **$175k–220k** | [Regional Sales Manager - Long Island NY](https://apply.workable.com/j/067B2EE47E) | Phathom Pharmaceuticals | United States | 12-03 |
+| **$145k–200k** | [Director, Pre-Sales and Transformation Lead (US)](https://www.codeandtheory.com/careers/8971524002?gh_jid=8971524002) | Code and Theory | United States | 12-03 |
+| **$149k–198k** | [Senior Sales Engineer - SoCal](https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709) | Datadog | United States | 12-03 |
+| **$100k–175k** | [Technical Account Manager - Public Sector](https://jobs.ashbyhq.com/uipath/73023259-da3a-49cd-a3e6-9750906243ea) | UiPath | United States | 12-03 |
+| **$135k–175k** | [Strategic Account Executive](https://job-boards.greenhouse.io/pingidentity/jobs/8967349002) | Ping Identity | United States | 12-03 |
+| **C$182k–246k** | [Technical Account Manager, Dropbox Agent Cloud](https://jobs.dropbox.com/listing/8411611?gh_jid=8411611) | Dropbox | Canada | 12-03 |
 
 Page 1 of 2, newest first: **1** · [2](sales-2.md)

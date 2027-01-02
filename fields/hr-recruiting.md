@@ -1,6 +1,6 @@
 # Remote jobs: HR & recruiting
 
-143 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+132 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -136,14 +136,3 @@
 | **C$222k–310k** | [Director, People Platforms & Operations](https://job-boards.greenhouse.io/tailscale/jobs/4760478005) | Tailscale | Canada | 12-03 |
 | **$130k–150k** | [Associate Director, Participant Recruitment Contact Center](https://job-boards.greenhouse.io/headlandsresearch/jobs/4532030009) | Headlands Research | Country not stated | 12-03 |
 | **$45–60/hour** | [Talent Acquisition Partner - Contractor](https://job-boards.greenhouse.io/eikontherapeutics/jobs/5313663007) | Eikon Therapeutics | Country not stated | 12-03 |
-| **$50/hour** | [Contract Corporate Recruiter](https://job-boards.greenhouse.io/blackbirdhealth/jobs/5499881008) | Blackbird Health | United States | 12-03 |
-| **$173k–235k** | [Senior Program Manager, Talent Acquisition Strategy](https://jobs.dropbox.com/listing/8405839?gh_jid=8405839) | Dropbox | United States | 12-02 |
-| **$155k–205k** | [Technical Recruiter](https://jobs.ashbyhq.com/render/59234af4-4139-443d-9924-f39a7e39210d) | Render | United States | 12-02 |
-| **$115k–160k** | [Senior Human Resources Business Partner - Technology & Product](https://job-boards.greenhouse.io/rithumliboard/jobs/8439704) | Rithum | United States | 12-02 |
-| **C$166k–225k** | [Senior Program Manager, Talent Acquisition Strategy](https://jobs.dropbox.com/listing/8405840?gh_jid=8405840) | Dropbox | Canada | 12-02 |
-| **S$144k–189k** | [Senior Recruiter, APJ](https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611) | Temporal Technologies | Singapore | 12-02 |
-| **$120k–140k** | [Technical Recruiter](https://jobs.ashbyhq.com/aureliussystems/74733c10-918f-45a8-99f3-19d39a8ffeb0) | Aurelius Systems | United States | 12-02 |
-| **$89.1k–134k** | [Senior Talent Acquisition Partner](https://jobs.ashbyhq.com/Payscale/ba433f5f-2218-4caa-a6a8-4406c0ad881b) | Payscale | United States | 12-02 |
-| **€70k–90k** | [HR Operations Manager & Austria Trade Law Representative](https://boards.greenhouse.io/justworks/jobs/8417208?gh_jid=8417208) | Justworks | Austria | 12-02 |
-| **$80.5k–92.5k** | [Global Provider Recruiter](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/83fc9957-1b75-43f6-b350-38e085fb8230) | Spring Health | United States | 12-02 |
-| **$80.2k–92.2k** | [Technical Recruiter](https://job-boards.greenhouse.io/praxent/jobs/8222351003) | Praxent | United States | 12-02 |

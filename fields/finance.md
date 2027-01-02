@@ -1,6 +1,6 @@
 # Remote jobs: Finance
 
-224 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+215 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
@@ -144,7 +144,7 @@
 | **$65k–105k** | [Senior Tax Associate, State and Local Tax (Direct Tax)](https://jobs.ashbyhq.com/current-advisors/aad4519a-28b2-4b54-ba4a-87513387b1e0) | Current | United States | 12-11 |
 | **$85k–95k** | [Payroll Specialist](https://apply.workable.com/j/86D3529072) | Valsoft | Australia | 12-11 |
 | **$63.6k–79.5k** | [Junior Accountant](https://boards.greenhouse.io/supplyhouse/jobs/6273632004?gh_jid=6273632004) | SupplyHouse.com | United States | 12-11 |
-| **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Georgia, Poland, Kazakhstan +3 | 12-11 |
+| **$25–35/hour** | [Mainland China & Russia Labor and Payroll Compliance SME - AI Evaluator](https://apply.workable.com/j/7445A89B84) | Volga Partners | Georgia, Serbia, Kazakhstan +3 | 12-11 |
 | **$31.5/hour** | [Customer Care Tax Expert](https://careers.toasttab.com/jobs?gh_jid=8465084) | Toast | United States | 12-11 |
 | **$21–25/hour** | [Remote Tax Preparer Associate (Arizona Residents Only)](https://job-boards.greenhouse.io/taxrise/jobs/4548698009) | TaxRise | United States | 12-11 |
 | **A$8–12/hour** | [Bookkeeper (Part-time)](https://apply.workable.com/j/09D4F4AD01) | D2B | Philippines | 12-11 |
@@ -219,12 +219,3 @@
 | **C$102k–138k** | [Finance Transformation Project Manager, Order to Cash](https://jobs.dropbox.com/listing/8386763?gh_jid=8386763) | Dropbox | Canada | 12-03 |
 | **$85k–95k** | [Senior Accountant - Remote Client Accountant](https://jobs.ashbyhq.com/bookkeeper360/472a93fb-e954-4981-9629-38f4e8c5bf3b) | Bookkeeper360 | United States | 12-03 |
 | **$40–42/hour** | [Tax Preparer - Seasonal, Part-Time](https://jobs.ashbyhq.com/april/03ad4a59-1204-473a-a222-26b627fea401) | April | United States | 12-03 |
-| **$268k–290k** | [Vice President, Corporate Controller](https://job-boards.greenhouse.io/2u/jobs/8962996002) | 2U | United States | 12-02 |
-| **$175k–200k** | [Senior Accounting Manager](https://jobs.ashbyhq.com/polymarket/53a422c3-4d89-4ca2-94a1-02f6488adb2f) | Polymarket | United States | 12-02 |
-| **$126k–150k** | [FP&A Business Partner, R&D](https://jobs.ashbyhq.com/onebrief/215f04de-4fb0-4d5d-8401-b8d3c363633d) | Onebrief | United States | 12-02 |
-| **$97k** | [VA Mortgage Underwriter](https://jobs.ashbyhq.com/tomo/3fe62186-1132-4e7d-afac-66288e36e603) | Tomo Mortgage | United States | 12-02 |
-| **$71.1k–88k** | [Sr. Accountant](https://jobs.lever.co/includedhealth/8f609ddf-cdf1-4674-9447-23fedbbd83e5) | Included Health | United States | 12-02 |
-| **$25–30/hour** | [Summer 2027 Technology Intern - Voya Financial](https://creative-spirit.breezy.hr/p/440ba3290e20-summer-2027-technology-intern-voya-financial) | Creative Spirit | United States | 12-02 |
-| **$23–27/hour** | [Summer 2027 Accounting Intern - Voya Financial](https://creative-spirit.breezy.hr/p/dace8fd25374-summer-2027-accounting-intern-voya-financial) | Creative Spirit | United States | 12-02 |
-| **$23–27/hour** | [Summer 2027 Finance Intern - Voya Financial](https://creative-spirit.breezy.hr/p/98461e47e7e6-summer-2027-finance-intern-voya-financial) | Creative Spirit | United States | 12-02 |
-| **$21–27/hour** | [QuickBooks Online Bookkeeper](https://apply.workable.com/j/EF36BCF729) | Paul W Carlson, CPA LLC - Law Firm Velocity - AE Velocity | United States | 12-02 |

@@ -1,10 +1,11 @@
 # Remote jobs: Customer success
 
-259 remote jobs with the salary listed, updated 2027-01-01. [Back to the full list](../README.md)
+247 remote jobs with the salary listed, updated 2027-01-02. [Back to the full list](../README.md)
 
 | Pay | Job | Company | Open to | Posted |
 |---|---|---|---|---|
 | **$150k–175k** | [Director of Customer Service](https://clever-real-estate.breezy.hr/p/0b92f519f0a7-director-of-customer-service) | Clever Real Estate | United States | 01-01 |
+| **$80k–90k** | [Client Service Manager](https://jobs.ashbyhq.com/savvy/502d37f3-a290-451a-b086-c630b9ab70ec) | Savvy | United States | 01-01 |
 | **$183k–288k** | [Director of Customer Success, Employer](https://job-boards.greenhouse.io/swordhealth/jobs/4562304009) | Sword | United States | 12-31 |
 | **$205k–257k** | [Senior Staff Customer Success Manager - Veterans Affairs](https://job-boards.greenhouse.io/rise8/jobs/5341731007) | Rise8 | Country not stated | 12-31 |
 | **$149k–186k** | [Senior Customer Success Manager - Federal Civilian Agency](https://job-boards.greenhouse.io/rise8/jobs/5341704007) | Rise8 | Country not stated | 12-31 |
@@ -17,7 +18,6 @@
 | **C$160k–180k** | [Senior Manager, Client Experience Operations (Risk and Fraud Operations)](https://jobs.ashbyhq.com/wealthsimple/09009028-1f83-4e0a-9976-d1f7a5864db8) | Wealthsimple Technologies | Canada | 12-30 |
 | **$59.2k–97.2k** | [IT Support Analyst](https://www.excella.com/careers/apply/?gh_jid=4767529005) | Excella | United States | 12-30 |
 | **$34–44/hour** | [Client Services Lead (Contract)](https://job-boards.greenhouse.io/roo/jobs/5521583008) | Roo | United States | 12-30 |
-| **$80k–90k** | [Client Service Manager](https://jobs.ashbyhq.com/savvy/502d37f3-a290-451a-b086-c630b9ab70ec) | Savvy | United States | 12-30 |
 | **$85k** | [Customer Support Technician](https://jobs.ashbyhq.com/sewer-ai/bc3f88ed-3b22-44fc-a826-2387ebe7e0bf) | SewerAI | United States | 12-30 |
 | **$64k–84k** | [Technical Support Engineer](https://job-boards.greenhouse.io/intelluminc/jobs/5515108008) | Intellum | United States | 12-30 |
 | **$60k–70k** | [Billing Subject Matter Expert- Support](https://www.elationhealth.com/about-us/careers/?gh_jid=8522645) | Elation Health | United States | 12-30 |
@@ -41,7 +41,7 @@
 | **$75k–90k** | [Implementation Coordinator](https://job-boards.greenhouse.io/oasishealthpartners/jobs/5513684008) | Oasis Health Partners | United States | 12-28 |
 | **$24/hour** | [Client Support Specialist](https://jobs.lever.co/lyrahealth/c42365ae-c138-4f3b-9bc4-48e756a8ee44) | Lyra Health | United States | 12-28 |
 | **$21k–23k** | [Customer Support Representative (Weekend Coverage: Sat–Wed) - LATAM Remote](https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0) | WeTravel | Latin America | 12-28 |
-| **$1,250–1,500/month** | [Customer Service Representative, U.S. Swim School - Remote (Africa)](https://apply.workable.com/j/0C23155B20) | Scalesource | Nigeria, Ghana, South Africa +1 | 12-28 |
+| **$1,250–1,500/month** | [Customer Service Representative, U.S. Swim School - Remote (Africa)](https://apply.workable.com/j/0C23155B20) | Scalesource | Nigeria, Kenya, Ghana +1 | 12-28 |
 | **$600–1,000/month** | [Customer Success Manager](https://jobs.lever.co/getwingapp/de41693a-9c26-4eba-b15c-ed9ecfc3912a) | Wing Assistant | Jamaica | 12-28 |
 | **PHP 40k–60k/month** | [Customer Success Manager](https://jobs.lever.co/getwingapp/a927aeda-b720-4f46-8077-1b18b53db038) | Wing Assistant | Philippines | 12-28 |
 | **$310k–345k** | [VP, Mortgage Customer Success, Solutions and Partnerships](https://job-boards.greenhouse.io/checkr/jobs/8510246) | Checkr | United States | 12-23 |
@@ -100,6 +100,7 @@
 | **$75k–87k** | [Manager, Customer Onboarding](https://jobs.ashbyhq.com/brightwheel/a63521e6-183f-4a08-8cc3-5627c4e729ae) | Brightwheel | United States | 12-18 |
 | **$70k–80k** | [Technical Support Engineer](https://deephealth.recruitee.com/o/technical-support-engineer-3) | DeepHealth | United States | 12-18 |
 | **$72k–78k** | [Customer Success Manager (Georgia)](https://apply.workable.com/j/0B2962A59A) | Raspberry Pi Foundation | United States | 12-18 |
+| **C$87.1k–103k** | [Scaled Implementation Consultant, Canada](https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922) | Samsara | Canada | 12-18 |
 | **$50k–65k** | [IT Support Specialist](https://jobs.ashbyhq.com/Transfr/3683ac01-d194-4027-b9f9-ea358fdc81a1) | Transfr | United States | 12-18 |
 | **$1,100–1,300/month** | [Customer Service Representative](https://jobs.lever.co/assist-world/7dd9eed4-a3f0-420f-82a1-90656d45dd71) | Assist World | Colombia, Argentina, Uruguay +5 | 12-18 |
 | **$320–330/hour** | [Virtual Extensive Support Needs Educator (CA Certified)](https://apply.workable.com/j/F2480259A8) | Fullmind | United States | 12-17 |
@@ -221,7 +222,7 @@
 | **C$38.6k–41.6k** | [Remote Bilingual Customer Support Representative (French Canadian)](https://job-boards.greenhouse.io/opentable/jobs/8973423002) | OpenTable | Canada | 12-05 |
 | **$183k–247k** | [Senior Developer Support Engineer, Object Storage](https://jobs.dropbox.com/listing/8430025?gh_jid=8430025) | Dropbox | United States | 12-04 |
 | **$152k–208k** | [Strategic Customer Success Manager (East Coast)](https://jobs.ashbyhq.com/n8n/1cd5e2ed-548c-4343-99ae-b97aa5b7f15f) | n8n | United States | 12-04 |
-| **C$163k–221k** | [Senior Developer Support Engineer, Object Storage](https://jobs.dropbox.com/listing/8430026?gh_jid=8430026) | Dropbox | Canada | 12-04 |
+| **C$170k–229k** | [Senior Developer Support Engineer, Object Storage](https://jobs.dropbox.com/listing/8430026?gh_jid=8430026) | Dropbox | Canada | 12-04 |
 | **$135k–150k** | [Senior Implementation Engineer, Customer Success](https://job-boards.greenhouse.io/hypori/jobs/6281394004) | Hypori | United States | 12-04 |
 | **$126k–149k** | [IT Support Manager](https://job-boards.greenhouse.io/habitathealth/jobs/5502837008) | Habitat Health | Country not stated | 12-04 |
 | **S$112k–140k** | [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://jobs.ashbyhq.com/semgrep/24668903-d414-42b8-880f-26c94e93b6ca) | Semgrep | Singapore | 12-04 |
@@ -236,7 +237,7 @@
 | **$159k–294k** | [Enterprise, Customer Success Outcomes Manager, Coveware](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5043864101) | Veeam Software | United States | 12-03 |
 | **$170k–250k** | [Manager, Customer Success (Enterprise)](https://jobs.ashbyhq.com/scribe/87fd4e64-5838-437d-8e6a-6a566c8b28ba) | Scribe | United States | 12-03 |
 | **$180k–210k** | [Principal Product Marketing Manager, Customer Success and Staircase](https://jobs.ashbyhq.com/gainsight/24760960-2c54-4483-a518-ba765d45048b) | Gainsight | United States | 12-03 |
-| **$144k–195k** | [Customer Success Business Operations Manager](https://jobs.dropbox.com/listing/8411603?gh_jid=8411603) | Dropbox | United States | 12-03 |
+| **$148k–200k** | [Customer Success Business Operations Manager](https://jobs.dropbox.com/listing/8411603?gh_jid=8411603) | Dropbox | United States | 12-03 |
 | **$160k–175k** | [Vice President of Customer Support](https://jobs.ashbyhq.com/wealthbox/568285a5-b853-433d-be27-fd6b45fa3745) | Wealthbox | United States | 12-03 |
 | **$135k–160k** | [Strategic Customer Success Manager, Payer](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/6052eac0-602a-4621-812e-4d18a943d7a7) | Spring Health | United States | 12-03 |
 | **$120k–130k** | [Customer Experience Manager](https://jobs.ashbyhq.com/PeakMetrics/71983287-2115-4552-996d-5a1bd1b9055c) | PeakMetrics | United States | 12-03 |
@@ -250,16 +251,3 @@
 | **C$37.45–52.52/hour** | [(CAD) Customer Success Manager - 8 Month Contract - West](https://jobs.lever.co/pointclickcare/4b421804-280c-4913-9a0b-1be28ee3ff57) | PointClickCare | Canada | 12-03 |
 | **$26/hour** | [Customer Experience Associate](https://jobs.ashbyhq.com/silnahealth.com/40b732d1-0516-4a5d-a126-7c11dc7e7d2a) | Silna Health | United States | 12-03 |
 | **$25/hour** | [Support Specialist, Contract](https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b) | Handshake | United States | 12-03 |
-| **£31k–35k** | [Positive Behaviour Support Practitioner](https://glenholme-specialist-healthcare.breezy.hr/p/119543368b5001-positive-behaviour-support-practitioner) | Glenholme Specialist Healthcare | United Kingdom | 12-03 |
-| **$171k–188k** | [Principal Customer Success Manager (836)](https://jobs.ashbyhq.com/protegrity/9c03a213-5aea-4e55-8014-0be68c99ce19) | Protegrity | Country not stated | 12-02 |
-| **$115k–170k** | [Implementation Project Manager](https://jobs.ashbyhq.com/latent/01879991-18a8-4278-9c26-459d1aee94f9) | Latent | United States | 12-02 |
-| **$150k–170k** | [Director of Customer Success, When Choice](https://jobs.ashbyhq.com/when/3ac577f6-ec99-4d47-8f9e-75c4d0f9b901) | When | United States | 12-02 |
-| **$111k–150k** | [Senior Customer Success Manager, Actimize](https://boards.eu.greenhouse.io/nice/jobs/5041644101?gh_jid=5041644101) | NICE | United States | 12-02 |
-| **$120k–140k** | [IT Support Engineer](https://jobs.ashbyhq.com/assured/b1e0c5e5-dd62-4ece-afd7-f827d18d7be4) | Assured | United States | 12-02 |
-| **$9,000–10.5k/month** | [Customer Operations Lead – Onboarding & Activation](https://jobs.lever.co/getwingapp/38f8c4c3-e5c5-4fae-9fed-daeb7ba11f5e) | Wing Assistant | India | 12-02 |
-| **$7,000–10.5k/month** | [Customer Operations Lead – Onboarding & Activation](https://jobs.lever.co/getwingapp/9d2c1b66-72e2-4783-aa01-a25e3eb3f3ce) | Wing Assistant | Indonesia | 12-02 |
-| **C$129k–174k** | [Customer Success Business Operations Manager](https://jobs.dropbox.com/listing/8411604?gh_jid=8411604) | Dropbox | Canada | 12-02 |
-| **€20–35/hour** | [Academic Support Tutor / Remote & Flexible](https://nachhilfeunterricht.teamtailor.com/jobs/8831665-academic-support-tutor-remote-flexible) | Nachhilfeunterricht | Austria | 12-02 |
-| **$23.65–28.89/hour** | [Specialist, Customer Experience](https://job-boards.greenhouse.io/zocdoc/jobs/8434998) | Zocdoc | United States | 12-02 |
-| **$18–20/hour** | [Seasonal Front Line Client Experience Associate / March 2027-September 2027](https://jobs.ashbyhq.com/project-expedition/a1bed582-4159-441b-bcf7-a5f978c56ab1) | Project Expedition | United States | 12-02 |
-| **$800–1,100/month** | [Executive Assistant - EOS Implementer Support (Part-time)](https://apply.workable.com/j/7368F9BFFD) | FreedUp | Mexico, Brazil, Colombia | 12-02 |
